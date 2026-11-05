@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 13160,
+  "sentence": {
+    "en": "The software has leaked memory since the update.",
+    "ar": "البرنامج قد سرب الذاكرة منذ التحديث.",
+    "context": "وصف احتفاظ برنامج بموارد لم يعد يحتاجها دون تحريرها، بما يستنزف الذاكرة المتاحة الآن.",
+    "sourceWord": "leak",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The software has leaked memory since the update.",
+        "ar": "البرنامج قد سرب الذاكرة منذ التحديث.",
+        "context": "وصف احتفاظ برنامج بموارد لم يعد يحتاجها دون تحريرها، بما يستنزف الذاكرة المتاحة الآن.",
+        "grammar": {
+          "tense": "المضارع التام",
+          "tenseEn": "Present Perfect",
+          "reason": "يربط الفعل المساعد والتصريف الثالث حدثًا سابقًا بنتيجته أو أهميته في الحاضر."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "أداة تعريف تشير إلى شيء محدد في السياق"
+          },
+          {
+            "term": "software",
+            "description": "برنامج"
+          },
+          {
+            "term": "has",
+            "description": "فعل مساعد للتام"
+          },
+          {
+            "term": "leaked",
+            "description": "سرب"
+          },
+          {
+            "term": "memory",
+            "description": "ذاكرة"
+          },
+          {
+            "term": "since",
+            "description": "منذ"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف تشير إلى شيء محدد في السياق"
+          },
+          {
+            "term": "update",
+            "description": "تحديث"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The software has leaked memory since the update.",
+        "ar": "البرنامج قد سرب الذاكرة منذ التحديث.",
+        "context": "وصف احتفاظ برنامج بموارد لم يعد يحتاجها دون تحريرها، بما يستنزف الذاكرة المتاحة الآن."
+      },
+      {
+        "id": 2,
+        "en": "The pipe leaks water into the basement.",
+        "ar": "الأنبوب يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت تشرح عادتك أو وضعك الحالي فيما يخص تسرب الأنبوب."
+      },
+      {
+        "id": 3,
+        "en": "The pipe does not leak water into the basement.",
+        "ar": "الأنبوب لا يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت توضح أن هذا ليس من عادتك أو وصفًا لوضعك الحالي."
+      },
+      {
+        "id": 4,
+        "en": "The pipe is leaking water into the basement.",
+        "ar": "الأنبوب يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت في أثناء التعامل مع تسرب الأنبوب الآن."
+      },
+      {
+        "id": 5,
+        "en": "The pipe is not leaking water into the basement.",
+        "ar": "الأنبوب لا يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت تصحح توقعًا بشأن ما تفعله الآن وتوضح أن هذا النشاط لا يجري."
+      },
+      {
+        "id": 6,
+        "en": "The pipe leaked water into the basement.",
+        "ar": "الأنبوب سرب الماء إلى القبو.",
+        "context": "أنت تروي تسرب الماء من الأنبوب إلى القبو."
+      },
+      {
+        "id": 7,
+        "en": "The pipe did not leak water into the basement.",
+        "ar": "الأنبوب لم يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت تصحح رواية عن أحداث أمس وتوضح أن هذا الأمر لم يحصل."
+      },
+      {
+        "id": 8,
+        "en": "The pipe has not leaked water into the basement.",
+        "ar": "الأنبوب لم يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت تناقش ما تم حتى الآن وتوضح أن هذا الأمر لم يتم بعد."
+      },
+      {
+        "id": 9,
+        "en": "The pipe will leak water into the basement.",
+        "ar": "الأنبوب سيسرب الماء إلى القبو.",
+        "context": "أنت تتوقع تسرب الماء من الأنبوب إلى القبو."
+      },
+      {
+        "id": 10,
+        "en": "The pipe will not leak water into the basement.",
+        "ar": "الأنبوب لن يسرب الماء إلى القبو.",
+        "context": "أنت تناقش خروج ماء من أنبوب إلى قبو بسبب خلل في إحكامه. أنت تناقش خطط الغد وتوضح أن هذا الأمر لن يحدث."
+      }
+    ]
+  }
+}
