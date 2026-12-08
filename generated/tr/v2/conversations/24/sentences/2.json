@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "No, thank you. I do not drink beer.",
+    "tr": "Hayır, teşekkür ederim. Bira içmiyorum.",
+    "context": "Arkadaşının bira teklifini kibarca reddediyorsun, çünkü hiç bira içmiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No, thank you.",
+        "tr": "Hayır, teşekkür ederim.",
+        "context": "Bir teklifi kibarca reddediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıp bir cevaptır, belirli bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır, ret"
+          },
+          {
+            "term": "thank",
+            "description": "teşekkür etmek"
+          },
+          {
+            "term": "you",
+            "description": "sen, karşındaki kişi"
+          }
+        ]
+      },
+      {
+        "sentence": "I do not drink beer.",
+        "tr": "Bira içmiyorum.",
+        "context": "Reddetme sebebini söylüyorsun: bu içkiyi hiç içmiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do not drink, genel bir alışkanlığı olumsuz anlatır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "do",
+            "description": "not ile olumsuz yapar"
+          },
+          {
+            "term": "not",
+            "description": "değil, olumsuzluk"
+          },
+          {
+            "term": "drink",
+            "description": "içmek"
+          },
+          {
+            "term": "beer",
+            "description": "bira"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, thank you. I do not drink coffee.",
+        "tr": "Hayır, teşekkür ederim. Kahve içmiyorum.",
+        "context": "Kahve teklifini kibarca reddediyorsun; genelde kahve içmiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No, thank you. I do not eat meat.",
+        "tr": "Hayır, teşekkür ederim. Et yemiyorum.",
+        "context": "Sunulan yemeği kibarca reddediyorsun; hiç et yemiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No, thank you. I do not need a bag.",
+        "tr": "Hayır, teşekkür ederim. Poşete ihtiyacım yok.",
+        "context": "Mağazada kasiyerin poşet teklifini kibarca reddediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "No, thank you. I do not want dessert.",
+        "tr": "Hayır, teşekkür ederim. Tatlı istemiyorum.",
+        "context": "Yemekten sonra tatlı teklifini kibarca reddediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I do not drink alcohol.",
+        "tr": "Alkol içmiyorum.",
+        "context": "Alkollü içkiler konusundaki genel tutumunu açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I do not drink soda at night.",
+        "tr": "Geceleri gazlı içecek içmiyorum.",
+        "context": "Sağlıklı bir alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No, thank you. I do not smoke.",
+        "tr": "Hayır, teşekkür ederim. Sigara içmiyorum.",
+        "context": "Biri sana sigara uzatıyor; kibarca reddediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "No, thank you. I do not feel hungry.",
+        "tr": "Hayır, teşekkür ederim. Aç hissetmiyorum.",
+        "context": "Yemek teklifini reddediyorsun, çünkü karnın aç değil."
+      },
+      {
+        "id": 9,
+        "en": "I do not drink tea with sugar.",
+        "tr": "Çayı şekerli içmiyorum.",
+        "context": "İçeceğinle ilgili bir tercihini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "No, thank you. I do not want another glass.",
+        "tr": "Hayır, teşekkür ederim. Bir bardak daha istemiyorum.",
+        "context": "Bir içki daha teklif ediliyor; kibarca reddediyorsun."
+      }
+    ]
+  }
+}

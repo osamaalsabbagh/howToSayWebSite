@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi there, do you sell cats here?",
+    "tr": "Selam, burada kedi satıyor musunuz?",
+    "context": "Dükkâna girerken samimi, kısa bir selam verip satıcıya kedi satıp satmadıklarını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi there",
+        "tr": "Selam.",
+        "context": "Bir yere girerken kısa ve samimi bir selam veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıplaşmış bir selamdır, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam, merhaba"
+          },
+          {
+            "term": "there",
+            "description": "burada selama samimiyet katar"
+          }
+        ]
+      },
+      {
+        "sentence": "do you sell cats here",
+        "tr": "Burada kedi satıyor musunuz?",
+        "context": "Satıcıya dükkânda bir şeyin bulunup bulunmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do you sell, bir dükkânın genelde sattığı şeyi ya da verdiği hizmeti sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "do",
+            "description": "soru yapan yardımcı kelime"
+          },
+          {
+            "term": "you",
+            "description": "siz ya da sen, kime konuşulduğuna göre"
+          },
+          {
+            "term": "sell",
+            "description": "satmak"
+          },
+          {
+            "term": "cats",
+            "description": "kediler"
+          },
+          {
+            "term": "here",
+            "description": "burada"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi there, do you sell coffee here",
+        "tr": "Selam, burada kahve satıyor musunuz?",
+        "context": "Bir dükkânda samimi bir şekilde soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you sell pet food here",
+        "tr": "Burada evcil hayvan maması satıyor musunuz?",
+        "context": "Bir ürün arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hi there, is this shop open",
+        "tr": "Selam, bu dükkân açık mı?",
+        "context": "Bir dükkâna girerken samimi bir şekilde soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you sell cards here",
+        "tr": "Burada kart satıyor musunuz?",
+        "context": "Bir ürünü soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you sell dogs here",
+        "tr": "Burada köpek satıyor musunuz?",
+        "context": "Hayvan dükkânında bir türü soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hi there, I need help",
+        "tr": "Selam, yardıma ihtiyacım var.",
+        "context": "Bir çalışanla samimi bir şekilde konuşmaya başlıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you sell this breed",
+        "tr": "Bu cinsi satıyor musunuz?",
+        "context": "Belirli bir hayvan türü arıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you work here",
+        "tr": "Burada mı çalışıyorsunuz?",
+        "context": "Karşındaki kişinin çalışan olup olmadığını anlamak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi there, can I ask a question",
+        "tr": "Selam, bir soru sorabilir miyim?",
+        "context": "Bilgi istemeden önce samimi bir şekilde söze giriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you sell small cats",
+        "tr": "Küçük kedi satıyor musunuz?",
+        "context": "Hayvanın boyunu soruyorsun; yavru kediyi değil, küçük boylu kediyi kastediyorsun."
+      }
+    ]
+  }
+}

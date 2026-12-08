@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 970,
+  "sentence": {
+    "en": "Excuse me, can I ask you a question?",
+    "tr": "Affedersiniz, size bir soru sorabilir miyim?",
+    "context": "Sokakta tanımadığın birinin dikkatini çek ve gündelik, sade bir dille soru sorup soramayacağını sor.",
+    "enSpeech": {
+      "en-US": {
+        "0": "excuze"
+      },
+      "en-GB": {
+        "0": "excuze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Excuse me",
+        "tr": "Affedersiniz",
+        "context": "Tanımadığın birinin dikkatini kibarca çekmek için söylersin.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıplaşmış bir nezaket ifadesidir; Excuse ve me birlikte söylenir ve 'affedersiniz' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Excuse",
+            "description": "affetmek, mazur görmek; me ile birlikte 'affedersiniz' anlamı verir."
+          },
+          {
+            "term": "me",
+            "description": "beni; Excuse me kalıbının parçası."
+          }
+        ]
+      },
+      {
+        "sentence": "can I ask you a question",
+        "tr": "size bir soru sorabilir miyim",
+        "context": "İzin isteyerek bir şey sormak istediğinde kullanırsın.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can I ile izin istenir; soruda can, I'nın önüne geçer. İngilizcede önce soran (I), sonra fiil (ask), sonra kişi (you) ve en son sorulan şey (a question) gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "can",
+            "description": "-ebilir; izin sorar (can I = -ebilir miyim)."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "ask",
+            "description": "sormak."
+          },
+          {
+            "term": "you",
+            "description": "size, sana; soru sorulan kişi."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyi gösterir."
+          },
+          {
+            "term": "question",
+            "description": "soru."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Excuse me, can I sit here?",
+        "tr": "Affedersiniz, buraya oturabilir miyim?",
+        "context": "Otobüste yanındaki boş yer için tanımadığın birine kibarca soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Excuse me, can I ask about the last bus home?",
+        "tr": "Affedersiniz, eve giden son otobüsü sorabilir miyim?",
+        "context": "Durakta bir görevliye geç saatte nasıl döneceğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Excuse me, can I use this chair?",
+        "tr": "Affedersiniz, bu sandalyeyi kullanabilir miyim?",
+        "context": "Bir restoranda yan masadakilere kibarca soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Excuse me, can I ask your name?",
+        "tr": "Affedersiniz, adınızı sorabilir miyim?",
+        "context": "Kayıt yaparken karşındaki kişiye kibarca soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Excuse me, can you help me?",
+        "tr": "Affedersiniz, bana yardım edebilir misiniz?",
+        "context": "Sokakta tanımadığın birinden yardım istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, can I see the menu?",
+        "tr": "Affedersiniz, menüyü görebilir miyim?",
+        "context": "Restoranda garsona sesleniyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Excuse me, can I talk to you?",
+        "tr": "Affedersiniz, sizinle konuşabilir miyim?",
+        "context": "Tanımadığın birine bir konuşma başlatmak için yaklaşıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Excuse me, can I open the window?",
+        "tr": "Affedersiniz, pencereyi açabilir miyim?",
+        "context": "Trende yanındaki yolculardan kibarca izin istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Excuse me, can I take this?",
+        "tr": "Affedersiniz, bunu alabilir miyim?",
+        "context": "Bir yerde gördüğün bir şeyi almadan önce izin istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Excuse me, can I leave now?",
+        "tr": "Affedersiniz, şimdi gidebilir miyim?",
+        "context": "Bir toplantıda yöneticinden kibarca izin istiyorsun."
+      }
+    ]
+  }
+}

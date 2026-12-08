@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "Oh, look at the clock. It is two o'clock already. I have an appointment at the hospital at three, and I like to arrive early.",
+    "ar": "أوه، انظري إلى الساعة. إنها الثانية بالفعل. عندي موعد في المستشفى في الثالثة، وأنا أحب أن أصل مبكرًا.",
+    "context": "ينظر إلى الساعة ويقرر المغادرة استعدادًا لموعده."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh, look at the clock.",
+        "ar": "أوه، انظري إلى الساعة.",
+        "context": "تنبيه للطرف الآخر لملاحظة الوقت.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "الجملة أمر مباشر للنظر إلى الساعة ولا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "تعبير عن انتباه أو عاطفة"
+          },
+          {
+            "term": "look",
+            "description": "معناها في هذه الجملة واضح من السياق"
+          },
+          {
+            "term": "at",
+            "description": "عند أو في وقت محدد"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "clock",
+            "description": "الساعة"
+          }
+        ]
+      },
+      {
+        "sentence": "It is two o'clock already.",
+        "ar": "إنها الثانية بالفعل.",
+        "context": "إخبار بالوقت الحالي.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم is للتعبير عن الوقت الحالي."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "يشير إلى الأمر أو الشيء المذكور"
+          },
+          {
+            "term": "is",
+            "description": "صيغة تدل على حالة حالية"
+          },
+          {
+            "term": "two",
+            "description": "اثنان أو الثانية"
+          },
+          {
+            "term": "o'clock",
+            "description": "تستخدم مع الساعة المحددة"
+          },
+          {
+            "term": "already",
+            "description": "بالفعل"
+          }
+        ]
+      },
+      {
+        "sentence": "I have an appointment at the hospital at three,",
+        "ar": "لدي موعد في المستشفى في الثالثة.",
+        "context": "ذكر سبب الحاجة إلى المغادرة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "يستخدم have للتعبير عن امتلاك موعد مقرر الآن."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "have",
+            "description": "لديهم أو يملكون"
+          },
+          {
+            "term": "an",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "appointment",
+            "description": "موعد"
+          },
+          {
+            "term": "at",
+            "description": "عند أو في وقت محدد"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "hospital",
+            "description": "مستشفى"
+          },
+          {
+            "term": "at",
+            "description": "عند أو في وقت محدد"
+          },
+          {
+            "term": "three",
+            "description": "ثلاثة أو الثالثة"
+          }
+        ]
+      },
+      {
+        "sentence": "and I like to arrive early.",
+        "ar": "وأنا أحب أن أصل مبكرًا.",
+        "context": "يوضح عادة أو تفضيلًا شخصيًا.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "يستخدم like للتعبير عن تفضيل ثابت."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "like",
+            "description": "أحب أو أفضّل"
+          },
+          {
+            "term": "to",
+            "description": "تربط الفعل بالهدف"
+          },
+          {
+            "term": "arrive",
+            "description": "أصل"
+          },
+          {
+            "term": "early",
+            "description": "مبكرًا"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have an appointment at the clinic at five.",
+        "ar": "لدي موعد في العيادة في الخامسة.",
+        "context": "تقال عند شرح سبب الاستعجال."
+      },
+      {
+        "id": 2,
+        "en": "Look at the time. It is ten already.",
+        "ar": "انظر إلى الوقت. إنها العاشرة بالفعل.",
+        "context": "صديقان يتحدثان في المقهى ولم ينتبها لمرور الوقت."
+      },
+      {
+        "id": 3,
+        "en": "I like to wake up early on weekends.",
+        "ar": "أنا أحب أن أستيقظ مبكرًا في عطلة نهاية الأسبوع.",
+        "context": "تتحدث عن عادتك في أيام العطلة."
+      },
+      {
+        "id": 4,
+        "en": "She likes to arrive early for class.",
+        "ar": "هي تحب أن تصل مبكرًا إلى الدرس.",
+        "context": "تتحدث عن زميلتك في الجامعة وعادتها."
+      },
+      {
+        "id": 5,
+        "en": "Do you have an appointment with the dentist?",
+        "ar": "هل أنت لديك موعد مع طبيب الأسنان؟",
+        "context": "موظف الاستقبال في العيادة يسأل رجلًا دخل للتو."
+      },
+      {
+        "id": 6,
+        "en": "It is already dark outside.",
+        "ar": "الجو مظلم بالفعل في الخارج.",
+        "context": "تنظر من النافذة وتتفاجأ أن الليل حلّ بسرعة."
+      },
+      {
+        "id": 7,
+        "en": "I do not like to arrive late.",
+        "ar": "أنا لا أحب أن أصل متأخرًا.",
+        "context": "تشرح لصديقك لماذا تريد الخروج من البيت الآن."
+      },
+      {
+        "id": 8,
+        "en": "We have a flight at six in the morning.",
+        "ar": "نحن لدينا رحلة طيران في السادسة صباحًا.",
+        "context": "عائلة تستعد للسفر وتريد أن تنام مبكرًا."
+      },
+      {
+        "id": 9,
+        "en": "Oh no, it is noon already!",
+        "ar": "أوه لا، إنها الظهيرة بالفعل!",
+        "context": "تستيقظ متأخرًا في يوم العطلة وتنظر إلى الساعة."
+      },
+      {
+        "id": 10,
+        "en": "My father always arrives early at the mosque.",
+        "ar": "أبي دائمًا يصل مبكرًا إلى المسجد.",
+        "context": "تصف عادة والدك يوم الجمعة."
+      }
+    ]
+  }
+}

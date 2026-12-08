@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1200,
+  "sentence": {
+    "en": "Take an umbrella. It is beginning to sprinkle.",
+    "tr": "Yanına bir şemsiye al. Yağmur çiselemeye başlıyor.",
+    "context": "Dışarı çıkan birini uyar: hafif hafif yağmur damlamaya başladı."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Take an umbrella",
+        "tr": "Yanına bir şemsiye al",
+        "context": "Yağmura karşı hazırlıklı olması için birine doğrudan öğüt verir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Emir cümlesinde özne söylenmez; cümle doğrudan Take fiiliyle başlar. umbrella sesli harfle başladığı için a değil an gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Take",
+            "description": "al; yanına al."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli harfle başlayan kelimeden önce a yerine kullanılır."
+          },
+          {
+            "term": "umbrella",
+            "description": "şemsiye."
+          }
+        ]
+      },
+      {
+        "sentence": "It is beginning to sprinkle",
+        "tr": "Yağmur çiselemeye başlıyor",
+        "context": "Neden şemsiye alması gerektiğini açıklar.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Şu anda başlayan bir şey anlatıldığı için is + beginning kullanılır. Hava için İngilizcede it kullanılır; Türkçede ise 'yağmur' söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "hava durumu için kullanılır; Türkçede karşılığı yok."
+          },
+          {
+            "term": "is",
+            "description": "beginning ile birlikte şu anda olan şeyi anlatır."
+          },
+          {
+            "term": "beginning",
+            "description": "başlıyor."
+          },
+          {
+            "term": "to",
+            "description": "beginning'den sonra gelen fiili bağlar; Türkçede karşılığı yok."
+          },
+          {
+            "term": "sprinkle",
+            "description": "çiselemek; hafif hafif yağmur yağmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Take a jacket.",
+        "tr": "Yanına bir ceket al.",
+        "context": "Havaya göre birine öğüt veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It is starting to rain.",
+        "tr": "Yağmur yağmaya başlıyor.",
+        "context": "Yağmurun başladığını fark ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Bring an umbrella today.",
+        "tr": "Bugün yanında bir şemsiye getir.",
+        "context": "Bir arkadaşına dışarı çıkmadan önce hatırlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "It is only sprinkling now.",
+        "tr": "Şu an sadece çiseliyor.",
+        "context": "Yağmurun hafif olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do not forget your umbrella.",
+        "tr": "Şemsiyeni unutma.",
+        "context": "Bir arkadaşına hatırlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The rain is getting stronger.",
+        "tr": "Yağmur şiddetleniyor.",
+        "context": "Yağmurun değiştiğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Take an umbrella just in case.",
+        "tr": "Ne olur ne olmaz, yanına bir şemsiye al.",
+        "context": "Yağmur ihtimaline karşı öğüt veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "It began to sprinkle after lunch.",
+        "tr": "Öğle yemeğinden sonra yağmur çiselemeye başladı.",
+        "context": "Daha önce olanı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We need an umbrella.",
+        "tr": "Bir şemsiyeye ihtiyacımız var.",
+        "context": "Yağmur yağarken dışarıdasınız."
+      },
+      {
+        "id": 10,
+        "en": "The weather is turning rainy.",
+        "tr": "Hava yağmura dönüyor.",
+        "context": "Havanın değiştiğini söylüyorsun."
+      }
+    ]
+  }
+}

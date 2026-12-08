@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hey, how are you feeling, John? Any better from that cold?",
+    "ar": "مرحبًا، كيف تشعر يا جون؟ اي تحسن من نزلة البرد تلك؟",
+    "context": "يسأل باهتمام عن حال صديقه بعد الزكام."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hey, how are you feeling, John?",
+        "ar": "مرحبًا، كيف تشعر يا جون؟",
+        "context": "سؤال ودي عن الحالة الصحية الآن.",
+        "grammar": {
+          "tense": "المضارع المستمر",
+          "tenseEn": "Present Continuous",
+          "reason": "تستخدم are feeling للسؤال عن الشعور الحالي أو الحالة المؤقتة."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hey",
+            "description": "مرحبًا غير رسمية"
+          },
+          {
+            "term": "how",
+            "description": "كيف"
+          },
+          {
+            "term": "are",
+            "description": "صيغة للسؤال عن الحالة"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "feeling",
+            "description": "تشعر"
+          },
+          {
+            "term": "John",
+            "description": "جون اسم شخص"
+          }
+        ]
+      },
+      {
+        "sentence": "Any better from that cold?",
+        "ar": "هل هناك أي تحسن من نزلة البرد تلك؟",
+        "context": "سؤال مختصر عن درجة التعافي.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة ناقصة مفهومة من السياق ولا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Any",
+            "description": "أي أو هل هناك"
+          },
+          {
+            "term": "better",
+            "description": "تحسن أو أفضل"
+          },
+          {
+            "term": "from",
+            "description": "من أو بسبب"
+          },
+          {
+            "term": "that",
+            "description": "يربط الكلام بالمعلومة"
+          },
+          {
+            "term": "cold",
+            "description": "نزلة برد أو برد حسب السياق"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How are you feeling, Omar? Any better from that cold?",
+        "ar": "كيف تشعر يا عمر؟ هل هناك أي تحسن من نزلة البرد تلك؟",
+        "context": "تقال عند السؤال عن صحة شخص مريض."
+      },
+      {
+        "id": 2,
+        "en": "How are you feeling after the surgery?",
+        "ar": "كيف تشعر بعد العملية الجراحية؟",
+        "context": "تزور صديقك في المستشفى وتسأله عن حاله بعد العملية."
+      },
+      {
+        "id": 3,
+        "en": "How is your mother feeling today?",
+        "ar": "كيف تشعر أمك اليوم؟",
+        "context": "تسأل جارك عن صحة والدته المريضة."
+      },
+      {
+        "id": 4,
+        "en": "Are you feeling any better this morning?",
+        "ar": "هل تشعر بأي تحسن هذا الصباح؟",
+        "context": "تسأل أخاك الذي كان مريضًا أمس إن كان حاله أفضل الآن."
+      },
+      {
+        "id": 5,
+        "en": "How are you feeling about the exam?",
+        "ar": "كيف تشعر تجاه الامتحان؟",
+        "context": "تسأل صديقك عن مشاعره قبل امتحانه، هل هو قلق أم مطمئن."
+      },
+      {
+        "id": 6,
+        "en": "Any better from that headache?",
+        "ar": "هل من تحسن من ذلك الصداع؟",
+        "context": "سؤال قصير لزميلك الذي اشتكى من صداع قبل ساعة."
+      },
+      {
+        "id": 7,
+        "en": "Is your son any better from that fever?",
+        "ar": "هل ابنك أفضل قليلًا من تلك الحمى؟",
+        "context": "تسأل صديقك عن ابنه الذي كانت حرارته مرتفعة."
+      },
+      {
+        "id": 8,
+        "en": "How are you feeling, Grandma? Did you sleep well?",
+        "ar": "كيف تشعرين يا جدتي؟ هل نمتِ جيدًا؟",
+        "context": "تسأل جدتك المريضة عن حالها في الصباح."
+      },
+      {
+        "id": 9,
+        "en": "She is not feeling any better from that cough.",
+        "ar": "هي لا تشعر بأي تحسن من ذلك السعال.",
+        "context": "تخبر الطبيب أن أختك ما زالت تسعل ولم يتحسن حالها."
+      },
+      {
+        "id": 10,
+        "en": "How are you all feeling after the long trip?",
+        "ar": "كيف تشعرون جميعًا بعد الرحلة الطويلة؟",
+        "context": "تسأل ضيوفك الذين وصلوا للتو عن حالهم بعد سفر طويل."
+      }
+    ]
+  }
+}

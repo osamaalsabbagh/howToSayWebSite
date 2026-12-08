@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Sounds nice! How much does it cost per person?",
+    "ar": "يبدو لطيفًا! كم تكلف للشخص؟",
+    "context": "يسأل عن كلفة الرحلة بشكل ودي."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sounds nice!",
+        "ar": "يبدو لطيفًا!",
+        "context": "يبدي إعجابًا أوليًا بالفكرة.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "تعبير تقييم ثابت يستخدم في الحديث ولا يحتاج إلى زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sounds",
+            "description": "يبدو"
+          },
+          {
+            "term": "nice",
+            "description": "لطيف أو جميل"
+          }
+        ]
+      },
+      {
+        "sentence": "How much does it cost per person?",
+        "ar": "كم يكلف لكل شخص؟",
+        "context": "سؤال عن تكلفة المشاركة للفرد.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم does cost للسؤال عن سعر ثابت أو معلوم."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "كم أو كيف"
+          },
+          {
+            "term": "much",
+            "description": "كمية أو مقدار"
+          },
+          {
+            "term": "does",
+            "description": "أداة سؤال مع المفرد"
+          },
+          {
+            "term": "it",
+            "description": "يشير إلى الشيء المذكور"
+          },
+          {
+            "term": "cost",
+            "description": "يكلف"
+          },
+          {
+            "term": "per",
+            "description": "لكل"
+          },
+          {
+            "term": "person",
+            "description": "شخص"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sounds fun! How much does it cost per student?",
+        "ar": "يبدو ممتعًا! كم يكلف لكل طالب؟",
+        "context": "تقال للسؤال عن تكلفة المشاركة."
+      },
+      {
+        "id": 2,
+        "en": "Sounds great! Can I bring my sister?",
+        "ar": "يبدو رائعًا! هل يمكنني أن أحضر أختي؟",
+        "context": "صديقك يدعوك إلى حفلة شواء فتفرح وتسأل عن إحضار أختك."
+      },
+      {
+        "id": 3,
+        "en": "Sounds good! What time do we meet?",
+        "ar": "يبدو جيدًا! في أي ساعة نلتقي؟",
+        "context": "يقترح صديقك أن تذهبا إلى السينما فتوافق وتسأل عن الموعد."
+      },
+      {
+        "id": 4,
+        "en": "How much is it per night?",
+        "ar": "كم سعرها لليلة الواحدة؟",
+        "context": "تسأل موظف الفندق عن سعر الغرفة."
+      },
+      {
+        "id": 5,
+        "en": "That sounds boring to me.",
+        "ar": "هذا يبدو مملًا بالنسبة لي.",
+        "context": "يقترح أخوك أن تقضيا اليوم في ترتيب المخزن فلا تعجبك الفكرة."
+      },
+      {
+        "id": 6,
+        "en": "Does it cost a lot to fix my phone?",
+        "ar": "هل يكلف تصليح هاتفي كثيرًا؟",
+        "context": "تسأل صاحب محل التصليح عن السعر قبل أن تترك هاتفك."
+      },
+      {
+        "id": 7,
+        "en": "How much does a coffee cost here?",
+        "ar": "كم يكلف كوب القهوة هنا؟",
+        "context": "أنت سائح في مدينة جديدة وتسأل عن الأسعار في المقهى."
+      },
+      {
+        "id": 8,
+        "en": "How much did your new bike cost?",
+        "ar": "كم كلفت دراجتك الجديدة؟",
+        "context": "صديقك اشترى دراجة قبل أيام وتسأله عن ثمنها."
+      },
+      {
+        "id": 9,
+        "en": "Your plan sounds nice, but I am busy.",
+        "ar": "خطتك تبدو لطيفة، لكنني مشغول.",
+        "context": "صديقك يدعوك إلى نزهة، فتعتذر بلطف."
+      },
+      {
+        "id": 10,
+        "en": "The tour costs fifty dollars per family.",
+        "ar": "الجولة تكلف خمسين دولارًا لكل عائلة.",
+        "context": "تشرح لجارك سعر الجولة السياحية التي سجلت فيها."
+      }
+    ]
+  }
+}

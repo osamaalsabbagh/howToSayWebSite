@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "Yeah, right here. It says carrots, cucumbers, tomatoes, lemons, lettuce, and two pounds of meat.",
+    "tr": "Evet, tam burada. Havuç, salatalık, domates, limon, marul ve iki libre et yazıyor.",
+    "context": "Babana samimi bir şekilde cevap verip listede yazanları okuyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yeah",
+        "tr": "Evet.",
+        "context": "Babana samimi, gündelik bir şekilde onay veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu gündelik bir cevap kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yeah",
+            "description": "evet (gündelik)"
+          }
+        ]
+      },
+      {
+        "sentence": "right here",
+        "tr": "Tam burada.",
+        "context": "Listenin şu an yanında olduğunu gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir yer ifadesidir, zamanı olan bir fiil taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "right",
+            "description": "tam, hemen"
+          },
+          {
+            "term": "here",
+            "description": "burada"
+          }
+        ]
+      },
+      {
+        "sentence": "It says carrots cucumbers tomatoes lemons lettuce and two pounds of meat",
+        "tr": "Havuç, salatalık, domates, limon, marul ve iki libre et yazıyor.",
+        "context": "Alışveriş listesinde yazanları okuyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "says burada \"yazıyor\" demektir; bir metnin ya da listenin içeriğini anlatmak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "o (liste)"
+          },
+          {
+            "term": "says",
+            "description": "diyor, yazıyor"
+          },
+          {
+            "term": "carrots",
+            "description": "havuçlar"
+          },
+          {
+            "term": "cucumbers",
+            "description": "salatalıklar"
+          },
+          {
+            "term": "tomatoes",
+            "description": "domatesler"
+          },
+          {
+            "term": "lemons",
+            "description": "limonlar"
+          },
+          {
+            "term": "lettuce",
+            "description": "marul"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "two",
+            "description": "iki"
+          },
+          {
+            "term": "pounds",
+            "description": "libre, bir ağırlık birimi"
+          },
+          {
+            "term": "of",
+            "description": "-den, -dan"
+          },
+          {
+            "term": "meat",
+            "description": "et"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yeah, right here",
+        "tr": "Evet, tam burada.",
+        "context": "Yanındaki bir şeyi gösteriyorsun; samimi konuşuyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It says milk and bread",
+        "tr": "Süt ve ekmek yazıyor.",
+        "context": "Bir listeyi okuyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The list says apples and lemons",
+        "tr": "Listede elma ve limon yazıyor.",
+        "context": "Listenin içeriğini açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "It says two pounds of meat",
+        "tr": "İki libre et yazıyor.",
+        "context": "Bir miktarı okuyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yeah, I have it",
+        "tr": "Evet, bende.",
+        "context": "Bir şeyin yanında olduğunu samimi bir şekilde onaylıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The note says call Dad",
+        "tr": "Notta babanı ara yazıyor.",
+        "context": "Bir notu okuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "It says carrots and cucumbers",
+        "tr": "Havuç ve salatalık yazıyor.",
+        "context": "Alınacakları okuyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Right here on the table",
+        "tr": "Tam burada, masanın üstünde.",
+        "context": "Bir şeyin yerini gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "It says tomatoes and lettuce",
+        "tr": "Domates ve marul yazıyor.",
+        "context": "Sebze adlarını okuyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Yeah, the list is here",
+        "tr": "Evet, liste burada.",
+        "context": "Listeyi buldun; samimi konuşuyorsun."
+      }
+    ]
+  }
+}

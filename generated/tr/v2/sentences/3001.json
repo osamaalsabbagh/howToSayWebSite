@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3001,
+  "sentence": {
+    "en": "You can use my phone to call your mother.",
+    "tr": "Annene telefon etmek için benim telefonumu kullanabilirsin.",
+    "context": "Birine annesini araması için telefonunu teklif et; anneyi genel sözcükle söyle.",
+    "sourceWord": "use",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "2": "yooz"
+      },
+      "en-GB": {
+        "2": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You can use my phone to call your mother.",
+        "tr": "Annene telefon etmek için benim telefonumu kullanabilirsin.",
+        "context": "Birine annesini araması için telefonunu teklif et; anneyi genel sözcükle söyle.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can burada izin verir; can'dan sonra fiil yalın gelir: can use. to call 'aramak için' demektir ve amacı gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen; karşındaki kişi."
+          },
+          {
+            "term": "can",
+            "description": "-ebilirsin; burada izin verir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "my",
+            "description": "benim."
+          },
+          {
+            "term": "phone",
+            "description": "telefon."
+          },
+          {
+            "term": "to",
+            "description": "için; amacı gösterir."
+          },
+          {
+            "term": "call",
+            "description": "aramak, telefon etmek."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "mother",
+            "description": "anne."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You can use my phone to call your mother.",
+        "tr": "Annene telefon etmek için benim telefonumu kullanabilirsin.",
+        "context": "Birine annesini araması için telefonunu teklif et; anneyi genel sözcükle söyle."
+      },
+      {
+        "id": 2,
+        "en": "She will use it later.",
+        "tr": "Sonra kullanacak.",
+        "context": "Bir kadının konuşulan eşyayı ileride kullanacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I will use this tool later.",
+        "tr": "Bu aleti sonra kullanacağım.",
+        "context": "Elindeki aleti ileride kullanacağını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will not use it later.",
+        "tr": "Sonra kullanmayacağım.",
+        "context": "Konuşulan eşyayı ileride de kullanmayacağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Will you use it later?",
+        "tr": "Sonra kullanacak mısın?",
+        "context": "Bir arkadaşına konuşulan eşyayı ileride kullanıp kullanmayacağını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I use it every day.",
+        "tr": "Her gün kullanırım.",
+        "context": "Konuşulan eşyayı ne sıklıkla kullandığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I used it yesterday.",
+        "tr": "Dün kullandım.",
+        "context": "Konuşulan eşyayı ne zaman kullandığını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will use it later today.",
+        "tr": "Bugün daha sonra kullanacağım.",
+        "context": "Konuşulan eşyayı günün ilerleyen saatlerinde kullanacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I will use it later because I am busy now.",
+        "tr": "Şu an meşgul olduğum için sonra kullanacağım.",
+        "context": "Konuşulan eşyayı neden hemen kullanmadığını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If I need it, I will use it later.",
+        "tr": "İhtiyacım olursa sonra kullanacağım.",
+        "context": "Konuşulan eşyayı hangi durumda kullanacağını söylüyorsun."
+      }
+    ]
+  }
+}

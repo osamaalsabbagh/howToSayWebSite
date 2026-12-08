@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "In that case, I want to buy a coffee and some butter croissants.",
+    "tr": "O halde bir kahve ve birkaç tereyağlı kruvasan satın almak istiyorum.",
+    "context": "Vaktiniz olduğunu öğrenince hafif bir kahvaltı almaya karar veriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "In that case",
+        "tr": "O halde",
+        "context": "Az önce söylenene dayanarak bir karara geçiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Durumu kararla bağlayan bir zarf ifadesidir, zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "In",
+            "description": "-de, içinde"
+          },
+          {
+            "term": "that",
+            "description": "o, şu"
+          },
+          {
+            "term": "case",
+            "description": "durum, hal"
+          }
+        ]
+      },
+      {
+        "sentence": "I want to buy a coffee and some butter croissants",
+        "tr": "bir kahve ve birkaç tereyağlı kruvasan satın almak istiyorum.",
+        "context": "Bekleme süresini değerlendirmek için şu anki isteğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "want şu anki bir isteği anlatır, to buy ise istenen eylemi gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir, -mek"
+          },
+          {
+            "term": "buy",
+            "description": "satın almak"
+          },
+          {
+            "term": "a",
+            "description": "belirsiz tek bir şeyden önce gelir"
+          },
+          {
+            "term": "coffee",
+            "description": "kahve"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "some",
+            "description": "birkaç, biraz"
+          },
+          {
+            "term": "butter",
+            "description": "tereyağı"
+          },
+          {
+            "term": "croissants",
+            "description": "kruvasanlar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "In that case, I want to wait here",
+        "tr": "O halde burada beklemek istiyorum.",
+        "context": "Bir bilgiyi öğrendikten sonra karar veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I want to buy a sandwich",
+        "tr": "Bir sandviç satın almak istiyorum.",
+        "context": "Yiyecek satın almak istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She wants to buy some coffee",
+        "tr": "Biraz kahve satın almak istiyor.",
+        "context": "Bir kadının satın alma isteğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "In that case, we can leave later",
+        "tr": "O halde daha sonra çıkabiliriz.",
+        "context": "Yeni duruma göre arkadaşınla saati değiştiriyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "I want to buy some bread",
+        "tr": "Biraz ekmek satın almak istiyorum.",
+        "context": "Fırında ya da markettesin."
+      },
+      {
+        "id": 6,
+        "en": "They want to buy two tickets",
+        "tr": "İki bilet almak istiyorlar.",
+        "context": "Birkaç kişinin isteğini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "In that case, I will call him",
+        "tr": "O halde onu ararım.",
+        "context": "Duruma göre bir erkeği aramaya o an karar veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I want to drink a coffee",
+        "tr": "Bir kahve içmek istiyorum.",
+        "context": "Bir içecek istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We want to buy breakfast",
+        "tr": "Kahvaltı satın almak istiyoruz.",
+        "context": "Arkadaşınla yiyecek satın almayı düşünüyorsunuz."
+      },
+      {
+        "id": 10,
+        "en": "In that case, I want to sit down",
+        "tr": "O halde oturmak istiyorum.",
+        "context": "Beklemek için vakit olduğunu öğrendin; ayakta durmak istemiyorsun."
+      }
+    ]
+  }
+}

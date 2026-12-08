@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Great! Can you tell me about your experience?",
+    "tr": "Harika! Bana deneyiminizden bahseder misiniz?",
+    "context": "Görüşmeci kadın olarak adaydan iş deneyimini anlatmasını istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great!",
+        "tr": "Harika!",
+        "context": "Adayın söylediğini beğendiğini kısaca gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım kısa bir ünlemdir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "harika, mükemmel; onay ya da beğeni"
+          }
+        ]
+      },
+      {
+        "sentence": "Can you tell me about your experience?",
+        "tr": "Bana deneyiminizden bahsedebilir misiniz?",
+        "context": "Görüşmede adaydan kibarca iş deneyimini anlatmasını istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can yardımcı fiiliyle kibar bir rica yapılır; bu bir zaman değil, kalıptır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir mi; burada kibar bir rica başlatır"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz; burada aday"
+          },
+          {
+            "term": "tell",
+            "description": "anlatmak, söylemek"
+          },
+          {
+            "term": "me",
+            "description": "bana; burada görüşmeci"
+          },
+          {
+            "term": "about",
+            "description": "hakkında, -den bahsetmek"
+          },
+          {
+            "term": "your",
+            "description": "senin/sizin"
+          },
+          {
+            "term": "experience",
+            "description": "deneyim, tecrübe"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Great! Can you tell me about your previous experience?",
+        "tr": "Harika! Bana önceki deneyiminizden bahsedebilir misiniz?",
+        "context": "Adaydan bu işten önceki tecrübelerini anlatmasını istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Great! Can you tell me more about your experience?",
+        "tr": "Harika! Bana deneyiminizden biraz daha bahsedebilir misiniz?",
+        "context": "Aday kısa bir cevap verdi; daha fazla ayrıntı istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can you tell me about your experience in software development?",
+        "tr": "Bana yazılım geliştirme alanındaki deneyiminizden bahsedebilir misiniz?",
+        "context": "Hangi alandaki tecrübeyi duymak istediğini belirtiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Great. Can you tell us about your experience with mobile apps?",
+        "tr": "Harika. Bize mobil uygulamalarla ilgili deneyiminizden bahsedebilir misiniz?",
+        "context": "Bir ekip adına soru soruyorsun ve belli bir alanı soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you tell me about your experience on your last project?",
+        "tr": "Bana son projenizdeki deneyiminizden bahsedebilir misiniz?",
+        "context": "Genel geçmiş yerine belli bir projeye odaklanıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Great! Could you tell me about your experience?",
+        "tr": "Harika! Acaba bana deneyiminizden bahsedebilir misiniz?",
+        "context": "Aynı soruyu daha kibar ve resmî bir şekilde soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you tell me about the experience you listed on your CV?",
+        "tr": "Bana özgeçmişinizde yazdığınız deneyimden bahsedebilir misiniz?",
+        "context": "Adayın özgeçmişindeki bir maddeyi soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Great! Can you tell me about your experience with customers?",
+        "tr": "Harika! Bana müşterilerle ilgili deneyiminizden bahsedebilir misiniz?",
+        "context": "Soruyu müşterilerle çalışma konusuna özel hâle getiriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Before we continue, can you tell me about your experience?",
+        "tr": "Devam etmeden önce, bana deneyiminizden bahsedebilir misiniz?",
+        "context": "Görüşmede tecrübe kısmına geçiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can you briefly tell me about your experience?",
+        "tr": "Bana kısaca deneyiminizden bahsedebilir misiniz?",
+        "context": "Adaydan kısa ve öz bir cevap istiyorsun."
+      }
+    ]
+  }
+}

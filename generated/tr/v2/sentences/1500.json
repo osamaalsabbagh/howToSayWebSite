@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 1500,
+  "sentence": {
+    "en": "Do you like pizza?",
+    "tr": "Pizza sever misin?",
+    "context": "Birine bu yiyecekten hoşlanıp hoşlanmadığını sor; ona bayılıp bayılmadığını değil.",
+    "sourceWord": "do1",
+    "sourcePos": "auxiliary v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you like pizza?",
+        "tr": "Pizza sever misin?",
+        "context": "Birine belli bir yiyecekten hoşlanıp hoşlanmadığını sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Genel bir zevki sormak için soru Do ile başlar; ardından kişi (you) ve fiil (like) gelir. Türkçede soru eki fiilin sonuna eklenir, İngilizcede ise Do cümlenin başına gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soru kuran yardımcı kelime; kendi başına anlamı yoktur, Türkçedeki mi/mı ekinin işini görür."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuşulan kişi. Türkçede fiil ekinden anlaşılır ama İngilizcede söylenir."
+          },
+          {
+            "term": "like",
+            "description": "sevmek, hoşlanmak."
+          },
+          {
+            "term": "pizza",
+            "description": "pizza."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you like coffee?",
+        "tr": "Kahve sever misin?",
+        "context": "Bir arkadaşına içecek zevkini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you like sharing a large pizza or ordering your own?",
+        "tr": "Büyük bir pizzayı paylaşmayı mı seversin, yoksa kendi pizzanı sipariş etmeyi mi?",
+        "context": "Bir arkadaşına yemek siparişinde neyi tercih ettiğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She likes pizza.",
+        "tr": "Pizza sever.",
+        "context": "Bir kadından söz ediyorsun; yemek zevkini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I do not like cold pizza.",
+        "tr": "Soğuk pizzayı sevmem.",
+        "context": "Pizzanın hangi halini sevmediğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do they like spicy food?",
+        "tr": "Acı yemek severler mi?",
+        "context": "Birkaç kişinin yemek zevkini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What pizza do you like?",
+        "tr": "Hangi pizzayı seversin?",
+        "context": "Bir arkadaşına pizza türleri arasındaki tercihini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you want pizza for dinner?",
+        "tr": "Akşam yemeğinde pizza istiyor musun?",
+        "context": "Bir arkadaşına akşam yemeği için bir öneride bulunuyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He likes cheese pizza.",
+        "tr": "Peynirli pizza sever.",
+        "context": "Bir erkekten söz ediyorsun; sevdiği pizza türünü söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you like this restaurant?",
+        "tr": "Bu restoranı seviyor musun?",
+        "context": "Bir arkadaşına bir restoran hakkındaki görüşünü soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Pizza is my favorite dish.",
+        "tr": "Pizza en sevdiğim yemek.",
+        "context": "En çok sevdiğin yemeği söylüyorsun."
+      }
+    ]
+  }
+}

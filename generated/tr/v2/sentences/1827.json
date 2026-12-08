@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 1827,
+  "sentence": {
+    "en": "If it rains, we will stay at home.",
+    "tr": "Yağmur yağarsa evde kalacağız.",
+    "context": "Sen ve arkadaşların dışarı çıkmayı planlıyorsunuz; o gün yağmur yağarsa ne yapacağınızı söyle.",
+    "sourceWord": "if",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "If it rains",
+        "tr": "Yağmur yağarsa",
+        "context": "Olabilecek bir durumu, yani yağmurun yağma ihtimalini ortaya koyar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "If'ten sonra gelecekteki bir durumdan söz etsek de will kullanılmaz; rains gibi bugünkü biçim gelir. Hava için İngilizcede özne olarak it söylenir; Türkçede bunun karşılığı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "eğer, -se/-sa; bir koşul başlatır."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede karşılığı yok ama İngilizcede cümlenin bir öznesi olmalı."
+          },
+          {
+            "term": "rains",
+            "description": "yağmur yağar; it ile kullanıldığı için sonuna -s gelir."
+          }
+        ]
+      },
+      {
+        "sentence": "we will stay at home.",
+        "tr": "evde kalacağız.",
+        "context": "Yağmur yağarsa ne yapılacağını, yani planı söyler.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will stay, koşul gerçekleşirse ileride ne olacağını anlatır. Türkçede -acağız eki yeter ama İngilizcede we öznesi söylenir ve will fiilden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; Türkçede fiil ekinden anlaşılır, İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "will",
+            "description": "-ecek/-acak; gelecekte olacak bir şeyi gösterir."
+          },
+          {
+            "term": "stay",
+            "description": "kalmak."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; home ile birlikte \"evde\" anlamı verir."
+          },
+          {
+            "term": "home",
+            "description": "ev, insanın yaşadığı yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "If it snows, we will stay inside.",
+        "tr": "Kar yağarsa içeride kalacağız.",
+        "context": "Hava durumuna göre birlikte plan yapıyorsunuz."
+      },
+      {
+        "id": 2,
+        "en": "If I finish early, I will call you.",
+        "tr": "Erken bitirirsem seni arayacağım.",
+        "context": "Bir arkadaşına söz veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "If she comes, we will start dinner.",
+        "tr": "O gelirse akşam yemeğine başlayacağız.",
+        "context": "Bir kadının gelmesini bekliyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "If it is cold, we will wear coats.",
+        "tr": "Hava soğuk olursa mont giyeceğiz.",
+        "context": "Havaya göre ne giyeceğinizi konuşuyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "If they arrive late, we will wait.",
+        "tr": "Geç gelirlerse bekleyeceğiz.",
+        "context": "Birkaç kişinin gelmesini bekliyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "If the road is busy, we will leave early.",
+        "tr": "Yol kalabalık olursa erken çıkacağız.",
+        "context": "Bir yolculuk planı yapıyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "If you need help, I will come.",
+        "tr": "Yardıma ihtiyacın olursa geleceğim.",
+        "context": "Bir arkadaşına yardım teklif ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "If it rains tomorrow, the game will stop.",
+        "tr": "Yarın yağmur yağarsa maç duracak.",
+        "context": "Havaya bağlı bir maçtan söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If we stay home, we will cook.",
+        "tr": "Evde kalırsak yemek yapacağız.",
+        "context": "Evde ne yapacağınızı konuşuyorsunuz."
+      },
+      {
+        "id": 10,
+        "en": "If the weather is good, we will go out.",
+        "tr": "Hava güzel olursa dışarı çıkacağız.",
+        "context": "Birlikte plan yapıyorsunuz; karar havaya bağlı."
+      }
+    ]
+  }
+}

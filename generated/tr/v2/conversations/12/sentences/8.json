@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "That is good news. Can I change the delivery address?",
+    "tr": "Bu iyi haber. Teslimat adresini değiştirebilir miyim?",
+    "context": "Az önce duyduğun habere seviniyor, sonra adresi değiştirmenin mümkün olup olmadığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is good news.",
+        "tr": "Bu iyi haber.",
+        "context": "Az önce duyduğun habere seviniyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, duyulan haberin şu anki durumunu, yani iyi olduğunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "duyulan haberi gösterir"
+          },
+          {
+            "term": "is",
+            "description": "haberi 'iyi' sözüne bağlar"
+          },
+          {
+            "term": "good",
+            "description": "iyi, sevindirici"
+          },
+          {
+            "term": "news",
+            "description": "haber"
+          }
+        ]
+      },
+      {
+        "sentence": "Can I change the delivery address?",
+        "tr": "Teslimat adresini değiştirebilir miyim?",
+        "context": "Siparişin gönderileceği adresi değiştirmenin mümkün olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can ile adresi değiştirmenin mümkün olup olmadığı ya da izin sorulur; ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "olanak ya da izin sorusunu başlatır"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "change",
+            "description": "değiştirmek"
+          },
+          {
+            "term": "the",
+            "description": "belirli teslimat adresini gösterir"
+          },
+          {
+            "term": "delivery",
+            "description": "teslimat"
+          },
+          {
+            "term": "address",
+            "description": "siparişin gideceği adres"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is good news. Can I change the time?",
+        "tr": "Bu iyi haber. Saati değiştirebilir miyim?",
+        "context": "İyi bir haber duydun, ardından konuşulan saati değiştirmeyi soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That is good news. Can I update my address?",
+        "tr": "Bu iyi haber. Adresimi güncelleyebilir miyim?",
+        "context": "İyi bir haber duydun, ardından adresini değiştirmeyi soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can I change the delivery date?",
+        "tr": "Teslimat tarihini değiştirebilir miyim?",
+        "context": "Siparişin başka bir günde gelmesini istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can I change the phone number?",
+        "tr": "Telefon numarasını değiştirebilir miyim?",
+        "context": "İletişim bilgisini değiştirmek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is good news. Can I tell my family?",
+        "tr": "Bu iyi haber. Aileme söyleyebilir miyim?",
+        "context": "Sevindirici bir haber aldın ve ailene anlatmak için izin istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can I change the order now?",
+        "tr": "Siparişi şimdi değiştirebilir miyim?",
+        "context": "Sipariş gönderilmeden önce değiştirmek istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That is good news. Can I pay today?",
+        "tr": "Bu iyi haber. Bugün ödeyebilir miyim?",
+        "context": "İyi bir haber duydun, ardından ödemeyi soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can I change the address before Monday?",
+        "tr": "Adresi pazartesiden önce değiştirebilir miyim?",
+        "context": "Değişiklik için bir son gün var."
+      },
+      {
+        "id": 9,
+        "en": "That is good news. Can I receive it at work?",
+        "tr": "İyi bir haber. İş yerinde teslim alabilir miyim?",
+        "context": "Temsilcinin az önce verdiği habere seviniyor ve paketin iş yerine getirilmesini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can I change the delivery address today?",
+        "tr": "Teslimat adresini bugün değiştirebilir miyim?",
+        "context": "Adresi acilen değiştirmek istiyorsun."
+      }
+    ]
+  }
+}

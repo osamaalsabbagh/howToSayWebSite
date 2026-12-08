@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2999,
+  "sentence": {
+    "en": "He is using the computer.",
+    "tr": "Bilgisayarı kullanıyor.",
+    "context": "Bir erkeğin şu anda bilgisayarla ne yaptığını söyle.",
+    "sourceWord": "use",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He is using the computer.",
+        "tr": "Bilgisayarı kullanıyor.",
+        "context": "Bir erkeğin şu anda bilgisayarı kullandığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Kullanma şu anda sürüyor; bu yüzden is ile fiilin -ing almış biçimi gelir: is using. Türkçedeki -yor eki bu anlamı verir."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek ya da oğlan için."
+          },
+          {
+            "term": "is",
+            "description": "using ile birlikte işin şu anda sürdüğünü gösterir; tek başına anlamı yok."
+          },
+          {
+            "term": "using",
+            "description": "kullanıyor; use fiilinin -ing almış biçimi."
+          },
+          {
+            "term": "the",
+            "description": "belli bir bilgisayarı gösterir; Türkçede 'bilgisayarı' sözündeki -ı eki bu işi görür."
+          },
+          {
+            "term": "computer",
+            "description": "bilgisayar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is using the computer.",
+        "tr": "Bilgisayarı kullanıyor.",
+        "context": "Bir erkeğin şu anda ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is using the computer.",
+        "tr": "Bilgisayarı kullanıyor.",
+        "context": "Bir kadının şu anda ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He is using the phone.",
+        "tr": "Telefonu kullanıyor.",
+        "context": "Bir erkeğin şu anda hangi cihazla meşgul olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He is not using the computer.",
+        "tr": "Bilgisayarı kullanmıyor.",
+        "context": "Bir erkeğin şu anda bilgisayarla işi olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is he using the computer?",
+        "tr": "Bilgisayarı kullanıyor mu?",
+        "context": "Bir erkeğin şu anda bilgisayarda olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He uses the computer every day.",
+        "tr": "Bilgisayarı her gün kullanır.",
+        "context": "Bir erkeğin günlük alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He used the computer yesterday.",
+        "tr": "Dün bilgisayarı kullandı.",
+        "context": "Bir erkeğin dün ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He is using the computer for work.",
+        "tr": "Bilgisayarı iş için kullanıyor.",
+        "context": "Bir erkeğin bilgisayarı şu anda ne amaçla kullandığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He is using the computer, so wait a minute.",
+        "tr": "Bilgisayarı kullanıyor, o yüzden bir dakika bekle.",
+        "context": "Bir arkadaşına, bir erkek yüzünden bilgisayarın neden boş olmadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "While he is using the computer, do not turn it off.",
+        "tr": "O bilgisayarı kullanırken kapatma.",
+        "context": "Bir arkadaşını, bir erkek çalışırken bilgisayar konusunda uyarıyorsun."
+      }
+    ]
+  }
+}

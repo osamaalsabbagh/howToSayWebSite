@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1740,
+  "sentence": {
+    "en": "Half of the students are absent today.",
+    "tr": "Bugün öğrencilerin yarısı okulda yok.",
+    "context": "Bir sınıftaki öğrencilerin yarısının bugün derse gelmediğini, yoklamada eksik olduklarını söyle.",
+    "sourceWord": "half",
+    "sourcePos": "det./pron."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Half of the students are absent today.",
+        "tr": "Bugün öğrencilerin yarısı okulda yok.",
+        "context": "Bir sınıftaki öğrencilerin yarısının bugün gelmediğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bugünkü bir durumu anlattığı için are kullanılır; students çoğul olduğu için is değil are gelir. 'Öğrencilerin yarısı' İngilizcede half of the students diye kurulur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Half",
+            "description": "yarı, yarısı."
+          },
+          {
+            "term": "of",
+            "description": "-in/-ın; neyin yarısı olduğunu bağlar."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli öğrencileri, bu sınıftakileri gösterir."
+          },
+          {
+            "term": "students",
+            "description": "öğrenciler."
+          },
+          {
+            "term": "are",
+            "description": "-dir; çoğulla kullanılır, durumu anlatır."
+          },
+          {
+            "term": "absent",
+            "description": "gelmemiş, yok; olması gereken yerde bulunmayan."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Half of the class is here today.",
+        "tr": "Bugün sınıfın yarısı burada.",
+        "context": "Derse kaç kişinin geldiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Half of the team was late.",
+        "tr": "Takımın yarısı geç kaldı.",
+        "context": "Bir ekibin geçmişteki gecikmesini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Half of the seats are empty.",
+        "tr": "Koltukların yarısı boş.",
+        "context": "Oturulmayan yerleri anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Half of the food is gone.",
+        "tr": "Yemeğin yarısı bitti.",
+        "context": "Ne kadar yemek kaldığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Half of the workers are outside.",
+        "tr": "İşçilerin yarısı dışarıda.",
+        "context": "Bir grubun nerede olduğunu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Half of the books are new.",
+        "tr": "Kitapların yarısı yeni.",
+        "context": "Bir yığın kitabı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Half of the children are asleep.",
+        "tr": "Çocukların yarısı uyuyor.",
+        "context": "Bir grup çocuğun durumunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Half of the rooms are clean.",
+        "tr": "Odaların yarısı temiz.",
+        "context": "Temizliğin ne kadar ilerlediğini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Half of the tickets are sold.",
+        "tr": "Biletlerin yarısı satıldı.",
+        "context": "Bilet satışlarını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Half of the street is blocked.",
+        "tr": "Sokağın yarısı kapalı.",
+        "context": "Yoldaki bir engeli anlatıyorsun."
+      }
+    ]
+  }
+}

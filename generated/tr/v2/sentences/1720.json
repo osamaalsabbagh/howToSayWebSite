@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 1720,
+  "sentence": {
+    "en": "My grandparents live in a small village.",
+    "tr": "Büyükannemle büyükbabam küçük bir köyde yaşıyor.",
+    "context": "İkisinin birlikte nerede oturduğunu söyle.",
+    "sourceWord": "grandparent",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "liv"
+      },
+      "en-GB": {
+        "2": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My grandparents live in a small village.",
+        "tr": "Büyükannemle büyükbabam küçük bir köyde yaşıyor.",
+        "context": "Büyükannenle büyükbabanın birlikte nerede yaşadığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Süren bir durumu anlattığı için live kullanılır; grandparents iki kişi olduğu için fiile -s eklenmez. İngilizcede tek bir köy için a gelir ve küçük sözü köyden önce söylenir: a small village."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "grandparents",
+            "description": "büyükanne ve büyükbaba; ikisini birden anlatan tek kelime."
+          },
+          {
+            "term": "live",
+            "description": "yaşarlar, otururlar."
+          },
+          {
+            "term": "in",
+            "description": "-da/-de; içinde."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir köyü gösterir."
+          },
+          {
+            "term": "small",
+            "description": "küçük."
+          },
+          {
+            "term": "village",
+            "description": "köy."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My grandparents live near the river.",
+        "tr": "Büyükannemle büyükbabam nehrin yakınında yaşıyor.",
+        "context": "Büyükannenle büyükbabanın evinin yerini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "They live in a quiet village.",
+        "tr": "Sakin bir köyde yaşıyorlar.",
+        "context": "Birkaç kişinin yaşadığı yeri anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The small village is beautiful.",
+        "tr": "Küçük köy güzel.",
+        "context": "Sözü geçen bir köyü anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We visit our grandparents often.",
+        "tr": "Büyükannemizi ve büyükbabamızı sık sık ziyaret ederiz.",
+        "context": "Düzenli yaptığınız aile ziyaretlerini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My grandmother lives in the countryside.",
+        "tr": "Büyükannem kırsalda yaşıyor.",
+        "context": "Büyükannenin nerede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Their village has one school.",
+        "tr": "Köylerinde tek bir okul var.",
+        "context": "Birkaç kişinin köyünü anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My grandparents moved last year.",
+        "tr": "Büyükannemle büyükbabam geçen yıl taşındı.",
+        "context": "Büyükannenle büyükbabanın ev değiştirdiğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The village is far from the city.",
+        "tr": "Köy şehre uzak.",
+        "context": "Bir köyün yerini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We spent summer in the village.",
+        "tr": "Yazı köyde geçirdik.",
+        "context": "Tatilde nerede kaldığınızı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Small villages can feel peaceful.",
+        "tr": "Küçük köyler insana huzur verebilir.",
+        "context": "Köy hayatının havasını anlatıyorsun."
+      }
+    ]
+  }
+}

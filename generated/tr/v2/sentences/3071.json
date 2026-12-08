@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 3071,
+  "sentence": {
+    "en": "The weather is nice today, so we can go out.",
+    "tr": "Bugün hava güzel, o yüzden dışarı çıkabiliriz.",
+    "context": "Havanın iyi olduğunu ve bunun için dışarı çıkabileceğinizi söyle.",
+    "sourceWord": "weather",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The weather is nice today",
+        "tr": "Bugün hava güzel",
+        "context": "Bugün havanın nasıl olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, havanın şu anki durumunu anlatır. İngilizcede is söylenmek zorunda; Türkçede hava güzel demek yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli olanı gösterir; burada bugünkü hava."
+          },
+          {
+            "term": "weather",
+            "description": "hava, hava durumu."
+          },
+          {
+            "term": "is",
+            "description": "olmak; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "nice",
+            "description": "güzel, hoş."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      },
+      {
+        "sentence": "so we can go out.",
+        "tr": "o yüzden dışarı çıkabiliriz.",
+        "context": "Güzel hava sayesinde yanındakilerle dışarı çıkabileceğinizi söylerken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "so, önceki parçanın sonucunu getirir. can, bir şeyin mümkün olduğunu gösterir; ardından fiil yalın gelir: can go."
+        },
+        "wordMeanings": [
+          {
+            "term": "so",
+            "description": "o yüzden, bu yüzden."
+          },
+          {
+            "term": "we",
+            "description": "biz."
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek; yapabilmek, mümkün olmak."
+          },
+          {
+            "term": "go",
+            "description": "gitmek."
+          },
+          {
+            "term": "out",
+            "description": "dışarı; go out birlikte dışarı çıkmak demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The weather is nice today, so we can go out.",
+        "tr": "Bugün hava güzel, o yüzden dışarı çıkabiliriz.",
+        "context": "Güzel hava yüzünden yanındakilerle dışarı çıkabileceğinizi söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The weather is bad today, so we should stay home.",
+        "tr": "Bugün hava kötü, o yüzden evde kalmalıyız.",
+        "context": "Kötü hava yüzünden yanındakilerle ne yapmanız gerektiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The weather is nice today, so the children can play outside.",
+        "tr": "Bugün hava güzel, o yüzden çocuklar dışarıda oynayabilir.",
+        "context": "Güzel havada çocukların ne yapabileceğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The weather is not nice today, so we cannot go out.",
+        "tr": "Bugün hava güzel değil, o yüzden dışarı çıkamayız.",
+        "context": "Kötü hava yüzünden yanındakilerle dışarı çıkamayacağınızı söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the weather nice today?",
+        "tr": "Bugün hava güzel mi?",
+        "context": "Bugünkü havayı soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The weather was nice yesterday, so we went out.",
+        "tr": "Dün hava güzeldi, o yüzden dışarı çıktık.",
+        "context": "Yanındakilerle neden dışarı çıktığınızı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The weather will be nice tomorrow, so we can go out.",
+        "tr": "Yarın hava güzel olacak, o yüzden dışarı çıkabiliriz.",
+        "context": "Hava tahminine göre yanındakilerle bir plan yapıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The weather is nice today, so we can go out after lunch.",
+        "tr": "Bugün hava güzel, o yüzden öğle yemeğinden sonra dışarı çıkabiliriz.",
+        "context": "Yanındakilerle ne zaman dışarı çıkabileceğinizi söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The weather is nice today, so we can go out for a walk.",
+        "tr": "Bugün hava güzel, o yüzden dışarı çıkıp yürüyüş yapabiliriz.",
+        "context": "Güzel havada yanındakilere bir etkinlik öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If the weather is nice today, we can go out.",
+        "tr": "Bugün hava güzelse dışarı çıkabiliriz.",
+        "context": "Yanındakilerle dışarı çıkmanın havaya bağlı olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

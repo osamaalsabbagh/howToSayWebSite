@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1483,
+  "sentence": {
+    "en": "Please read the product description before buying.",
+    "tr": "Lütfen satın almadan önce ürün açıklamasını okuyun.",
+    "context": "Bir internet mağazasında müşterilere kibarca bir hatırlatma yap.",
+    "sourceWord": "description",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "reed"
+      },
+      "en-GB": {
+        "1": "reed"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please read the product description",
+        "tr": "Lütfen ürün açıklamasını okuyun",
+        "context": "Müşterilerden ürünün ayrıntılarını dikkatle okumalarını kibarca isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please ile başlayan kibar bir istektir; ardından fiil yalın gelir: read. İstekte özne söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "read",
+            "description": "okumak; burada 'okuyun' diye bir istek."
+          },
+          {
+            "term": "the",
+            "description": "belli bir açıklamayı gösterir; Türkçede tek başına karşılığı yoktur."
+          },
+          {
+            "term": "product",
+            "description": "ürün."
+          },
+          {
+            "term": "description",
+            "description": "açıklama; ürün hakkındaki yazılı bilgi."
+          }
+        ]
+      },
+      {
+        "sentence": "before buying",
+        "tr": "satın almadan önce",
+        "context": "Okumanın satın alma kararından önce yapılması gerektiğini gösterir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "before'dan sonra fiil -ing alır: before buying, 'satın almadan önce' demektir. Türkçede önce sonda gelir, İngilizcede before başta gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce; -den önce."
+          },
+          {
+            "term": "buying",
+            "description": "satın alma; buy fiilinin -ing hali."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please read the instructions before using it.",
+        "tr": "Lütfen kullanmadan önce talimatları okuyun.",
+        "context": "Müşterileri bir ürün hakkında kibarca uyarıyorsun; onlara siz diye hitap ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Read the description before you buy the phone.",
+        "tr": "Telefonu almadan önce açıklamayı oku.",
+        "context": "Alışveriş yapan bir arkadaşına öğüt veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The product description explains the size.",
+        "tr": "Ürün açıklaması boyutu belirtiyor.",
+        "context": "Bir ürün hakkında bilgiyi nereden bulduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please check the price before buying.",
+        "tr": "Lütfen satın almadan önce fiyatı kontrol edin.",
+        "context": "Müşterilere kibarca hatırlatma yapıyorsun; onlara siz diye hitap ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She read the description carefully.",
+        "tr": "Açıklamayı dikkatle okudu.",
+        "context": "Bir kadının ürün bilgilerine nasıl baktığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I always read reviews before buying.",
+        "tr": "Satın almadan önce hep yorumları okurum.",
+        "context": "Alışverişteki alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The description says the jacket is waterproof.",
+        "tr": "Açıklamada ceketin su geçirmez olduğu yazıyor.",
+        "context": "Bir ürün hakkında okuduğun bilgiyi aktarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please read this page before you order.",
+        "tr": "Lütfen sipariş vermeden önce bu sayfayı okuyun.",
+        "context": "İnternetten alışveriş yapan müşterileri kibarca uyarıyorsun; onlara siz diye hitap ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This product has a short description.",
+        "tr": "Bu ürünün kısa bir açıklaması var.",
+        "context": "Bir ürünün yanındaki bilgiyi anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Buying without reading can cause problems.",
+        "tr": "Okumadan satın almak sorun çıkarabilir.",
+        "context": "Aceleyle alışveriş yapmaya karşı uyarıyorsun."
+      }
+    ]
+  }
+}

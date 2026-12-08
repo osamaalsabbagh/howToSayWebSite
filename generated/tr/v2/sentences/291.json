@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 291,
+  "sentence": {
+    "en": "On the left.",
+    "tr": "Solda.",
+    "context": "Aranan yerin hangi tarafta durduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "On the left.",
+        "tr": "Solda.",
+        "context": "Aranan yerin hangi tarafta olduğunu kısaca söylemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir cevaptır; içinde fiil yoktur. İngilizcede yön söylerken on the kullanılır; Türkçede ise sadece '-da' eki yeter: Solda."
+        },
+        "wordMeanings": [
+          {
+            "term": "On",
+            "description": "-da, -de; burada bir tarafı göstermek için kullanılır."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belirli bir tarafı gösterir."
+          },
+          {
+            "term": "left",
+            "description": "sol."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "On the left.",
+        "tr": "Solda.",
+        "context": "Biri yolu soruyor; aradığı yerin hangi tarafta olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It is on the left.",
+        "tr": "Sol tarafta.",
+        "context": "Sorulan bir eşyanın nerede durduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The bank is on the left.",
+        "tr": "Banka solda.",
+        "context": "Yolda birine tarif veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Turn on the left side.",
+        "tr": "Sol taraftan dön.",
+        "context": "Bir binanın içinde arkadaşına yolu gösteriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The door is on the left.",
+        "tr": "Kapı solda.",
+        "context": "Birine çıkışın nerede olduğunu gösteriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sit on the left.",
+        "tr": "Sol tarafa otur.",
+        "context": "Arkadaşına nereye oturacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The elevator is on the left.",
+        "tr": "Asansör solda.",
+        "context": "Bir binada birine asansörün yerini gösteriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Look on the left.",
+        "tr": "Sol tarafa bak.",
+        "context": "Arkadaşının dikkatini bir yöne çekiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The ticket machine is on the left of the stairs.",
+        "tr": "Bilet makinesi merdivenlerin solunda.",
+        "context": "İstasyonda birine bilet alacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Keep the bag on the left.",
+        "tr": "Çantayı sol tarafta tut.",
+        "context": "Eşyaları yerleştirirken arkadaşına yardım ediyorsun."
+      }
+    ]
+  }
+}

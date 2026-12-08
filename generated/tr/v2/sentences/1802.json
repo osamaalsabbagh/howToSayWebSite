@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 1802,
+  "sentence": {
+    "en": "Be careful, the coffee is hot.",
+    "tr": "Dikkatli ol, kahve sıcak.",
+    "context": "Birini, içeceğin ağzını yakabileceği konusunda uyar.",
+    "sourceWord": "hot",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Be careful",
+        "tr": "Dikkatli ol",
+        "context": "Birini kısaca uyarmak için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bir uyarı olduğu için cümle fiilin yalın hâliyle (Be) başlar ve you söylenmez. careful tek başına fiil olmadığından önüne Be gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Be",
+            "description": "ol; uyarı ve istekte kullanılır."
+          },
+          {
+            "term": "careful",
+            "description": "dikkatli; tehlikeye ya da hataya karşı uyanık."
+          }
+        ]
+      },
+      {
+        "sentence": "the coffee is hot.",
+        "tr": "kahve sıcak.",
+        "context": "Uyarının sebebini, yani kahvenin sıcak olduğunu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kahvenin şu anki durumu anlatıldığı için is kullanılır. Türkçede 'kahve sıcak' yeterli ama İngilizcede is söylenmelidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; Türkçede karşılığı yok, burada karşındakinin kahvesi."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          },
+          {
+            "term": "is",
+            "description": "bağlar; kahveyi durumuna bağlar."
+          },
+          {
+            "term": "hot",
+            "description": "sıcak; ağzı ya da eli yakabilecek kadar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Be careful, the soup is hot.",
+        "tr": "Dikkatli ol, çorba sıcak.",
+        "context": "Bir arkadaşını sıcak yemek konusunda uyarıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Be careful with the hot glass dish when you take it out of the oven.",
+        "tr": "Sıcak cam kabı fırından çıkarırken dikkatli ol.",
+        "context": "Bir yakınını mutfakta sıcak bir kap konusunda uyarıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The tea is very hot.",
+        "tr": "Çay çok sıcak.",
+        "context": "Birini sıcak bir içecek konusunda uyarıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Be careful on the stairs.",
+        "tr": "Merdivenlerde dikkatli ol.",
+        "context": "Bir arkadaşını düşmemesi için uyarıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The pan is hot.",
+        "tr": "Tava sıcak.",
+        "context": "Mutfakta birini elini yakmaması için uyarıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Be careful, the handle gets hot as well as the pan.",
+        "tr": "Dikkatli ol, tava gibi sapı da ısınıyor.",
+        "context": "Birini, tavanın sapının da eli yakabileceği konusunda uyarıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This plate is hot.",
+        "tr": "Bu tabak sıcak.",
+        "context": "Birine elindeki tabağı uzatırken uyarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Be careful near the fire.",
+        "tr": "Ateşin yanında dikkatli ol.",
+        "context": "Bir arkadaşını ateş tehlikesine karşı uyarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The coffee is too hot to drink.",
+        "tr": "Kahve içilemeyecek kadar sıcak.",
+        "context": "Kahvenin biraz soğuması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please be careful today.",
+        "tr": "Lütfen bugün dikkatli ol.",
+        "context": "Bir yakınına genel bir uyarıda bulunuyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi John, how are you?",
+    "tr": "Selam John, nasılsın?",
+    "context": "Arkadaşın John'u görünce samimi bir şekilde selamlayıp halini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi John",
+        "tr": "Selam John",
+        "context": "Arkadaşın John'u kısa ve samimi bir şekilde selamlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir selamlama ve hitaptır, ayrı bir zaman taşıyan fiil içermez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam, samimi selamlama"
+          },
+          {
+            "term": "John",
+            "description": "konuştuğun kişinin adı"
+          }
+        ]
+      },
+      {
+        "sentence": "how are you?",
+        "tr": "nasılsın?",
+        "context": "Konuşmanın başında bir arkadaşının halini soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "are, kişinin şu anki halini sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl, hal sormak için"
+          },
+          {
+            "term": "are",
+            "description": "karşındakinin halini sorarken gelir"
+          },
+          {
+            "term": "you",
+            "description": "sen, konuştuğun kişi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi Sara, how are you?",
+        "tr": "Selam Sara, nasılsın?",
+        "context": "Sara adındaki bir kız arkadaşınla konuşmaya başlıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Hi John, how is your day?",
+        "tr": "Selam John, günün nasıl geçiyor?",
+        "context": "Arkadaşın John'a gününün nasıl olduğunu soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, how are you today?",
+        "tr": "Merhaba, bugün nasılsın?",
+        "context": "Birini kibarca selamlayıp bugünkü halini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hi, are you okay?",
+        "tr": "Selam, iyi misin?",
+        "context": "Bir arkadaşın için endişelenip iyi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Good morning John, how are you?",
+        "tr": "Günaydın John, nasılsın?",
+        "context": "Sabah arkadaşın John'u görüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hi Mike, how are things?",
+        "tr": "Selam Mike, işler nasıl?",
+        "context": "Arkadaşın Mike'a samimi bir şekilde işlerin nasıl gittiğini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hi John, are you busy?",
+        "tr": "Selam John, meşgul müsün?",
+        "context": "Konuşmak istemeden önce arkadaşın John'un müsait olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Hello John, how do you feel?",
+        "tr": "Merhaba John, kendini nasıl hissediyorsun?",
+        "context": "John'un ruhen ya da bedenen nasıl hissettiğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi, how is your family?",
+        "tr": "Selam, ailen nasıl?",
+        "context": "Bir arkadaşına nazikçe ailesini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hi John, nice to see you.",
+        "tr": "Selam John, seni görmek güzel.",
+        "context": "Tanıdığın John'la karşılaşıyorsun; onu görmek sana hoş geliyor."
+      }
+    ]
+  }
+}

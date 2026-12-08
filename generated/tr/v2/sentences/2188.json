@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 2188,
+  "sentence": {
+    "en": "I read the first page of the story.",
+    "tr": "Hikâyenin ilk sayfasını okudum.",
+    "context": "Bir hikâyenin henüz başındasın; ne kadarını okuduğunu söyle.",
+    "sourceWord": "page",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read the first page of the story.",
+        "tr": "Hikâyenin ilk sayfasını okudum.",
+        "context": "Bir hikâyeyi okumaya başladığını, ilk sayfasını okuduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "read'in geçmiş hâli de read yazılır ama 'red' diye okunur. Okuma bitmiş bir iş olduğu için burada 'okudum' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede kişi söylenmek zorunda, Türkçede fiilin ekinden anlaşılır."
+          },
+          {
+            "term": "read",
+            "description": "okudum; geçmişte de read yazılır, 'red' diye okunur."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "first",
+            "description": "ilk."
+          },
+          {
+            "term": "page",
+            "description": "sayfa."
+          },
+          {
+            "term": "of",
+            "description": "-ın/-in; 'hikâyenin sayfası' gibi iki şeyi bağlar."
+          },
+          {
+            "term": "the",
+            "description": "belli, bilinen hikâyeyi gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "story",
+            "description": "hikâye."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read the first page of the story.",
+        "tr": "Hikâyenin ilk sayfasını okudum.",
+        "context": "Bir hikâyenin henüz başındasın; ne kadarını okuduğunu söyle."
+      },
+      {
+        "id": 2,
+        "en": "I read the last page of the story.",
+        "tr": "Hikâyenin son sayfasını okudum.",
+        "context": "Okuduğun hikâyenin neresine geldiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She read the first chapter yesterday.",
+        "tr": "İlk bölümü dün okudu.",
+        "context": "Bir kadından söz ediyorsun; dün okuduğu uzun bir metni anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The first page was interesting.",
+        "tr": "İlk sayfa ilginçti.",
+        "context": "Okumaya başladığın bir hikâye hakkında fikrini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I did not read the whole story.",
+        "tr": "Hikâyenin tamamını okumadım.",
+        "context": "Bir hikâyeyi bitirmediğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please read the first page aloud.",
+        "tr": "Lütfen ilk sayfayı sesli oku.",
+        "context": "Bir arkadaşından herkesin duyacağı şekilde okumasını rica ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We read the story in class.",
+        "tr": "Hikâyeyi sınıfta okuduk.",
+        "context": "Yanındakilerle derste yaptığınız bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Have you read this story?",
+        "tr": "Bu hikâyeyi okudun mu?",
+        "context": "Bir arkadaşına yanındaki hikâyeyi bilip bilmediğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The story begins on the first page.",
+        "tr": "Hikâye ilk sayfada başlıyor.",
+        "context": "Bir kitabın nasıl düzenlendiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I read one page before bed.",
+        "tr": "Yatmadan önce bir sayfa okudum.",
+        "context": "Uyumadan önce ne kadar okuduğunu söylüyorsun."
+      }
+    ]
+  }
+}

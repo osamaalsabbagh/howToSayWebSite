@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": 1314,
+  "sentence": {
+    "en": "The meeting will start at 10 a.m. Please try to arrive a few minutes earlier.",
+    "tr": "Toplantı sabah 10'da başlayacak. Lütfen birkaç dakika daha erken gelmeye çalışın.",
+    "context": "Ekibine toplantı saatini duyur ve hazırlık için önceden gelmelerini iste.",
+    "sourceWord": "at",
+    "sourcePos": "prep."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The meeting will start at 10 a.m.",
+        "tr": "Toplantı sabah 10'da başlayacak",
+        "context": "Toplantının başlama saatini bildirmek için kullanılır.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will start, ileride olacak bir şeyi anlatır; Türkçedeki '-ecek' eki gibi. Saat at ile söylenir ve İngilizcede cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; burada herkesin bildiği toplantı. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          },
+          {
+            "term": "will",
+            "description": "ileride olacak işi gösterir; Türkçedeki '-ecek' eki gibi."
+          },
+          {
+            "term": "start",
+            "description": "başlamak."
+          },
+          {
+            "term": "at",
+            "description": "-de, -da; saat söylerken kullanılır."
+          },
+          {
+            "term": "10",
+            "description": "saat 10."
+          },
+          {
+            "term": "a",
+            "description": "a.m. kısaltmasının ilk harfi; a.m. öğleden önce, yani sabah demektir."
+          },
+          {
+            "term": "m",
+            "description": "a.m. kısaltmasının ikinci harfi; saatin sabah olduğunu gösterir."
+          }
+        ]
+      },
+      {
+        "sentence": "Please try to arrive a few minutes earlier.",
+        "tr": "Lütfen birkaç dakika daha erken gelmeye çalışın",
+        "context": "Katılımcılardan kibarca biraz erken gelmelerini istemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kibar bir istek cümlesidir; Please kibarlık katar, cümle fiille başlar ve kişi söylenmez. try to arrive 'gelmeye çalışmak' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "try",
+            "description": "çalışmak, denemek; bir şeyi yapmak için çaba göstermek."
+          },
+          {
+            "term": "to",
+            "description": "try'dan sonra gelen fiili bağlar; Türkçedeki '-meye' eki gibi."
+          },
+          {
+            "term": "arrive",
+            "description": "varmak, gelmek."
+          },
+          {
+            "term": "a",
+            "description": "few ile birlikte 'birkaç' anlamı verir."
+          },
+          {
+            "term": "few",
+            "description": "birkaç, az sayıda."
+          },
+          {
+            "term": "minutes",
+            "description": "dakikalar."
+          },
+          {
+            "term": "earlier",
+            "description": "daha erken."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The class will start at 9 a.m.",
+        "tr": "Ders sabah 9'da başlayacak.",
+        "context": "Öğrencilere dersin başlama saatini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please arrive a few minutes early.",
+        "tr": "Lütfen birkaç dakika erken gelin.",
+        "context": "Bir gruptan zamanından biraz önce gelmelerini istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The train will leave at 8 a.m.",
+        "tr": "Tren sabah 8'de kalkacak.",
+        "context": "Yolculara trenin kalkış saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please try to come earlier tomorrow.",
+        "tr": "Lütfen yarın daha erken gelmeye çalış.",
+        "context": "Birinden yarın daha önce gelmesini rica ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The meeting will end at noon.",
+        "tr": "Toplantı öğlen bitecek.",
+        "context": "Ekibine toplantının bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please bring your notebook to the meeting.",
+        "tr": "Lütfen toplantıya defterini getir.",
+        "context": "Bir iş arkadaşından toplantıya hazırlıklı gelmesini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The event will start at 10 a.m.",
+        "tr": "Etkinlik sabah 10'da başlayacak.",
+        "context": "Bir etkinliğin başlama saatini duyuruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please try to finish before lunch.",
+        "tr": "Lütfen öğle yemeğinden önce bitirmeye çalış.",
+        "context": "Birine işin ne zamana kadar bitmesi gerektiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The call will start in five minutes.",
+        "tr": "Görüşme beş dakika sonra başlayacak.",
+        "context": "Yaklaşan bir telefon görüşmesini haber veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please arrive before the meeting starts.",
+        "tr": "Lütfen toplantı başlamadan önce gelin.",
+        "context": "Bir gruptan toplantıya geç kalmamalarını istiyorsun."
+      }
+    ]
+  }
+}

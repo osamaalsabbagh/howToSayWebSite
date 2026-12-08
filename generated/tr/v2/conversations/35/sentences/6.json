@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Good idea. There is a bakery next to the bus stop.",
+    "tr": "İyi fikir. Otobüs durağının yanında bir fırın var.",
+    "context": "Arkadaşının önerisini kabul edip yakındaki fırını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea",
+        "tr": "İyi fikir.",
+        "context": "Bir öneriye katıldığını söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Değerlendirme yapan kısa bir isim ifadesidir, zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi, uygun"
+          },
+          {
+            "term": "idea",
+            "description": "fikir"
+          }
+        ]
+      },
+      {
+        "sentence": "There is a bakery next to the bus stop",
+        "tr": "Otobüs durağının yanında bir fırın var.",
+        "context": "Gidilebilecek yakın bir yeri söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There is, bir yerin belli bir konumda var olduğunu söylemek için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "var olmayı anlatan yapının parçası"
+          },
+          {
+            "term": "is",
+            "description": "var, tekil için"
+          },
+          {
+            "term": "a",
+            "description": "belirsiz tek bir şeyden önce gelir"
+          },
+          {
+            "term": "bakery",
+            "description": "fırın, ekmekçi"
+          },
+          {
+            "term": "next",
+            "description": "yanında ifadesinin parçası"
+          },
+          {
+            "term": "to",
+            "description": "yanında anlamını tamamlar"
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir"
+          },
+          {
+            "term": "bus",
+            "description": "otobüs"
+          },
+          {
+            "term": "stop",
+            "description": "durak"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. There is a cafe nearby",
+        "tr": "İyi fikir. Yakında bir kafe var.",
+        "context": "Bir öneriyi kabul edip yakın bir yer söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There is a shop next to the station",
+        "tr": "İstasyonun yanında bir dükkân var.",
+        "context": "Bir dükkânın yerini tarif ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. We can wait there",
+        "tr": "İyi fikir. Orada bekleyebiliriz.",
+        "context": "Arkadaşının önerdiği yeri kabul ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There is a restaurant next to my office",
+        "tr": "Ofisimin yanında bir restoran var.",
+        "context": "Bir yemek yerinin konumunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "There is a bank next to the bakery",
+        "tr": "Fırının yanında bir banka var.",
+        "context": "Birine yol tarif ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Good idea. Let us buy coffee",
+        "tr": "İyi fikir. Hadi kahve satın alalım.",
+        "context": "Bir satın alma önerisini kabul ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "There is a bus stop near the school",
+        "tr": "Okulun yakınında bir otobüs durağı var.",
+        "context": "Bir durağın yerini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. The bakery is open",
+        "tr": "İyi fikir. Fırın açık.",
+        "context": "Öneriyi destekleyen bir sebep söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "There is a hotel next to the hospital",
+        "tr": "Hastanenin yanında bir otel var.",
+        "context": "Bilinen bir yerin yanındaki bir yeri anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Good idea. We have fifteen minutes",
+        "tr": "İyi fikir. On beş dakikamız var.",
+        "context": "Öneriyi yapmaya yetecek vakit olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

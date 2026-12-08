@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 885,
+  "sentence": {
+    "en": "I have money.",
+    "tr": "Param var.",
+    "context": "Birine para sıkıntın olmadığını, yanında para bulunduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have money.",
+        "tr": "Param var.",
+        "context": "Yanında para olduğunu, para sıkıntın olmadığını söylerken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Türkçe 'param var' der, İngilizce ise 'paraya sahibim' gibi kurar: I have money. money sayılamayan bir isimdir, bu yüzden önüne a gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'param var' sözündeki var gibi."
+          },
+          {
+            "term": "money",
+            "description": "para; sayılamaz, önüne a gelmez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have cash.",
+        "tr": "Nakit param var.",
+        "context": "Kartla değil, elindeki parayla ödeyebileceğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have enough money for the train but not for a taxi.",
+        "tr": "Trene yetecek kadar param var ama taksiye yok.",
+        "context": "Paranın hangi yolculuğa yettiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you have money?",
+        "tr": "Paran var mı?",
+        "context": "Bir arkadaşına yanında para olup olmadığını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She has money.",
+        "tr": "Onun parası var.",
+        "context": "Bir kadının para sıkıntısı olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I do not have money.",
+        "tr": "Param yok.",
+        "context": "Yanında hiç para olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We have money for dinner.",
+        "tr": "Akşam yemeği için paramız var.",
+        "context": "Bir grup adına yemeğe yetecek para olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I have some money.",
+        "tr": "Biraz param var.",
+        "context": "Yanında az miktarda para olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He has a lot of money.",
+        "tr": "Onun çok parası var.",
+        "context": "Bir erkeğin zengin olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have money in my wallet.",
+        "tr": "Cüzdanımda param var.",
+        "context": "Paranın nerede durduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I need money.",
+        "tr": "Paraya ihtiyacım var.",
+        "context": "Bir şey almak istiyorsun ama paran yetmiyor."
+      }
+    ]
+  }
+}

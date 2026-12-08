@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 235,
+  "sentence": {
+    "en": "I would like to eat at 5th street restaurant.",
+    "tr": "5. Cadde Restoranında yemek isterim.",
+    "context": "Yemek yemek istediğin belli bir restoranı kibarca söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to eat",
+        "tr": "yemek isterim",
+        "context": "Bir isteği kibarca söylemeye bu kısımla başlanır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like, want'tan daha kibar bir istek bildirir. Arkasından to ve ek almamış fiil gelir: to eat 'yemek'."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapar; like ile birlikte 'isterim' olur."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile kibar bir istek bildirir."
+          },
+          {
+            "term": "to",
+            "description": "fiilin önüne gelir; 'yemek'teki -mek ekinin işini yapar."
+          },
+          {
+            "term": "eat",
+            "description": "yemek, yemek yemek."
+          }
+        ]
+      },
+      {
+        "sentence": "at 5th street restaurant",
+        "tr": "5. Cadde Restoranında",
+        "context": "Yemek yemek istediğin yeri, yani belli bir restoranı söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım yeri söyler ve içinde fiil yoktur. at, Türkçedeki -de, -da ekinin işini yapar ama ismin önüne gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "at",
+            "description": "-de, -da; bir yerde, bir mekânda."
+          },
+          {
+            "term": "5th",
+            "description": "beşinci; cadde adının parçası."
+          },
+          {
+            "term": "street",
+            "description": "cadde, sokak."
+          },
+          {
+            "term": "restaurant",
+            "description": "restoran, lokanta."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to eat at 5th street restaurant.",
+        "tr": "5. Cadde Restoranında yemek isterim.",
+        "context": "Yemek yemek istediğin belli bir restoranı kibarca söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like to eat at this restaurant.",
+        "tr": "Bu restoranda yemek isterim.",
+        "context": "Önünde durduğunuz restoranı kibarca öneriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I would like to eat at a quiet restaurant.",
+        "tr": "Sessiz bir restoranda yemek isterim.",
+        "context": "Nasıl bir yerde yemek istediğini kibarca anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I would like to eat at the hotel restaurant.",
+        "tr": "Otelin restoranında yemek isterim.",
+        "context": "Kaldığın oteldeki restoranı kibarca tercih ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I would like to eat at an Italian restaurant.",
+        "tr": "Bir İtalyan restoranında yemek isterim.",
+        "context": "Canının çektiği mutfağı kibarca söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I would like to eat dinner there.",
+        "tr": "Akşam yemeğini orada yemek isterim.",
+        "context": "Akşam yemeği için sözü edilen yeri kibarca seçiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I would like to eat before the movie.",
+        "tr": "Filmden önce yemek isterim.",
+        "context": "Sinemaya gitmeden önceki planı kibarca söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I would like to eat near the station.",
+        "tr": "İstasyonun yakınında yemek isterim.",
+        "context": "Yemek yiyeceğin yerin nerede olmasını istediğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I would like to eat something light.",
+        "tr": "Hafif bir şey yemek isterim.",
+        "context": "Garsona kibarca ne yemek istediğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I would like to eat with my family.",
+        "tr": "Ailemle yemek isterim.",
+        "context": "Kiminle yemek istediğini kibarca söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 1030,
+  "sentence": {
+    "en": "Can I book a room for tonight?",
+    "tr": "Bu gece için bir oda ayırtabilir miyim?",
+    "context": "Otel resepsiyonunda aynı gece kalmak için sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can I book a room for tonight",
+        "tr": "Bu gece için bir oda ayırtabilir miyim",
+        "context": "Otelde o gece kalacak bir oda istemek için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can I burada bir şeyin mümkün olup olmadığını sorar. İngilizcede fiil book, nesne a room'dan önce gelir; Türkçede fiil sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir miyim; mümkün olup olmadığını sorar."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "book",
+            "description": "ayırtmak, rezervasyon yapmak."
+          },
+          {
+            "term": "a",
+            "description": "bir; belirli olmayan tek bir oda."
+          },
+          {
+            "term": "room",
+            "description": "oda."
+          },
+          {
+            "term": "for",
+            "description": "için; ayırtmanın zamanını gösterir."
+          },
+          {
+            "term": "tonight",
+            "description": "bu gece."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can I book a room for two nights?",
+        "tr": "İki gecelik bir oda ayırtabilir miyim?",
+        "context": "Otel resepsiyonunda kalış süreni belirtiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can I book a single room?",
+        "tr": "Tek kişilik bir oda ayırtabilir miyim?",
+        "context": "Bir otelde yalnız kalmak için oda istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can I book a room for tomorrow?",
+        "tr": "Yarın için bir oda ayırtabilir miyim?",
+        "context": "Önceden yer ayırtmak istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you have a room for tonight?",
+        "tr": "Bu gece için odanız var mı?",
+        "context": "Otel görevlisine kibarca soruyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I would like to book a room.",
+        "tr": "Bir oda ayırtmak isterim.",
+        "context": "Otelde kibarca istekte bulunuyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can I reserve a room?",
+        "tr": "Bir oda için rezervasyon yapabilir miyim?",
+        "context": "Otelde yer ayırtmak istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How much is a room for tonight?",
+        "tr": "Bu gece için bir oda ne kadar?",
+        "context": "Otelde fiyat soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can I book a double room?",
+        "tr": "İki kişilik bir oda ayırtabilir miyim?",
+        "context": "Otelde oda türünü seçiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I need a room for tonight.",
+        "tr": "Bu gece için bir odaya ihtiyacım var.",
+        "context": "Otele rezervasyonsuz geldin."
+      },
+      {
+        "id": 10,
+        "en": "Can I check in tonight?",
+        "tr": "Otele bu gece giriş yapabilir miyim?",
+        "context": "Otelde konaklamanı ayarlıyorsun."
+      }
+    ]
+  }
+}

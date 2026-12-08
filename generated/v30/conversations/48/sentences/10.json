@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "You never told me you went to that show!",
+    "ar": "أنت أبدًا لم تخبرني أنك ذهبت إلى ذلك العرض!",
+    "context": "يتفاجأ لأنه لم يكن يعلم من قبل أن صديقه حضر العرض."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You never told me",
+        "ar": "لم تخبرني أبدًا.",
+        "context": "يعبر عن مفاجأة لأن المعلومة لم تصل إليه.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم told لأن عدم الإخبار يتعلق بوقت سابق."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "never",
+            "description": "أبدًا"
+          },
+          {
+            "term": "told",
+            "description": "أخبرت في الماضي"
+          },
+          {
+            "term": "me",
+            "description": "ضمير المتكلم مفعولًا به"
+          }
+        ]
+      },
+      {
+        "sentence": "you went to that show!",
+        "ar": "أنك ذهبت إلى ذلك العرض!",
+        "context": "يحدد المعلومة التي لم يعرفها.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم went لأن الذهاب حدث في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "went",
+            "description": "ذهبت في الماضي"
+          },
+          {
+            "term": "to",
+            "description": "إلى أو لربط الفعل"
+          },
+          {
+            "term": "that",
+            "description": "ذلك أو يربط جملة"
+          },
+          {
+            "term": "show",
+            "description": "عرض"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You never told me you went to that concert!",
+        "ar": "لم تخبرني أبدًا أنك ذهبت إلى ذلك الحفل!",
+        "context": "تقال عند الدهشة من معلومة لم يخبرك بها شخص."
+      },
+      {
+        "id": 2,
+        "en": "You never told me you had a sister!",
+        "ar": "أنت لم تخبرني أبدًا أن لديك أختًا!",
+        "context": "يتفاجأ عندما يعرّفه صديقه على أخته لأول مرة."
+      },
+      {
+        "id": 3,
+        "en": "You never told me about your new job.",
+        "ar": "أنت لم تخبرني أبدًا عن عملك الجديد.",
+        "context": "يعاتب صديقه بلطف لأنه علم من غيره أنه بدأ عملًا جديدًا."
+      },
+      {
+        "id": 4,
+        "en": "He never told me he moved.",
+        "ar": "هو لم يخبرني أبدًا أنه انتقل.",
+        "context": "يتحدث عن صديق ذهب لزيارته فوجد البيت فارغًا."
+      },
+      {
+        "id": 5,
+        "en": "Why did you never tell me?",
+        "ar": "لماذا لم تخبرني أبدًا؟",
+        "context": "يسأل أخاه بعتاب بعد أن علم بسر كان يخفيه عنه."
+      },
+      {
+        "id": 6,
+        "en": "You never told me you could swim!",
+        "ar": "أنت لم تخبرني أبدًا أنك تستطيع السباحة!",
+        "context": "يندهش وهو يرى صديقه يسبح بمهارة في البحر."
+      },
+      {
+        "id": 7,
+        "en": "She never told her parents about the accident.",
+        "ar": "هي لم تخبر والديها أبدًا عن الحادث.",
+        "context": "يتحدث عن صديقته التي أخفت حادثًا بسيطًا عن أهلها."
+      },
+      {
+        "id": 8,
+        "en": "You never told me you visited Paris!",
+        "ar": "أنت لم تخبرني أبدًا أنك زرت باريس!",
+        "context": "يتفاجأ عندما يرى صور صديقه في باريس."
+      },
+      {
+        "id": 9,
+        "en": "Nobody told me the class was canceled.",
+        "ar": "لا أحد أخبرني أن الحصة أُلغيت.",
+        "context": "يشتكي طالب وصل إلى المدرسة فوجد الصف فارغًا."
+      },
+      {
+        "id": 10,
+        "en": "I never told you I lost my phone.",
+        "ar": "أنا لم أخبرك أبدًا أنني أضعت هاتفي.",
+        "context": "يشرح لصديقه سبب عدم رده على رسائله طوال الأسبوع."
+      }
+    ]
+  }
+}

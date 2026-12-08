@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2886,
+  "sentence": {
+    "en": "Thirteen students are here.",
+    "tr": "On üç öğrenci burada.",
+    "context": "Kaç öğrencinin geldiğini söyle.",
+    "sourceWord": "thirteen",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Thirteen students are here.",
+        "tr": "On üç öğrenci burada.",
+        "context": "Bu cümle, bulunduğun yerde kaç öğrenci olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "are, öğrencilerin şu anda nerede olduğunu anlatır; birden çok kişi için are kullanılır. Türkçe sayıdan sonra 'öğrenci' der, İngilizce ise çoğul students der."
+        },
+        "wordMeanings": [
+          {
+            "term": "Thirteen",
+            "description": "on üç."
+          },
+          {
+            "term": "students",
+            "description": "öğrenciler; student sözünün çoğulu."
+          },
+          {
+            "term": "are",
+            "description": "olmak; birden çok kişi için kullanılan şekli."
+          },
+          {
+            "term": "here",
+            "description": "burada."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Thirteen students are here.",
+        "tr": "On üç öğrenci burada.",
+        "context": "Bulunduğun yerde kaç öğrenci olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Ten students are here.",
+        "tr": "On öğrenci burada.",
+        "context": "Gelen öğrencilerin sayısını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Thirteen students are waiting outside.",
+        "tr": "On üç öğrenci dışarıda bekliyor.",
+        "context": "Dışarıdaki öğrencilerin sayısını ve durumunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There are thirteen students in the room.",
+        "tr": "Odada on üç öğrenci var.",
+        "context": "Bir odada kaç öğrenci bulunduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Thirteen students are not here today.",
+        "tr": "On üç öğrenci bugün burada değil.",
+        "context": "Bugün gelmeyen öğrencilerin sayısını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are thirteen students here?",
+        "tr": "On üç öğrenci burada mı?",
+        "context": "Gelen öğrencilerin sayısını kontrol etmek için soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Only thirteen students are here.",
+        "tr": "Sadece on üç öğrenci burada.",
+        "context": "Gelen öğrencilerin az olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Thirteen students are ready for the test.",
+        "tr": "On üç öğrenci sınava hazır.",
+        "context": "Sınava hazır olan öğrencilerin sayısını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Thirteen students came to class.",
+        "tr": "Derse on üç öğrenci geldi.",
+        "context": "Derse kaç öğrencinin geldiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The teacher counted thirteen students.",
+        "tr": "Öğretmen on üç öğrenci saydı.",
+        "context": "Bir öğretmenin yaptığı sayımı anlatıyorsun."
+      }
+    ]
+  }
+}

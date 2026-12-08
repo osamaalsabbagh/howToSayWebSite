@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2805,
+  "sentence": {
+    "en": "She is talking on the phone.",
+    "tr": "Telefonda konuşuyor.",
+    "context": "Bir kadının şu anda ne yaptığını söyle.",
+    "sourceWord": "talk",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is talking on the phone.",
+        "tr": "Telefonda konuşuyor.",
+        "context": "Bir kadının şu anda telefonla görüştüğünü söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "is talking, şu anda süren bir işi anlatır: is + fiil + -ing. Türkçede 'telefonda' denir; İngilizcede ise on the phone kalıbı kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (bir kadın); erkek için he kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "she ile kullanılan yardımcı kelime; talking ile birlikte şu an süren işi gösterir."
+          },
+          {
+            "term": "talking",
+            "description": "konuşuyor."
+          },
+          {
+            "term": "on",
+            "description": "on the phone kalıbında 'telefonda' anlamı verir."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; on the phone kalıbının sabit parçası."
+          },
+          {
+            "term": "phone",
+            "description": "telefon."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is talking on the phone.",
+        "tr": "Telefonda konuşuyor.",
+        "context": "Bir kadının şu an bir görüşmede olduğunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is talking on the phone with his boss.",
+        "tr": "Patronuyla telefonda konuşuyor.",
+        "context": "Bir erkeğin şu an kiminle görüştüğünü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am talking to my sister now.",
+        "tr": "Şu an kız kardeşimle konuşuyorum.",
+        "context": "Şu anda kiminle konuştuğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They are talking in the hallway.",
+        "tr": "Koridorda konuşuyorlar.",
+        "context": "Bir grubun şu an nerede konuştuğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She is not talking to me today.",
+        "tr": "Bugün benimle konuşmuyor.",
+        "context": "Bir kadından söz ediyorsun; bugün aranızda konuşma yok."
+      },
+      {
+        "id": 6,
+        "en": "Are you talking on the phone?",
+        "tr": "Telefonda konuşuyor musun?",
+        "context": "Bir arkadaşına şu an meşgul olup olmadığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She is talking softly on the phone.",
+        "tr": "Telefonda alçak sesle konuşuyor.",
+        "context": "Bir kadının telefonda nasıl konuştuğunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My mother is talking on the phone.",
+        "tr": "Annem telefonda konuşuyor.",
+        "context": "Annenin şu anda ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The doctor is talking to a patient.",
+        "tr": "Doktor bir hastayla konuşuyor.",
+        "context": "Bir doktorun şu an ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She is talking on the phone outside.",
+        "tr": "Dışarıda telefonda konuşuyor.",
+        "context": "Bir kadının görüşmeyi nerede yaptığını söylüyorsun."
+      }
+    ]
+  }
+}

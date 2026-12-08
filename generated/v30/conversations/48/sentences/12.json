@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "I thought you might cut your study time short just to go.",
+    "ar": "ظننت أنك قد تختصر وقت مذاكرتك فقط لتذهب.",
+    "context": "يشرح ما قد ظنه وقتها."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I thought",
+        "ar": "ظننت.",
+        "context": "يمهد لتوقعه السابق.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم thought لفكرة كانت لديه في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "thought",
+            "description": "ظننت أو فكرت في الماضي"
+          }
+        ]
+      },
+      {
+        "sentence": "you might cut your study time short just to go.",
+        "ar": "أنك قد تختصر وقت مذاكرتك فقط لتذهب.",
+        "context": "يشرح ما كان يخاف أن يفعله صديقه.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "might cut تعبر عن احتمال في الماضي وليست زمنًا بسيطًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "might",
+            "description": "ربما أو قد"
+          },
+          {
+            "term": "cut",
+            "description": "تختصر أو تقطع"
+          },
+          {
+            "term": "your",
+            "description": "خاص بك"
+          },
+          {
+            "term": "study",
+            "description": "مذاكرة أو دراسة"
+          },
+          {
+            "term": "time",
+            "description": "وقت"
+          },
+          {
+            "term": "short",
+            "description": "قصير أو مختصر"
+          },
+          {
+            "term": "just",
+            "description": "فقط"
+          },
+          {
+            "term": "to",
+            "description": "إلى أو لربط الفعل"
+          },
+          {
+            "term": "go",
+            "description": "تذهب"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I thought you might cut your sleep time short just to come.",
+        "ar": "ظننت أنك قد تختصر وقت نومك فقط لتأتي.",
+        "context": "تقال عند شرح توقع سابق عن تصرف شخص."
+      },
+      {
+        "id": 2,
+        "en": "I thought you might be busy.",
+        "ar": "أنا ظننت أنك قد تكون مشغولًا.",
+        "context": "يشرح لصديقه لماذا لم يتصل به أمس."
+      },
+      {
+        "id": 3,
+        "en": "I thought it might rain today.",
+        "ar": "أنا ظننت أنها قد تمطر اليوم.",
+        "context": "يشرح لزوجته لماذا أخذ المظلة معه في الصباح."
+      },
+      {
+        "id": 4,
+        "en": "She thought he might be late.",
+        "ar": "هي ظنت أنه قد يتأخر.",
+        "context": "يتحدث عن أخته التي توقعت تأخر زوجها بسبب الزحام."
+      },
+      {
+        "id": 5,
+        "en": "Did you think I might forget?",
+        "ar": "هل ظننت أنني قد أنسى؟",
+        "context": "يسأل صديقه مازحًا لأنه ذكّره بالموعد عدة مرات."
+      },
+      {
+        "id": 6,
+        "en": "We had to cut our trip short.",
+        "ar": "نحن اضطررنا إلى اختصار رحلتنا.",
+        "context": "يشرح لجاره لماذا عادت العائلة من السفر قبل موعدها."
+      },
+      {
+        "id": 7,
+        "en": "He cut his lunch break short to finish the work.",
+        "ar": "هو اختصر استراحة الغداء ليُنهي العمل.",
+        "context": "يتحدث عن زميل مجتهد عاد إلى مكتبه مبكرًا."
+      },
+      {
+        "id": 8,
+        "en": "I thought you might drive all night just to see us.",
+        "ar": "أنا ظننت أنك قد تقود طوال الليل فقط لترانا.",
+        "context": "يقولها لأخيه الذي يسكن في مدينة بعيدة ويحب زيارتهم."
+      },
+      {
+        "id": 9,
+        "en": "I never thought he might leave.",
+        "ar": "أنا لم أظن أبدًا أنه قد يرحل.",
+        "context": "يتحدث عن زميل ترك الشركة فجأة بعد سنوات طويلة."
+      },
+      {
+        "id": 10,
+        "en": "She left the meeting early just to pick up her son.",
+        "ar": "هي غادرت الاجتماع مبكرًا فقط لتأخذ ابنها.",
+        "context": "يشرح لماذا خرجت زميلته قبل نهاية الاجتماع."
+      }
+    ]
+  }
+}

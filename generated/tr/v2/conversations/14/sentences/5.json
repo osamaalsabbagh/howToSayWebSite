@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "The first problem! Do we have another?",
+    "tr": "İlk sorun mu! Başka bir sorunumuz mu var?",
+    "context": "Arkadaşın 'ilk sorun' deyince şaşırıyorsun ve başka bir sorun olup olmadığını soruyorsun; 'sorun' kelimesini tekrar etmeden."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The first problem!",
+        "tr": "İlk sorun!",
+        "context": "Birden fazla sorun olduğunu duyup şaşırıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Fiil içermeyen kısa bir ünlem öbeğidir, belirgin bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "bilinen belirli bir sorunu gösterir"
+          },
+          {
+            "term": "first",
+            "description": "sırada ilk"
+          },
+          {
+            "term": "problem",
+            "description": "sorun, engel"
+          }
+        ]
+      },
+      {
+        "sentence": "Do we have another?",
+        "tr": "Başkası mı var?",
+        "context": "Şaşırarak, ikinizin başka bir sorunu olup olmadığını soruyorsun; sorun kelimesini tekrar etmiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, Do we have şu an bir şeyin var olup olmadığını sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "geniş zamanda soru başlatır"
+          },
+          {
+            "term": "we",
+            "description": "biz"
+          },
+          {
+            "term": "have",
+            "description": "-imiz var"
+          },
+          {
+            "term": "another",
+            "description": "bir tane daha, başka bir sorun"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The first problem is clear.",
+        "tr": "İlk sorun açık.",
+        "context": "İlk sorunun ne olduğu belli."
+      },
+      {
+        "id": 2,
+        "en": "Do we have another issue?",
+        "tr": "Başka bir meselemiz var mı?",
+        "context": "Konuşulacak başka bir konu olup olmadığını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The first question is easy.",
+        "tr": "İlk soru kolay.",
+        "context": "Soruları sırayla değerlendiriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do we have another option?",
+        "tr": "Başka bir seçeneğimiz var mı?",
+        "context": "Bir alternatif arıyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "The first step is done.",
+        "tr": "İlk adım tamam.",
+        "context": "Bir planı takip ediyorsunuz ve ilk aşama bitti."
+      },
+      {
+        "id": 6,
+        "en": "Do we have another map?",
+        "tr": "Başka bir haritamız var mı?",
+        "context": "Yedek bir harita arıyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "The first problem needs time.",
+        "tr": "İlk sorunun zamana ihtiyacı var.",
+        "context": "Bir sorunun zorluğunu değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do we have another plan?",
+        "tr": "Başka bir planımız var mı?",
+        "context": "Alternatif bir çözüm düşünüyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "The first problem is the address.",
+        "tr": "İlk sorun adres.",
+        "context": "Sorunun ne olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do we have another choice?",
+        "tr": "Başka bir seçimimiz var mı?",
+        "context": "Bir karar konuşuyorsunuz ve elinizde neyin olduğunu soruyorsun."
+      }
+    ]
+  }
+}

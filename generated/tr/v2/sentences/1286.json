@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1286,
+  "sentence": {
+    "en": "All the students passed the exam.",
+    "tr": "Bütün öğrenciler sınavı geçti.",
+    "context": "Belirli bir sınıftaki öğrencilerin sınav sonucunu söyle.",
+    "sourceWord": "all",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "All the students passed the exam.",
+        "tr": "Bütün öğrenciler sınavı geçti.",
+        "context": "Belli bir gruptaki herkesin sınavda başarılı olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "passed, geçmişte olup bitmiş bir sonucu anlatır. All the students, belli bir gruptaki öğrencilerin hepsi demektir; İngilizcede students çoğul kalır, Türkçede fiil tekil olabilir (geçti)."
+        },
+        "wordMeanings": [
+          {
+            "term": "All",
+            "description": "bütün, hepsi."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada bilinen öğrenci grubu. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "students",
+            "description": "öğrenciler."
+          },
+          {
+            "term": "passed",
+            "description": "geçti, başardı; pass fiilinin geçmiş hâli."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada sözü geçen sınav."
+          },
+          {
+            "term": "exam",
+            "description": "sınav."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "All the players arrived early.",
+        "tr": "Bütün oyuncular erken geldi.",
+        "context": "Bir takımdaki herkesin ne zaman geldiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "All the students finished the test.",
+        "tr": "Bütün öğrenciler testi bitirdi.",
+        "context": "Bir sınıftaki herkesin işini tamamladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "All the guests enjoyed the dinner.",
+        "tr": "Bütün misafirler akşam yemeğinden keyif aldı.",
+        "context": "Davetteki herkesin yemekle ilgili izlenimini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "All the children passed the course.",
+        "tr": "Bütün çocuklar kursu geçti.",
+        "context": "Bir gruptaki çocukların kurs sonucunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "All the workers left the office.",
+        "tr": "Bütün çalışanlar ofisten çıktı.",
+        "context": "Ofiste kimsenin kalmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "All the books arrived yesterday.",
+        "tr": "Bütün kitaplar dün geldi.",
+        "context": "Beklenen kitapların hepsinin ulaştığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "All the teachers attended the meeting.",
+        "tr": "Bütün öğretmenler toplantıya katıldı.",
+        "context": "Bir toplantıya herkesin geldiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "All the answers were correct.",
+        "tr": "Bütün cevaplar doğruydu.",
+        "context": "Bir sınavın cevaplarını değerlendiriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "All the students passed this year.",
+        "tr": "Bu yıl bütün öğrenciler geçti.",
+        "context": "Bir okul yılının sonucunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "All the teams played well.",
+        "tr": "Bütün takımlar iyi oynadı.",
+        "context": "Yarışan takımların hepsini övüyorsun."
+      }
+    ]
+  }
+}

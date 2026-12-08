@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2408,
+  "sentence": {
+    "en": "The teacher assigned a short reading.",
+    "tr": "Öğretmen kısa bir okuma ödevi verdi.",
+    "context": "Öğretmenin öğrencilere evde okumaları için kısa bir şey belirlediğini anlatıyorsun.",
+    "sourceWord": "reading",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The teacher assigned a short reading.",
+        "tr": "Öğretmen kısa bir okuma ödevi verdi.",
+        "context": "Öğretmenin öğrencilere evde okumaları için kısa bir şey belirlediğini anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişte olduğu için assign fiili -ed alır: assigned. reading burada bir eylem değil, okunacak metin anlamında bir isimdir; bu yüzden önüne a gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli kişiyi gösterir; sınıfın öğretmeni."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          },
+          {
+            "term": "assigned",
+            "description": "verdi (ödev olarak); bir işi birine yükledi."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyi gösterir."
+          },
+          {
+            "term": "short",
+            "description": "kısa."
+          },
+          {
+            "term": "reading",
+            "description": "okuma ödevi; okunması istenen metin."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The teacher assigned a short reading.",
+        "tr": "Öğretmen kısa bir okuma ödevi verdi.",
+        "context": "Öğretmenin öğrencilere evde okumaları için kısa bir şey belirlediğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The teacher assigned a long reading.",
+        "tr": "Öğretmen uzun bir okuma ödevi verdi.",
+        "context": "Öğretmenin verdiği ödevin uzunluğunu anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She assigned a short reading for homework.",
+        "tr": "Ev ödevi olarak kısa bir okuma metni verdi.",
+        "context": "Bir kadından söz ediyorsun; öğrencilere evde yapılacak bir iş verdi."
+      },
+      {
+        "id": 4,
+        "en": "Did the teacher assign a short reading?",
+        "tr": "Öğretmen kısa bir okuma ödevi verdi mi?",
+        "context": "Bir sınıf arkadaşına öğretmenin ne ödev verdiğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The teacher did not assign a reading today.",
+        "tr": "Öğretmen bugün okuma ödevi vermedi.",
+        "context": "Okunacak bir ödev olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The short reading took ten minutes.",
+        "tr": "Kısa okuma ödevi on dakika sürdü.",
+        "context": "Okuma ödevini bitirmenin ne kadar sürdüğünü anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Our teacher assigned two readings.",
+        "tr": "Öğretmenimiz iki okuma ödevi verdi.",
+        "context": "Sınıfına verilen ödevleri anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I finished the reading the teacher assigned.",
+        "tr": "Öğretmenin verdiği okuma ödevini bitirdim.",
+        "context": "Ödevini tamamladığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The assigned reading explains the lesson.",
+        "tr": "Verilen okuma ödevi dersi açıklıyor.",
+        "context": "Okuma ödevinin ne işe yaradığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The teacher gave us a short text to read.",
+        "tr": "Öğretmen bize okumamız için kısa bir metin verdi.",
+        "context": "Öğretmenin sınıfa ne verdiğini anlatıyorsun."
+      }
+    ]
+  }
+}

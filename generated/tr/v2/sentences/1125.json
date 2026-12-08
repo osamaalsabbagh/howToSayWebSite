@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 1125,
+  "sentence": {
+    "en": "These textbooks are due today. I will have to return them within the day.",
+    "tr": "Bu ders kitaplarının iade tarihi bugün. Gün içinde iade etmem gerekecek.",
+    "context": "Okuldan ödünç aldığın ders kitaplarının süresi bugün doluyor; gün bitmeden geri vermen gerektiğini anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "These textbooks are due today",
+        "tr": "Bu ders kitaplarının iade tarihi bugün",
+        "context": "Kitapları geri verme gününün bugün olduğunu anlatmak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "These yakındaki birden çok şeyi gösterir, bu yüzden fiil are olur. due 'teslim ya da iade zamanı gelmiş' demektir; Türkçede 'olmak' söylenmez ama İngilizcede are gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "These",
+            "description": "bu (çoğul); yakındaki ya da belli birden çok şeyi gösterir."
+          },
+          {
+            "term": "textbooks",
+            "description": "ders kitapları."
+          },
+          {
+            "term": "are",
+            "description": "olmak; çoğul özneyle kullanılan biçimi."
+          },
+          {
+            "term": "due",
+            "description": "teslim ya da iade zamanı gelmiş."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      },
+      {
+        "sentence": "I will have to return them within the day",
+        "tr": "Gün içinde iade etmem gerekecek",
+        "context": "Kitapları gün bitmeden geri verme zorunluluğunu anlatır.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will have to 'zorunda olacağım, gerekecek' demektir. İngilizcede fiil (return) önce, nesne (them) sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir; Türkçedeki '-ecek' eki gibi."
+          },
+          {
+            "term": "have",
+            "description": "to ile birlikte 'zorunda olmak' anlamı verir."
+          },
+          {
+            "term": "to",
+            "description": "have'i yapılacak işe (return) bağlar."
+          },
+          {
+            "term": "return",
+            "description": "iade etmek, geri vermek."
+          },
+          {
+            "term": "them",
+            "description": "onları; burada kitaplar."
+          },
+          {
+            "term": "within",
+            "description": "içinde; belli bir süre bitmeden."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada bugünkü gün. Türkçede karşılığı yok."
+          },
+          {
+            "term": "day",
+            "description": "gün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This book is due today.",
+        "tr": "Bu kitabın iade tarihi bugün.",
+        "context": "Bir kitabın geri verilme gününden söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have to return the book tomorrow.",
+        "tr": "Kitabı yarın iade etmek zorundayım.",
+        "context": "Yaklaşan bir iade gününden söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "These books are due next week.",
+        "tr": "Bu kitapların iade tarihi gelecek hafta.",
+        "context": "Daha ileriki bir iade gününden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will return the textbooks today.",
+        "tr": "Ders kitaplarını bugün iade edeceğim.",
+        "context": "Kitapları geri vermeyi planlıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The library books are due on Friday.",
+        "tr": "Kütüphane kitaplarının iade günü cuma.",
+        "context": "Kütüphanenin istediği iade gününü söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need to return these papers today.",
+        "tr": "Bu kâğıtları bugün geri vermem lazım.",
+        "context": "Ödünç aldığın okul kâğıtlarından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The assignment is due today.",
+        "tr": "Ödevin teslim tarihi bugün.",
+        "context": "Birine bir ödevi hatırlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will have to finish it by tonight.",
+        "tr": "Onu bu akşama kadar bitirmem gerekecek.",
+        "context": "Bir işin son teslim zamanı yaklaşıyor."
+      },
+      {
+        "id": 9,
+        "en": "Please return the books before class ends.",
+        "tr": "Lütfen kitapları ders bitmeden geri verin.",
+        "context": "Öğretmen olarak öğrencilere toplu bir talimat veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The borrowed materials are due today.",
+        "tr": "Ödünç alınan malzemelerin iade tarihi bugün.",
+        "context": "Ödünç alınmış şeylerin geri verilme gününü söylüyorsun."
+      }
+    ]
+  }
+}

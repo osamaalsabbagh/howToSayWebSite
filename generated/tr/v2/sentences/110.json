@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": 110,
+  "sentence": {
+    "en": "Tell me.",
+    "tr": "Anlat bana.",
+    "context": "Birinden sana bir şey anlatmasını iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Tell me.",
+        "tr": "Anlat bana.",
+        "context": "Birinin söylemek istediği şeyi dinlemeye hazır olduğunu gösterirken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir emirdir; özne söylenmez. tell, birine bir şey söylemek ya da anlatmak demektir ve hemen ardından dinleyen kişi (me) gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Tell",
+            "description": "anlatmak, söylemek; birine bilgi vermek."
+          },
+          {
+            "term": "me",
+            "description": "bana; bilgiyi alan, konuşan kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Tell me the truth.",
+        "tr": "Bana doğruyu söyle.",
+        "context": "Bir arkadaşından açık sözlü olmasını istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please tell me your name.",
+        "tr": "Lütfen bana adını söyle.",
+        "context": "Bir çocuğa kibarca adını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Tell me the reason for the delay.",
+        "tr": "Bana gecikmenin sebebini söyle.",
+        "context": "Geç kalan bir arkadaşından açıklama istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Tell me the address.",
+        "tr": "Bana adresi söyle.",
+        "context": "Gideceğin yerin adresini öğrenmek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Tell me when you arrive.",
+        "tr": "Varınca bana haber ver.",
+        "context": "Yola çıkan bir arkadaşından haber bekliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Tell me if you need help.",
+        "tr": "Yardıma ihtiyacın olursa bana söyle.",
+        "context": "Bir arkadaşına yardım teklif ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you tell me the price?",
+        "tr": "Bana fiyatı söyleyebilir misiniz?",
+        "context": "Bir mağazada satıcıya kibarca fiyat soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Tell me more about it.",
+        "tr": "Bana bundan biraz daha bahset.",
+        "context": "Bir arkadaşının anlattığı konu ilgini çekti."
+      },
+      {
+        "id": 9,
+        "en": "Tell me your plan.",
+        "tr": "Bana planını anlat.",
+        "context": "Bir arkadaşının ne yapmak istediğini merak ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please tell me before you leave.",
+        "tr": "Lütfen gitmeden önce bana söyle.",
+        "context": "Bir arkadaşından ayrılmadan önce sana haber vermesini istiyorsun."
+      }
+    ]
+  }
+}

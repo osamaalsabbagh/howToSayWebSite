@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1737,
+  "sentence": {
+    "en": "The gym is closed on Sundays.",
+    "tr": "Spor salonu pazar günleri kapalı.",
+    "context": "Salonun çalışma günlerini söyle.",
+    "sourceWord": "gym",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The gym is closed on Sundays.",
+        "tr": "Spor salonu pazar günleri kapalı.",
+        "context": "Spor salonunun hangi gün açılmadığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her hafta tekrarlanan bir düzeni anlattığı için is kullanılır. Gün adlarından önce on gelir; Sundays çoğul olduğu için 'her pazar' anlamı taşır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Türkçede karşılığı yok; belli bir spor salonunu gösterir."
+          },
+          {
+            "term": "gym",
+            "description": "spor salonu."
+          },
+          {
+            "term": "is",
+            "description": "-dir; durumu anlatır, Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "closed",
+            "description": "kapalı."
+          },
+          {
+            "term": "on",
+            "description": "Türkçede karşılığı yok; gün adlarından önce gelir."
+          },
+          {
+            "term": "Sundays",
+            "description": "pazar günleri; her pazar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The store is closed on Mondays.",
+        "tr": "Mağaza pazartesi günleri kapalı.",
+        "context": "Bir mağazanın kapalı olduğu günü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The office is closed on Fridays.",
+        "tr": "Ofis cuma günleri kapalı.",
+        "context": "Bir iş yerinin haftalık düzenini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The pool is closed in winter.",
+        "tr": "Havuz kışın kapalı.",
+        "context": "Bir yerin mevsimlik düzenini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The museum is closed today.",
+        "tr": "Müze bugün kapalı.",
+        "context": "Bir müzenin durumunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The bank is closed on holidays.",
+        "tr": "Banka tatil günlerinde kapalı.",
+        "context": "Bankanın çalışma düzenini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The cafe is open on Sundays.",
+        "tr": "Kafe pazar günleri açık.",
+        "context": "Bir kafenin hafta sonu düzenini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The school is closed tomorrow.",
+        "tr": "Okul yarın kapalı.",
+        "context": "Okulla ilgili bir duyuruyu aktarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The clinic is closed after six.",
+        "tr": "Klinik saat altıdan sonra kapalı.",
+        "context": "Bir kliniğin çalışma saatini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The library is closed at night.",
+        "tr": "Kütüphane geceleri kapalı.",
+        "context": "Bir kütüphanenin çalışma saatlerini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The restaurant is closed for repairs.",
+        "tr": "Restoran tadilat nedeniyle kapalı.",
+        "context": "Bir restoranın neden açılmadığını söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 321,
+  "sentence": {
+    "en": "I would like to buy something.",
+    "tr": "Bir şey satın almak isterim.",
+    "context": "Mağazada ne alacağını söylemeden kibarca alışveriş isteğini belirt."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to buy something.",
+        "tr": "Bir şey satın almak isterim.",
+        "context": "Mağazada ne alacağını söylemeden kibarca alışveriş isteğini belirtmek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like to kibar bir isteği anlatır; ardından fiil (buy) ek almadan gelir. something, ne olduğu söylenmeyen bir şeyi gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapar; like ile birlikte 'isterim' anlamını kurar."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would'dan sonra 'isterim' anlamında."
+          },
+          {
+            "term": "to",
+            "description": "Türkçede karşılığı yok; arkasından gelen fiilin önüne konur (to buy = satın almak)."
+          },
+          {
+            "term": "buy",
+            "description": "satın almak."
+          },
+          {
+            "term": "something",
+            "description": "bir şey; ne olduğu belirtilmeyen şey."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to buy a gift.",
+        "tr": "Bir hediye satın almak isterim.",
+        "context": "Mağazada satıcıya kibarca ne aradığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like to buy something small.",
+        "tr": "Küçük bir şey satın almak isterim.",
+        "context": "Mağazada büyük olmayan bir eşya arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I would like to buy something for my mother.",
+        "tr": "Annem için bir şey satın almak isterim.",
+        "context": "Annene uygun bir şey arıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She would like to buy something new.",
+        "tr": "Yeni bir şey satın almak ister.",
+        "context": "Bir kadından söz ediyorsun; alışveriş isteğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We would like to buy something to eat.",
+        "tr": "Yiyecek bir şey satın almak isteriz.",
+        "context": "Arkadaşlarınla acıktınız; kibarca yemek arıyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "I would like to buy something useful.",
+        "tr": "İşe yarar bir şey satın almak isterim.",
+        "context": "Günlük hayatta kullanacağın bir eşya arıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They would like to buy something cheap.",
+        "tr": "Ucuz bir şey satın almak isterler.",
+        "context": "Bir grubun fazla para harcamak istemediğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I would like to buy something for the trip.",
+        "tr": "Yolculuk için bir şey satın almak isterim.",
+        "context": "Seyahat hazırlığı yapıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He would like to buy something online.",
+        "tr": "İnternetten bir şey satın almak ister.",
+        "context": "Bir erkekten söz ediyorsun; alışverişi evden yapmak istiyor."
+      },
+      {
+        "id": 10,
+        "en": "I would like to buy something from this store.",
+        "tr": "Bu mağazadan bir şey satın almak isterim.",
+        "context": "İçinde bulunduğun dükkânı beğendin."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1031,
+  "sentence": {
+    "en": "Can you show me how to use this?",
+    "tr": "Bunu nasıl kullanacağımı bana gösterebilir misin?",
+    "context": "Elindeki bir aleti kullanmayı bilmiyorsun; birinden yardım iste.",
+    "enSpeech": {
+      "en-US": {
+        "6": "yooz"
+      },
+      "en-GB": {
+        "6": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you show me",
+        "tr": "bana gösterebilir misin",
+        "context": "Birinden bir şeyi yaparak göstermesini istemek için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can you, yardım istemek için kullanılır. İngilizcede soru Can ile başlar ve you fiilden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir misin; yardım ister."
+          },
+          {
+            "term": "you",
+            "description": "sen; burada yardım istenen kişi."
+          },
+          {
+            "term": "show",
+            "description": "göstermek."
+          },
+          {
+            "term": "me",
+            "description": "bana; konuşan kişiyi gösterir."
+          }
+        ]
+      },
+      {
+        "sentence": "how to use this",
+        "tr": "Bunu nasıl kullanacağımı",
+        "context": "Öğrenmek istediğin şeyi, yani bu aletin nasıl kullanıldığını söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "how to ve ardından gelen fiil, bir şeyin nasıl yapılacağını anlatır; burada belirli bir zaman yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl; yolu, yöntemi sorar."
+          },
+          {
+            "term": "to",
+            "description": "how'dan sonra yapılacak işi gösterir; fiilden önce gelir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "this",
+            "description": "bu; elindeki, kullanmayı öğrenmek istediğin şey."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you show me how to open this?",
+        "tr": "Bunu nasıl açacağımı bana gösterebilir misin?",
+        "context": "Elindeki bir şeyi açmakta zorlanıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can you show me how to turn this on?",
+        "tr": "Bunu nasıl çalıştıracağımı bana gösterebilir misin?",
+        "context": "Yeni bir cihazı kullanmayı öğreniyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can you explain how to use this?",
+        "tr": "Bunun nasıl kullanıldığını açıklayabilir misin?",
+        "context": "Bir arkadaşından anlatarak yardım etmesini istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you show me how to adjust the seat on this bicycle?",
+        "tr": "Bu bisikletin selesini nasıl ayarlayacağımı bana gösterebilir misin?",
+        "context": "Bir bisikletin selesinin konumunu değiştirmek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you show me how the coffee grinder works?",
+        "tr": "Kahve değirmeninin nasıl çalıştığını bana gösterebilir misin?",
+        "context": "Kahve çekirdeği öğüten bir makinenin çalışmasını görmek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please show me how to use it.",
+        "tr": "Lütfen bana onu nasıl kullanacağımı göster.",
+        "context": "Bir arkadaşından doğrudan istiyorsun; konuşulan bir eşyadan söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you show me how to pay?",
+        "tr": "Nasıl ödeme yapacağımı bana gösterebilir misin?",
+        "context": "Yeni bir ödeme sistemiyle karşılaştın."
+      },
+      {
+        "id": 8,
+        "en": "Can you show me how to log in?",
+        "tr": "Nasıl giriş yapacağımı bana gösterebilir misin?",
+        "context": "Bir uygulamayı kullanmaya çalışıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can you show me how to charge this?",
+        "tr": "Bunu nasıl şarj edeceğimi bana gösterebilir misin?",
+        "context": "Elindeki cihazın şarja ihtiyacı var."
+      },
+      {
+        "id": 10,
+        "en": "Can you teach me how to use this?",
+        "tr": "Bana bunu kullanmayı öğretebilir misin?",
+        "context": "Bir arkadaşından sana öğretmesini istiyorsun."
+      }
+    ]
+  }
+}

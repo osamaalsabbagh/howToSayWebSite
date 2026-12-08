@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 414,
+  "sentence": {
+    "en": "What time do you think you will arrive?",
+    "tr": "Sence saat kaçta varacaksın?",
+    "context": "Yolda olan birine, kendi tahminine göre ne zaman varacağını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What time do you think",
+        "tr": "Sence saat kaçta",
+        "context": "Karşındakinin kendi tahminini sorduğunu gösteren kısımdır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do you think 'sence' anlamında karşındakinin tahminini sorar. Soru olduğu için do, you'dan önce gelir ve think düz kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; time ile birlikte saat sorar."
+          },
+          {
+            "term": "time",
+            "description": "saat, zaman; What time birlikte 'saat kaçta' demektir."
+          },
+          {
+            "term": "do",
+            "description": "soru kurmak için başa gelir; kendi başına anlamı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; soru sorulan kişi."
+          },
+          {
+            "term": "think",
+            "description": "düşünmek, sanmak; burada 'sence' anlamı verir."
+          }
+        ]
+      },
+      {
+        "sentence": "you will arrive",
+        "tr": "varacaksın",
+        "context": "Yolda olan kişinin ileride ne zaman varacağını anlatan kısımdır.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Bu kısım soru değil, düşünülen şeydir; bu yüzden you, will'den önce gelir. will gelecekte olacak varışı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen; varacak kişi. Türkçede düşer ama İngilizcede tekrar söylenir."
+          },
+          {
+            "term": "will",
+            "description": "gelecekte olacak bir şeyi gösterir; fiilden önce gelir."
+          },
+          {
+            "term": "arrive",
+            "description": "varmak, ulaşmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What time do you think you will leave?",
+        "tr": "Sence saat kaçta çıkacaksın?",
+        "context": "Arkadaşın işten ne zaman ayrılabileceğini bilmiyor."
+      },
+      {
+        "id": 2,
+        "en": "What time do you think he will call?",
+        "tr": "Sence saat kaçta arayacak?",
+        "context": "Bir erkekten haber bekliyorsunuz; arkadaşının tahminini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What time do you think they will arrive?",
+        "tr": "Sence saat kaçta varacaklar?",
+        "context": "Misafirler yolda; arkadaşının tahminini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What time do you think we will finish?",
+        "tr": "Sence saat kaçta bitireceğiz?",
+        "context": "Arkadaşınla birlikte uzun bir iş yapıyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "What time do you think she will be ready?",
+        "tr": "Sence saat kaçta hazır olacak?",
+        "context": "Bir kadından söz ediyorsun; hâlâ hazırlanıyor."
+      },
+      {
+        "id": 6,
+        "en": "What time do you think the bus will come?",
+        "tr": "Sence otobüs saat kaçta gelecek?",
+        "context": "Arkadaşınla durakta bekliyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "What time do you think dinner will start?",
+        "tr": "Sence akşam yemeği saat kaçta başlayacak?",
+        "context": "Bir davette arkadaşının tahminini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What time do you think the shop will close?",
+        "tr": "Sence dükkân saat kaçta kapanacak?",
+        "context": "Arkadaşınla alışverişe yetişmeye çalışıyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "What time do you think I will get home?",
+        "tr": "Sence eve saat kaçta varacağım?",
+        "context": "Trafikte sıkıştın; yanındaki arkadaşına soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What time do you think the train will arrive?",
+        "tr": "Sence tren saat kaçta varacak?",
+        "context": "Tren rötar yaptı; arkadaşının tahminini soruyorsun."
+      }
+    ]
+  }
+}

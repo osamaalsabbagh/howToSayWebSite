@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1398,
+  "sentence": {
+    "en": "Can you call me when you arrive?",
+    "tr": "Varınca beni arayabilir misin?",
+    "context": "Yola çıkan bir arkadaşından rica et.",
+    "sourceWord": "call",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you call me",
+        "tr": "Beni arayabilir misin?",
+        "context": "Birinden seni telefonla aramasını rica ederken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can you ile başlayan soru bir rica yapar. İngilizcede fiil (call) nesneden (me) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir misin; burada bir rica için kullanılır."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuşulan kişi. İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "call",
+            "description": "aramak (telefonla)."
+          },
+          {
+            "term": "me",
+            "description": "beni; konuşan kişi."
+          }
+        ]
+      },
+      {
+        "sentence": "when you arrive",
+        "tr": "varınca",
+        "context": "Aramanın ne zaman yapılacağını, yani varış anını söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "when'den sonra, olay gelecekte olsa bile arrive yalın haliyle kullanılır; will arrive denmez. Türkçede bu iş -ınca ekiyle yapılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "-ınca, -dığında; bir şeyin ne zaman olacağını bağlar."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede burada da söylenir."
+          },
+          {
+            "term": "arrive",
+            "description": "varmak, ulaşmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you text me when you arrive?",
+        "tr": "Varınca bana mesaj atabilir misin?",
+        "context": "Yola çıkan bir arkadaşından rica ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can you call me from the station if the last bus has left?",
+        "tr": "Son otobüs gittiyse beni istasyondan arayabilir misin?",
+        "context": "Bir arkadaşından, dönüşte otobüs kalmazsa seni aramasını istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please call me when you get home.",
+        "tr": "Lütfen eve varınca beni ara.",
+        "context": "Bir arkadaşının eve sağ salim varmasını merak ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you send a message when you leave?",
+        "tr": "Çıkarken mesaj gönderebilir misin?",
+        "context": "Bir arkadaşının ne zaman yola çıkacağını öğrenmek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you tell me when you finish?",
+        "tr": "Bitirince bana söyleyebilir misin?",
+        "context": "Bir arkadaşının işini bitirmesini bekliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Call me when the train arrives.",
+        "tr": "Tren varınca beni ara.",
+        "context": "Bir arkadaşından trenin gelişini sana bildirmesini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you phone your mother when you arrive?",
+        "tr": "Varınca anneni arayabilir misin?",
+        "context": "Yola çıkan bir arkadaşına annesini aramasını hatırlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you wait for me when you arrive?",
+        "tr": "Varınca beni bekleyebilir misin?",
+        "context": "Bir arkadaşından seni gittiği yerde beklemesini rica ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can you call the office when you arrive?",
+        "tr": "Varınca ofisi arayabilir misin?",
+        "context": "Bir iş arkadaşına varınca yapacağı işi söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Message me when you reach the hotel.",
+        "tr": "Otele varınca bana mesaj at.",
+        "context": "Bir arkadaşının otele sağ salim varmasını merak ediyorsun."
+      }
+    ]
+  }
+}

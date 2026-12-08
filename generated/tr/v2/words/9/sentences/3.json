@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Did you complete the assignment? Just about.",
+    "tr": "Ödevi tamamladın mı? Hemen hemen.",
+    "context": "Kısa bir cevapla işin neredeyse yapıldığını ama küçük bir şeyin eksik kaldığını söylüyorsun; samimi, gündelik bir söyleyiş. Ödev, öğretmenin öğrenciye verdiği belli bir iş."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Did you complete the assignment?",
+        "tr": "Ödevi tamamladın mı?",
+        "context": "Belli bir ödevin ya da işin bitirilip bitirilmediğini soran bir soru.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Did, asıl fiil complete ile birlikte geçmişte bir eylemin olup olmadığını sormak için kullanılmıştır (basit geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "Did",
+            "description": "Geçmişte soru kurmaya yarayan yardımcı fiil."
+          },
+          {
+            "term": "you",
+            "description": "Sen ya da siz, duruma göre."
+          },
+          {
+            "term": "complete",
+            "description": "Tamamlamak, bitirmek."
+          },
+          {
+            "term": "the",
+            "description": "Bağlamda belli bir şeyi gösteren belirlilik kelimesi."
+          },
+          {
+            "term": "assignment",
+            "description": "Ödev; öğretmenin verdiği iş."
+          }
+        ]
+      },
+      {
+        "sentence": "Just about.",
+        "tr": "Hemen hemen.",
+        "context": "İşin küçük bir parça dışında neredeyse tamam olduğunu söyleyen kısa bir cevap.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu tam bir cümle değil, kısa bir cevaptır; just about konuşmada “hemen hemen” demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Just",
+            "description": "Burada about ile birlikte “hemen hemen” anlamı verir."
+          },
+          {
+            "term": "about",
+            "description": "Just ile birlikte burada “hemen hemen, neredeyse” demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I talked to almost every student today.",
+        "tr": "Bugün neredeyse her öğrenciyle konuştum.",
+        "context": "Sayı herkese çok yakın olduğunda kullanılır."
+      },
+      {
+        "id": 2,
+        "en": "The work is nearly finished.",
+        "tr": "İş neredeyse bitti.",
+        "context": "Sadece küçük bir kısım kaldığında söylenir."
+      },
+      {
+        "id": 3,
+        "en": "Are you ready? Just about.",
+        "tr": "Hazır mısın? Hemen hemen.",
+        "context": "Hazırlığın neredeyse tamam olduğunu söyleyen kısa bir cevap."
+      },
+      {
+        "id": 4,
+        "en": "She is arriving at about noon.",
+        "tr": "Öğlene doğru geliyor.",
+        "context": "Bir kadının önceden planlanmış gelişini, yaklaşık saatle söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The train leaves at approximately six o’clock.",
+        "tr": "Tren yaklaşık olarak saat altıda kalkıyor.",
+        "context": "Bir saati yaklaşık söylemenin resmî yolu."
+      },
+      {
+        "id": 6,
+        "en": "We have visited almost every museum here.",
+        "tr": "Buradaki neredeyse her müzeyi gezdik.",
+        "context": "Buradaki müzeleri şimdiye kadar gezdiğinizi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The soup is just about ready.",
+        "tr": "Çorba hemen hemen hazır.",
+        "context": "Bir şey tamamlanmaya yakın olduğunda kullanılır."
+      },
+      {
+        "id": 8,
+        "en": "He finished nearly all the questions.",
+        "tr": "Soruların neredeyse hepsini bitirdi.",
+        "context": "Bir erkeğin, az bir kısım kalarak büyük bir işi bitirdiğini anlatır."
+      },
+      {
+        "id": 9,
+        "en": "The meeting starts at about three.",
+        "tr": "Toplantı saat üç gibi başlıyor.",
+        "context": "Yaklaşık bir saat verirken söylenir."
+      },
+      {
+        "id": 10,
+        "en": "I am almost done with the report.",
+        "tr": "Raporla işim neredeyse bitti.",
+        "context": "Bir görevi tamamlamaya yaklaştığında kullanılır."
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Great! I would like to add my name to the list.",
+    "tr": "Harika! Adımı listeye eklemek istiyorum.",
+    "context": "Ders hoşuna gitti; görevliden kibarca kaydını yapmasını istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great!",
+        "tr": "Harika!",
+        "context": "Duyduğun şeyden memnun olduğunu ve heyecanlandığını gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu memnuniyet bildiren kısa bir sözcüktür, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "harika"
+          }
+        ]
+      },
+      {
+        "sentence": "I would like to add my name to the list.",
+        "tr": "Adımı listeye eklemek istiyorum.",
+        "context": "Görevliden kibar bir şekilde katılımcılar arasına yazılmayı istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like, isteği kibarca söylemek için kullanılan bir kalıptır; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapan yardımcı sözcük"
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile birlikte isterim"
+          },
+          {
+            "term": "to",
+            "description": "-mek; fiili bağlar"
+          },
+          {
+            "term": "add",
+            "description": "eklemek"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "name",
+            "description": "ad, isim"
+          },
+          {
+            "term": "to",
+            "description": "-e; nereye eklendiğini gösterir"
+          },
+          {
+            "term": "the",
+            "description": "belli olan listeyi gösterir"
+          },
+          {
+            "term": "list",
+            "description": "liste"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Great! I would like to join the class.",
+        "tr": "Harika! Derse katılmak istiyorum.",
+        "context": "Katılmaya karar verdiğini kibarca söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like to add my email to the list.",
+        "tr": "E-postamı listeye eklemek isterim.",
+        "context": "İletişim için e-postanın da listeye yazılmasını kibarca istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I would like to register for tomorrow.",
+        "tr": "Yarın için kaydolmak istiyorum.",
+        "context": "İleriki bir gün için yer ayırtmak istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Great! I would like to start today.",
+        "tr": "Harika! Bugün başlamak istiyorum.",
+        "context": "Hemen başlamak için heyecanlı olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I would like to add my brother to the list.",
+        "tr": "Erkek kardeşimi listeye eklemek istiyorum.",
+        "context": "Başka birinin de kaydını yaptırmak istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I would like to try the beginner class.",
+        "tr": "Yeni başlayanlar dersini denemek isterim.",
+        "context": "Sana uygun seviyeyi seçiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Great! Please add my name.",
+        "tr": "Harika! Lütfen adımı ekleyin.",
+        "context": "Kaydını doğrudan istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I would like to be on the waiting list.",
+        "tr": "Bekleme listesinde olmak istiyorum.",
+        "context": "Yerler dolu; beklemeyi kabul ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I would like to add my phone number.",
+        "tr": "Telefon numaramı eklemek istiyorum.",
+        "context": "Kayıt için bir bilgi veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Great! I would like to come this week.",
+        "tr": "Harika! Bu hafta gelmek istiyorum.",
+        "context": "Ne zaman katılmayı düşündüğünü söylüyorsun."
+      }
+    ]
+  }
+}

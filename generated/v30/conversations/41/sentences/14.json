@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "Yes, I told you three days ago that the clock was losing time and needed a new battery, but you forgot.",
+    "ar": "نعم، قلت لك قبل ثلاثة أيام إن الساعة كانت تتأخر في الوقت وتحتاج إلى بطارية جديدة، لكنك نسيت.",
+    "context": "تذكره بأنها نبهته مسبقًا لمشكلة الساعة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, I told you three days ago",
+        "ar": "نعم، أخبرتك قبل ثلاثة أيام.",
+        "context": "تذكير بأن الكلام قيل سابقًا.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "يستخدم told لحدث إخبار اكتمل في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "نعم للتأكيد"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "told",
+            "description": "أخبرت في الماضي"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "three",
+            "description": "ثلاثة"
+          },
+          {
+            "term": "days",
+            "description": "أيام"
+          },
+          {
+            "term": "ago",
+            "description": "منذ وقت سابق"
+          }
+        ]
+      },
+      {
+        "sentence": "that the clock was losing time and needed a new battery,",
+        "ar": "أن الساعة كانت تتأخر وتحتاج إلى بطارية جديدة.",
+        "context": "شرح محتوى التنبيه السابق عن مشكلة الساعة.",
+        "grammar": {
+          "tense": "الماضي المستمر والماضي البسيط",
+          "tenseEn": "Past Continuous and Past Simple",
+          "reason": "تستخدم was losing لوصف مشكلة مستمرة في الماضي، وneeded لحاجة كانت قائمة وقتها."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "يربط الكلام بالمعلومة"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "clock",
+            "description": "الساعة"
+          },
+          {
+            "term": "was",
+            "description": "كانت أو كان في الماضي"
+          },
+          {
+            "term": "losing",
+            "description": "تتأخر أو تفقد شيئًا تدريجيًا"
+          },
+          {
+            "term": "time",
+            "description": "الوقت"
+          },
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "needed",
+            "description": "احتاجت في الماضي"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد غير محدد"
+          },
+          {
+            "term": "new",
+            "description": "جديد"
+          },
+          {
+            "term": "battery",
+            "description": "بطارية"
+          }
+        ]
+      },
+      {
+        "sentence": "but you forgot.",
+        "ar": "لكنك نسيت.",
+        "context": "بيان سبب بقاء المشكلة دون حل.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "يستخدم forgot لحدث نسيان اكتمل قبل الكلام."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "لكن"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "forgot",
+            "description": "نسيت في الماضي"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I told you yesterday that the door needed a new lock, but you forgot.",
+        "ar": "قلت لك أمس إن الباب يحتاج إلى قفل جديد، لكنك نسيت.",
+        "context": "تقال لتذكير شخص بتنبيه سابق."
+      },
+      {
+        "id": 2,
+        "en": "I told you to bring an umbrella.",
+        "ar": "أنا قلت لك أن تحضر مظلة.",
+        "context": "أخوك عاد إلى البيت مبتلًا من المطر."
+      },
+      {
+        "id": 3,
+        "en": "You forgot to buy bread again.",
+        "ar": "أنت نسيت أن تشتري الخبز مرة أخرى.",
+        "context": "أخوك عاد من السوق بدون خبز كما حدث من قبل."
+      },
+      {
+        "id": 4,
+        "en": "She told me last week that the car needed new tires.",
+        "ar": "هي قالت لي الأسبوع الماضي إن السيارة تحتاج إلى إطارات جديدة.",
+        "context": "تتحدث عن أختك التي نبهتك قبل أن تتعطل السيارة."
+      },
+      {
+        "id": 5,
+        "en": "The plant needed water, but I forgot.",
+        "ar": "النبتة كانت تحتاج إلى ماء، لكن أنا نسيت.",
+        "context": "النبتة في مكتبك ذبلت وأنت تعترف بخطئك."
+      },
+      {
+        "id": 6,
+        "en": "Did I not tell you yesterday?",
+        "ar": "ألم أقل لك أمس؟",
+        "context": "صديقك تفاجأ بأن الدرس أُلغي، وأنت كنت قد أخبرته من قبل."
+      },
+      {
+        "id": 7,
+        "en": "He told us that the printer was not working.",
+        "ar": "هو قال لنا إن الطابعة لم تكن تعمل.",
+        "context": "زميل نبه الفريق إلى المشكلة قبل الاجتماع."
+      },
+      {
+        "id": 8,
+        "en": "I told you twice, but you did not listen.",
+        "ar": "أنا قلت لك مرتين، لكنك لم تستمع.",
+        "context": "أم تتحدث مع ابنها الذي نسي واجبه رغم تذكيرها له."
+      },
+      {
+        "id": 9,
+        "en": "I told you the milk was old, but you drank it.",
+        "ar": "قلت لك إن الحليب قديم، لكنك شربته.",
+        "context": "ابنك مرض بعد أن شرب حليبًا فاسدًا رغم تحذيرك له."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, I forgot what you told me.",
+        "ar": "آسف، أنا نسيت ما قلته لي.",
+        "context": "صديقك أخبرك بموعد الحفلة لكنك لا تتذكره."
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 401,
+  "sentence": {
+    "en": "Sometimes I go to sleep at 11 p.m.; sometimes at 11:30 p.m.",
+    "tr": "Bazen gece 11'de uyurum; bazen de 11:30'da.",
+    "context": "Her gece uykuya geçtiğin saatin değiştiğini anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sometimes I go to sleep at 11 p.m.",
+        "tr": "Bazen gece 11'de uyurum",
+        "context": "Gece yatma saatinin her zaman aynı olmadığını anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Sometimes ne sıklıkla olduğunu söyler ve genelde cümlenin başına gelir. Tekrarlanan bir alışkanlık olduğu için go düz hâliyle kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sometimes",
+            "description": "bazen."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. İngilizcede cümlede mutlaka söylenir."
+          },
+          {
+            "term": "go",
+            "description": "gitmek; to sleep ile birlikte 'uyumaya gitmek, uykuya dalmak' demektir."
+          },
+          {
+            "term": "to",
+            "description": "go ile sleep'i bağlar, Türkçedeki 'uykuya'daki '-ya' eki gibi."
+          },
+          {
+            "term": "sleep",
+            "description": "uyku, uyumak."
+          },
+          {
+            "term": "at",
+            "description": "saatten önce gelir; Türkçedeki '-de/-da' eki gibi."
+          },
+          {
+            "term": "11",
+            "description": "on bir; saat."
+          },
+          {
+            "term": "p",
+            "description": "p.m. kısaltmasının ilk parçası; p.m. birlikte 'öğleden sonra', burada 'gece' demektir."
+          },
+          {
+            "term": "m",
+            "description": "p.m. kısaltmasının ikinci parçası."
+          }
+        ]
+      },
+      {
+        "sentence": "sometimes at 11:30 p.m.",
+        "tr": "bazen de 11:30'da",
+        "context": "Aynı alışkanlığın başka bir saatini eklerken kullanılır; fiil tekrar edilmez.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "İkinci kısımda aynı fiil tekrar edilmez; sadece sometimes ve yeni saat söylenir. Noktalı virgül iki benzer düşünceyi birbirine bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "sometimes",
+            "description": "bazen; burada Türkçedeki 'bazen de' gibi."
+          },
+          {
+            "term": "at",
+            "description": "saatten önce gelir; Türkçedeki '-da' eki gibi."
+          },
+          {
+            "term": "11",
+            "description": "on bir; saat."
+          },
+          {
+            "term": "30",
+            "description": "otuz; dakika."
+          },
+          {
+            "term": "p",
+            "description": "p.m. kısaltmasının ilk parçası; saatin gece olduğunu gösterir."
+          },
+          {
+            "term": "m",
+            "description": "p.m. kısaltmasının ikinci parçası."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sometimes I wake up at six; sometimes at seven.",
+        "tr": "Bazen altıda uyanırım; bazen de yedide.",
+        "context": "Sabah kalkma alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sometimes we eat at home; sometimes outside.",
+        "tr": "Bazen evde yeriz; bazen de dışarıda.",
+        "context": "Ailenin yemek alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sometimes I study at night; sometimes in the morning.",
+        "tr": "Bazen gece ders çalışırım; bazen de sabah.",
+        "context": "Ders çalışma alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sometimes she works late; sometimes she leaves early.",
+        "tr": "Bazen geç saate kadar çalışır; bazen de erken çıkar.",
+        "context": "Bir kadının iş düzeninden söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sometimes they travel by bus; sometimes by train.",
+        "tr": "Bazen otobüsle seyahat ederler; bazen de trenle.",
+        "context": "Bir ailenin yolculuk alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sometimes I drink tea; sometimes coffee.",
+        "tr": "Bazen çay içerim; bazen de kahve.",
+        "context": "Sabah alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sometimes he calls at noon; sometimes in the evening.",
+        "tr": "Bazen öğlen arar; bazen de akşam.",
+        "context": "Bir erkek arkadaşının seni arama alışkanlığından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sometimes we meet on Friday; sometimes on Saturday.",
+        "tr": "Bazen cuma buluşuruz; bazen de cumartesi.",
+        "context": "Arkadaşlarınla buluşma alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Sometimes I walk to work; sometimes I take the bus.",
+        "tr": "Bazen işe yürüyerek giderim; bazen de otobüse binerim.",
+        "context": "İşe gidiş alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sometimes dinner starts at eight; sometimes at nine.",
+        "tr": "Akşam yemeği bazen sekizde başlar; bazen de dokuzda.",
+        "context": "Evdeki akşam yemeği düzenini anlatıyorsun."
+      }
+    ]
+  }
+}

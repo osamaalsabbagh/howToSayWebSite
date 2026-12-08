@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2628,
+  "sentence": {
+    "en": "The break lasted sixty minutes.",
+    "tr": "Mola altmış dakika sürdü.",
+    "context": "Aranın ne kadar sürdüğünü söyle.",
+    "sourceWord": "sixty",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The break lasted sixty minutes.",
+        "tr": "Mola altmış dakika sürdü.",
+        "context": "Geçmişteki bir molanın ne kadar sürdüğünü anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Mola geçmişte bitti; bu yüzden last fiili -ed alır: lasted. Last burada sürmek demektir ve süre fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir molayı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "break",
+            "description": "mola, ara."
+          },
+          {
+            "term": "lasted",
+            "description": "sürdü; last fiilinin geçmiş hâli."
+          },
+          {
+            "term": "sixty",
+            "description": "altmış."
+          },
+          {
+            "term": "minutes",
+            "description": "dakikalar; sayıdan sonra çoğul olur."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The break lasted sixty minutes.",
+        "tr": "Mola altmış dakika sürdü.",
+        "context": "Bir molanın süresini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The lunch break lasted thirty minutes.",
+        "tr": "Öğle yemeği molası otuz dakika sürdü.",
+        "context": "Öğle arasının süresini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The break did not last sixty minutes.",
+        "tr": "Mola altmış dakika sürmedi.",
+        "context": "Molanın süresiyle ilgili yanlış bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did the break last sixty minutes?",
+        "tr": "Mola altmış dakika sürdü mü?",
+        "context": "Molanın süresini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The meeting resumed after the break.",
+        "tr": "Toplantı moladan sonra devam etti.",
+        "context": "Moladan sonra ne olduğunu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sixty minutes is a full hour.",
+        "tr": "Altmış dakika tam bir saat eder.",
+        "context": "Bir sürenin neye denk geldiğini açıklıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The break was longer than expected.",
+        "tr": "Mola beklenenden uzundu.",
+        "context": "Molanın süresini beklentiyle karşılaştırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We took a sixty-minute break.",
+        "tr": "Altmış dakikalık bir mola verdik.",
+        "context": "Yanındakilerle ne kadar mola verdiğinizi söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The class ended after a short break.",
+        "tr": "Ders kısa bir moladan sonra bitti.",
+        "context": "Dersin nasıl bittiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The break lasted only ten minutes.",
+        "tr": "Mola sadece on dakika sürdü.",
+        "context": "Molanın kısalığından söz ediyorsun."
+      }
+    ]
+  }
+}

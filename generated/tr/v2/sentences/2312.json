@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2312,
+  "sentence": {
+    "en": "The letter arrived by post.",
+    "tr": "Mektup postayla geldi.",
+    "context": "Kâğıt mektubun posta yoluyla ulaştığını İngiltere'deki gibi söyle.",
+    "sourceWord": "post",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The letter arrived by post.",
+        "tr": "Mektup postayla geldi.",
+        "context": "Kâğıt bir mektubun posta hizmetiyle geldiğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Mektubun gelmesi geçmişte olup bitti; arrive fiili -d alıp arrived olur. by post bir şeyin hangi yolla geldiğini söyler, Türkçedeki “postayla” gibi."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; burada konuşulan mektup. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "letter",
+            "description": "mektup."
+          },
+          {
+            "term": "arrived",
+            "description": "geldi, ulaştı."
+          },
+          {
+            "term": "by",
+            "description": "ile, yoluyla; bir şeyin hangi yolla geldiğini söyler."
+          },
+          {
+            "term": "post",
+            "description": "posta; mektup ve paket taşıyan hizmet (İngiltere'de böyle denir)."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The letter arrived by post.",
+        "tr": "Mektup postayla geldi.",
+        "context": "Kâğıt mektubun posta yoluyla ulaştığını İngiltere'deki gibi söyle."
+      },
+      {
+        "id": 2,
+        "en": "The package arrived by post.",
+        "tr": "Paket postayla geldi.",
+        "context": "Bir paketin sana nasıl ulaştığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I sent the letter by post.",
+        "tr": "Mektubu postayla gönderdim.",
+        "context": "Mektubu hangi yolla yolladığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The letter arrived by post in an envelope with no return address.",
+        "tr": "Mektup postayla, gönderen adresi olmayan bir zarfın içinde geldi.",
+        "context": "Gelen bir mektubun garip bir yanını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the letter arrive by post?",
+        "tr": "Mektup postayla geldi mi?",
+        "context": "Bir mektubun hangi yolla geldiğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The letter did not arrive by email.",
+        "tr": "Mektup e-postayla gelmedi.",
+        "context": "Bir mektubun hangi yolla gelmediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "A card arrived by post this morning.",
+        "tr": "Bu sabah postayla bir kart geldi.",
+        "context": "Postayla gelen kâğıttan bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We received the documents by post.",
+        "tr": "Belgeleri postayla aldık.",
+        "context": "Yanındakilerle birlikte belgeleri hangi yolla aldığınızı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The post was late this week.",
+        "tr": "Bu hafta posta gecikti.",
+        "context": "Posta hizmetinden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The letter arrived safely.",
+        "tr": "Mektup sağ salim ulaştı.",
+        "context": "Bir mektubun yolculuğunun nasıl bittiğini söylüyorsun."
+      }
+    ]
+  }
+}

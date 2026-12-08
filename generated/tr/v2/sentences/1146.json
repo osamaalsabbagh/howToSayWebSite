@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 1146,
+  "sentence": {
+    "en": "We bought round-trip tickets, so we will not have to worry about booking our return flight.",
+    "tr": "Gidiş-dönüş bilet aldık, yani dönüş uçuşumuzu ayırtmak için endişelenmek zorunda kalmayacağız.",
+    "context": "Yolculuk planınızın dönüş kısmının da hazır olduğunu anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We bought round-trip tickets",
+        "tr": "Gidiş-dönüş bilet aldık",
+        "context": "Alınan biletlerin gidişi ve dönüşü kapsadığını anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Bilet alma işi geçmişte olup bittiği için buy'ın geçmiş biçimi bought kullanılır. round-trip 'gidiş-dönüş' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "bought",
+            "description": "satın aldık; buy'ın geçmiş biçimi."
+          },
+          {
+            "term": "round",
+            "description": "trip ile birlikte 'gidiş-dönüş'."
+          },
+          {
+            "term": "trip",
+            "description": "yolculuk; round ile birlikte 'gidiş-dönüş'."
+          },
+          {
+            "term": "tickets",
+            "description": "biletler."
+          }
+        ]
+      },
+      {
+        "sentence": "so we will not have to worry about booking our return flight",
+        "tr": "yani dönüş uçuşumuzu ayırtmak için endişelenmek zorunda kalmayacağız",
+        "context": "Gidiş-dönüş bilet almanın sağladığı kolaylığı anlatır.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will not have to 'zorunda kalmayacağız' demektir. about'tan sonra fiil -ing alır (booking)."
+        },
+        "wordMeanings": [
+          {
+            "term": "so",
+            "description": "yani, bu yüzden."
+          },
+          {
+            "term": "we",
+            "description": "biz; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir; Türkçedeki '-ecek' eki gibi."
+          },
+          {
+            "term": "not",
+            "description": "olumsuzluk; 'değil, -me'."
+          },
+          {
+            "term": "have",
+            "description": "to ile birlikte 'zorunda olmak' anlamı verir."
+          },
+          {
+            "term": "to",
+            "description": "have'i yapılacak işe (worry) bağlar."
+          },
+          {
+            "term": "worry",
+            "description": "endişelenmek."
+          },
+          {
+            "term": "about",
+            "description": "hakkında, için."
+          },
+          {
+            "term": "booking",
+            "description": "ayırtmak, rezervasyon yapmak."
+          },
+          {
+            "term": "our",
+            "description": "bizim."
+          },
+          {
+            "term": "return",
+            "description": "dönüş."
+          },
+          {
+            "term": "flight",
+            "description": "uçuş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "We bought return tickets yesterday.",
+        "tr": "Dün dönüş biletleri aldık.",
+        "context": "Daha önce yaptığın bir bilet alışverişini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I booked a round trip to Paris.",
+        "tr": "Paris'e gidiş-dönüş bir yolculuk ayırttım.",
+        "context": "Seyahatinin tamamını ayarladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We will not have to buy another ticket.",
+        "tr": "Başka bir bilet almak zorunda kalmayacağız.",
+        "context": "Rezervasyonun tamamlandığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The return flight is already booked.",
+        "tr": "Dönüş uçuşunun rezervasyonu zaten yapıldı.",
+        "context": "Rezervasyonu doğruluyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She bought a one-way ticket.",
+        "tr": "Tek yönlü bir bilet aldı.",
+        "context": "Bir kadının aldığı bileti gidiş-dönüşle karşılaştırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We do not need to worry about the flight.",
+        "tr": "Uçuş için endişelenmemize gerek yok.",
+        "context": "Birini rahatlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I have to book my return flight.",
+        "tr": "Dönüş uçuşumu ayırtmak zorundayım.",
+        "context": "Rezervasyonun henüz tamamlanmadı."
+      },
+      {
+        "id": 8,
+        "en": "Round-trip tickets are cheaper today.",
+        "tr": "Bugün gidiş-dönüş biletler daha ucuz.",
+        "context": "Bilet fiyatlarını karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We booked our tickets online.",
+        "tr": "Biletlerimizi internetten ayırttık.",
+        "context": "Rezervasyonun nasıl yapıldığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The ticket includes the return flight.",
+        "tr": "Bilete dönüş uçuşu dahil.",
+        "context": "Rezervasyonun neleri kapsadığını açıklıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 5919,
+  "sentence": {
+    "en": "Please note that the office closes at five.",
+    "tr": "Lütfen ofisin saat beşte kapandığını not edin.",
+    "context": "Resmî bir duyuruda okuyuculara her günkü kapanış saatini nazikçe hatırlat.",
+    "sourceWord": "note",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please note",
+        "tr": "Lütfen not edin",
+        "context": "Bir duyuruda okuyuculardan bir bilgiye dikkat etmelerini kibarca ister.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "note burada 'dikkat etmek, aklında tutmak' anlamında bir ricadır. Please ricayı kibar yapar; emirde özne söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; ricayı kibar yapar."
+          },
+          {
+            "term": "note",
+            "description": "not etmek; burada bir bilgiye dikkat edip aklında tutmak."
+          }
+        ]
+      },
+      {
+        "sentence": "that the office closes at five.",
+        "tr": "ofisin saat beşte kapandığını",
+        "context": "Ofisin her gün hangi saatte kapandığını bildirir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "closes her gün tekrarlanan bir durumu anlatır; the office tek bir şey olduğu için fiil -s alır. that, note'tan sonra gelen bilgiyi bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "-dığını; note'u ardından gelen bilgiye bağlar."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; bilinen belli ofisi gösterir."
+          },
+          {
+            "term": "office",
+            "description": "ofis."
+          },
+          {
+            "term": "closes",
+            "description": "kapanır, kapanıyor."
+          },
+          {
+            "term": "at",
+            "description": "-de; saati gösterir."
+          },
+          {
+            "term": "five",
+            "description": "beş; saat beş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please note that the office closes at five.",
+        "tr": "Lütfen ofisin saat beşte kapandığını not edin.",
+        "context": "Resmî bir duyuruda okuyuculara her günkü kapanış saatini nazikçe hatırlat."
+      },
+      {
+        "id": 2,
+        "en": "She noted the names of the volunteers who stayed to help.",
+        "tr": "Yardım etmek için kalan gönüllülerin adlarını not etti.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The researchers have noted a steady rise in visits to the archive.",
+        "tr": "Araştırmacılar arşive yapılan ziyaretlerde sürekli bir artış tespit etti.",
+        "context": "Bir araştırmanın vardığı sonucu haber veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The reviewer notes a contrast between the two characters.",
+        "tr": "Eleştirmen iki karakter arasındaki zıtlığa dikkat çekiyor.",
+        "context": "Bir eser hakkındaki bir değerlendirmeyi anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We are noting every suggestion from the audience.",
+        "tr": "Dinleyicilerden gelen her öneriyi not ediyoruz.",
+        "context": "Başkalarıyla birlikte o sırada yaptığın işi anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The report will note the limitations of the study.",
+        "tr": "Rapor, çalışmanın sınırlılıklarını belirtecek.",
+        "context": "Hazırlanan bir raporda nelerin yer alacağını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please note the emergency exits before the performance.",
+        "tr": "Lütfen gösteriden önce acil çıkışlara dikkat edin.",
+        "context": "Bir gösteri öncesinde seyircilere duyuru yapıyorsun; onlara siz diye sesleniyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The guide noted that the building had once been a school.",
+        "tr": "Rehber, binanın bir zamanlar okul olduğunu belirtti.",
+        "context": "Bir gezide rehberin verdiği bilgiyi aktarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The editor has noted several spelling errors.",
+        "tr": "Editör birkaç yazım hatası tespit etti.",
+        "context": "Bir metnin kontrolünün sonucunu haber veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The clerk noted down the delivery address.",
+        "tr": "Görevli teslimat adresini not aldı.",
+        "context": "Bir siparişin nasıl kaydedildiğini anlatıyorsun."
+      }
+    ]
+  }
+}

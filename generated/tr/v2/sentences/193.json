@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 193,
+  "sentence": {
+    "en": "I wish I had one.",
+    "tr": "Keşke bir tanem olsa.",
+    "context": "Başkasında gördüğün bir eşyaya sahip olmayı dile."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I wish",
+        "tr": "Keşke",
+        "context": "Gerçek olmayan bir şeyi dilemeye başlarken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "wish, Türkçedeki 'keşke' gibi gerçek olmayan bir dileği anlatır; ama İngilizcede bir fiildir ve önüne özne I gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "wish",
+            "description": "dilemek; burada 'keşke' anlamında."
+          }
+        ]
+      },
+      {
+        "sentence": "I had one",
+        "tr": "bir tanem olsa",
+        "context": "Dilediğin şeyin, sahip olmadığın bir eşya olduğunu söyler.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "wish'ten sonra had gelir; burada geçmişi değil, şu an gerçek olmayan bir durumu anlatır. Türkçedeki 'olsa' gibi düşünülebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; yine konuşan kişi."
+          },
+          {
+            "term": "had",
+            "description": "sahip olmak (have) fiilinin geçmiş hâli; burada 'olsa' anlamında."
+          },
+          {
+            "term": "one",
+            "description": "bir tane; az önce sözü geçen eşyadan biri."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I wish I had one.",
+        "tr": "Keşke bir tanem olsa.",
+        "context": "Arkadaşının yeni bir eşyasını görüp aynısını diliyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I wish I had a car.",
+        "tr": "Keşke bir arabam olsa.",
+        "context": "Her yere yürüyorsun; araba sahibi olmayı diliyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I wish I had more time.",
+        "tr": "Keşke daha çok zamanım olsa.",
+        "context": "Yapacak çok işin var ama vaktin yetmiyor."
+      },
+      {
+        "id": 4,
+        "en": "I wish I had enough money.",
+        "tr": "Keşke yeterli param olsa.",
+        "context": "Beğendiğin bir şeyi almaya paran yetmiyor."
+      },
+      {
+        "id": 5,
+        "en": "I wish I had a ticket.",
+        "tr": "Keşke bir biletim olsa.",
+        "context": "Herkes konsere gidiyor ama senin biletin yok."
+      },
+      {
+        "id": 6,
+        "en": "I wish I had your address.",
+        "tr": "Keşke adresin bende olsa.",
+        "context": "Bir arkadaşına bir şey göndermek istiyorsun ama adresini bilmiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I wish I had a map.",
+        "tr": "Keşke bir haritam olsa.",
+        "context": "Yabancı bir şehirde yolunu kaybettin."
+      },
+      {
+        "id": 8,
+        "en": "I wish I had a phone.",
+        "tr": "Keşke bir telefonum olsa.",
+        "context": "Birini araman gerekiyor ama telefonun yok."
+      },
+      {
+        "id": 9,
+        "en": "I wish I had a room.",
+        "tr": "Keşke bir odam olsa.",
+        "context": "Kalacak bir yer bulamadın."
+      },
+      {
+        "id": 10,
+        "en": "I wish I had a friend here.",
+        "tr": "Keşke burada bir arkadaşım olsa.",
+        "context": "Yeni bir şehirde yalnızsın; yanında tanıdık birini istiyorsun."
+      }
+    ]
+  }
+}

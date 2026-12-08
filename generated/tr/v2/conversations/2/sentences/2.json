@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Yes, I am. It got delayed an hour ago.",
+    "tr": "Evet, bekliyorum. Bir saat önce rötar yaptı.",
+    "context": "Bir adam olarak aynı uçağı beklediğini doğruluyor ve uçağın biraz önce ertelendiğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, I am.",
+        "tr": "Evet, bekliyorum.",
+        "context": "Sana sorulan soruya kısaca, beklediğini söyleyerek cevap veriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Sorudaki şu anki durumu kısaca doğruladığı için şimdiki duruma ait bir cevaptır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "-im; soruyu kısaca doğrular, burada bekliyorum anlamında"
+          }
+        ]
+      },
+      {
+        "sentence": "It got delayed an hour ago.",
+        "tr": "Bir saat önce rötar yaptı.",
+        "context": "Bir uçaktan söz ediyorsun; geç kalacağı bir saat önce belli oldu.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Gecikme geçmişte belli bir zamanda olup bittiği için geçmiş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "o; burada uçak"
+          },
+          {
+            "term": "got",
+            "description": "oldu; bir durumun değiştiğini gösterir"
+          },
+          {
+            "term": "delayed",
+            "description": "gecikmiş, ertelenmiş"
+          },
+          {
+            "term": "an",
+            "description": "bir"
+          },
+          {
+            "term": "hour",
+            "description": "saat"
+          },
+          {
+            "term": "ago",
+            "description": "önce"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, I am. The flight got delayed an hour ago.",
+        "tr": "Evet, bekliyorum. Uçuş bir saat önce rötar yaptı.",
+        "context": "Neyin geciktiğini açıkça söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Yes, I am. It got delayed thirty minutes ago.",
+        "tr": "Evet, bekliyorum. Otuz dakika önce rötar yaptı.",
+        "context": "Uçağın gecikme haberi daha kısa bir süre önce geldi."
+      },
+      {
+        "id": 3,
+        "en": "Yes, I am. It got delayed two hours ago.",
+        "tr": "Evet, bekliyorum. İki saat önce rötar yaptı.",
+        "context": "Uçağın gecikme haberi daha uzun süre önce geldi."
+      },
+      {
+        "id": 4,
+        "en": "Yes, I am. It got delayed because of the weather.",
+        "tr": "Evet, bekliyorum. Hava yüzünden rötar yaptı.",
+        "context": "Uçağın neden geciktiğini de ekliyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yes, I am waiting too. It got delayed an hour ago.",
+        "tr": "Evet, ben de bekliyorum. Bir saat önce rötar yaptı.",
+        "context": "Kısa cevap yerine senin de beklediğini açıkça söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I am. Our flight got delayed an hour ago.",
+        "tr": "Evet, bekliyorum. Uçağımız bir saat önce rötar yaptı.",
+        "context": "İkinizin de aynı uçakta olduğunu biliyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes, I am. It got delayed just a few minutes ago.",
+        "tr": "Evet, bekliyorum. Daha birkaç dakika önce rötar yaptı.",
+        "context": "Gecikme haberi çok yeni."
+      },
+      {
+        "id": 8,
+        "en": "Yes, I am. It got delayed after we arrived.",
+        "tr": "Evet, bekliyorum. Biz vardıktan sonra rötar yaptı.",
+        "context": "Gecikme haberi siz havalimanına geldikten sonra çıktı."
+      },
+      {
+        "id": 9,
+        "en": "Yes, I am. It got delayed, so I am still here.",
+        "tr": "Evet, bekliyorum. Rötar yaptı, o yüzden hâlâ buradayım.",
+        "context": "Gecikmeyi hâlâ orada olmanın sebebi olarak anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Yes, I am. It got delayed, but I do not mind waiting.",
+        "tr": "Evet, bekliyorum. Rötar yaptı ama beklemek benim için sorun değil.",
+        "context": "Gecikme hakkında ne düşündüğünü de ekliyorsun."
+      }
+    ]
+  }
+}

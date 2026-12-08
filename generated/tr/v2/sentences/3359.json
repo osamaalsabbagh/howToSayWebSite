@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 3359,
+  "sentence": {
+    "en": "She arrived before I did.",
+    "tr": "O benden önce vardı.",
+    "context": "Bir kadından söz ediyorsun; ikiniz de oraya vardınız ama o senden önce geldi.",
+    "sourceWord": "before",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She arrived",
+        "tr": "O vardı",
+        "context": "Bir kadının bir yere vardığını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "arrived, arrive (varmak) fiilinin geçmiş hâlidir; sonuna -d eklenir. İngilizcede she söylenmek zorundadır."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın); erkek için he denir."
+          },
+          {
+            "term": "arrived",
+            "description": "vardı, geldi."
+          }
+        ]
+      },
+      {
+        "sentence": "before I did",
+        "tr": "benden önce",
+        "context": "Kimin önce vardığını karşılaştırmak için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Elliptical Past Simple",
+          "reason": "did burada arrived kelimesini tekrar etmemek için kullanılır: before I did, before I arrived demektir. Türkçede bu kısım kısaca 'benden önce' olur."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce, -den önce."
+          },
+          {
+            "term": "I",
+            "description": "ben."
+          },
+          {
+            "term": "did",
+            "description": "yaptım; burada arrived yerine kullanılır, fiili tekrar etmemeye yarar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She arrived before I did.",
+        "tr": "O benden önce vardı.",
+        "context": "Bir kadınla aynı yere gittiniz; o senden önce oradaydı."
+      },
+      {
+        "id": 2,
+        "en": "He arrived before I did.",
+        "tr": "O benden önce vardı.",
+        "context": "Bir erkekle aynı yere gittiniz; o senden önce geldi."
+      },
+      {
+        "id": 3,
+        "en": "She arrived after I did.",
+        "tr": "O benden sonra vardı.",
+        "context": "Bir kadınla aynı yere gittiniz; sen ondan önce geldin."
+      },
+      {
+        "id": 4,
+        "en": "She did not arrive before I did.",
+        "tr": "O benden önce varmadı.",
+        "context": "Bir kadından söz ediyorsun; kimin önce geldiğini düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did she arrive before I did?",
+        "tr": "O benden önce vardı mı?",
+        "context": "Bir kadından söz ediyorsun; kimin önce geldiğini merak ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She usually arrives before I do.",
+        "tr": "O genelde benden önce varır.",
+        "context": "Bir kadından söz ediyorsun; her günkü durumu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She arrived before I did because her train was early.",
+        "tr": "Treni erken geldiği için o benden önce vardı.",
+        "context": "Bir kadından söz ediyorsun; nedenini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She arrived before I did at the restaurant.",
+        "tr": "Restorana o benden önce vardı.",
+        "context": "Bir kadınla restoranda buluştunuz."
+      },
+      {
+        "id": 9,
+        "en": "She arrived before I did, but she waited outside.",
+        "tr": "O benden önce vardı ama dışarıda bekledi.",
+        "context": "Bir kadından söz ediyorsun; içeri girmedi."
+      },
+      {
+        "id": 10,
+        "en": "My sister arrived before I did.",
+        "tr": "Kız kardeşim benden önce vardı.",
+        "context": "Kardeşinle aynı yere gittiniz."
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "sentence": {
+    "en": "That is the cafe. We have arrived. Let us go in, sit by the window, and warm up.",
+    "tr": "Kafe orası. Geldik. Hadi içeri girelim, pencere kenarına oturalım ve ısınalım.",
+    "context": "Soğukta yürüdükten sonra biraz ileride duran kafeyi arkadaşına gösteriyor, içeri girip pencere kenarında oturmayı öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is the cafe.",
+        "tr": "Kafe orası.",
+        "context": "Biraz ileride duran, vardığınız kafeyi gösteriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, gösterilen yerin ne olduğunu belirtir."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "o, gösterilen yer"
+          },
+          {
+            "term": "is",
+            "description": "gösterilen şeyi yere bağlar"
+          },
+          {
+            "term": "the",
+            "description": "kastedilen kafeyi belirtir"
+          },
+          {
+            "term": "cafe",
+            "description": "kafe"
+          }
+        ]
+      },
+      {
+        "sentence": "We have arrived.",
+        "tr": "Geldik.",
+        "context": "Kafeye varışınızın tamamlandığını söylüyorsun.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "have arrived, az önce gerçekleşen ve sonucu şimdi görülen bir varışı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz"
+          },
+          {
+            "term": "have",
+            "description": "sonucu şimdi görülen yapıyı kurar"
+          },
+          {
+            "term": "arrived",
+            "description": "vardık, geldik"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us go in, sit by the window, and warm up.",
+        "tr": "İçeri girip pencerenin yanına oturalım ve ısınalım.",
+        "context": "Soğuktan kurtulmak için vardıktan sonra yapılacakları öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us bir öneri kalıbıdır; ardından gelen fiiller birlikte yapılması önerilen eylemlerdir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "birlikte bir şey önermek için"
+          },
+          {
+            "term": "us",
+            "description": "biz"
+          },
+          {
+            "term": "go",
+            "description": "gitmek; burada girmek"
+          },
+          {
+            "term": "in",
+            "description": "içeri"
+          },
+          {
+            "term": "sit",
+            "description": "oturmak"
+          },
+          {
+            "term": "by",
+            "description": "yanında, kenarında"
+          },
+          {
+            "term": "the",
+            "description": "kastedilen pencereyi belirtir"
+          },
+          {
+            "term": "window",
+            "description": "pencere"
+          },
+          {
+            "term": "and",
+            "description": "ve, eylemleri bağlar"
+          },
+          {
+            "term": "warm",
+            "description": "ısınmak"
+          },
+          {
+            "term": "up",
+            "description": "warm ile ısınmak anlamını tamamlar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is the restaurant. We have arrived.",
+        "tr": "Restoran orası. Geldik.",
+        "context": "Gideceğiniz yere vardınız; biraz ileride duran restoranı gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Let us go in and warm up.",
+        "tr": "İçeri girip ısınalım.",
+        "context": "Uzun süre soğukta kaldıktan sonra öneride bulunuyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We have arrived at the cafe.",
+        "tr": "Kafeye geldik.",
+        "context": "Yolun sonuna vardınız."
+      },
+      {
+        "id": 4,
+        "en": "Let us sit by the window.",
+        "tr": "Pencerenin yanına oturalım.",
+        "context": "Oturacak yer seçiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is the bridge near the cafe.",
+        "tr": "Kafenin yanındaki köprü işte o.",
+        "context": "Uzaktaki bilinen bir yeri gösteriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Come in and warm up.",
+        "tr": "Gel içeri, ısın.",
+        "context": "Soğuktan gelen bir arkadaşını karşılıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We can sit inside by the window.",
+        "tr": "İçeride pencerenin yanında oturabiliriz.",
+        "context": "Sıcak bir yer seçiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "That is the place I told you about.",
+        "tr": "Sana bahsettiğim yer işte orası.",
+        "context": "Daha önce anlattığın bir yeri gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We have finally arrived.",
+        "tr": "Sonunda geldik.",
+        "context": "Yorucu bir yoldan sonra vardınız."
+      },
+      {
+        "id": 10,
+        "en": "Let us order a hot drink and warm up.",
+        "tr": "Sıcak bir içecek söyleyip ısınalım.",
+        "context": "Bir kafeye girdikten sonra öneride bulunuyorsun."
+      }
+    ]
+  }
+}

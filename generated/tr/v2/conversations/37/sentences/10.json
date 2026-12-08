@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Fine, but do not blame me if your son keeps asking where you are.",
+    "tr": "Peki, ama oğlun senin nerede olduğunu sorup durursa beni suçlama.",
+    "context": "Telefonu sitemle, hayal kırıklığını belli ederek kapatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Fine",
+        "tr": "Peki.",
+        "context": "İsteksizce kabul ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir cevap kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Fine",
+            "description": "peki, olur"
+          }
+        ]
+      },
+      {
+        "sentence": "but do not blame me",
+        "tr": "ama beni suçlama.",
+        "context": "Eşini, sonra sorumluluğu sana yüklememesi için uyarıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "do not blame bir şeyi yapmamasını isteyen olumsuz emirdir."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama, fakat"
+          },
+          {
+            "term": "do",
+            "description": "not ile olumsuz emir yapar"
+          },
+          {
+            "term": "not",
+            "description": "olumsuzluk, -me"
+          },
+          {
+            "term": "blame",
+            "description": "suçlamak"
+          },
+          {
+            "term": "me",
+            "description": "beni"
+          }
+        ]
+      },
+      {
+        "sentence": "if your son keeps asking where you are",
+        "tr": "oğlun nerede olduğunu sorup durursa.",
+        "context": "Sitem etmene sebep olacak olası bir durumu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "keeps asking bir eylemin sürüp gittiğini anlatır; where you are cümle içinde dolaylı bir sorudur."
+        },
+        "wordMeanings": [
+          {
+            "term": "if",
+            "description": "eğer, -se"
+          },
+          {
+            "term": "your",
+            "description": "senin"
+          },
+          {
+            "term": "son",
+            "description": "oğul"
+          },
+          {
+            "term": "keeps",
+            "description": "sürdürmek, -ip durmak"
+          },
+          {
+            "term": "asking",
+            "description": "sormak"
+          },
+          {
+            "term": "where",
+            "description": "nerede"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "are",
+            "description": "-sin, bulunmak"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Fine, but do not blame me later",
+        "tr": "Peki, ama sonra beni suçlama.",
+        "context": "Bir kararı uyararak kabul ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do not blame her for the delay",
+        "tr": "Gecikme için onu suçlama.",
+        "context": "Bir kadını savunuyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He keeps asking where you are",
+        "tr": "Nerede olduğunu sorup duruyor.",
+        "context": "Bir erkek, arkadaşının gelmesini bekliyor."
+      },
+      {
+        "id": 4,
+        "en": "Do not blame me if it rains",
+        "tr": "Yağmur yağarsa beni suçlama.",
+        "context": "Sonucu kontrol edemiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She keeps calling your phone",
+        "tr": "Senin telefonunu arayıp duruyor.",
+        "context": "Bir kadın, arkadaşının telefonunu ısrarla tekrar tekrar arıyor; bunu arkadaşına söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Fine, I will go now",
+        "tr": "Peki, şimdi gideceğim.",
+        "context": "Bir şeyi istemeye istemeye kabul ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do not blame the child",
+        "tr": "Çocuğu suçlama.",
+        "context": "Bildiğiniz çocuğun cezalandırılmamasını istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "If he keeps crying, call me",
+        "tr": "Ağlamaya devam ederse beni ara.",
+        "context": "Bir erkek çocuk için talimat veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Where are you now",
+        "tr": "Şimdi neredesin?",
+        "context": "Arkadaşını arıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Your son keeps asking about you",
+        "tr": "Oğlun seni sorup duruyor.",
+        "context": "Bir babaya oğlunun onu beklediğini haber veriyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3002,
+  "sentence": {
+    "en": "This tool is useful.",
+    "tr": "Bu alet faydalı.",
+    "context": "Bir aletin işini kolaylaştırdığını söyle.",
+    "sourceWord": "useful",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This tool is useful.",
+        "tr": "Bu alet faydalı.",
+        "context": "Belli bir aletin işe yaradığını, işi kolaylaştırdığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Aletin bir özelliğini anlatıyoruz; bu yüzden is kullanılır. Türkçede 'faydalı' tek başına yeter, İngilizcede is söylenmeli."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; yakındaki ya da sözü edilen aleti gösterir."
+          },
+          {
+            "term": "tool",
+            "description": "alet."
+          },
+          {
+            "term": "is",
+            "description": "tool'u özelliğine bağlar; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "useful",
+            "description": "faydalı, işe yarar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This tool is useful.",
+        "tr": "Bu alet faydalı.",
+        "context": "Elindeki aletin işine yaradığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This app is useful.",
+        "tr": "Bu uygulama faydalı.",
+        "context": "Telefonundaki bir programı övüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "That tool is useful.",
+        "tr": "O alet faydalı.",
+        "context": "Uzakta duran bir aletin işe yaradığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "This tool is not useful.",
+        "tr": "Bu alet faydalı değil.",
+        "context": "Elindeki aletin işine yaramadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is this tool useful?",
+        "tr": "Bu alet faydalı mı?",
+        "context": "Elindeki aletin işe yarayıp yaramadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This tool was useful yesterday.",
+        "tr": "Bu alet dün faydalıydı.",
+        "context": "Elindeki aletin dün işine yaradığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This tool will be useful later.",
+        "tr": "Bu alet sonra faydalı olacak.",
+        "context": "Elindeki aletin ileride işe yarayacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This tool is useful for beginners.",
+        "tr": "Bu alet yeni başlayanlar için faydalı.",
+        "context": "Bir aletin kimin işine yaradığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This tool is useful because it saves time.",
+        "tr": "Bu alet faydalı, çünkü zaman kazandırıyor.",
+        "context": "Bir aletin neden işe yaradığını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If this tool is useful, keep it nearby.",
+        "tr": "Bu alet faydalıysa onu yakınında tut.",
+        "context": "Bir arkadaşına elindeki alet hakkında öneride bulunuyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That is true. This is my first time here. I usually drink my coffee at home.",
+    "ar": "هذا صحيح. هذه أول مرة لي هنا. عادة أشرب قهوتي في المنزل.",
+    "context": "يقارن بين عادته السابقة وتجربة جديدة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is true.",
+        "ar": "هذا صحيح.",
+        "context": "يوافق على ما قاله صديقه للتو.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Simple Present",
+          "reason": "تستخدم is لتأكيد أن الكلام صحيح الآن، وتشير That إلى ما قيل قبل قليل."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "ذلك، ويشير هنا إلى الكلام الذي قيل"
+          },
+          {
+            "term": "is",
+            "description": "فعل الكينونة مع المفرد، ولا يترجم هنا"
+          },
+          {
+            "term": "true",
+            "description": "صحيح"
+          }
+        ]
+      },
+      {
+        "sentence": "This is my first time here.",
+        "ar": "هذه أول مرة لي هنا.",
+        "context": "يخبر صديقه أن هذه زيارته الأولى لهذا المقهى.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Simple Present",
+          "reason": "تستخدم is لوصف الوضع الحالي، وعبارة my first time تعني أول مرة يفعل فيها المتكلم شيئًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "هذه، تشير إلى المرة الحالية"
+          },
+          {
+            "term": "is",
+            "description": "فعل الكينونة مع المفرد"
+          },
+          {
+            "term": "my",
+            "description": "ملكية للمتكلم: لي"
+          },
+          {
+            "term": "first",
+            "description": "أول"
+          },
+          {
+            "term": "time",
+            "description": "مرة"
+          },
+          {
+            "term": "here",
+            "description": "هنا"
+          }
+        ]
+      },
+      {
+        "sentence": "I usually drink my coffee at home.",
+        "ar": "أنا عادةً أشرب قهوتي في المنزل.",
+        "context": "يذكر طريقته المعتادة في شرب القهوة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Simple Present",
+          "reason": "تستخدم drink بصيغتها البسيطة مع usually للتعبير عن عادة متكررة."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم: أنا"
+          },
+          {
+            "term": "usually",
+            "description": "عادةً، أي في أغلب الأوقات"
+          },
+          {
+            "term": "drink",
+            "description": "أشرب"
+          },
+          {
+            "term": "my",
+            "description": "ملكية للمتكلم، وتقابل الياء في قهوتي"
+          },
+          {
+            "term": "coffee",
+            "description": "قهوة"
+          },
+          {
+            "term": "at",
+            "description": "في، مع الأماكن"
+          },
+          {
+            "term": "home",
+            "description": "المنزل"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is true.",
+        "ar": "هذا صحيح.",
+        "context": "تقال عند الموافقة على كلام شخص آخر."
+      },
+      {
+        "id": 2,
+        "en": "This is my first visit.",
+        "ar": "هذه أول زيارة لي.",
+        "context": "تقال عند زيارة مدينة أو مكان لأول مرة."
+      },
+      {
+        "id": 3,
+        "en": "I usually eat at home.",
+        "ar": "أنا عادةً آكل في المنزل.",
+        "context": "تقال عند الحديث عن عادتك في الطعام."
+      },
+      {
+        "id": 4,
+        "en": "She usually drinks tea.",
+        "ar": "هي عادةً تشرب الشاي.",
+        "context": "تقال عند وصف المشروب الذي تفضله امرأة في العادة."
+      },
+      {
+        "id": 5,
+        "en": "This is my coffee.",
+        "ar": "هذه قهوتي.",
+        "context": "تقال عندما تشير إلى الكوب الذي يخصك."
+      },
+      {
+        "id": 6,
+        "en": "Is this your first time in Istanbul?",
+        "ar": "هل هذه أول مرة لك في إسطنبول؟",
+        "context": "تقال لزائر وصل حديثًا إلى المدينة."
+      },
+      {
+        "id": 7,
+        "en": "I usually walk to work.",
+        "ar": "أنا عادةً أمشي إلى العمل.",
+        "context": "تقال عند وصف طريقتك المعتادة في الذهاب إلى العمل."
+      },
+      {
+        "id": 8,
+        "en": "This is our first time.",
+        "ar": "هذه أول مرة لنا.",
+        "context": "تقال عندما تجرب أنت وصديقك شيئًا لأول مرة."
+      },
+      {
+        "id": 9,
+        "en": "We usually meet here.",
+        "ar": "نحن عادةً نلتقي هنا.",
+        "context": "تقال عن مكان اللقاء المعتاد مع الأصدقاء."
+      },
+      {
+        "id": 10,
+        "en": "My brother usually drinks his coffee without sugar.",
+        "ar": "أخي عادةً يشرب قهوته بلا سكر.",
+        "context": "تقال عند وصف الطريقة المعتادة التي يشرب بها أخوك قهوته."
+      }
+    ]
+  }
+}

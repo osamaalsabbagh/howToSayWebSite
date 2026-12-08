@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Baseball is fun, but I prefer basketball.",
+    "tr": "Beyzbol eğlenceli ama ben basketbolu tercih ederim.",
+    "context": "Arkadaşına iki spordan hangisini daha çok sevdiğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Baseball is fun,",
+        "tr": "Beyzbol eğlenceli,",
+        "context": "İlk sporun eğlenceli olduğunu kabul ediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, beyzbol hakkında genel bir gerçeği ya da görüşü anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Baseball",
+            "description": "beyzbol"
+          },
+          {
+            "term": "is",
+            "description": "olmak, -dir"
+          },
+          {
+            "term": "fun",
+            "description": "eğlenceli"
+          }
+        ]
+      },
+      {
+        "sentence": "but I prefer basketball.",
+        "tr": "ama ben basketbolu tercih ederim.",
+        "context": "Diğer sporu kabul etsen de kendi tercihini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "prefer, oldukça kalıcı genel bir tercihi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "prefer",
+            "description": "tercih etmek"
+          },
+          {
+            "term": "basketball",
+            "description": "basketbol"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Soccer is fun, but I prefer tennis.",
+        "tr": "Futbol eğlenceli ama ben tenisi tercih ederim.",
+        "context": "İki sporu karşılaştırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Tea is good, but I prefer coffee.",
+        "tr": "Çay iyi ama ben kahveyi tercih ederim.",
+        "context": "Bir içecek tercihini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This game is fun.",
+        "tr": "Bu oyun eğlenceli.",
+        "context": "Keyif aldığın bir oyunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I prefer quiet places.",
+        "tr": "Sessiz yerleri tercih ederim.",
+        "context": "Genel bir tercihini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Movies are fun, but I prefer books.",
+        "tr": "Filmler eğlenceli ama ben kitapları tercih ederim.",
+        "context": "İki etkinliği karşılaştırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Basketball is fast and fun.",
+        "tr": "Basketbol hızlı ve eğlenceli.",
+        "context": "Bir sporu olumlu şekilde anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I prefer basketball after school.",
+        "tr": "Okuldan sonra basketbolu tercih ederim.",
+        "context": "Belli bir zamanda sevdiğin etkinliği söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The park is nice, but I prefer the beach.",
+        "tr": "Park güzel ama ben plajı tercih ederim.",
+        "context": "Sevdiğin yeri seçiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Running is hard, but it is fun.",
+        "tr": "Koşmak zor ama eğlenceli.",
+        "context": "Bir etkinliğin zorluğunu ve keyfini birlikte anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I prefer this team.",
+        "tr": "Bu takımı tercih ederim.",
+        "context": "Hangi takımı tuttuğunu söylüyorsun."
+      }
+    ]
+  }
+}

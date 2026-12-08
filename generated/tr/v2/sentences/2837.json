@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2837,
+  "sentence": {
+    "en": "Ten people are waiting.",
+    "tr": "On kişi bekliyor.",
+    "context": "Kaç kişinin beklediğini söyle.",
+    "sourceWord": "ten",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Ten people are waiting.",
+        "tr": "On kişi bekliyor.",
+        "context": "O sırada kaç kişinin beklediğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "are waiting, şu an süren bir durumu anlatır. people zaten çoğuldur, bu yüzden are kullanılır; Türkçede ise sayıdan sonra fiil de isim de tekil kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Ten",
+            "description": "on; 10 sayısı."
+          },
+          {
+            "term": "people",
+            "description": "insanlar, kişiler; person kelimesinin çoğulu."
+          },
+          {
+            "term": "are",
+            "description": "waiting ile birlikte şu an olanı gösterir; çoğulla are kullanılır."
+          },
+          {
+            "term": "waiting",
+            "description": "bekliyor; wait fiilinin -ing almış hâli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Ten people are waiting.",
+        "tr": "On kişi bekliyor.",
+        "context": "Şu an bekleyen kişi sayısını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Five people are waiting outside.",
+        "tr": "Dışarıda beş kişi bekliyor.",
+        "context": "Dışarıda kaç kişi olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Ten people are waiting for the bus.",
+        "tr": "On kişi otobüs bekliyor.",
+        "context": "Kaç kişinin neyi beklediğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Many people are waiting in line.",
+        "tr": "Birçok kişi sırada bekliyor.",
+        "context": "Sırada bekleyen kalabalığı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Ten students are waiting for the teacher.",
+        "tr": "On öğrenci öğretmeni bekliyor.",
+        "context": "Kimlerin kimi beklediğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "No people are waiting now.",
+        "tr": "Şu an bekleyen kimse yok.",
+        "context": "Bekleyen birinin olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Are ten people waiting?",
+        "tr": "On kişi bekliyor mu?",
+        "context": "Bekleyenlerin sayısını doğrulamak için soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Ten people are waiting in the room.",
+        "tr": "Odada on kişi bekliyor.",
+        "context": "Odada kaç kişinin beklediğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The people are waiting quietly.",
+        "tr": "İnsanlar sessizce bekliyor.",
+        "context": "Bekleyenlerin nasıl beklediğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Ten people are waiting for their turn.",
+        "tr": "On kişi sırasını bekliyor.",
+        "context": "Kaç kişinin sıra beklediğini söylüyorsun."
+      }
+    ]
+  }
+}

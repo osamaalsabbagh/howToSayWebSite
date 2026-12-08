@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3141,
+  "sentence": {
+    "en": "She would help you if she had time.",
+    "tr": "Vakti olsa sana yardım ederdi.",
+    "context": "Bir kadının zamanı olmadığı için yardım edemediğini, olsaydı edeceğini söyle.",
+    "sourceWord": "would",
+    "sourcePos": "modal v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She would help you",
+        "tr": "sana yardım ederdi",
+        "context": "Gerçekleşmeyen bir durumda ne olacağını, yani yardım edeceğini söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would help, gerçekte olmayan bir durumun sonucunu anlatır; Türkçedeki 'ederdi' gibi."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız."
+          },
+          {
+            "term": "would",
+            "description": "-erdi; gerçekleşmeyen bir durumun sonucunu gösterir."
+          },
+          {
+            "term": "help",
+            "description": "yardım etmek."
+          },
+          {
+            "term": "you",
+            "description": "sana; yardımı alacak kişi."
+          }
+        ]
+      },
+      {
+        "sentence": "if she had time.",
+        "tr": "vakti olsa",
+        "context": "Yardımın şartını söyler: kadının şu anda vakti yok.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "if'ten sonra had gelir, ama bu geçmişi değil şimdi gerçekte olmayan bir durumu anlatır; Türkçedeki 'olsa' gibi. İngilizcede if kısmı burada sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "if",
+            "description": "eğer, -se; şartı gösterir."
+          },
+          {
+            "term": "she",
+            "description": "o; aynı kadın."
+          },
+          {
+            "term": "had",
+            "description": "olsa; have fiilinin burada şart için kullanılan hâli, geçmiş anlamı vermez."
+          },
+          {
+            "term": "time",
+            "description": "vakit, zaman."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She would help you if she had time.",
+        "tr": "Vakti olsa sana yardım ederdi.",
+        "context": "Bir kadının vakti olmadığı için yardım edemediğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He would help you if he had time.",
+        "tr": "Vakti olsa sana yardım ederdi.",
+        "context": "Bir erkeğin vakti olmadığı için yardım edemediğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She would call you if she had time.",
+        "tr": "Vakti olsa seni arardı.",
+        "context": "Bir kadının vakti olmadığı için aramadığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Would she help you if she had time?",
+        "tr": "Vakti olsa sana yardım eder miydi?",
+        "context": "Bir kadının vakti olsaydı ne yapacağını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She would not help you if she had no time.",
+        "tr": "Vakti olmasa sana yardım etmezdi.",
+        "context": "Bir kadının yardım etmesinin vaktine bağlı olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She helps you when she has time.",
+        "tr": "Vakti olduğunda sana yardım eder.",
+        "context": "Bir kadının vakti oldukça yaptığı yardımı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She helped you when she had time.",
+        "tr": "Vakti olduğunda sana yardım etti.",
+        "context": "Bir kadının geçmişte vakti olunca yaptığı yardımı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She will help you if she has time.",
+        "tr": "Vakti olursa sana yardım edecek.",
+        "context": "Bir kadının ileride vakti olursa ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think she would help you if she had time.",
+        "tr": "Sanırım vakti olsa sana yardım ederdi.",
+        "context": "Bir kadının vakti olsaydı ne yapacağı hakkında fikrini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Ask her if she has time to help you.",
+        "tr": "Ona sana yardım etmeye vakti olup olmadığını sor.",
+        "context": "Karşındakine bir kadına vaktini sormasını öneriyorsun."
+      }
+    ]
+  }
+}

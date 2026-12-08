@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 660,
+  "sentence": {
+    "en": "Excuse me, what did you say?",
+    "tr": "Affedersiniz, ne dediniz?",
+    "context": "Birinin söylediğini duyamadın; kibarca tekrar sor.",
+    "enSpeech": {
+      "en-US": {
+        "0": "excuze"
+      },
+      "en-GB": {
+        "0": "excuze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Excuse me,",
+        "tr": "Affedersiniz,",
+        "context": "Tanımadığın birinin dikkatini kibarca çekmek ya da sözünü kesmek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Excuse me kalıplaşmış bir nezaket sözüdür; cümlenin başında 'affedersiniz' anlamında kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Excuse",
+            "description": "affetmek, hoş görmek; me ile kalıp olarak kullanılır."
+          },
+          {
+            "term": "me",
+            "description": "beni; Excuse me = affedersiniz."
+          }
+        ]
+      },
+      {
+        "sentence": "what did you say?",
+        "tr": "ne dediniz?",
+        "context": "Duyamadığın bir sözü tekrar sormak için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Söz biraz önce söylendiği için geçmiş anlatılır; soruda did gelir ve say değişmeden kalır. Türkçede geçmişi '-di' eki gösterir, İngilizcede ise bunu did taşır."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "ne."
+          },
+          {
+            "term": "did",
+            "description": "geçmişle ilgili soru yapan yardımcı kelime; do'nun geçmiş hâli."
+          },
+          {
+            "term": "you",
+            "description": "siz, sen."
+          },
+          {
+            "term": "say",
+            "description": "söylemek, demek; did'den sonra yalın kalır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Excuse me, can you say that again?",
+        "tr": "Affedersiniz, onu tekrar söyleyebilir misiniz?",
+        "context": "Tanımadığın birinden kibarca tekrar etmesini istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What did she say?",
+        "tr": "O ne dedi?",
+        "context": "Bir kadının sözünü kaçırdın; yanındakine soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I did not hear you.",
+        "tr": "Seni duymadım.",
+        "context": "Arkadaşına neden tekrar sorduğunu açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What did you say to him?",
+        "tr": "Ona ne dedin?",
+        "context": "Arkadaşına bir erkeğe ne söylediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Excuse me, I do not understand.",
+        "tr": "Affedersiniz, anlamıyorum.",
+        "context": "Tanımadığın birinin söylediğini anlamadın."
+      },
+      {
+        "id": 6,
+        "en": "Can you repeat what you said about the return journey?",
+        "tr": "Dönüş yolculuğu hakkında söylediklerini tekrar edebilir misin?",
+        "context": "Arkadaşın gezi planını anlatıyor; dönüş kısmını kaçırdın."
+      },
+      {
+        "id": 7,
+        "en": "What did he say about the hotel?",
+        "tr": "Otel hakkında ne dedi?",
+        "context": "Bir erkeğin otelle ilgili sözlerini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, what did you say?",
+        "tr": "Pardon, ne dedin?",
+        "context": "Arkadaşının sözünü duyamadın."
+      },
+      {
+        "id": 9,
+        "en": "What did you hear?",
+        "tr": "Ne duydun?",
+        "context": "Arkadaşına kulağına ne geldiğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please say that slowly.",
+        "tr": "Lütfen onu yavaş söyle.",
+        "context": "Arkadaşın çok hızlı konuştu."
+      }
+    ]
+  }
+}

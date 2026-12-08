@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 230,
+  "sentence": {
+    "en": "How much does it cost per day?",
+    "tr": "Günlüğü ne kadar tutuyor?",
+    "context": "Kiralamak istediğin bir şeyin bir günlük fiyatını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much does it cost per day?",
+        "tr": "Günlüğü ne kadar tutuyor?",
+        "context": "Kiralayacağın bir şeyin bir günlük ücretini sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Genel, değişmeyen bir fiyatı sorar. Soruyu does kurar; it tek bir şey olduğu için do yerine does gelir ve cost ek almaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "ne kadar sorusunun ilk parçası."
+          },
+          {
+            "term": "much",
+            "description": "çok; how much 'ne kadar' demektir ve fiyat sorar."
+          },
+          {
+            "term": "does",
+            "description": "soru yardımcı kelimesi; it gibi tek bir şeyle kullanılır, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "it",
+            "description": "o; burada kiralanan şey. İngilizcede özne boş bırakılamaz."
+          },
+          {
+            "term": "cost",
+            "description": "tutmak, fiyatı olmak; does'tan sonra ek almaz."
+          },
+          {
+            "term": "per",
+            "description": "başına, her ... için."
+          },
+          {
+            "term": "day",
+            "description": "gün; per day 'günlüğü, günde' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much does it cost per day?",
+        "tr": "Günlüğü ne kadar tutuyor?",
+        "context": "Kiralamak istediğin bir şeyin bir günlük fiyatını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How much does it cost per night?",
+        "tr": "Gecesi ne kadar tutuyor?",
+        "context": "Bir otel odasının bir gecelik fiyatını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How much does it cost per hour?",
+        "tr": "Saati ne kadar tutuyor?",
+        "context": "Saatle kiralanan bir şeyin ücretini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How much does it cost per week?",
+        "tr": "Haftası ne kadar tutuyor?",
+        "context": "Haftalık kiralayacağın bir şeyin fiyatını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How much does the room cost per day?",
+        "tr": "Odanın günlüğü ne kadar tutuyor?",
+        "context": "Bir pansiyonda odanın bir günlük fiyatını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How much does the car cost per day?",
+        "tr": "Arabanın günlüğü ne kadar tutuyor?",
+        "context": "Araba kiralama yerinde bir günlük ücreti soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "It costs 30 dollars per day.",
+        "tr": "Günlüğü 30 dolar tutuyor.",
+        "context": "Kiralık bir eşyanın bir günlük fiyatını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Does it cost more per day?",
+        "tr": "Günlüğü daha pahalıya mı geliyor?",
+        "context": "İki kiralama seçeneğinin günlük fiyatını karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How much does parking cost per day?",
+        "tr": "Otoparkın günlüğü ne kadar tutuyor?",
+        "context": "Arabanı bırakacağın otoparkın ücretini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How much does internet cost per day?",
+        "tr": "İnternetin günlüğü ne kadar tutuyor?",
+        "context": "Otelde internet hizmetinin ücretini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Good idea. Are there cows on your uncle's farm?",
+    "ar": "فكرة جيدة. هل هناك أبقار في مزرعة ابن عمك؟",
+    "context": "يسأل ليتأكد من وجود الأبقار اللازمة للمهمة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "ar": "فكرة جيدة.",
+        "context": "موافقة على الاقتراح.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة تقييم قصيرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "جيدة"
+          },
+          {
+            "term": "idea",
+            "description": "فكرة"
+          }
+        ]
+      },
+      {
+        "sentence": "Are there cows on your uncle's farm?",
+        "ar": "هل هناك أبقار في مزرعة عمك؟",
+        "context": "يتأكد من توفر الأبقار للتصوير.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم Are there للسؤال عن وجود شيء في مكان حاليًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "هل هناك أو صيغة سؤال"
+          },
+          {
+            "term": "there",
+            "description": "هناك أو في تلك النقطة"
+          },
+          {
+            "term": "cows",
+            "description": "أبقار"
+          },
+          {
+            "term": "on",
+            "description": "على أو في مكان"
+          },
+          {
+            "term": "your",
+            "description": "خاص بك"
+          },
+          {
+            "term": "uncle's",
+            "description": "خاص بعمي"
+          },
+          {
+            "term": "farm",
+            "description": "مزرعة"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. Are there horses on your aunt's farm?",
+        "ar": "فكرة جيدة. هل هناك خيول في مزرعة خالتك؟",
+        "context": "تقال للتأكد من توفر شيء ضروري للخطة."
+      },
+      {
+        "id": 2,
+        "en": "Are there buses to the airport?",
+        "ar": "هل هناك حافلات إلى المطار؟",
+        "context": "تسأل موظف الفندق عن طريقة الوصول إلى المطار."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. Let us ask him.",
+        "ar": "فكرة جيدة. دعنا نسأله.",
+        "context": "يقترح صديقك أن تسألا الحارس عن الطريق فتوافق."
+      },
+      {
+        "id": 4,
+        "en": "Is there a bank on this street?",
+        "ar": "هل هناك بنك في هذا الشارع؟",
+        "context": "تسأل أحد المارة لأنك تحتاج إلى سحب نقود."
+      },
+      {
+        "id": 5,
+        "en": "That is not a good idea.",
+        "ar": "تلك ليست فكرة جيدة.",
+        "context": "صديقك يقترح السباحة في البحر وقت العاصفة."
+      },
+      {
+        "id": 6,
+        "en": "Are there fish in this river?",
+        "ar": "هل هناك أسماك في هذا النهر؟",
+        "context": "تجهز أدوات الصيد وتسأل أحد سكان القرية."
+      },
+      {
+        "id": 7,
+        "en": "There are no horses on my grandfather's farm.",
+        "ar": "ليس هناك خيول في مزرعة جدي.",
+        "context": "صديقك يريد ركوب الخيل في زيارتكم القادمة."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. I will bring some water.",
+        "ar": "فكرة جيدة. أنا سأحضر بعض الماء.",
+        "context": "صديقك يقترح المشي في الجبل، فتوافق وتعرض المساعدة."
+      },
+      {
+        "id": 9,
+        "en": "Are there any eggs in the fridge?",
+        "ar": "هل هناك أي بيض في الثلاجة؟",
+        "context": "تريد أن تعد الفطور وتسأل أمك."
+      },
+      {
+        "id": 10,
+        "en": "Is there a pool at your hotel?",
+        "ar": "هل هناك مسبح في فندقك؟",
+        "context": "تسأل صديقك عن الفندق الذي ينزل فيه في عطلته."
+      }
+    ]
+  }
+}

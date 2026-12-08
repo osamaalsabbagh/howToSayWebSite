@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2009,
+  "sentence": {
+    "en": "The train leaves at midnight.",
+    "tr": "Tren gece yarısı kalkıyor.",
+    "context": "Trenin tarifedeki kalkış saatini söyle.",
+    "sourceWord": "midnight",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The train leaves at midnight.",
+        "tr": "Tren gece yarısı kalkıyor.",
+        "context": "Bir trenin tarifeye göre ne zaman kalktığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede tarifedeki saatler leaves gibi her zamanki hâlle söylenir, saat ileride olsa bile. Özne tek bir tren olduğu için leave sonuna -s alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli olanı gösterir; sözü edilen tren."
+          },
+          {
+            "term": "train",
+            "description": "tren."
+          },
+          {
+            "term": "leaves",
+            "description": "kalkıyor, hareket ediyor; leave fiili, tek bir özneyle -s alır."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; belli bir saat için."
+          },
+          {
+            "term": "midnight",
+            "description": "gece yarısı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The bus leaves at noon.",
+        "tr": "Otobüs öğlen kalkıyor.",
+        "context": "Tarifedeki bir saati söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The train leaves at six.",
+        "tr": "Tren saat altıda kalkıyor.",
+        "context": "Tarifedeki bir saati söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The flight leaves at midnight.",
+        "tr": "Uçak gece yarısı kalkıyor.",
+        "context": "Bir uçuşun saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The train arrives in the morning.",
+        "tr": "Tren sabah varıyor.",
+        "context": "Tarifedeki varış saatini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We leave at midnight.",
+        "tr": "Gece yarısı yola çıkıyoruz.",
+        "context": "Başkalarıyla birlikte plana göre yola çıkacağınız saati söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The station closes after midnight.",
+        "tr": "İstasyon gece yarısından sonra kapanıyor.",
+        "context": "Bir istasyonun çalışma saatini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The train leaves on time.",
+        "tr": "Tren zamanında kalkıyor.",
+        "context": "Trenin saatine uyduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The last bus leaves late.",
+        "tr": "Son otobüs geç kalkıyor.",
+        "context": "Bir otobüs tarifesini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Our train leaves tonight.",
+        "tr": "Trenimiz bu gece kalkıyor.",
+        "context": "Başkalarıyla birlikte yapacağın bir yolculuktan söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The ferry leaves at dawn.",
+        "tr": "Feribot şafak vakti kalkıyor.",
+        "context": "Bir feribotun kalkış saatini söylüyorsun."
+      }
+    ]
+  }
+}

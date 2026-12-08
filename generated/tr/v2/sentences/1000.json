@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 1000,
+  "sentence": {
+    "en": "I need to catch a flight.",
+    "tr": "Bir uçağa yetişmem lazım.",
+    "context": "Acelen var; havalimanına zamanında varmaya ihtiyacın olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need to catch a flight",
+        "tr": "Bir uçağa yetişmem lazım",
+        "context": "Zamanında havalimanında olman gereken bir uçuşun olduğunda söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need to, bir şeyi yapmaya ihtiyacın olduğunu anlatır; to'dan sonra fiil gelir. catch burada bir araca zamanında yetişmek demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacı olmak; to ile birlikte -mem lazım demektir."
+          },
+          {
+            "term": "to",
+            "description": "ikinci fiilden önce gelir; Türkçedeki -mek ekine benzer."
+          },
+          {
+            "term": "catch",
+            "description": "yetişmek; burada bir araca zamanında varmak."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir uçuş."
+          },
+          {
+            "term": "flight",
+            "description": "uçuş, uçak yolculuğu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need to catch a bus.",
+        "tr": "Bir otobüse yetişmem lazım.",
+        "context": "Otobüsün kalkmasına az kaldı."
+      },
+      {
+        "id": 2,
+        "en": "I need to catch a train.",
+        "tr": "Bir trene yetişmem lazım.",
+        "context": "Trenin kalkış saati yaklaşıyor."
+      },
+      {
+        "id": 3,
+        "en": "We need to leave now to catch the airport train.",
+        "tr": "Havalimanı trenine yetişmek için şimdi çıkmamız lazım.",
+        "context": "Arkadaşınla birlikte acele etmeniz gerekiyor."
+      },
+      {
+        "id": 4,
+        "en": "I need to go to the airport.",
+        "tr": "Havalimanına gitmem lazım.",
+        "context": "Birazdan uçağa bineceksin."
+      },
+      {
+        "id": 5,
+        "en": "I need to be there on time.",
+        "tr": "Orada zamanında olmam lazım.",
+        "context": "Önemli bir randevun var."
+      },
+      {
+        "id": 6,
+        "en": "She needs to catch her flight.",
+        "tr": "Uçağına yetişmesi lazım.",
+        "context": "Bir kadından söz ediyorsun; acelesi var."
+      },
+      {
+        "id": 7,
+        "en": "I need to hurry.",
+        "tr": "Acele etmem lazım.",
+        "context": "Geç kalmak üzeresin."
+      },
+      {
+        "id": 8,
+        "en": "I need a taxi to the airport.",
+        "tr": "Havalimanı için bir taksiye ihtiyacım var.",
+        "context": "Uçuşa yetişmek için ulaşım arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We need to catch the next flight.",
+        "tr": "Bir sonraki uçağa yetişmemiz lazım.",
+        "context": "Arkadaşınla havalimanındasınız; sıradaki uçuşa yetişmeniz gerekiyor."
+      },
+      {
+        "id": 10,
+        "en": "I need to check in soon.",
+        "tr": "Birazdan uçuş kaydımı yapmam lazım.",
+        "context": "Havalimanındasın ve uçuş öncesi işlemlerin seni bekliyor."
+      }
+    ]
+  }
+}

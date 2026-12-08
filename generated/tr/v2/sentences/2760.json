@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2760,
+  "sentence": {
+    "en": "She is a university student.",
+    "tr": "O bir üniversite öğrencisi.",
+    "context": "Bir kadının yükseköğretimde okuduğunu söyle.",
+    "sourceWord": "student",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is a university student.",
+        "tr": "O bir üniversite öğrencisi.",
+        "context": "Bir kadının şu anda üniversitede okuduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir durumu anlattığı için is kullanılır. İngilizcede student gibi tek bir şeyden önce a gelir; university burada öğrencinin türünü anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın); İngilizcede kadın için she, erkek için he kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "she'yi 'üniversite öğrencisi' sözüne bağlar; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyden önce gelir."
+          },
+          {
+            "term": "university",
+            "description": "üniversite."
+          },
+          {
+            "term": "student",
+            "description": "öğrenci."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is a medical student.",
+        "tr": "O bir tıp öğrencisi.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is a college student.",
+        "tr": "O bir üniversite öğrencisi.",
+        "context": "Bir kadından söz ediyorsun; üniversite düzeyinde bir okulda okuyor."
+      },
+      {
+        "id": 3,
+        "en": "My sister is a university student.",
+        "tr": "Kız kardeşim üniversite öğrencisi.",
+        "context": "Kız kardeşini tanıtıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They are university students.",
+        "tr": "Onlar üniversite öğrencileri.",
+        "context": "Bir gruptan söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The student asked for more time to finish the project.",
+        "tr": "Öğrenci projeyi bitirmek için ek süre istedi.",
+        "context": "Bir ödevle ilgili olanları anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is a first-year student.",
+        "tr": "O birinci sınıf öğrencisi.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The student lives near campus.",
+        "tr": "Öğrenci kampüsün yakınında oturuyor.",
+        "context": "Bir öğrencinin evini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She is not a high school student anymore.",
+        "tr": "Artık lise öğrencisi değil.",
+        "context": "Bir kadından söz ediyorsun; okul hayatında yeni bir döneme geçti."
+      },
+      {
+        "id": 9,
+        "en": "A university student needs good study habits.",
+        "tr": "Bir üniversite öğrencisinin iyi çalışma alışkanlıklarına ihtiyacı var.",
+        "context": "Üniversite hayatı hakkında genel bir bilgi veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She became a university student last year.",
+        "tr": "Geçen yıl üniversite öğrencisi oldu.",
+        "context": "Bir kadından söz ediyorsun."
+      }
+    ]
+  }
+}

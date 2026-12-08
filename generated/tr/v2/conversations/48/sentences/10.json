@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "You never told me you went to that show!",
+    "tr": "O gösteriye gittiğini bana hiç söylemedin!",
+    "context": "Arkadaşının o gösteriye gittiğini yeni öğrenip şaşırıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You never told me",
+        "tr": "Bana hiç söylemedin",
+        "context": "Bir şeyin sana anlatılmamasına şaşırıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "told, söylememe durumu geçmişle ilgili olduğu için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen"
+          },
+          {
+            "term": "never",
+            "description": "hiç, asla"
+          },
+          {
+            "term": "told",
+            "description": "söyledin (geçmiş)"
+          },
+          {
+            "term": "me",
+            "description": "bana"
+          }
+        ]
+      },
+      {
+        "sentence": "you went to that show!",
+        "tr": "o gösteriye gittiğini!",
+        "context": "Bilmediğin şeyi söylüyorsun: arkadaşının gösteriye gitmesi.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "went, gitme geçmişte olduğu için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "went",
+            "description": "gittin (geçmiş)"
+          },
+          {
+            "term": "to",
+            "description": "-e (yön)"
+          },
+          {
+            "term": "that",
+            "description": "o"
+          },
+          {
+            "term": "show",
+            "description": "gösteri"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You never told me you went to that concert!",
+        "tr": "O konsere gittiğini bana hiç söylemedin!",
+        "context": "Bir arkadaşının sana anlatmadığı bir şeyi öğrenip şaşırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "You never told me you had a sister!",
+        "tr": "Bir kız kardeşin olduğunu bana hiç söylemedin!",
+        "context": "Arkadaşın seni kız kardeşiyle ilk kez tanıştırıyor; şaşırıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "You never told me about your new job.",
+        "tr": "Yeni işini bana hiç anlatmadın.",
+        "context": "Arkadaşının yeni işe başladığını başkasından öğrendin; ona hafifçe sitem ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He never told me he moved.",
+        "tr": "Taşındığını bana hiç söylemedi.",
+        "context": "Ziyaretine gittiğin erkek arkadaşının evini boş buldun; bunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Why did you never tell me?",
+        "tr": "Neden bana hiç söylemedin?",
+        "context": "Kardeşinin senden sakladığı bir şeyi öğrendin; sitemle soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You never told me you could swim!",
+        "tr": "Yüzebildiğini bana hiç söylemedin!",
+        "context": "Arkadaşını denizde ustaca yüzerken görüp şaşırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She never told her parents about the accident.",
+        "tr": "Kazayı annesiyle babasına hiç anlatmadı.",
+        "context": "Küçük bir kazayı ailesinden saklayan kız arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You never told me you visited Paris!",
+        "tr": "Paris'i ziyaret ettiğini bana hiç söylemedin!",
+        "context": "Arkadaşının Paris'te çekilmiş fotoğraflarını görüp şaşırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Nobody told me the class was canceled.",
+        "tr": "Dersin iptal edildiğini bana kimse söylemedi.",
+        "context": "Okula geldin ve sınıfı boş buldun; yakınıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I never told you I lost my phone.",
+        "tr": "Telefonumu kaybettiğimi sana hiç söylemedim.",
+        "context": "Arkadaşına, bütün hafta mesajlarına neden cevap vermediğini itiraf ediyorsun."
+      }
+    ]
+  }
+}

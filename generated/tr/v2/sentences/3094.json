@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 3094,
+  "sentence": {
+    "en": "Call me when you arrive.",
+    "tr": "Varınca beni ara.",
+    "context": "Birinden gideceği yere ulaştığında sana telefon etmesini iste.",
+    "sourceWord": "when",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Call me",
+        "tr": "beni ara.",
+        "context": "Birinden sana telefon etmesini isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Call me bir istektir; İngilizcede istek cümlesinde özne söylenmez ve fiil yalın gelir. me, fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Call",
+            "description": "aramak, telefon etmek."
+          },
+          {
+            "term": "me",
+            "description": "beni."
+          }
+        ]
+      },
+      {
+        "sentence": "when you arrive.",
+        "tr": "Varınca",
+        "context": "Aramanın ne zaman olacağını, yani gideceği yere ulaşınca olacağını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Varış ileride olacak olsa da when'den sonra will kullanılmaz; fiil yalın kalır: when you arrive."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "-ince, -dığında."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          },
+          {
+            "term": "arrive",
+            "description": "varmak, ulaşmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Call me when you arrive.",
+        "tr": "Varınca beni ara.",
+        "context": "Bir arkadaşından gideceği yere ulaşınca seni aramasını istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Text me when you arrive.",
+        "tr": "Varınca bana mesaj at.",
+        "context": "Bir arkadaşından gideceği yere ulaşınca sana yazmasını istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Call your mother when you arrive.",
+        "tr": "Varınca anneni ara.",
+        "context": "Bir arkadaşına ulaşınca kimi araması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please call me when you have found the right entrance.",
+        "tr": "Lütfen doğru girişi bulunca beni ara.",
+        "context": "Bir arkadaşından girişi bulunca seni aramasını istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Call me when you get home.",
+        "tr": "Eve varınca beni ara.",
+        "context": "Bir arkadaşından evine ulaşınca seni aramasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Call me before you leave.",
+        "tr": "Çıkmadan önce beni ara.",
+        "context": "Bir arkadaşından yola çıkmadan seni aramasını istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do not call me when you arrive.",
+        "tr": "Varınca beni arama.",
+        "context": "Bir arkadaşına ulaşınca seni aramaması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I called you when I arrived.",
+        "tr": "Vardığımda seni aradım.",
+        "context": "Bir arkadaşına ulaşınca ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I will call you when I arrive.",
+        "tr": "Varınca seni arayacağım.",
+        "context": "Bir arkadaşına ulaşınca onu arayacağına söz veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She asked me to call her when I arrived.",
+        "tr": "Vardığımda onu aramamı istedi.",
+        "context": "Bir kadının senden ne istediğini anlatıyorsun."
+      }
+    ]
+  }
+}

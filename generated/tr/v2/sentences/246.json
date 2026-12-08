@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 246,
+  "sentence": {
+    "en": "Is there any mail for me?",
+    "tr": "Benim için posta var mı?",
+    "context": "Amerika'da bir otelin resepsiyonunda adına mektup gelip gelmediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there any mail for me?",
+        "tr": "Benim için posta var mı?",
+        "context": "Otel resepsiyonunda ya da posta bırakılan bir yerde adına mektup gelip gelmediğini sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "there is, bir şeyin var olup olmadığını söyler; soruda is başa gelir. any soruda 'hiç, herhangi' anlamı katar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "-dir, -dır; soru olduğu için başa gelir ve there ile 'var mı' anlamı verir."
+          },
+          {
+            "term": "there",
+            "description": "var; is ile birlikte bir şeyin bulunduğunu söyler, burada 'orada' demek değildir."
+          },
+          {
+            "term": "any",
+            "description": "hiç, herhangi; soruda miktarı belli olmayan şeyi sorar."
+          },
+          {
+            "term": "mail",
+            "description": "posta; mektup ve gönderiler."
+          },
+          {
+            "term": "for",
+            "description": "için."
+          },
+          {
+            "term": "me",
+            "description": "beni, bana; for me 'benim için' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there any mail for me?",
+        "tr": "Benim için posta var mı?",
+        "context": "Otel resepsiyonunda adına bir şey gelip gelmediğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is there any message for me?",
+        "tr": "Benim için mesaj var mı?",
+        "context": "Otele döndün; biri sana not bırakmış mı diye soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is there any package for me?",
+        "tr": "Benim için paket var mı?",
+        "context": "Beklediğin bir kargonun gelip gelmediğini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is there any letter for me?",
+        "tr": "Benim için mektup var mı?",
+        "context": "Resepsiyonda sana yazılmış bir mektup gelip gelmediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is there any news for me?",
+        "tr": "Benim için bir haber var mı?",
+        "context": "Bir sonucu bekliyorsun; yeni bilgi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is mail for you.",
+        "tr": "Sizin için posta var.",
+        "context": "Resepsiyondasın; bir misafire kibarca adına posta geldiğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "There is no mail for you.",
+        "tr": "Sizin için posta yok.",
+        "context": "Resepsiyondasın; bir misafire kibarca adına bir şey gelmediğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is there any mail for my room?",
+        "tr": "Odam için posta var mı?",
+        "context": "Otelde kaldığın odaya bir şey gelip gelmediğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Is there any mail today?",
+        "tr": "Bugün posta var mı?",
+        "context": "Postanın gelip gelmediğini merak ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is there any mail at the front desk?",
+        "tr": "Resepsiyonda posta var mı?",
+        "context": "Bir binada mektupların bırakıldığı yeri soruyorsun."
+      }
+    ]
+  }
+}

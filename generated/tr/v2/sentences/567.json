@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 567,
+  "sentence": {
+    "en": "My name is John Smith.",
+    "tr": "Benim adım John Smith.",
+    "context": "Kendini tanıt."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My name is John Smith.",
+        "tr": "Benim adım John Smith.",
+        "context": "Kendini tanıtırken adını ve soyadını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede ad söylerken be fiili (is) kullanılır. 'Benim' anlamındaki My başa gelir; ad ve soyad büyük harfle yazılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "name",
+            "description": "ad, isim."
+          },
+          {
+            "term": "is",
+            "description": "-dir; be fiilinin tekil hâli."
+          },
+          {
+            "term": "John",
+            "description": "John; bir erkek adı."
+          },
+          {
+            "term": "Smith",
+            "description": "Smith; bir soyadı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My name is Sarah Lee.",
+        "tr": "Benim adım Sarah Lee.",
+        "context": "Bir kadın olarak kendini tanıtıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "His name is John Smith.",
+        "tr": "Onun adı John Smith.",
+        "context": "Bir erkeği tanıtıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Her name is Anna Brown.",
+        "tr": "Onun adı Anna Brown.",
+        "context": "Bir kadını tanıtıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My first name is John.",
+        "tr": "Adım John.",
+        "context": "Biri soyadını değil, yalnızca adını soruyor."
+      },
+      {
+        "id": 5,
+        "en": "My last name is Smith.",
+        "tr": "Soyadım Smith.",
+        "context": "Bir görevli aile adını soruyor."
+      },
+      {
+        "id": 6,
+        "en": "Your name is on the list.",
+        "tr": "Adınız listede.",
+        "context": "Bir davette görevlisin; misafire kibarca söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The name is easy.",
+        "tr": "İsim kolay.",
+        "context": "Yabancı bir ismin söylenişinin zor olmadığını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My name is David.",
+        "tr": "Benim adım David.",
+        "context": "Yeni tanıştığın birine kendini tanıtıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What name is your reservation under?",
+        "tr": "Rezervasyonunuz hangi isimde?",
+        "context": "Otel resepsiyonunda misafire kibarca soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My name is on the card.",
+        "tr": "Adım kartın üzerinde yazıyor.",
+        "context": "Birine kartın sana ait olduğunu gösteriyorsun."
+      }
+    ]
+  }
+}

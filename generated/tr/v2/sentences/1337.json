@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1337,
+  "sentence": {
+    "en": "I stayed home because it was raining.",
+    "tr": "Evde kaldım çünkü yağmur yağıyordu.",
+    "context": "Neden dışarı çıkmadığını açıkla.",
+    "sourceWord": "because",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I stayed home",
+        "tr": "Evde kaldım",
+        "context": "Dışarı çıkmayıp evde kaldığını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "stayed, stay (kalmak) fiilinin geçmiş hâlidir; sonuna -ed eklenir. stay home 'evde kalmak' demektir; home kelimesinden önce başka bir kelime gerekmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "stayed",
+            "description": "kaldım; stay fiilinin geçmiş hâli."
+          },
+          {
+            "term": "home",
+            "description": "evde, ev."
+          }
+        ]
+      },
+      {
+        "sentence": "because it was raining.",
+        "tr": "çünkü yağmur yağıyordu",
+        "context": "Evde kalmanın nedenini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geçmişte süregelen zaman",
+          "tenseEn": "Past Continuous",
+          "reason": "was raining, o sırada süren bir olayı anlatır: yağmur yağıyordu. İngilizcede hava anlatılırken özne olarak it kullanılır; Türkçede bunun karşılığı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü; nedeni bildirir."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan boş özne; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "was",
+            "description": "is'in geçmiş hâli; -ing ile o sırada süren işi anlatır."
+          },
+          {
+            "term": "raining",
+            "description": "yağmur yağıyor; burada yağıyordu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I stayed home because I was tired.",
+        "tr": "Yorgun olduğum için evde kaldım.",
+        "context": "Neden dışarı çıkmadığını açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She stayed inside because it was cold.",
+        "tr": "Hava soğuk olduğu için içeride kaldı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We stayed home because it was snowing.",
+        "tr": "Kar yağdığı için evde kaldık.",
+        "context": "Birkaç kişiyle neden dışarı çıkmadığınızı açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He left early because he was sick.",
+        "tr": "Hasta olduğu için erken gitti.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I did not go out because it was raining.",
+        "tr": "Yağmur yağdığı için dışarı çıkmadım.",
+        "context": "Neden dışarıda olmadığını açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They stayed at home yesterday.",
+        "tr": "Dün evde kaldılar.",
+        "context": "Birkaç kişiden söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "It was raining all morning.",
+        "tr": "Bütün sabah yağmur yağıyordu.",
+        "context": "Geçmişteki bir sabahın havasını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I stayed home to rest.",
+        "tr": "Dinlenmek için evde kaldım.",
+        "context": "Evde kalma amacını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She was reading while it was raining.",
+        "tr": "Yağmur yağarken okuyordu.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We canceled the trip because it was raining.",
+        "tr": "Yağmur yağdığı için geziyi iptal ettik.",
+        "context": "Birkaç kişiyle verdiğiniz bir kararı anlatıyorsun."
+      }
+    ]
+  }
+}

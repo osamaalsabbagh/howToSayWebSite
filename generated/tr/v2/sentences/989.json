@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 989,
+  "sentence": {
+    "en": "What time does the store close?",
+    "tr": "Mağaza saat kaçta kapanıyor?",
+    "context": "Mağazanın kapanış saatini sor.",
+    "enSpeech": {
+      "en-US": {
+        "5": "cloze?"
+      },
+      "en-GB": {
+        "5": "cloze?"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What time does the store close",
+        "tr": "Mağaza saat kaçta kapanıyor",
+        "context": "Mağazanın her gün hangi saatte kapandığını sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Düzenli saatler ve programlar için İngilizcede fiil yalın kullanılır. does soruyu kurar; mağaza tek olduğu için do değil does gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "hangi; time ile birlikte saat kaçta demektir."
+          },
+          {
+            "term": "time",
+            "description": "saat, zaman."
+          },
+          {
+            "term": "does",
+            "description": "yardımcı kelime; tek bir şey için soru kurar, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "the",
+            "description": "belirli olanı gösterir; burada sözü edilen mağaza. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "store",
+            "description": "mağaza, dükkân."
+          },
+          {
+            "term": "close",
+            "description": "kapanmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What time does the bank close?",
+        "tr": "Banka saat kaçta kapanıyor?",
+        "context": "Bankaya yetişmek istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What time does the office close?",
+        "tr": "Ofis saat kaçta kapanıyor?",
+        "context": "Bir iş yerine gitmeyi planlıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What time does the restaurant open?",
+        "tr": "Restoran saat kaçta açılıyor?",
+        "context": "Yemeğe gitmek için açılış saatini öğrenmek istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What time does the last bus from the market leave?",
+        "tr": "Pazardan son otobüs saat kaçta kalkıyor?",
+        "context": "Pazar yerindesin ve dönüş için otobüs arıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What time does the final film of the evening start?",
+        "tr": "Akşamın son filmi saat kaçta başlıyor?",
+        "context": "Sinemanın akşam programına bakıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What time does the class end?",
+        "tr": "Ders saat kaçta bitiyor?",
+        "context": "Okulda ya da bir kursta dersin bitişini merak ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What time does the shop open after the lunch break?",
+        "tr": "Mağaza öğle arasından sonra saat kaçta açılıyor?",
+        "context": "Dükkân öğlen kapalı; tekrar ne zaman açılacağını merak ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What time does the train arrive?",
+        "tr": "Tren saat kaçta geliyor?",
+        "context": "İstasyonda birini karşılamayı bekliyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What time does work finish?",
+        "tr": "İş saat kaçta bitiyor?",
+        "context": "Mesainin bitiş saatini öğrenmek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What time does dinner start?",
+        "tr": "Akşam yemeği saat kaçta başlıyor?",
+        "context": "Bir davette ya da otelde yemeğin zamanını soruyorsun."
+      }
+    ]
+  }
+}

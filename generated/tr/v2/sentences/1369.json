@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1369,
+  "sentence": {
+    "en": "I am bored because there is nothing to do.",
+    "tr": "Sıkılıyorum, çünkü yapacak hiçbir şey yok.",
+    "context": "Boş geçen bir günde hâlini anlat.",
+    "sourceWord": "bored",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am bored",
+        "tr": "Sıkılıyorum",
+        "context": "Konuşanın şu anki duygusunu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir duyguyu anlatmak için am + bored kullanılır. Türkçede 'sıkılıyorum' bir fiildir; İngilizcede ise 'sıkılmış durumdayım' gibi kurulur."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmek zorundadır."
+          },
+          {
+            "term": "am",
+            "description": "-im; I ile kullanılır ve durumu kişiye bağlar."
+          },
+          {
+            "term": "bored",
+            "description": "sıkılmış; canı sıkılan kişiyi anlatır."
+          }
+        ]
+      },
+      {
+        "sentence": "because there is nothing to do.",
+        "tr": "çünkü yapacak hiçbir şey yok",
+        "context": "Sıkılmanın sebebini, yapacak bir şey olmamasını söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "because (çünkü) sebebi verir. there is bir şeyin var olduğunu anlatır; nothing ile birlikte olmadığını söyler: there is nothing = hiçbir şey yok."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü."
+          },
+          {
+            "term": "there",
+            "description": "is ile birlikte 'var' anlamı kurar; burada 'orada' demek değildir."
+          },
+          {
+            "term": "is",
+            "description": "var; there ile tek bir şey için kullanılır."
+          },
+          {
+            "term": "nothing",
+            "description": "hiçbir şey; olumsuzluğu kendisi taşır, ayrıca not gerekmez."
+          },
+          {
+            "term": "to",
+            "description": "yapılacak işi bağlar: nothing to do = yapacak hiçbir şey."
+          },
+          {
+            "term": "do",
+            "description": "yapmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am bored because the class is long.",
+        "tr": "Sıkılıyorum, çünkü ders uzun.",
+        "context": "Sıkılmanın sebebini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is bored at home.",
+        "tr": "Evde sıkılıyor.",
+        "context": "Bir kadından söz ediyorsun; hâlini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There is nothing to eat.",
+        "tr": "Yiyecek hiçbir şey yok.",
+        "context": "Evde yemek olmadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There is nothing to watch.",
+        "tr": "İzleyecek hiçbir şey yok.",
+        "context": "Uygun bir program bulamıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I am tired because there is too much work.",
+        "tr": "Yorgunum, çünkü çok fazla iş var.",
+        "context": "Yorgunluğunun sebebini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is bored because he is alone.",
+        "tr": "Sıkılıyor, çünkü yalnız.",
+        "context": "Bir erkekten söz ediyorsun; neden sıkıldığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We are bored today.",
+        "tr": "Bugün sıkılıyoruz.",
+        "context": "Bir grup olarak hâlinizi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need something to do.",
+        "tr": "Yapacak bir şeye ihtiyacım var.",
+        "context": "Bir uğraş arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The movie was boring.",
+        "tr": "Film sıkıcıydı.",
+        "context": "İzlediğin bir filmi değerlendiriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am bored, so I will go for a walk.",
+        "tr": "Sıkılıyorum, o yüzden yürüyüşe çıkacağım.",
+        "context": "Canın sıkıldı; ne yapacağını söylüyorsun."
+      }
+    ]
+  }
+}

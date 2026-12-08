@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "The barber whispered to his customer, \"This is the dumbest kid in the world. Watch while I prove it to you.\"",
+    "tr": "Berber müşterisine fısıldadı: “Bu, dünyanın en aptal çocuğu. Sana kanıtlarken izle.”",
+    "context": "Berber erkek müşterisiyle konuşuyor ve deneme planını anlatıyor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The barber whispered to his customer",
+        "tr": "Berber müşterisine fısıldadı",
+        "context": "Bu kısım berberin ne yaptığını ve müşteriye nasıl konuştuğunu anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "whispered kullanıldı, çünkü eylem hikâyede olup bitti (basit geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Hikâyede bilinen berberi gösteren kelime."
+          },
+          {
+            "term": "barber",
+            "description": "Berber."
+          },
+          {
+            "term": "whispered",
+            "description": "Fısıldadı, yani alçak sesle konuştu."
+          },
+          {
+            "term": "to",
+            "description": "-e, sözün kime yöneldiğini gösterir."
+          },
+          {
+            "term": "his",
+            "description": "Onun (erkek); müşterinin berbere ait olduğunu gösterir."
+          },
+          {
+            "term": "customer",
+            "description": "Müşteri."
+          }
+        ]
+      },
+      {
+        "sentence": "This is the dumbest kid in the world.",
+        "tr": "Bu, dünyanın en aptal çocuğu.",
+        "context": "Bu kısım berberin sözünü ve çocuk hakkındaki sert yargısını aktarır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is kullanıldı, çünkü berber çocuğu kendi görüşüne göre şu anki bir gerçekmiş gibi anlatıyor (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "Bu; oradaki çocuğu gösterir."
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir şeyi gösteren kelime."
+          },
+          {
+            "term": "dumbest",
+            "description": "Berbere göre en aptal."
+          },
+          {
+            "term": "kid",
+            "description": "Çocuk."
+          },
+          {
+            "term": "in",
+            "description": "-de, içinde."
+          },
+          {
+            "term": "the",
+            "description": "Tek olan dünyayı gösteren kelime."
+          },
+          {
+            "term": "world",
+            "description": "Dünya."
+          }
+        ]
+      },
+      {
+        "sentence": "Watch while I prove it to you.",
+        "tr": "Ben sana kanıtlarken izle.",
+        "context": "Bu kısım müşteriden, berberin yapacağı denemeyi izlemesini ister.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Watch emir kipidir; while I prove it izlerken ne olacağını açıklar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Watch",
+            "description": "İzle, seyret."
+          },
+          {
+            "term": "while",
+            "description": "-ken, sırasında."
+          },
+          {
+            "term": "I",
+            "description": "Ben; konuşan kişi."
+          },
+          {
+            "term": "prove",
+            "description": "Kanıtlamak."
+          },
+          {
+            "term": "it",
+            "description": "Onu; berberin çocuk hakkındaki sözünü gösterir."
+          },
+          {
+            "term": "to",
+            "description": "-e, karşısında."
+          },
+          {
+            "term": "you",
+            "description": "Sen; konuşulan kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The teacher whispered to her student.",
+        "tr": "Öğretmen öğrencisine fısıldadı.",
+        "context": "Geçmişte alçak sesle konuşmayı anlatmak için kullanılır; öğretmen kadın."
+      },
+      {
+        "id": 2,
+        "en": "This is the best answer in the class.",
+        "tr": "Bu, sınıftaki en iyi cevap.",
+        "context": "Bir şeyi güçlü bir üstünlükle anlatmak için kullanılır."
+      },
+      {
+        "id": 3,
+        "en": "Watch while I show you the trick.",
+        "tr": "Sana numarayı gösterirken izle.",
+        "context": "Birine küçük bir sihirbazlık oyununu göstermeden önce söylenir."
+      },
+      {
+        "id": 4,
+        "en": "The man whispered to his friend.",
+        "tr": "Adam arkadaşına fısıldadı.",
+        "context": "Kişinin sesini alçaltmak istediği bir durumda kullanılır; arkadaş erkek."
+      },
+      {
+        "id": 5,
+        "en": "This is the smallest room in the house.",
+        "tr": "Bu, evdeki en küçük oda.",
+        "context": "Bir grup içinde karşılaştırma yapmak için kullanılır."
+      },
+      {
+        "id": 6,
+        "en": "Watch while I open the box.",
+        "tr": "Ben kutuyu açarken izle.",
+        "context": "Şu anda olan bir şeye dikkat istemek için kullanılır."
+      },
+      {
+        "id": 7,
+        "en": "The barber spoke to his customer.",
+        "tr": "Berber müşterisiyle konuştu.",
+        "context": "Bir hizmet ortamında kullanılır; müşteri erkek."
+      },
+      {
+        "id": 8,
+        "en": "I can prove it to you.",
+        "tr": "Bunu sana kanıtlayabilirim.",
+        "context": "Bir kanıt sunarken kullanılır."
+      },
+      {
+        "id": 9,
+        "en": "This is the funniest story in the book.",
+        "tr": "Bu, kitaptaki en komik hikâye.",
+        "context": "Bir şeyin en dikkat çekici olduğunu söylemek için kullanılır."
+      },
+      {
+        "id": 10,
+        "en": "Please watch while I explain it.",
+        "tr": "Lütfen ben açıklarken izle.",
+        "context": "Uygulamalı bir açıklama yaparken kullanılır."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2843,
+  "sentence": {
+    "en": "The test was difficult.",
+    "tr": "Sınav zordu.",
+    "context": "Girdiğin sınavı değerlendir.",
+    "sourceWord": "test",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The test was difficult.",
+        "tr": "Sınav zordu.",
+        "context": "Bitmiş bir sınavın kolay olmadığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "was, is'in geçmiş hâlidir; sınav bitti ve o zamanki durumu anlatılıyor. Türkçe bunu '-du' ekiyle söyler, İngilizce ayrı bir kelimeyle (was)."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir sınavı gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "test",
+            "description": "sınav, test."
+          },
+          {
+            "term": "was",
+            "description": "-dı/-di; is'in geçmiş hâli."
+          },
+          {
+            "term": "difficult",
+            "description": "zor; kolay olmayan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The test was difficult.",
+        "tr": "Sınav zordu.",
+        "context": "Girdiğin bir sınavı değerlendiriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The test was easy.",
+        "tr": "Sınav kolaydı.",
+        "context": "Bitmiş bir sınavın sana nasıl geldiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The math test was difficult.",
+        "tr": "Matematik sınavı zordu.",
+        "context": "Hangi sınavın zor geçtiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The test was difficult, but I passed.",
+        "tr": "Sınav zordu ama geçtim.",
+        "context": "Sınavın zorluğunu ve sonucunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Was the test difficult?",
+        "tr": "Sınav zor muydu?",
+        "context": "Bir arkadaşına girdiği sınavı soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The test was not difficult.",
+        "tr": "Sınav zor değildi.",
+        "context": "Sınavın seni zorlamadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The final test was difficult.",
+        "tr": "Final sınavı zordu.",
+        "context": "Dönem sonundaki sınavı değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Everyone said the test was difficult.",
+        "tr": "Herkes sınavın zor olduğunu söyledi.",
+        "context": "Diğerlerinin sınav hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The test was difficult because it was long.",
+        "tr": "Sınav uzun olduğu için zordu.",
+        "context": "Sınavın neden zor olduğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I studied hard because the test was difficult.",
+        "tr": "Sınav zor olduğu için çok çalıştım.",
+        "context": "Zor bir sınava nasıl hazırlandığını anlatıyorsun."
+      }
+    ]
+  }
+}

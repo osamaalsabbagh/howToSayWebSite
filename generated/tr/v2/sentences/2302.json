@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2302,
+  "sentence": {
+    "en": "The test result came back positive.",
+    "tr": "Test sonucu pozitif çıktı.",
+    "context": "Tahlile gönderilen numunenin sonucu sana döndü; aranan şey bulundu.",
+    "sourceWord": "positive",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The test result came back positive.",
+        "tr": "Test sonucu pozitif çıktı.",
+        "context": "Tahlile gönderilen numunenin sonucu sana döndü; aranan şey bulundu.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Sonuç geçmişte geldi; come fiilinin düzensiz geçmiş hâli came kullanılır. came back birlikte \"sonuç çıktı, geri geldi\" demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir sonucu gösterir. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "test",
+            "description": "test, tahlil."
+          },
+          {
+            "term": "result",
+            "description": "sonuç."
+          },
+          {
+            "term": "came",
+            "description": "geldi; come fiilinin düzensiz geçmiş hâli."
+          },
+          {
+            "term": "back",
+            "description": "came ile birlikte sonucun laboratuvardan dönmesini, çıkmasını anlatır."
+          },
+          {
+            "term": "positive",
+            "description": "pozitif; aranan şeyin bulunduğunu gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The test result came back positive.",
+        "tr": "Test sonucu pozitif çıktı.",
+        "context": "Tahlil sonucunun aranan şeyi bulduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The test result came back negative.",
+        "tr": "Test sonucu negatif çıktı.",
+        "context": "Tahlilde aranan şeyin bulunmadığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We are waiting for the test result.",
+        "tr": "Test sonucunu bekliyoruz.",
+        "context": "Yanındakilerle bir tahlilin sonucunu beklediğinizi söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did the result come back today?",
+        "tr": "Sonuç bugün çıktı mı?",
+        "context": "Bir tahlilin sonucunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The lab sent the result this morning.",
+        "tr": "Laboratuvar sonucu bu sabah gönderdi.",
+        "context": "Sonucun nereden geldiğini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "A positive test result needs a follow-up.",
+        "tr": "Pozitif bir test sonucu takip gerektirir.",
+        "context": "Bu tür sonuçlardan sonra ne yapıldığını genel olarak anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Her blood test came back normal.",
+        "tr": "Kan tahlili normal çıktı.",
+        "context": "Bir kadının tahlil sonucunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The result was positive, so they repeated the test.",
+        "tr": "Sonuç pozitifti, bu yüzden testi tekrarladılar.",
+        "context": "Bir sonucun ardından yapılanı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The report showed a positive result.",
+        "tr": "Rapor pozitif bir sonuç gösterdi.",
+        "context": "Bir raporda yazanı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The test showed a positive result.",
+        "tr": "Test pozitif bir sonuç gösterdi.",
+        "context": "Bir tahlilin sonucunu anlatıyorsun."
+      }
+    ]
+  }
+}

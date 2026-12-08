@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2861,
+  "sentence": {
+    "en": "Close the door.",
+    "tr": "Kapıyı kapat.",
+    "context": "Birinden odadaki kapıyı kapatmasını iste.",
+    "sourceWord": "the",
+    "sourcePos": "definite article",
+    "enSpeech": {
+      "en-US": {
+        "0": "cloze"
+      },
+      "en-GB": {
+        "0": "cloze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Close the door.",
+        "tr": "Kapıyı kapat.",
+        "context": "Bu cümle, birinden bulunduğunuz yerdeki belli bir kapıyı kapatmasını isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Cümle bir emirdir; doğrudan fiille (Close) başlar ve özne söylenmez. Türkçede fiil sonda gelir, İngilizcede ise önce fiil, sonra nesne gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Close",
+            "description": "kapat; birinden bir şeyi kapatmasını ister."
+          },
+          {
+            "term": "the",
+            "description": "belli bir kapıyı gösterir; Türkçede 'kapıyı' sözündeki ekle karşılanır."
+          },
+          {
+            "term": "door",
+            "description": "kapı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Close the door.",
+        "tr": "Kapıyı kapat.",
+        "context": "Açık duran kapı için birine kısa bir emir veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please close the cupboard so the cat cannot get inside.",
+        "tr": "Lütfen dolabı kapat ki kedi içine giremesin.",
+        "context": "Birinden kedi yüzünden dolabı kapatmasını rica ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Close the door quietly.",
+        "tr": "Kapıyı sessizce kapat.",
+        "context": "Birine kapıyı nasıl kapatması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not close the door.",
+        "tr": "Kapıyı kapatma.",
+        "context": "Birine kapıyı açık bırakmasını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you close the door?",
+        "tr": "Kapıyı kapatabilir misin?",
+        "context": "Bir arkadaşından soru şeklinde kapıyı kapatmasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Close the window too.",
+        "tr": "Pencereyi de kapat.",
+        "context": "Birine kapatması gereken başka bir şeyi de söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Close the gate after the last visitor leaves.",
+        "tr": "Son ziyaretçi çıktıktan sonra kapıyı kapat.",
+        "context": "Birine kapıyı ne zaman kapatacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He closed the door.",
+        "tr": "Kapıyı kapattı.",
+        "context": "Bir erkeğin yaptığı şeyi anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The door is closed now.",
+        "tr": "Kapı şimdi kapalı.",
+        "context": "Kapının son durumunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Close the door because it is cold.",
+        "tr": "Kapıyı kapat, çünkü hava soğuk.",
+        "context": "Birinden kapıyı kapatmasını isterken sebebini de söylüyorsun."
+      }
+    ]
+  }
+}

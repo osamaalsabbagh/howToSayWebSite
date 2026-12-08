@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "sentence": {
+    "en": "No, I am just kidding.",
+    "tr": "Yok, sadece takılıyorum.",
+    "context": "Emily'ye az önceki sözünün ciddi olmadığını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No",
+        "tr": "Yok.",
+        "context": "Az önceki sözü kısaca reddediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Olumsuz bir cevap kelimesidir, zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır, olumsuzluk"
+          }
+        ]
+      },
+      {
+        "sentence": "I am just kidding",
+        "tr": "Sadece takılıyorum.",
+        "context": "Az önceki sözünün ciddi olmadığını şu an açıklıyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am kidding, konuşma anında süren bir davranışı anlatır; just ise anlamı yumuşatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "ben ile şu an süren durumu kurar"
+          },
+          {
+            "term": "just",
+            "description": "sadece, yalnızca"
+          },
+          {
+            "term": "kidding",
+            "description": "şaka yapmak, takılmak"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I am just joking",
+        "tr": "Yok, sadece şaka yapıyorum.",
+        "context": "Sözünün ciddi olmadığını açıklıyorsun; espri yaptığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am just asking",
+        "tr": "Sadece soruyorum.",
+        "context": "Doğrudan görünebilecek bir soruyu yumuşatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No, I am not angry",
+        "tr": "Yok, kızgın değilim.",
+        "context": "Duygun hakkındaki yanlış bir izlenimi düzeltiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I am just checking",
+        "tr": "Sadece kontrol ediyorum.",
+        "context": "Bir şeye hızlıca göz atıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "No, we are just waiting",
+        "tr": "Yok, sadece bekliyoruz.",
+        "context": "Arkadaşlarınla şu an ne yaptığınızı açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am just looking",
+        "tr": "Sadece bakıyorum.",
+        "context": "Mağazada satıcıya hemen bir şey almayacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No, she is just tired",
+        "tr": "Yok, o sadece yorgun.",
+        "context": "Bir kadının halini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I am just helping my friend",
+        "tr": "Sadece arkadaşıma yardım ediyorum.",
+        "context": "Orada olmanın sebebini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "No, this is just a test",
+        "tr": "Yok, bu sadece bir deneme.",
+        "context": "Birini, şeyin gerçek değil deneme amaçlı olduğunu söyleyerek rahatlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am just kidding about the color",
+        "tr": "Renk konusunda sadece şaka yapıyorum.",
+        "context": "Bir renk seçimi hakkındaki esprini açıklıyorsun."
+      }
+    ]
+  }
+}

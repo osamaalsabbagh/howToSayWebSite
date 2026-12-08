@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2842,
+  "sentence": {
+    "en": "I have a test tomorrow.",
+    "tr": "Yarın sınavım var.",
+    "context": "Ertesi gün bilgini ölçecek bir değerlendirme olduğunu söyle.",
+    "sourceWord": "test",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a test tomorrow.",
+        "tr": "Yarın sınavım var.",
+        "context": "Ertesi gün bir sınava gireceğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have, önceden belirlenmiş bir şeyin olduğunu anlatır; tomorrow ileriyi gösterse de İngilizce burada yalın have der. Türkçe bunu '-im var' ile söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada '-im var' anlamında."
+          },
+          {
+            "term": "a",
+            "description": "bir; belli olmayan tek bir şey için."
+          },
+          {
+            "term": "test",
+            "description": "sınav, test."
+          },
+          {
+            "term": "tomorrow",
+            "description": "yarın."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a test tomorrow.",
+        "tr": "Yarın sınavım var.",
+        "context": "Yaklaşan bir sınavından söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She has a test next week.",
+        "tr": "Gelecek hafta sınavı var.",
+        "context": "Bir kadının yaklaşan sınavını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We have an English test tomorrow.",
+        "tr": "Yarın İngilizce sınavımız var.",
+        "context": "Yanındakilerle yarınki sınavınızın hangi dersten olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have a math test in the morning.",
+        "tr": "Sabah matematik sınavım var.",
+        "context": "Sınavının ne zaman ve hangi dersten olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I do not have a test tomorrow.",
+        "tr": "Yarın sınavım yok.",
+        "context": "Yarın sınava girmeyeceğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have a test tomorrow?",
+        "tr": "Yarın sınavın var mı?",
+        "context": "Bir arkadaşına yarınki durumunu soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He has a difficult test tomorrow.",
+        "tr": "Yarın zor bir sınavı var.",
+        "context": "Bir erkeğin yaklaşan sınavını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have to study because I have a test tomorrow.",
+        "tr": "Yarın sınavım olduğu için ders çalışmak zorundayım.",
+        "context": "Neden ders çalışacağını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The students have a test after lunch.",
+        "tr": "Öğrencilerin öğle yemeğinden sonra sınavı var.",
+        "context": "Öğrencilerin sınav saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am worried because I have a test tomorrow.",
+        "tr": "Yarın sınavım olduğu için endişeliyim.",
+        "context": "Yaklaşan sınav yüzünden hissettiğini anlatıyorsun."
+      }
+    ]
+  }
+}

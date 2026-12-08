@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 1678,
+  "sentence": {
+    "en": "My best friend lives next door.",
+    "tr": "En yakın arkadaşım yan evde oturuyor.",
+    "context": "Arkadaşının evinin seninkinin hemen bitişiğinde olduğunu söyle.",
+    "sourceWord": "friend",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "3": "livz"
+      },
+      "en-GB": {
+        "3": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My best friend lives next door.",
+        "tr": "En yakın arkadaşım yan evde oturuyor.",
+        "context": "En yakın arkadaşının evinin, senin evinin hemen yanında olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Süren bir durumu anlattığı için live kullanılır ve tek kişiden söz edildiği için lives olur. next door birlikte 'yan ev' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "best",
+            "description": "en iyi; arkadaş için 'en yakın' demektir."
+          },
+          {
+            "term": "friend",
+            "description": "arkadaş; erkek ya da kadın olabilir."
+          },
+          {
+            "term": "lives",
+            "description": "oturuyor, yaşıyor; tek kişiden söz edilince live fiiline -s eklenir."
+          },
+          {
+            "term": "next",
+            "description": "yanındaki; door ile birlikte 'yan ev' demektir."
+          },
+          {
+            "term": "door",
+            "description": "kapı; next ile birlikte 'yan ev' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My sister lives next door.",
+        "tr": "Kız kardeşim yan evde oturuyor.",
+        "context": "Ailenden birinin evinin yerini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "His best friend lives nearby.",
+        "tr": "Onun en yakın arkadaşı yakınlarda oturuyor.",
+        "context": "Bir erkekten ve onun arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The teacher lives next door.",
+        "tr": "Öğretmen yan evde oturuyor.",
+        "context": "Komşunu tanıtıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My friend visits me every day.",
+        "tr": "Arkadaşım her gün beni ziyaret ediyor.",
+        "context": "Bir arkadaşınla görüşmelerinizi anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We are next door neighbors.",
+        "tr": "Kapı komşusuyuz.",
+        "context": "Biriyle evlerinizin yan yana olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She lives across the street.",
+        "tr": "Sokağın karşısında oturuyor.",
+        "context": "Bir kadının evinin yerini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My best friend is very kind.",
+        "tr": "En yakın arkadaşım çok iyi kalpli.",
+        "context": "En yakın arkadaşını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They moved next door last month.",
+        "tr": "Geçen ay yan eve taşındılar.",
+        "context": "Yeni komşularından söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I can walk to my friend's house.",
+        "tr": "Arkadaşımın evine yürüyerek gidebilirim.",
+        "context": "Arkadaşının evinin uzaklığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The next door house is quiet.",
+        "tr": "Yan ev sessiz.",
+        "context": "Komşu evi anlatıyorsun."
+      }
+    ]
+  }
+}

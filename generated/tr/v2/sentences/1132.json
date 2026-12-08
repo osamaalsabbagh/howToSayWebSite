@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1132,
+  "sentence": {
+    "en": "Homework is due tomorrow.",
+    "tr": "Ev ödevinin teslimi yarın.",
+    "context": "Bir arkadaşına, öğretmenin belirlediği teslim gününün yarın olduğunu hatırlat; yarın başlanacak değil, teslim edilecek."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Homework is due tomorrow",
+        "tr": "Ev ödevinin teslimi yarın",
+        "context": "Bir arkadaşına, öğretmenin belirlediği teslim gününün yarın olduğunu hatırlat; yarın başlanacak değil, teslim edilecek.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "due 'teslim edilmesi gereken' demektir. Türkçede 'olmak' fiili söylenmez ama İngilizcede is gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Homework",
+            "description": "ev ödevi."
+          },
+          {
+            "term": "is",
+            "description": "olmak; burada bir zamanı bildirir."
+          },
+          {
+            "term": "due",
+            "description": "teslim edilmesi gereken; teslim zamanı gelmiş."
+          },
+          {
+            "term": "tomorrow",
+            "description": "yarın."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The assignment is due tomorrow.",
+        "tr": "Ödevin teslimi yarın.",
+        "context": "Birine teslim gününü hatırlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The project is due next week.",
+        "tr": "Projenin teslimi gelecek hafta.",
+        "context": "Bir projenin teslim zamanını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Homework is due on Friday.",
+        "tr": "Ev ödevinin teslimi cuma günü.",
+        "context": "Belirli bir teslim gününü söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The paper is due today.",
+        "tr": "Yazılı ödevin teslimi bugün.",
+        "context": "Yazılı bir ödevden söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Our homework is due after class.",
+        "tr": "Ev ödevimizin teslimi dersten sonra.",
+        "context": "Ödevin teslim zamanını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The report is due tomorrow morning.",
+        "tr": "Raporun teslimi yarın sabah.",
+        "context": "Teslim zamanını daha kesin söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Your work is due at noon.",
+        "tr": "Çalışmanın teslimi öğlen.",
+        "context": "Bir öğrenciye teslim saatini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The form is due tomorrow.",
+        "tr": "Formun teslimi yarın.",
+        "context": "İstenen bir belgeden söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The reading assignment is due tonight.",
+        "tr": "Okuma ödevinin teslimi bu akşam.",
+        "context": "Bir okuma görevinden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The final draft is due soon.",
+        "tr": "Son taslağın teslimi yakında.",
+        "context": "Teslim günü yaklaşıyor."
+      }
+    ]
+  }
+}

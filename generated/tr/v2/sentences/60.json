@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 60,
+  "sentence": {
+    "en": "I am sorry, we are sold out.",
+    "tr": "Üzgünüm, hepsi tükendi.",
+    "context": "Bir mağaza çalışanı olarak müşteriye ürünün kalmadığını kibarca ve özür dileyerek bildir."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am sorry",
+        "tr": "Üzgünüm",
+        "context": "Kötü bir haberi vermeden önce kibarca özür dilemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "I am sorry kalıplaşmış bir özür sözüdür; Türkçedeki 'Üzgünüm' ya da 'Kusura bakmayın' gibi kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; özür dileyen kişi."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; kişiyi duygusuna bağlar."
+          },
+          {
+            "term": "sorry",
+            "description": "üzgün; özür dilerken kullanılır."
+          }
+        ]
+      },
+      {
+        "sentence": "we are sold out",
+        "tr": "hepsi tükendi",
+        "context": "Asıl haberi, yani ürünün hiç kalmadığını bildirir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Satıcı mağaza adına we der; are sold out şu anki durumu anlatır: her şey satıldı, hiç kalmadı. Türkçede 'tükendi' geçmiş gibi söylenir, İngilizcede ise şimdiki durum anlatılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; burada satıcı kendini ve mağazayı kastediyor."
+          },
+          {
+            "term": "are",
+            "description": "we ile kullanılır; kişileri durumlarına bağlar."
+          },
+          {
+            "term": "sold",
+            "description": "satılmış; out ile birlikte 'tükenmiş' anlamı verir."
+          },
+          {
+            "term": "out",
+            "description": "sold ile birlikte malın hiç kalmadığını gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am sorry, the tickets are sold out.",
+        "tr": "Üzgünüm, biletler tükendi.",
+        "context": "Gişede bir müşteriye kötü haberi veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am sorry, this size is sold out.",
+        "tr": "Üzgünüm, bu beden tükendi.",
+        "context": "Mağazada bir müşteri bir pantolon soruyor."
+      },
+      {
+        "id": 3,
+        "en": "We are sold out of coffee.",
+        "tr": "Kahvemiz tükendi.",
+        "context": "Kafede çalışıyorsun; müşteri sipariş vermek istiyor."
+      },
+      {
+        "id": 4,
+        "en": "The blue bag is sold out.",
+        "tr": "Mavi çanta tükendi.",
+        "context": "Bir müşteri vitrindeki rengi soruyor."
+      },
+      {
+        "id": 5,
+        "en": "I am sorry, the room is not available.",
+        "tr": "Üzgünüm, oda müsait değil.",
+        "context": "Otel resepsiyonunda bir misafire bilgi veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We are out of bread.",
+        "tr": "Ekmeğimiz kalmadı.",
+        "context": "Fırında çalışıyorsun; akşam saatleri."
+      },
+      {
+        "id": 7,
+        "en": "I am sorry, the last one is gone.",
+        "tr": "Üzgünüm, sonuncusu da gitti.",
+        "context": "Bir müşteri, az önce başkasının aldığı ürünü soruyor."
+      },
+      {
+        "id": 8,
+        "en": "The show is sold out tonight.",
+        "tr": "Bu akşamki gösteri kapalı gişe.",
+        "context": "Tiyatroda biri son dakika bileti arıyor."
+      },
+      {
+        "id": 9,
+        "en": "I am sorry, we do not have any more.",
+        "tr": "Üzgünüm, başka kalmadı.",
+        "context": "Bir müşteri bir ürünün daha olup olmadığını soruyor."
+      },
+      {
+        "id": 10,
+        "en": "The hotel is full tonight.",
+        "tr": "Otel bu gece dolu.",
+        "context": "Resepsiyonda bir yolcuya boş oda olmadığını söylüyorsun."
+      }
+    ]
+  }
+}

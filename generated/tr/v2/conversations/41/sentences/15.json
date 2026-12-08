@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Wow, I have to go right now or I might miss my appointment.",
+    "tr": "Vay canına, hemen şimdi gitmem lazım, yoksa randevumu kaçırabilirim.",
+    "context": "Gerçek saati öğrenince acele ediyorsun; geç kalırsan randevunu kaçırma ihtimali var."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Wow, I have to go right now",
+        "tr": "Vay canına, hemen şimdi gitmem lazım,",
+        "context": "Saat yüzünden çok acele ettiğini gösteriyorsun; gitmek zorundasın.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "have to bir zorunluluğu anlatır; right now hemen anlamı katar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Wow",
+            "description": "vay (şaşkınlık)"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "have",
+            "description": "have to ile zorunda olmak"
+          },
+          {
+            "term": "to",
+            "description": "fiili bağlar"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "right",
+            "description": "hemen, tam"
+          },
+          {
+            "term": "now",
+            "description": "şimdi"
+          }
+        ]
+      },
+      {
+        "sentence": "or I might miss my appointment.",
+        "tr": "yoksa randevumu kaçırabilirim.",
+        "context": "Hemen gitmezsen olabilecek sonucu söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "might bir ihtimali anlatır, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "or",
+            "description": "yoksa, veya"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "might",
+            "description": "-abilirim (ihtimal)"
+          },
+          {
+            "term": "miss",
+            "description": "kaçırmak"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "appointment",
+            "description": "randevu"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have to leave right now or I might miss the bus.",
+        "tr": "Hemen çıkmam lazım, yoksa otobüsü kaçırabilirim.",
+        "context": "Bir randevu ya da otobüs yüzünden acele ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "We have to hurry or we might miss the train.",
+        "tr": "Acele etmemiz lazım, yoksa treni kaçırabiliriz.",
+        "context": "Ailenle istasyondasınız ve vakit az."
+      },
+      {
+        "id": 3,
+        "en": "I have to go now. My mother is waiting.",
+        "tr": "Şimdi gitmem lazım. Annem bekliyor.",
+        "context": "Annen seni arabada bekliyor; arkadaşına veda ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You might miss the start of the match.",
+        "tr": "Maçın başlangıcını kaçırabilirsin.",
+        "context": "Erkek kardeşin hâlâ giyiniyor, maç birazdan başlıyor."
+      },
+      {
+        "id": 5,
+        "en": "Do you have to leave right now?",
+        "tr": "Hemen gitmen mi lazım?",
+        "context": "Misafir arkadaşın aniden kalkıyor; biraz daha kalmasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She does not have to go yet.",
+        "tr": "Onun henüz gitmesi gerekmiyor.",
+        "context": "Dersine daha vakti olan bir kadın arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hurry up, or you might miss your flight.",
+        "tr": "Acele et, yoksa uçağını kaçırabilirsin.",
+        "context": "Havalimanında oyalanan arkadaşını uyarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I missed my appointment this morning.",
+        "tr": "Bu sabah randevumu kaçırdım.",
+        "context": "Fazla uyuduğun için ne olduğunu arkadaşına anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He has to leave early or he might miss the prayer.",
+        "tr": "Erken çıkması lazım, yoksa namazı kaçırabilir.",
+        "context": "Camiye gitmek için toplantıdan erken çıkan bir erkek iş arkadaşını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Wow, it is late. I might miss dinner.",
+        "tr": "Vay, geç olmuş. Akşam yemeğini kaçırabilirim.",
+        "context": "İşte geç kaldın ve saate bakıyorsun."
+      }
+    ]
+  }
+}

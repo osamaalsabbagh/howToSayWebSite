@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 3090,
+  "sentence": {
+    "en": "What is your name and where are you from?",
+    "tr": "Adın ne ve nerelisin?",
+    "context": "Yeni tanıştığın birine adını ve nereden geldiğini sor.",
+    "sourceWord": "what",
+    "sourcePos": "pron./det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your name",
+        "tr": "Adın ne",
+        "context": "Yeni tanıştığın birine adını sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soruda önce soru kelimesi, sonra is gelir: What is your name? İngilizcede is söylenmek zorunda; Türkçede adın ne demek yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne."
+          },
+          {
+            "term": "is",
+            "description": "olmak; soruda your name'den önce gelir."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "name",
+            "description": "ad, isim."
+          }
+        ]
+      },
+      {
+        "sentence": "and where are you from?",
+        "tr": "ve nerelisin?",
+        "context": "Aynı kişiye nereli olduğunu da sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soruda are, you'dan önce gelir: where are you from. from ise cümlenin sonunda kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve."
+          },
+          {
+            "term": "where",
+            "description": "nere, nerede."
+          },
+          {
+            "term": "are",
+            "description": "olmak; soruda you'dan önce gelir."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          },
+          {
+            "term": "from",
+            "description": "-den; where ile birlikte nereden, nereli demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your name and where are you from?",
+        "tr": "Adın ne ve nerelisin?",
+        "context": "Yeni tanıştığın birine adını ve memleketini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What name should I write on the parcel?",
+        "tr": "Kolinin üstüne hangi adı yazmalıyım?",
+        "context": "Bir paket göndermeden önce alıcının adını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What would you like us to know about your hometown?",
+        "tr": "Memleketin hakkında neyi bilmemizi istersin?",
+        "context": "Bir arkadaşını yanındakilere memleketini anlatmaya davet ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What is your name and what do you do?",
+        "tr": "Adın ne ve ne iş yapıyorsun?",
+        "context": "Yeni tanıştığın birine adını ve işini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What is her name and where is she from?",
+        "tr": "Onun adı ne ve nereli?",
+        "context": "Bir kadının adını ve memleketini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What is his name and where is he from?",
+        "tr": "Onun adı ne ve nereli?",
+        "context": "Bir erkeğin adını ve memleketini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My name is Omar, and I am from Jordan.",
+        "tr": "Adım Omar ve Ürdün'denim.",
+        "context": "Kendini tanıtıp adını ve memleketini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Her name is Lina, and she is from Egypt.",
+        "tr": "Adı Lina ve Mısır'dan.",
+        "context": "Bir kadını tanıtıp adını ve memleketini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please tell me your name and where you are from.",
+        "tr": "Lütfen bana adınızı ve nereli olduğunuzu söyleyin.",
+        "context": "Tanımadığın birinden kibarca bilgi istiyorsun; ona siz diye sesleniyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I asked him his name and where he was from.",
+        "tr": "Ona adını ve nereli olduğunu sordum.",
+        "context": "Bir erkekle tanışırken ona ne sorduğunu anlatıyorsun."
+      }
+    ]
+  }
+}

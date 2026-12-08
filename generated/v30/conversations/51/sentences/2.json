@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Really? You ate a sandwich two hours ago.",
+    "ar": "حقًا؟ أنت أكلت شطيرة قبل ساعتين.",
+    "context": "الزوجة تذكره بأنه تناول طعامًا قريبًا لتقلل من مبالغته في الشكوى."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "ar": "حقًا؟",
+        "context": "تعجب من مبالغته. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة استفهامية مختصرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "حقًا"
+          }
+        ]
+      },
+      {
+        "sentence": "You ate a sandwich two hours ago.",
+        "ar": "أكلت شطيرة قبل ساعتين.",
+        "context": "تذكره بأنه أكل مؤخرًا.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم ate مع ago لحدث مكتمل في الماضي القريب."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "ate",
+            "description": "أكلت في الماضي"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "sandwich",
+            "description": "شطيرة"
+          },
+          {
+            "term": "two",
+            "description": "اثنان"
+          },
+          {
+            "term": "hours",
+            "description": "ساعات"
+          },
+          {
+            "term": "ago",
+            "description": "منذ"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? You ate breakfast two hours ago.",
+        "ar": "حقًا؟ لقد أكلت الإفطار قبل ساعتين.",
+        "context": "تقال لتذكير شخص بأنه أكل مؤخرًا."
+      },
+      {
+        "id": 2,
+        "en": "Really? You called him ten minutes ago.",
+        "ar": "حقًا؟ أنت اتصلت به قبل عشر دقائق.",
+        "context": "صديقك يقول إنه سيتصل بأخيه مرة أخرى لأنه اشتاق إليه، فتتعجب."
+      },
+      {
+        "id": 3,
+        "en": "Really? You woke up an hour ago.",
+        "ar": "حقًا؟ أنت استيقظت قبل ساعة.",
+        "context": "أخوك يقول إنه متعب ويريد أن ينام مرة أخرى، فتذكّره بأنه استيقظ قريبًا."
+      },
+      {
+        "id": 4,
+        "en": "Really? We had lunch an hour ago.",
+        "ar": "حقًا؟ نحن تناولنا الغداء قبل ساعة.",
+        "context": "ابنك يطلب وجبة خفيفة بعد وقت قصير من غداء العائلة."
+      },
+      {
+        "id": 5,
+        "en": "Really? He bought a new phone last month.",
+        "ar": "حقًا؟ هو اشترى هاتفًا جديدًا الشهر الماضي.",
+        "context": "زميلك يخبرك أن أخاه يريد هاتفًا جديدًا مرة أخرى، فتتعجب."
+      },
+      {
+        "id": 6,
+        "en": "Really? You drank two cups of coffee this morning.",
+        "ar": "حقًا؟ أنت شربت كوبين من القهوة هذا الصباح.",
+        "context": "زميلك في العمل يريد كوب قهوة ثالثًا قبل الظهر."
+      },
+      {
+        "id": 7,
+        "en": "Did you really eat a pizza an hour ago?",
+        "ar": "هل أنت فعلًا أكلت بيتزا قبل ساعة؟",
+        "context": "صديقك يقول إنه جائع جدًا، فتسأله متعجبًا عن البيتزا التي أكلها قبل قليل."
+      },
+      {
+        "id": 8,
+        "en": "Really? You washed the car three days ago.",
+        "ar": "حقًا؟ أنت غسلت السيارة قبل ثلاثة أيام.",
+        "context": "أبوك يقول إن السيارة متسخة ويريد غسلها مرة أخرى."
+      },
+      {
+        "id": 9,
+        "en": "Really? You took a break twenty minutes ago.",
+        "ar": "حقًا؟ أنت أخذت استراحة قبل عشرين دقيقة.",
+        "context": "مدير يتعجب من موظف يطلب استراحة أخرى بعد وقت قصير."
+      },
+      {
+        "id": 10,
+        "en": "Really? The children had dinner an hour ago.",
+        "ar": "حقًا؟ الأطفال تناولوا العشاء قبل ساعة.",
+        "context": "صديقك يقول إن أطفاله يطلبون الطعام، فتتعجب لأنهم أكلوا قبل قليل."
+      }
+    ]
+  }
+}

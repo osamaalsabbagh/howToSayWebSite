@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Do you feel nervous when you speak English slowly?",
+    "tr": "İngilizceyi yavaş konuştuğunda gergin hissediyor musun?",
+    "context": "Bir arkadaşına, İngilizceyi yavaş konuşurken gerginlik duyup duymadığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you feel nervous",
+        "tr": "Gergin hissediyor musun",
+        "context": "Bu kısım kişinin genel ya da her zamanki duygusunu sorar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Do, genel ya da tekrarlanan bir duyguyu soran geniş zamanlı bir soruyu başlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "Geniş zamanda soru ya da olumsuzluk kurmaya yarayan yardımcı sözcük; tek başına anlamı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "Sen ya da seni; cümledeki yerine göre."
+          },
+          {
+            "term": "feel",
+            "description": "Hissetmek."
+          },
+          {
+            "term": "nervous",
+            "description": "Gergin, tedirgin."
+          }
+        ]
+      },
+      {
+        "sentence": "when you speak English slowly",
+        "tr": "İngilizceyi yavaş konuştuğunda",
+        "context": "Bu kısım duygunun ortaya çıktığı durumu belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "speak geniş zamandadır, çünkü cümle konuşurken tekrar tekrar yaşanan genel bir durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "-dığında, -dığı zaman."
+          },
+          {
+            "term": "you",
+            "description": "Sen ya da seni; cümledeki yerine göre."
+          },
+          {
+            "term": "speak",
+            "description": "Konuşmak."
+          },
+          {
+            "term": "English",
+            "description": "İngilizce."
+          },
+          {
+            "term": "slowly",
+            "description": "Yavaş, yavaşça."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I speak slowly when I explain ideas.",
+        "tr": "Fikirleri açıklarken yavaş konuşurum.",
+        "context": "Konuşmada bilerek açık olmayı anlatmak için."
+      },
+      {
+        "id": 2,
+        "en": "She pauses before important words.",
+        "tr": "Önemli kelimelerden önce durur.",
+        "context": "Kelimelerini özenle seçen bir kadın konuşmacıyı anlatmak için."
+      },
+      {
+        "id": 3,
+        "en": "Slow speech can sound confident.",
+        "tr": "Yavaş konuşma kendinden emin görünebilir.",
+        "context": "Yavaşlığın zayıflık olduğu fikrini düzeltmek için."
+      },
+      {
+        "id": 4,
+        "en": "The speaker made his message clear.",
+        "tr": "Konuşmacı mesajını açık hale getirdi.",
+        "context": "Düzenli bir konuşmanın etkisini anlatmak için; konuşmacı bir erkek."
+      },
+      {
+        "id": 5,
+        "en": "People need time to understand ideas.",
+        "tr": "İnsanların fikirleri anlamak için zamana ihtiyacı var.",
+        "context": "Dinleyicinin zamana ihtiyacı olduğunu açıklamak için."
+      },
+      {
+        "id": 6,
+        "en": "Clear words help the audience listen.",
+        "tr": "Net kelimeler dinleyicilerin dinlemesine yardım eder.",
+        "context": "Açıklığın faydasını anlatırken."
+      },
+      {
+        "id": 7,
+        "en": "Do you feel calm when you speak slowly?",
+        "tr": "Yavaş konuştuğunda sakin hissediyor musun?",
+        "context": "Konuşurken hissedilen duyguyu sormak için."
+      },
+      {
+        "id": 8,
+        "en": "Wise leaders often speak with control.",
+        "tr": "Bilge liderler genelde kontrollü konuşur.",
+        "context": "Ölçülü bir konuşma tarzını anlatmak için."
+      },
+      {
+        "id": 9,
+        "en": "This does not make you weak.",
+        "tr": "Bu seni zayıf yapmaz.",
+        "context": "Yavaşlığı kusur sanan birini rahatlatmak için."
+      },
+      {
+        "id": 10,
+        "en": "Your message becomes stronger with clarity.",
+        "tr": "Mesajın açıklıkla daha güçlü hale gelir.",
+        "context": "Mesajın gücünü açıklığa bağlamak için."
+      }
+    ]
+  }
+}

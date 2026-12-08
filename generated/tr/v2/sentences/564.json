@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 564,
+  "sentence": {
+    "en": "My father has been there.",
+    "tr": "Babam orada bulundu.",
+    "context": "Konuşulan şehri babanın daha önce gidip gördüğünü söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My father has been there.",
+        "tr": "Babam orada bulundu.",
+        "context": "Konuşulan bir yeri babanın daha önce gidip gördüğünü söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "Tek bir kişi (My father) için have yerine has kullanılır. has been there, bir yere hayatta en az bir kez gidip gelmeyi anlatır; ne zaman olduğu söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "father",
+            "description": "baba."
+          },
+          {
+            "term": "has",
+            "description": "yardımcı kelime; tek kişi için have yerine kullanılır."
+          },
+          {
+            "term": "been",
+            "description": "bulunmuş; be fiilinin bu yapıdaki hâli."
+          },
+          {
+            "term": "there",
+            "description": "orada, oraya."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My mother has been there.",
+        "tr": "Annem orada bulundu.",
+        "context": "Konuşulan şehri annen daha önce gidip görmüş."
+      },
+      {
+        "id": 2,
+        "en": "My father has been to London.",
+        "tr": "Babam Londra'ya gitti.",
+        "context": "Babanın seyahat deneyiminden söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She has been there before.",
+        "tr": "Daha önce oraya gitti.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He has been to that office.",
+        "tr": "O ofise gitti.",
+        "context": "Bir erkekten söz ediyorsun; uzaktaki ofisi gösteriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My father has not been there.",
+        "tr": "Babam oraya gitmedi.",
+        "context": "Konuşulan yeri baban hiç görmemiş."
+      },
+      {
+        "id": 6,
+        "en": "Has your father been there?",
+        "tr": "Baban oraya gitti mi?",
+        "context": "Arkadaşına babasının konuşulan yeri görüp görmediğini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My uncle has been there.",
+        "tr": "Amcam orada bulundu.",
+        "context": "Konuşulan şehri amcan daha önce gidip görmüş."
+      },
+      {
+        "id": 8,
+        "en": "My father has been here.",
+        "tr": "Babam buraya geldi.",
+        "context": "Gezdiğin yeri baban daha önce görmüş."
+      },
+      {
+        "id": 9,
+        "en": "They have been there.",
+        "tr": "Orada bulundular.",
+        "context": "Birkaç kişinin konuşulan yeri daha önce gördüğünü söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My brother has been there twice.",
+        "tr": "Erkek kardeşim oraya iki kez gitti.",
+        "context": "Konuşulan şehri erkek kardeşin iki kez görmüş."
+      }
+    ]
+  }
+}

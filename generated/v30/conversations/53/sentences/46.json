@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 46,
+  "sentence": {
+    "en": "Did they say why the car did not start?",
+    "ar": "هل قالوا لماذا لم تقلع السيارة؟",
+    "context": "يسأل عن سبب تعطل السيارة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Did they say",
+        "ar": "هل قالوا؟",
+        "context": "يسأل إن كان الجيران ذكروا السبب.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم Did say للسؤال عن قول سابق."
+        },
+        "wordMeanings": [
+          {
+            "term": "Did",
+            "description": "أداة سؤال للماضي"
+          },
+          {
+            "term": "they",
+            "description": "هم"
+          },
+          {
+            "term": "say",
+            "description": "يقولون"
+          }
+        ]
+      },
+      {
+        "sentence": "why the car did not start?",
+        "ar": "لماذا لم تعمل السيارة؟",
+        "context": "يسأل عن سبب تعطل السيارة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم did not start لنفي عمل السيارة في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "why",
+            "description": "لماذا"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "car",
+            "description": "سيارة"
+          },
+          {
+            "term": "did",
+            "description": "أداة نفي أو سؤال في الماضي"
+          },
+          {
+            "term": "not",
+            "description": "للنفي"
+          },
+          {
+            "term": "start",
+            "description": "تعمل أو تبدأ"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Did they say why the car did not start?",
+        "ar": "هل قالوا لماذا لم تعمل السيارة؟",
+        "context": "تقال للسؤال عن سبب عطل."
+      },
+      {
+        "id": 2,
+        "en": "Did they say why the train was late?",
+        "ar": "هل قالوا لماذا تأخر القطار؟",
+        "context": "تسأل صديقك العائد من المحطة إن كان الموظفون قد ذكروا سبب التأخير."
+      },
+      {
+        "id": 3,
+        "en": "Did the doctor say why you feel tired?",
+        "ar": "هل قال الطبيب لماذا تشعرين بالتعب؟",
+        "context": "تسأل أمك بعد عودتها من الطبيب إن كان قد شرح لها سبب تعبها."
+      },
+      {
+        "id": 4,
+        "en": "Did your sister say why she did not come?",
+        "ar": "هل قالت أختك لماذا لم تأتِ؟",
+        "context": "تسأل صديقتك عن سبب غياب أختها عن الدعوة."
+      },
+      {
+        "id": 5,
+        "en": "They did not say why the shop was closed.",
+        "ar": "هم لم يقولوا لماذا كان المتجر مغلقًا.",
+        "context": "تخبر زوجتك أن العاملين أمام المتجر المغلق لم يذكروا السبب."
+      },
+      {
+        "id": 6,
+        "en": "Did your father say why he was angry?",
+        "ar": "هل قال أبوك لماذا كان غاضبًا؟",
+        "context": "تسأل صديقك إن كان أبوه قد أخبره بسبب غضبه."
+      },
+      {
+        "id": 7,
+        "en": "Did they say why the lights went out?",
+        "ar": "هل قالوا لماذا انطفأت الأضواء؟",
+        "context": "انقطعت الكهرباء فتسأل زوجتك إن كانت شركة الكهرباء قد ذكرت السبب."
+      },
+      {
+        "id": 8,
+        "en": "Did the teacher say why the class was canceled?",
+        "ar": "هل قال المعلم لماذا أُلغي الدرس؟",
+        "context": "تسأل ابنك العائد مبكرًا من المدرسة عن سبب إلغاء الدرس."
+      },
+      {
+        "id": 9,
+        "en": "Did the mechanic say why the engine makes that noise?",
+        "ar": "هل قال الميكانيكي لماذا يصدر المحرك ذلك الصوت؟",
+        "context": "أخذت زوجتك السيارة إلى الورشة فتسألها عن سبب الصوت الغريب في المحرك."
+      },
+      {
+        "id": 10,
+        "en": "Did the neighbors say why there is no water today?",
+        "ar": "هل قال الجيران لماذا لا يوجد ماء اليوم؟",
+        "context": "انقطع الماء عن البناية فتسأل زوجتك إن كان الجيران يعرفون السبب."
+      }
+    ]
+  }
+}

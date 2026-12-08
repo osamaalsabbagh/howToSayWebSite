@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 2673,
+  "sentence": {
+    "en": "The son lives with his parents.",
+    "tr": "Oğul, anne babasıyla yaşıyor.",
+    "context": "Bir ailedeki erkek çocuğun nerede yaşadığını anlat.",
+    "sourceWord": "son",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "livz"
+      },
+      "en-GB": {
+        "2": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The son lives with his parents.",
+        "tr": "Oğul, anne babasıyla yaşıyor.",
+        "context": "Bir ailedeki erkek çocuğun kiminle oturduğunu anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Süren, sabit bir durum anlatıldığı için yalın hâl kullanılır; the son tek kişi olduğu için live fiili -s alır (lives). with 'ile' anlamındadır ve kimlerle yaşandığını gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli, sözü geçen oğlu gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "son",
+            "description": "oğul, erkek evlat."
+          },
+          {
+            "term": "lives",
+            "description": "yaşıyor, oturuyor; live fiilinin -s almış hâli."
+          },
+          {
+            "term": "with",
+            "description": "ile, -le."
+          },
+          {
+            "term": "his",
+            "description": "onun (erkeğin); kadın için her denir."
+          },
+          {
+            "term": "parents",
+            "description": "anne baba, ebeveyn."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The son lives with his parents.",
+        "tr": "Oğul, anne babasıyla yaşıyor.",
+        "context": "Bir ailede oğlun nerede oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The daughter lives with her parents.",
+        "tr": "Kız, anne babasıyla yaşıyor.",
+        "context": "Bir ailedeki kız çocuğun nerede oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The son does not live with his parents.",
+        "tr": "Oğul anne babasıyla yaşamıyor.",
+        "context": "Bir ailenin oğlu hakkındaki yanlış bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Does the son live with his parents?",
+        "tr": "Oğul anne babasıyla yaşıyor mu?",
+        "context": "Bir ailenin oğlunun nerede oturduğunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Their son lives near his parents.",
+        "tr": "Oğulları anne babasının yakınında yaşıyor.",
+        "context": "Bir ailenin oğlunun ayrı ama yakın bir evde oturduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The son moved out last year.",
+        "tr": "Oğul geçen yıl ayrı eve çıktı.",
+        "context": "Bir ailenin oğlunun oturduğu yerin değiştiğini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "His parents help him with rent.",
+        "tr": "Annesi babası kirasına yardım ediyor.",
+        "context": "Bir erkeğin anne babasından aldığı desteği anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The son shares a house with his parents.",
+        "tr": "Oğul bir evi anne babasıyla paylaşıyor.",
+        "context": "Bir ailenin birlikte oturduğunu başka bir yolla söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He lived with his parents during college.",
+        "tr": "Üniversite yıllarında anne babasıyla yaşadı.",
+        "context": "Bir erkeğin geçmişte nerede oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Living with parents can save money.",
+        "tr": "Anne babayla yaşamak para tasarrufu sağlayabilir.",
+        "context": "Ebeveynlerle oturmanın bir faydasından söz ediyorsun."
+      }
+    ]
+  }
+}

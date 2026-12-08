@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2016,
+  "sentence": {
+    "en": "Please wait a minute.",
+    "tr": "Lütfen bir dakika bekle.",
+    "context": "Birinden kısa bir süre beklemesini rica et.",
+    "sourceWord": "minute1",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please wait a minute.",
+        "tr": "Lütfen bir dakika bekle.",
+        "context": "Birinden kısa bir süre beklemesini rica ederken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir rica cümlesi; Please başa gelince istek kibarlaşır. İngilizcede bu tür cümleler fiille başlar ve özne söylenmez: wait."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "wait",
+            "description": "bekle."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir dakika."
+          },
+          {
+            "term": "minute",
+            "description": "dakika; burada kısa bir süre."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please wait here.",
+        "tr": "Lütfen burada bekle.",
+        "context": "Birine nerede beklemesini istediğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Wait a minute, please.",
+        "tr": "Bir dakika bekle lütfen.",
+        "context": "Konuşurken birini kısa bir süre durduruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please wait outside.",
+        "tr": "Lütfen dışarıda bekle.",
+        "context": "Birine nerede beklemesini istediğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Give me a minute to find the booking confirmation on my phone.",
+        "tr": "Telefonumdaki rezervasyon onayını bulmam için bana bir dakika ver.",
+        "context": "Birinden kısa bir süre istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please hold the door.",
+        "tr": "Lütfen kapıyı tut.",
+        "context": "Birinden küçük bir yardım istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Wait for me, please.",
+        "tr": "Beni bekle lütfen.",
+        "context": "Birinin sensiz gitmemesini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please wait until morning.",
+        "tr": "Lütfen sabaha kadar bekle.",
+        "context": "Birinden bir şeyi ertelemesini istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you wait a minute?",
+        "tr": "Bir dakika bekleyebilir misin?",
+        "context": "Bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please stay calm.",
+        "tr": "Lütfen sakin ol.",
+        "context": "Heyecanlanan birini yatıştırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I need a minute.",
+        "tr": "Bir dakikaya ihtiyacım var.",
+        "context": "Birinden kısa bir süre istiyorsun."
+      }
+    ]
+  }
+}

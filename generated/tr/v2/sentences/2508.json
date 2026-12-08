@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2508,
+  "sentence": {
+    "en": "The salad contains fresh vegetables.",
+    "tr": "Salata taze sebzeler içeriyor.",
+    "context": "Salatanın içinde neler olduğunu anlat.",
+    "sourceWord": "salad",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The salad contains fresh vegetables.",
+        "tr": "Salata taze sebzeler içeriyor.",
+        "context": "Bir salatanın içinde hangi taze malzemeler olduğunu anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Salatanın içinde ne olduğu genel bir bilgi; bu yüzden contains kullanılır. The salad tek bir şey olduğu için fiilin sonuna -s gelir ve fiil, Türkçenin aksine, içerilen şeylerden önce söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; burada sözü edilen salata. Türkçede karşılığı yok."
+          },
+          {
+            "term": "salad",
+            "description": "salata; çoğunlukla sebzelerden yapılan yemek."
+          },
+          {
+            "term": "contains",
+            "description": "içeriyor; içinde … var. Özne tek bir şey olduğu için sonunda -s var."
+          },
+          {
+            "term": "fresh",
+            "description": "taze; yeni, bayat olmayan."
+          },
+          {
+            "term": "vegetables",
+            "description": "sebzeler; domates, salatalık, havuç gibi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The salad contains fresh vegetables.",
+        "tr": "Salata taze sebzeler içeriyor.",
+        "context": "Bir salatanın malzemelerini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The salad contains tomatoes and cucumbers.",
+        "tr": "Salata domates ve salatalık içeriyor.",
+        "context": "Salatadaki belli malzemeleri sayıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This soup contains fresh vegetables.",
+        "tr": "Bu çorba taze sebzeler içeriyor.",
+        "context": "Önündeki çorbanın malzemelerini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Does the salad contain fresh vegetables?",
+        "tr": "Salata taze sebzeler içeriyor mu?",
+        "context": "Salatanın malzemelerini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The salad does not contain onions.",
+        "tr": "Salata soğan içermiyor.",
+        "context": "Salatada olmayan bir malzemeyi söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The label says the salad contains nuts.",
+        "tr": "Etikette salatanın kuruyemiş içerdiği yazıyor.",
+        "context": "Paketin üzerindeki önemli bir bilgiyi okuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The salad contains only fresh ingredients.",
+        "tr": "Salata yalnızca taze malzemeler içeriyor.",
+        "context": "Salatanın malzemelerinin kalitesini vurguluyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Our salad contains fresh vegetables every day.",
+        "tr": "Salatamız her gün taze sebzeler içeriyor.",
+        "context": "Yanındakilerle birlikte sunduğunuz salatayı tanıtıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The salad contains vegetables from the garden.",
+        "tr": "Salata bahçeden gelen sebzeler içeriyor.",
+        "context": "Salatadaki sebzelerin nereden geldiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I like salads that contain fresh vegetables.",
+        "tr": "Taze sebzeler içeren salataları severim.",
+        "context": "Hangi salatalardan hoşlandığını söylüyorsun."
+      }
+    ]
+  }
+}

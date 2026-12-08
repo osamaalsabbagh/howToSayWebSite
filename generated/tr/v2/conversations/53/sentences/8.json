@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "From the street. So I looked out the window.",
+    "tr": "Sokaktan. Ben de pencereden dışarı baktım.",
+    "context": "Bağırışların sokaktan geldiğini ve ne olduğunu görmek için ne yaptığını kocana anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "From the street.",
+        "tr": "Sokaktan.",
+        "context": "Bağırışların nereden geldiğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Fiilsiz kısa bir cevaptır, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "From",
+            "description": "-den"
+          },
+          {
+            "term": "the",
+            "description": "belli olanı gösterir"
+          },
+          {
+            "term": "street",
+            "description": "sokak"
+          }
+        ]
+      },
+      {
+        "sentence": "So I looked out the window.",
+        "tr": "Ben de pencereden dışarı baktım.",
+        "context": "Ne olduğunu anlamak için yaptığın şeyi anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "looked, sesi duyduktan sonra geçmişte yapılan bir işi anlatır (geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "So",
+            "description": "bu yüzden, ben de"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "looked",
+            "description": "baktım"
+          },
+          {
+            "term": "out",
+            "description": "dışarı"
+          },
+          {
+            "term": "the",
+            "description": "belli olanı gösterir"
+          },
+          {
+            "term": "window",
+            "description": "pencere"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "From the garden. So I looked out the door.",
+        "tr": "Bahçeden. Ben de kapıdan dışarı baktım.",
+        "context": "Sesin bahçeden geldiğini ve ardından ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "From the kitchen. So I went to check.",
+        "tr": "Mutfaktan. Ben de bakmaya gittim.",
+        "context": "Annene duman kokusunun mutfaktan geldiğini ve ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "From upstairs. So I called the neighbor.",
+        "tr": "Üst kattan. Ben de komşuyu aradım.",
+        "context": "Tavandan su damlıyor; suyun üst kattan geldiğini ve ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "From the roof. So I went up the stairs.",
+        "tr": "Çatıdan. Ben de merdivenden yukarı çıktım.",
+        "context": "Sesin çatıdan geldiğini ve bunun üzerine ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "From the window. So I closed it.",
+        "tr": "Pencereden. Ben de kapattım.",
+        "context": "Kardeşine soğuk havanın pencereden girdiğini ve ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "From the bakery. So I bought some bread.",
+        "tr": "Fırından. Ben de biraz ekmek aldım.",
+        "context": "Arkadaşına güzel kokunun fırından geldiğini ve ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "From the car. So he looked under the seat.",
+        "tr": "Arabadan. O da koltuğun altına baktı.",
+        "context": "Telefon sesinin arabadan geldiğini anlayan erkek kardeşinin ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "From the street. So she closed the curtains.",
+        "tr": "Sokaktan. O da perdeleri kapattı.",
+        "context": "Kız kardeşini rahatsız eden ışığın sokaktan geldiğini ve onun ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "So I looked out the window, but I saw nothing.",
+        "tr": "Ben de pencereden dışarı baktım ama hiçbir şey görmedim.",
+        "context": "Eşine gece sesin nereden geldiğini aradığını ama bir şey bulamadığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Did it come from the street? Did you look out the window?",
+        "tr": "Sokaktan mı geldi? Pencereden dışarı baktın mı?",
+        "context": "Kız kardeşine gece duyduğu sesin nereden geldiğini ve ne yaptığını soruyorsun."
+      }
+    ]
+  }
+}
