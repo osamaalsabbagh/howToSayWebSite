@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 80,
+  "sentence": {
+    "en": "Let us go have a look.",
+    "tr": "Hadi, gidip bir bakalım.",
+    "context": "Bir arkadaşına ikinizin birlikte gidip bir şeye göz atmasını öner."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Let us go",
+        "tr": "Hadi, gidelim",
+        "context": "Birlikte bir yere gitmeyi önermenin ilk adımıdır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us + fiil, birlikte bir şey yapmayı önermenin kalıbıdır; Türkçede bu anlam '-elim' ekiyle verilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "bırak; burada birlikte bir şey yapmayı önerir."
+          },
+          {
+            "term": "us",
+            "description": "bizi; konuşan kişiyi ve yanındakileri birlikte gösterir."
+          },
+          {
+            "term": "go",
+            "description": "gitmek."
+          }
+        ]
+      },
+      {
+        "sentence": "have a look",
+        "tr": "bir bakalım",
+        "context": "Gidilen yerde bir şeye kısaca göz atmayı önerir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "have a look, 'bir bakmak, göz atmak' anlamında kalıp bir ifadedir. Günlük konuşmada go'dan hemen sonra, arada and ya da to olmadan gelebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "have",
+            "description": "burada 'atmak, yapmak' gibi; a look ile birlikte 'bir bakmak' demektir."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir bakışı gösterir."
+          },
+          {
+            "term": "look",
+            "description": "bakış, göz atma."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Let us go see the room.",
+        "tr": "Hadi gidip odayı görelim.",
+        "context": "Arkadaşınla bir oteldesin; odayı birlikte görmek istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Let us have a look at the menu.",
+        "tr": "Hadi menüye bir bakalım.",
+        "context": "Bir restoranda arkadaşınla yemek seçeceksiniz."
+      },
+      {
+        "id": 3,
+        "en": "Let us go check the price.",
+        "tr": "Hadi gidip fiyatı kontrol edelim.",
+        "context": "Bir ürünün ne kadar olduğunu birlikte öğrenmek istiyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "Let us look at the map.",
+        "tr": "Hadi haritaya bakalım.",
+        "context": "Arkadaşınla yolu bulmaya çalışıyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "Let us go inside.",
+        "tr": "Hadi içeri girelim.",
+        "context": "Arkadaşınla bir binanın kapısındasınız."
+      },
+      {
+        "id": 6,
+        "en": "Let us have a look at the car.",
+        "tr": "Hadi arabaya bir bakalım.",
+        "context": "Satın almadan önce bir arabayı birlikte incelemek istiyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "Let us go talk to the manager.",
+        "tr": "Hadi gidip müdürle konuşalım.",
+        "context": "Bir sorunu bir yetkiliye birlikte anlatmak istiyorsunuz."
+      },
+      {
+        "id": 8,
+        "en": "Let us check the room first.",
+        "tr": "Hadi önce odayı kontrol edelim.",
+        "context": "Odayı kullanmadan önce birlikte bakmak istiyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "Let us go see what happened.",
+        "tr": "Hadi gidip ne olduğuna bakalım.",
+        "context": "Dışarıdan bir ses duydunuz; birlikte bakmak istiyorsunuz."
+      },
+      {
+        "id": 10,
+        "en": "Let us have a quick look.",
+        "tr": "Hadi hızlıca bir bakalım.",
+        "context": "Bir şeyi kısa süre incelemeyi öneriyorsun."
+      }
+    ]
+  }
+}

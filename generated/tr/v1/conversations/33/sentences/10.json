@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Look, my boy. There are several bottles of juice in this box.",
+    "tr": "Bak oğlum. Bu kolide birkaç şişe meyve suyu var.",
+    "context": "Koliyi örnek göstererek oğluna bir şey anlatmaya başlıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Look my boy",
+        "tr": "Bak oğlum.",
+        "context": "Anlatmadan önce oğlunun dikkatini çekiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Look emri dikkat çekmek için kullanılır, my boy ise sevecen bir hitaptır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Look",
+            "description": "bak, dikkat et"
+          },
+          {
+            "term": "my",
+            "description": "benim; yakınlık gösterir"
+          },
+          {
+            "term": "boy",
+            "description": "oğlum"
+          }
+        ]
+      },
+      {
+        "sentence": "There are several bottles of juice in this box",
+        "tr": "Bu kolide birkaç şişe meyve suyu var.",
+        "context": "Önündeki kolinin içinde ne olduğunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There are, şu anda bir yerde birden çok şeyin var olduğunu söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "bir şeyin var olduğunu anlatmaya başlar"
+          },
+          {
+            "term": "are",
+            "description": "çoğulla durum bildirir"
+          },
+          {
+            "term": "several",
+            "description": "birkaç"
+          },
+          {
+            "term": "bottles",
+            "description": "şişeler"
+          },
+          {
+            "term": "of",
+            "description": "-lık, kelimeleri bağlar"
+          },
+          {
+            "term": "juice",
+            "description": "meyve suyu"
+          },
+          {
+            "term": "in",
+            "description": "içinde"
+          },
+          {
+            "term": "this",
+            "description": "bu, yakındaki"
+          },
+          {
+            "term": "box",
+            "description": "koli, kutu"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are several books in this bag",
+        "tr": "Bu çantada birkaç kitap var.",
+        "context": "Yanındaki çantanın içindekileri anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please put it here",
+        "tr": "Lütfen onu buraya koy.",
+        "context": "Bir eşyayı yanına bırakmasını kibarca istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This is clear now",
+        "tr": "Bu artık açık.",
+        "context": "Bir açıklamadan sonra konu sana netleşti."
+      },
+      {
+        "id": 4,
+        "en": "There are two cups on the table",
+        "tr": "Masada iki fincan var.",
+        "context": "Bir yerde duran eşyaları anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I can help you now",
+        "tr": "Artık sana yardım edebilirim.",
+        "context": "Arkadaşına yardım teklif ediyorsun; daha önce müsait değildin."
+      },
+      {
+        "id": 6,
+        "en": "It is safe inside",
+        "tr": "İçeride güvende.",
+        "context": "Korunan bir eşyadan bahsediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They are ready outside",
+        "tr": "Onlar dışarıda hazır.",
+        "context": "Birkaç kişinin dışarıda beklediğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Now close the box tightly",
+        "tr": "Şimdi kutuyu sıkıca kapat.",
+        "context": "İçindekini korumak için talimat veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I understand the idea",
+        "tr": "Fikri anlıyorum.",
+        "context": "Anlatılan düşünce sana netleşti."
+      },
+      {
+        "id": 10,
+        "en": "That makes sense",
+        "tr": "Bu mantıklı.",
+        "context": "Az önce söylenen sana akla yatkın geliyor."
+      }
+    ]
+  }
+}

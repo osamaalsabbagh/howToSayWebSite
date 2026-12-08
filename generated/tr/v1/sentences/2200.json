@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 2200,
+  "sentence": {
+    "en": "Please read the last paragraph.",
+    "tr": "Lütfen son paragrafı okuyun.",
+    "context": "Birinden metnin en sonundaki bölümü okumasını iste.",
+    "sourceWord": "paragraph",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "reed"
+      },
+      "en-GB": {
+        "1": "reed"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please read the last paragraph.",
+        "tr": "Lütfen son paragrafı okuyun.",
+        "context": "Birinden bir metnin son paragrafını okumasını kibarca isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir rica cümlesidir; İngilizcede fiille başlar ve kişi söylenmez. Please ricayı kibar yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; ricayı kibar yapar."
+          },
+          {
+            "term": "read",
+            "description": "okuyun."
+          },
+          {
+            "term": "the",
+            "description": "belli paragrafı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "last",
+            "description": "son."
+          },
+          {
+            "term": "paragraph",
+            "description": "paragraf."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please read the last paragraph.",
+        "tr": "Lütfen son paragrafı okuyun.",
+        "context": "Birinden metnin en sonundaki bölümü okumasını iste."
+      },
+      {
+        "id": 2,
+        "en": "Please read the first paragraph.",
+        "tr": "Lütfen ilk paragrafı okuyun.",
+        "context": "Sınıfta öğrencilere hangi bölümü okuyacaklarını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Read the last paragraph aloud.",
+        "tr": "Son paragrafı sesli okuyun.",
+        "context": "Sınıfta öğrencilere nasıl okuyacaklarını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The last paragraph is important.",
+        "tr": "Son paragraf önemli.",
+        "context": "Bir metnin hangi bölümünün dikkat istediğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did you read the last paragraph?",
+        "tr": "Son paragrafı okudun mu?",
+        "context": "Bir arkadaşına bir metni nereye kadar okuduğunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please do not skip the last paragraph.",
+        "tr": "Lütfen son paragrafı atlamayın.",
+        "context": "Sınıfta öğrencileri bir konuda uyarıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The last paragraph explains the result.",
+        "tr": "Son paragraf sonucu açıklıyor.",
+        "context": "Bir metnin bölümlerini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will read the last paragraph now.",
+        "tr": "Şimdi son paragrafı okuyacağım.",
+        "context": "Senden istenen okumaya başlayacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Which paragraph should I read?",
+        "tr": "Hangi paragrafı okumalıyım?",
+        "context": "Derste ne okuyacağını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please read the final section.",
+        "tr": "Lütfen son bölümü okuyun.",
+        "context": "Sınıfta öğrencilerden bir metnin sonunu okumalarını istiyorsun."
+      }
+    ]
+  }
+}

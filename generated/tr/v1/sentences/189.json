@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 189,
+  "sentence": {
+    "en": "I am going home in four days.",
+    "tr": "Dört gün sonra eve gidiyorum.",
+    "context": "Belli olan eve dönüş planını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am going home",
+        "tr": "eve gidiyorum",
+        "context": "Önceden ayarlanmış eve dönüş planını anlatır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am going burada şu an olan bir işi değil, önceden ayarlanmış bir planı anlatır; Türkçede de 'gidiyorum' böyle kullanılabilir. home'dan önce to gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; going ile birlikte '-yorum' anlamı verir."
+          },
+          {
+            "term": "going",
+            "description": "gidiyor; burada belli olmuş bir planı gösterir."
+          },
+          {
+            "term": "home",
+            "description": "eve; önüne to almaz."
+          }
+        ]
+      },
+      {
+        "sentence": "in four days",
+        "tr": "Dört gün sonra",
+        "context": "Planın ne zaman gerçekleşeceğini söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "in ve ardından gelen süre, 'o kadar zaman sonra' demektir. Türkçede başa gelen bu bölüm İngilizcede cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "in",
+            "description": "sonra; bir süreyle birlikte 'o kadar zaman geçince'."
+          },
+          {
+            "term": "four",
+            "description": "dört."
+          },
+          {
+            "term": "days",
+            "description": "günler; İngilizcede birden çok olunca isim -s alır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am going home in four days.",
+        "tr": "Dört gün sonra eve gidiyorum.",
+        "context": "Bir yerde kalıyorsun; eve dönüş tarihini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am going home tomorrow.",
+        "tr": "Yarın eve gidiyorum.",
+        "context": "Ertesi gün için belli olmuş eve dönüş planını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am going home next week.",
+        "tr": "Gelecek hafta eve gidiyorum.",
+        "context": "Eve dönüşünün hangi hafta olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I am going to Boston in two days.",
+        "tr": "İki gün sonra Boston'a gidiyorum.",
+        "context": "Yakında yapacağın bir yolculuğu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I am leaving in four days.",
+        "tr": "Dört gün sonra ayrılıyorum.",
+        "context": "Kaldığın yerden ne zaman gideceğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am traveling in three days.",
+        "tr": "Üç gün sonra seyahate çıkıyorum.",
+        "context": "Planladığın bir yolculuğun ne zaman başlayacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am going back in four days.",
+        "tr": "Dört gün sonra dönüyorum.",
+        "context": "Geldiğin yere ne zaman geri gideceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I am going home after work.",
+        "tr": "İşten sonra eve gidiyorum.",
+        "context": "Mesai bittiğinde ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am going home at six.",
+        "tr": "Saat altıda eve gidiyorum.",
+        "context": "Eve dönüş saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am going home before dinner.",
+        "tr": "Akşam yemeğinden önce eve gidiyorum.",
+        "context": "Eve yaklaşık ne zaman döneceğini söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 879,
+  "sentence": {
+    "en": "How do I use this?",
+    "tr": "Bunu nasıl kullanırım?",
+    "context": "Elindeki bir eşyayı göstererek nasıl kullanılacağını sor.",
+    "enSpeech": {
+      "en-US": {
+        "3": "yooz"
+      },
+      "en-GB": {
+        "3": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How do I use this?",
+        "tr": "Bunu nasıl kullanırım?",
+        "context": "Elindeki bir eşyanın nasıl kullanıldığını sorarken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soruda do, I'dan önce gelir ve soruyu kurar; Türkçede böyle bir kelime yoktur. İngilizcede fiil (use) nesneden (this) önce gelir, Türkçede ise 'bunu' önce söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "nasıl; bir işin yolunu sorar."
+          },
+          {
+            "term": "do",
+            "description": "yardımcı kelime; soru kurar. Tek başına Türkçe karşılığı yoktur."
+          },
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "this",
+            "description": "bu; elindeki ya da yakındaki şey."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How do I open this?",
+        "tr": "Bunu nasıl açarım?",
+        "context": "Elindeki bir eşyayı açamıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How do I turn it on?",
+        "tr": "Onu nasıl çalıştırırım?",
+        "context": "Sözü geçen bir cihazın nasıl çalıştığını bilmiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How do I use this phone?",
+        "tr": "Bu telefonu nasıl kullanırım?",
+        "context": "Elindeki yeni bir telefon için yardım istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How do you use this?",
+        "tr": "Bunu nasıl kullanıyorsun?",
+        "context": "Bir arkadaşına elindeki şeyi nasıl kullandığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you show me how to use the ticket scanner?",
+        "tr": "Bilet okuyucuyu nasıl kullanacağımı gösterebilir misiniz?",
+        "context": "Tanımadığın bir görevliden yardım istiyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How do I pay here?",
+        "tr": "Burada nasıl ödeme yaparım?",
+        "context": "Bir mağazada nasıl ödeyeceğini bilmiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How do I write this?",
+        "tr": "Bunu nasıl yazarım?",
+        "context": "Önündeki bir kelimenin yazılışını bilmiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "How do I fix this?",
+        "tr": "Bunu nasıl tamir ederim?",
+        "context": "Elindeki bozuk bir eşyayı onarmak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How do I use the internet?",
+        "tr": "İnterneti nasıl kullanırım?",
+        "context": "Yeni geldiğin bir yerde internete bağlanmak istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How do I find the station?",
+        "tr": "İstasyonu nasıl bulurum?",
+        "context": "Yolunu bilmiyorsun; istasyona gitmek istiyorsun."
+      }
+    ]
+  }
+}

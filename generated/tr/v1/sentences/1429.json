@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1429,
+  "sentence": {
+    "en": "I need to clean my room before guests arrive.",
+    "tr": "Misafirler gelmeden önce odamı temizlemem lazım.",
+    "context": "Evine misafir gelecek; hazırlanmak için odanı temizlemeye ihtiyacın var.",
+    "sourceWord": "clean",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need to clean my room",
+        "tr": "odamı temizlemem lazım",
+        "context": "Yapman gereken bir işi, ihtiyaç olarak söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need burada şu anki bir ihtiyacı anlatır; ardından to ve fiil gelir: need to clean. İngilizcede I öznesi söylenmelidir; Türkçede fiil eki yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. Türkçede ekten anlaşılır ama İngilizcede söylenir."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacı olmak; burada -mem lazım."
+          },
+          {
+            "term": "to",
+            "description": "need ile fiili bağlar; tek başına çevrilmez."
+          },
+          {
+            "term": "clean",
+            "description": "temizlemek."
+          },
+          {
+            "term": "my",
+            "description": "benim; Türkçede -ım eki karşılar."
+          },
+          {
+            "term": "room",
+            "description": "oda."
+          }
+        ]
+      },
+      {
+        "sentence": "before guests arrive",
+        "tr": "misafirler gelmeden önce",
+        "context": "İşin misafirler gelmeden bitmesi gerektiğini gösterir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "before ile kurulan zaman parçasında, olay ileride olsa bile will kullanılmaz; fiil yalın hâliyle gelir: before guests arrive."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce; Türkçede -meden önce."
+          },
+          {
+            "term": "guests",
+            "description": "misafirler."
+          },
+          {
+            "term": "arrive",
+            "description": "gelmek; bir yere varmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need to clean the kitchen before dinner.",
+        "tr": "Akşam yemeğinden önce mutfağı temizlemem lazım.",
+        "context": "Yemekten önce yapman gereken işi söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She needs to clean her room today.",
+        "tr": "Bugün odasını temizlemesi lazım.",
+        "context": "Bir kadından söz ediyorsun; yapması gereken işi söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We need to prepare the house before guests arrive.",
+        "tr": "Misafirler gelmeden önce evi hazırlamamız lazım.",
+        "context": "Başkalarıyla birlikte yapman gereken hazırlığı söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I need to wash the dishes before they come.",
+        "tr": "Onlar gelmeden önce bulaşıkları yıkamam lazım.",
+        "context": "Birileri gelmeden önce yapman gereken işi söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Clean your room before your friends arrive.",
+        "tr": "Arkadaşların gelmeden önce odanı temizle.",
+        "context": "Birine doğrudan, arkadaşlarının gelişinden önce yapacağı işi söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He needs to clean his desk before work.",
+        "tr": "İşe başlamadan önce masasını temizlemesi lazım.",
+        "context": "Bir erkekten söz ediyorsun; yapması gereken işi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I need to make the bed before guests arrive.",
+        "tr": "Misafirler gelmeden önce yatağı toplamam lazım.",
+        "context": "Misafirler için yapman gereken bir işi söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They need to clean the hall before the party.",
+        "tr": "Partiden önce salonu temizlemeleri lazım.",
+        "context": "Bir grubun yapması gereken işi söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I need to finish this before noon.",
+        "tr": "Bunu öğleden önce bitirmem lazım.",
+        "context": "Yakın bir son saat için yapman gereken işi söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Guests arrive at six o'clock.",
+        "tr": "Misafirler saat altıda geliyor.",
+        "context": "Misafirlerin planlanan geliş saatini söylüyorsun."
+      }
+    ]
+  }
+}

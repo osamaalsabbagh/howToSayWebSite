@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 224,
+  "sentence": {
+    "en": "Do you have any coffee?",
+    "tr": "Hiç kahven var mı?",
+    "context": "Bir arkadaşına kahvesi olup olmadığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you have any coffee?",
+        "tr": "Hiç kahven var mı?",
+        "context": "Bir arkadaşına evinde kahve olup olmadığını sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Türkçede 'kahven var mı' derken İngilizcede you have (sahipsin) kullanılır ve soru Do ile kurulur. any, soruda miktarı belli olmayan bir şeyin olup olmadığını sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soru kurar; Türkçede karşılığı yoktur, soru anlamını 'mı' verir."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamında."
+          },
+          {
+            "term": "any",
+            "description": "hiç; soruda miktarı belirtmeden kullanılır."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you have any coffee?",
+        "tr": "Hiç kahven var mı?",
+        "context": "Arkadaşının evindesin; kahve içmek istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you have any tea?",
+        "tr": "Hiç çayın var mı?",
+        "context": "Bir arkadaşına evinde çay olup olmadığını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you have any water?",
+        "tr": "Hiç suyun var mı?",
+        "context": "Susadın; arkadaşına yanında su olup olmadığını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you have any sugar?",
+        "tr": "Hiç şekerin var mı?",
+        "context": "Bir arkadaşına evinde şeker olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you have any milk?",
+        "tr": "Hiç sütün var mı?",
+        "context": "Bir arkadaşına evinde süt olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have any decaf coffee?",
+        "tr": "Hiç kafeinsiz kahven var mı?",
+        "context": "Bir arkadaşına özel bir kahve türünü soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you have any hot coffee?",
+        "tr": "Hiç sıcak kahven var mı?",
+        "context": "Bir arkadaşına hazır, sıcak kahve olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you have any coffee left?",
+        "tr": "Hiç kahven kaldı mı?",
+        "context": "Arkadaşının kahvesinin bitmiş olabileceğini düşünüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you have any coffee in the room?",
+        "tr": "Odanda hiç kahve var mı?",
+        "context": "Otelde arkadaşına odasında kahve olup olmadığını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you have any coffee for guests?",
+        "tr": "Misafirler için hiç kahven var mı?",
+        "context": "Bir arkadaşınla misafir ağırlamaya hazırlanıyorsunuz."
+      }
+    ]
+  }
+}

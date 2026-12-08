@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 267,
+  "sentence": {
+    "en": "He is in the kitchen.",
+    "tr": "O mutfakta.",
+    "context": "Bir erkeğin evde nerede olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He is in the kitchen.",
+        "tr": "O mutfakta.",
+        "context": "Bir erkeğin evde şu an nerede olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Birinin şu anda nerede olduğunu anlatır. Türkçedeki 'mutfakta'nın -ta eki İngilizcede kelimenin önüne gelen in ile söylenir; erkek için he kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek ya da oğlan için."
+          },
+          {
+            "term": "is",
+            "description": "-dir, -dır; he ile gelen 'olmak' fiili."
+          },
+          {
+            "term": "in",
+            "description": "-de, -da; bir yerin içinde."
+          },
+          {
+            "term": "the",
+            "description": "belli, bilinen yeri gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "kitchen",
+            "description": "mutfak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is in the kitchen.",
+        "tr": "O mutfakta.",
+        "context": "Bir erkekten söz ediyorsun; evde nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is in the kitchen.",
+        "tr": "O mutfakta.",
+        "context": "Bir kadından söz ediyorsun; evde nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He is in the bedroom.",
+        "tr": "O yatak odasında.",
+        "context": "Bir erkekten söz ediyorsun; evin başka bir odasında."
+      },
+      {
+        "id": 4,
+        "en": "He is in the kitchen now.",
+        "tr": "O şu anda mutfakta.",
+        "context": "Bir erkekten söz ediyorsun; onu soran birine cevap veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My father is in the kitchen.",
+        "tr": "Babam mutfakta.",
+        "context": "Biri babanı soruyor."
+      },
+      {
+        "id": 6,
+        "en": "The chef is in the kitchen.",
+        "tr": "Aşçı mutfakta.",
+        "context": "Restoranda aşçının nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is he in the kitchen?",
+        "tr": "O mutfakta mı?",
+        "context": "Bir erkeğin evde nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He is not in the kitchen.",
+        "tr": "O mutfakta değil.",
+        "context": "Bir erkekten söz ediyorsun; onu mutfakta aradılar ama orada yok."
+      },
+      {
+        "id": 9,
+        "en": "The children are in the kitchen.",
+        "tr": "Çocuklar mutfakta.",
+        "context": "Evdeki çocukların nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He is in the kitchen with his sister.",
+        "tr": "O, kız kardeşiyle mutfakta.",
+        "context": "Bir erkekten söz ediyorsun; kız kardeşi de yanında."
+      }
+    ]
+  }
+}

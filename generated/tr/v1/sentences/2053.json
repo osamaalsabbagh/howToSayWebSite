@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 2053,
+  "sentence": {
+    "en": "Please move your car, it is blocking the way.",
+    "tr": "Lütfen arabanızı çekin, yolu kapatıyor.",
+    "context": "Tanımadığın bir sürücüden, geçişi engelleyen arabasını başka yere götürmesini iste.",
+    "sourceWord": "move",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please move your car",
+        "tr": "Lütfen arabanızı çekin",
+        "context": "Tanımadığın bir sürücüden kibarca arabasını başka yere çekmesini isterken söylenir; ona siz diye hitap ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir istektir; İngilizcede böyle cümleler fiille (move) başlar ve kişi söylenmez. Please isteği kibar yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "move",
+            "description": "çekmek, yerini değiştirmek."
+          },
+          {
+            "term": "your",
+            "description": "sizin; Türkçedeki -nız eki gibi."
+          },
+          {
+            "term": "car",
+            "description": "araba."
+          }
+        ]
+      },
+      {
+        "sentence": "it is blocking the way.",
+        "tr": "yolu kapatıyor.",
+        "context": "Arabanın neden çekilmesi gerektiğini, şu anda geçişi engellediğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "is blocking şu anda süren bir durumu anlatır: kapatıyor. İngilizcede it (araba) söylenmeli; Türkçede düşer."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "o; burada araba."
+          },
+          {
+            "term": "is",
+            "description": "be fiilinin tekil hâli; -ing ile birlikte şu anda süren işi anlatır."
+          },
+          {
+            "term": "blocking",
+            "description": "kapatıyor, engelliyor."
+          },
+          {
+            "term": "the",
+            "description": "belirli olanı gösterir; burada geçilecek yol."
+          },
+          {
+            "term": "way",
+            "description": "yol, geçit."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please move your bike.",
+        "tr": "Lütfen bisikletini çek.",
+        "context": "Bir arkadaşından kibarca bir şey istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Your car is blocking the gate.",
+        "tr": "Arabanız kapıyı kapatıyor.",
+        "context": "Tanımadığın bir sürücüyle konuşuyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please park your car outside.",
+        "tr": "Lütfen arabanızı dışarıya park edin.",
+        "context": "Tanımadığın birinden kibarca bir şey istiyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The truck is blocking the road.",
+        "tr": "Kamyon yolu kapatıyor.",
+        "context": "Belli bir kamyondan söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you move your car?",
+        "tr": "Arabanı çekebilir misin?",
+        "context": "Bir arkadaşından bir şey istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please move this chair.",
+        "tr": "Lütfen bu sandalyeyi çek.",
+        "context": "Bir arkadaşından kibarca bir şey istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The way is clear now.",
+        "tr": "Yol artık açık.",
+        "context": "Geçişi engelleyen şey kalktı."
+      },
+      {
+        "id": 8,
+        "en": "His car blocked the entrance.",
+        "tr": "Arabası girişi kapattı.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Move the car slowly, please.",
+        "tr": "Arabayı yavaşça çek lütfen.",
+        "context": "Bir arkadaşına söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The car is parked in the way.",
+        "tr": "Araba yolu kapatacak şekilde park edilmiş.",
+        "context": "Belli bir arabadan söz ediyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2030,
+  "sentence": {
+    "en": "I have a meeting on Monday.",
+    "tr": "Pazartesi bir toplantım var.",
+    "context": "Birine haftanın ilk iş gününde olan toplantından söz et.",
+    "sourceWord": "Monday",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a meeting on Monday.",
+        "tr": "Pazartesi bir toplantım var.",
+        "context": "Pazartesi günü planlanmış bir toplantın olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede 'bir toplantım var' I have a meeting diye söylenir; have 'sahip olmak' demektir. Gün adlarından önce on gelir: on Monday."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne söylenmeli."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada '... var' anlamını verir."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir toplantı."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          },
+          {
+            "term": "on",
+            "description": "gün adlarından önce kullanılır; Türkçede karşılığı yok."
+          },
+          {
+            "term": "Monday",
+            "description": "pazartesi; İngilizcede gün adları büyük harfle yazılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She has a class on Monday.",
+        "tr": "Pazartesi dersi var.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have an exam on Friday.",
+        "tr": "Cuma günü sınavım var.",
+        "context": "Kendi programını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We have a meeting tomorrow.",
+        "tr": "Yarın bir toplantımız var.",
+        "context": "Başkalarıyla birlikte programınızı söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The meeting is on Monday.",
+        "tr": "Toplantı pazartesi.",
+        "context": "Belli bir toplantının gününü söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He has work on Monday.",
+        "tr": "Pazartesi işi var.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I have a call at noon.",
+        "tr": "Öğlen bir telefon görüşmem var.",
+        "context": "Kendi programını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They have training on Monday.",
+        "tr": "Pazartesi eğitimleri var.",
+        "context": "Bir grup insandan söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you have a meeting today?",
+        "tr": "Bugün toplantın var mı?",
+        "context": "Bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have two meetings this week.",
+        "tr": "Bu hafta iki toplantım var.",
+        "context": "Kendi programını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Our meeting starts on Monday.",
+        "tr": "Toplantımız pazartesi başlıyor.",
+        "context": "Başkalarıyla birlikte katılacağınız bir toplantıdan söz ediyorsun."
+      }
+    ]
+  }
+}

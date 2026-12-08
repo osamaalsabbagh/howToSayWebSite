@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "You do not look good. Are you upset?",
+    "tr": "İyi görünmüyorsun. Üzgün müsün?",
+    "context": "Erkek arkadaşının hasta değil ama keyifsiz ve kırgın bir görünüşü var; bir şeye üzülüp üzülmediğini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You do not look good.",
+        "tr": "İyi görünmüyorsun.",
+        "context": "Arkadaşın hasta değil ama yüzü asık, görünüşü bozuk.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do not look, kişinin görünüşüyle ilgili şu anki izlenimi olumsuz yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen, konuştuğun kişi"
+          },
+          {
+            "term": "do",
+            "description": "not ile olumsuz cümle kurar"
+          },
+          {
+            "term": "not",
+            "description": "olumsuzluk sözcüğü"
+          },
+          {
+            "term": "look",
+            "description": "görünmek"
+          },
+          {
+            "term": "good",
+            "description": "iyi, iyi durumda"
+          }
+        ]
+      },
+      {
+        "sentence": "Are you upset?",
+        "tr": "Üzgün müsün?",
+        "context": "Arkadaşının görünüşünü fark ettikten sonra canının sıkkın olup olmadığını doğrudan soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru başındaki Are, kişinin şu anki halini sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "karşındakinin halini sorarken gelir"
+          },
+          {
+            "term": "you",
+            "description": "sen, konuştuğun kişi"
+          },
+          {
+            "term": "upset",
+            "description": "üzgün, canı sıkkın"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You do not look happy. Are you tired?",
+        "tr": "Mutlu görünmüyorsun. Yorgun musun?",
+        "context": "Bir erkek arkadaşının yüzündeki değişikliği fark ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "You look worried. Are you okay?",
+        "tr": "Endişeli görünüyorsun. İyi misin?",
+        "context": "Bir erkek arkadaşının iyi olup olmadığını merak ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "You do not look well today.",
+        "tr": "Bugün iyi görünmüyorsun.",
+        "context": "Bir arkadaşında yorgunluk ya da hastalık fark ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you upset about something?",
+        "tr": "Bir şeye mi üzüldün?",
+        "context": "Arkadaşının canını sıkan şeyi konuşmak için soru soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "You do not sound good.",
+        "tr": "Sesin iyi gelmiyor.",
+        "context": "Telefonda arkadaşının sesi hasta gibi değil ama keyifsiz geliyor."
+      },
+      {
+        "id": 6,
+        "en": "Are you angry with me?",
+        "tr": "Bana kızgın mısın?",
+        "context": "Bir erkek arkadaşının sana kızdığından şüpheleniyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You look upset after the call.",
+        "tr": "Telefon görüşmesinden sonra üzgün görünüyorsun.",
+        "context": "Arkadaşının halini az önceki görüşmeyle ilişkilendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You do not look comfortable here.",
+        "tr": "Burada rahat görünmüyorsun.",
+        "context": "Bir erkek arkadaşının bulunduğu yerde rahat olmadığını fark ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Are you upset because of work?",
+        "tr": "İş yüzünden mi üzgünsün?",
+        "context": "Arkadaşının canını sıkan şeyin iş olduğunu tahmin ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "You look serious. What happened?",
+        "tr": "Ciddi görünüyorsun. Ne oldu?",
+        "context": "Bir erkek arkadaşının halinin sebebini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 820,
+  "sentence": {
+    "en": "He is an Engineer.",
+    "tr": "O bir mühendis.",
+    "context": "Bir erkeğin mesleğini söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He is an Engineer.",
+        "tr": "O bir mühendis.",
+        "context": "Bir erkeğin mesleğini söylerken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede meslek söylerken önüne a ya da an gelir; Türkçede bu \"bir\" kelimesi çoğu zaman söylenmez. engineer sesli bir sesle başladığı için a yerine an kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek."
+          },
+          {
+            "term": "is",
+            "description": "-dir; kişiyi mesleğine bağlar."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli bir sesle başlayan kelimelerden önce a yerine gelir."
+          },
+          {
+            "term": "Engineer",
+            "description": "mühendis."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is a doctor.",
+        "tr": "O bir doktor.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is an engineer.",
+        "tr": "O bir mühendis.",
+        "context": "Bir kadının mesleğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He is an engineer who designs water pumps.",
+        "tr": "O, su pompaları tasarlayan bir mühendis.",
+        "context": "Bir erkeğin işini ayrıntılı anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My brother is an engineer.",
+        "tr": "Erkek kardeşim bir mühendis.",
+        "context": "Ailendeki birinin mesleğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He is an artist.",
+        "tr": "O bir sanatçı.",
+        "context": "Bir erkeğin işini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is a student.",
+        "tr": "O bir öğrenci.",
+        "context": "Genç bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They are engineers.",
+        "tr": "Onlar mühendis.",
+        "context": "Bir grup insanın mesleğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is he an engineer on the bridge project?",
+        "tr": "O, köprü projesinde mühendis mi?",
+        "context": "Bir erkekten söz ediyorsun; köprü inşaatındaki görevini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He is a computer engineer.",
+        "tr": "O bir bilgisayar mühendisi.",
+        "context": "Bir erkeğin uzmanlık alanını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Her father is an engineer.",
+        "tr": "Onun babası bir mühendis.",
+        "context": "Bir kız arkadaşının babasından söz ediyorsun."
+      }
+    ]
+  }
+}

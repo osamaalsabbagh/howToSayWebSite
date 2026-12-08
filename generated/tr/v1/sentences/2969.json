@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2969,
+  "sentence": {
+    "en": "The room has twenty chairs.",
+    "tr": "Odada yirmi sandalye var.",
+    "context": "Odada kaç sandalye bulunduğunu söyle.",
+    "sourceWord": "twenty",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The room has twenty chairs.",
+        "tr": "Odada yirmi sandalye var.",
+        "context": "Belli bir odada kaç sandalye bulunduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Odanın şu anki durumu anlatıldığı için has kullanılır; tek bir oda için have yerine has gelir. İngilizce 'oda yirmi sandalyeye sahip' der, Türkçe 'odada … var' der."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli odayı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "room",
+            "description": "oda."
+          },
+          {
+            "term": "has",
+            "description": "var, içinde bulunur; room ile has kullanılır."
+          },
+          {
+            "term": "twenty",
+            "description": "yirmi."
+          },
+          {
+            "term": "chairs",
+            "description": "sandalyeler; chair'in çoğulu. Türkçede sayıdan sonra tekil söylenir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The room has twenty chairs.",
+        "tr": "Odada yirmi sandalye var.",
+        "context": "Bir odadaki sandalye sayısını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The room has ten chairs.",
+        "tr": "Odada on sandalye var.",
+        "context": "Belli bir odada kaç sandalye olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The hall has twenty chairs.",
+        "tr": "Salonda yirmi sandalye var.",
+        "context": "Bir salondaki sandalye sayısını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The room does not have twenty chairs.",
+        "tr": "Odada yirmi sandalye yok.",
+        "context": "Bir odadaki sandalye sayısı hakkındaki bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Does the room have twenty chairs?",
+        "tr": "Odada yirmi sandalye var mı?",
+        "context": "Bir odadaki sandalye sayısını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The room had twenty chairs yesterday.",
+        "tr": "Dün odada yirmi sandalye vardı.",
+        "context": "Bir odanın geçmişteki durumunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The room needs twenty chairs.",
+        "tr": "Odaya yirmi sandalye lazım.",
+        "context": "Bir oda için kaç sandalye gerektiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The room has twenty chairs for the meeting.",
+        "tr": "Odada toplantı için yirmi sandalye var.",
+        "context": "Bir odanın neye hazırlandığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The room has twenty chairs, so everyone can sit.",
+        "tr": "Odada yirmi sandalye var, bu yüzden herkes oturabilir.",
+        "context": "Bir odadaki sandalyelerin yeterli olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If the room has twenty chairs, it is big enough.",
+        "tr": "Odada yirmi sandalye varsa yeterince büyük.",
+        "context": "Bir odanın büyüklüğü hakkında sonuç çıkarıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 605,
+  "sentence": {
+    "en": "How tall are you?",
+    "tr": "Boyun kaç?",
+    "context": "Birine boyunun uzunluğunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How tall are you?",
+        "tr": "Boyun kaç?",
+        "context": "Birinin boyunun ne kadar uzun olduğunu öğrenmek için sorulur.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede boy sorulurken 'ne kadar uzun' anlamında How tall denir; Türkçedeki 'boy' kelimesi kullanılmaz. Soruda are, you'dan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "ne kadar; tall ile birlikte ölçü sorar."
+          },
+          {
+            "term": "tall",
+            "description": "uzun boylu; burada boyun ölçüsü."
+          },
+          {
+            "term": "are",
+            "description": "you ile kullanılır; soruda özneden önce gelir."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How old are you?",
+        "tr": "Kaç yaşındasın?",
+        "context": "Yeni tanıştığın bir çocuğa yaşını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How tall is he?",
+        "tr": "Onun boyu kaç?",
+        "context": "Bir erkeğin boyunun ölçüsünü soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She is very tall.",
+        "tr": "O çok uzun boylu.",
+        "context": "Bir kadından söz ediyorsun; boyu çoğu insandan fazla."
+      },
+      {
+        "id": 4,
+        "en": "I am not very tall.",
+        "tr": "Çok uzun boylu değilim.",
+        "context": "Kendi boyunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How tall is your brother?",
+        "tr": "Erkek kardeşinin boyu kaç?",
+        "context": "Bir arkadaşına erkek kardeşinin boyunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is taller than me.",
+        "tr": "O benden daha uzun.",
+        "context": "Bir erkeğin boyunu kendi boyunla karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How tall is this building?",
+        "tr": "Bu bina ne kadar yüksek?",
+        "context": "Önünde durduğun bir binanın yüksekliğini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You are tall.",
+        "tr": "Uzun boylusun.",
+        "context": "Bir arkadaşının boyunu fark edip söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How tall are your children?",
+        "tr": "Çocuklarının boyu kaç?",
+        "context": "Bir arkadaşına çocuklarının ne kadar uzadığını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My son is tall.",
+        "tr": "Oğlum uzun boylu.",
+        "context": "Oğlunun boyunu anlatıyorsun."
+      }
+    ]
+  }
+}

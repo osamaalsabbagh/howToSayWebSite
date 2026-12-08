@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Good idea. I need some cash for the tickets, too.",
+    "tr": "İyi fikir. Benim de biletler için biraz nakde ihtiyacım var.",
+    "context": "Bankaya gitme fikrini onaylıyor ve senin de bilet almak için nakit paraya ihtiyacın olduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "tr": "İyi fikir.",
+        "context": "Arkadaşının önerisini uygun bulduğunu söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Değerlendirme ve onay bildiren kısa bir ifadedir, zamanı olan fiil içermez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi"
+          },
+          {
+            "term": "idea",
+            "description": "fikir"
+          }
+        ]
+      },
+      {
+        "sentence": "I need some cash for the tickets, too.",
+        "tr": "Benim de biletler için biraz nakde ihtiyacım var.",
+        "context": "Senin de aynı şekilde, biletler için nakit paraya ihtiyacın olduğunu ekliyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need şu anki bir ihtiyacı anlatır; for amacı, too da konuşanın da aynı durumda olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacım var"
+          },
+          {
+            "term": "some",
+            "description": "biraz"
+          },
+          {
+            "term": "cash",
+            "description": "nakit para"
+          },
+          {
+            "term": "for",
+            "description": "için"
+          },
+          {
+            "term": "the",
+            "description": "bilinen biletleri belirtir"
+          },
+          {
+            "term": "tickets",
+            "description": "biletler"
+          },
+          {
+            "term": "too",
+            "description": "de, da; ben de"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. I need some time, too.",
+        "tr": "İyi fikir. Benim de biraz zamana ihtiyacım var.",
+        "context": "Öneriyi onaylıyor ve benzer bir ihtiyacını ekliyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Good idea. I need a ticket, too.",
+        "tr": "İyi fikir. Benim de bir bilete ihtiyacım var.",
+        "context": "Senin de aynı şeye ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. I need some help, too.",
+        "tr": "İyi fikir. Benim de biraz yardıma ihtiyacım var.",
+        "context": "Öneriyi onaylıyor ve senin de desteğe ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Good idea. I need some cash for lunch, too.",
+        "tr": "İyi fikir. Benim de öğle yemeği için biraz nakde ihtiyacım var.",
+        "context": "Nakit paraya neden ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Good idea. I need my bag, too.",
+        "tr": "İyi fikir. Benim de çantama ihtiyacım var.",
+        "context": "Yanına alman gereken bir şeyi ekliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Good idea. I need some water, too.",
+        "tr": "İyi fikir. Benim de biraz suya ihtiyacım var.",
+        "context": "Ortak, basit bir ihtiyacı söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Good idea. I need a break, too.",
+        "tr": "İyi fikir. Benim de bir molaya ihtiyacım var.",
+        "context": "Öneriyi onaylıyorsun çünkü sen de dinlenmek istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. I need some coins for the bus, too.",
+        "tr": "İyi fikir. Benim de otobüs için biraz bozuk paraya ihtiyacım var.",
+        "context": "Ulaşım için gereken parayı söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Good idea. I need a notebook, too.",
+        "tr": "İyi fikir. Benim de bir deftere ihtiyacım var.",
+        "context": "Ders ya da iş için bir ihtiyaç ekliyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Good idea. I need some food for the trip, too.",
+        "tr": "İyi fikir. Benim de gezi için biraz yiyeceğe ihtiyacım var.",
+        "context": "İhtiyacını yaklaşan bir geziye bağlıyorsun."
+      }
+    ]
+  }
+}

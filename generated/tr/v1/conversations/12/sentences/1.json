@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hello, I am calling to ask about my order.",
+    "tr": "Merhaba, siparişimle ilgili bilgi almak için arıyorum.",
+    "context": "Müşteri hizmetlerini aradın; şu anda konuşuyorsun ve siparişini sormak istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "tr": "Merhaba.",
+        "context": "Telefonda konuşmaya genel bir selamla başlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Konuşmayı başlatan kısa bir selamdır, kendi başına zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "aramanın ya da konuşmanın başında söylenen selam"
+          }
+        ]
+      },
+      {
+        "sentence": "I am calling to ask about my order",
+        "tr": "Siparişimle ilgili bilgi almak için arıyorum.",
+        "context": "Şu anda telefondasın ve aramanın sebebini söylüyorsun: siparişini sormak.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Present Continuous, görüşme sırasında şu an olan eylemi anlatır; to ask ise aramanın amacını gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "I ile gelir, süren eylemi kurar"
+          },
+          {
+            "term": "calling",
+            "description": "şu anda telefonla arıyorum"
+          },
+          {
+            "term": "to",
+            "description": "aramanın amacını gösterir (-mek için)"
+          },
+          {
+            "term": "ask",
+            "description": "sormak, bilgi istemek"
+          },
+          {
+            "term": "about",
+            "description": "hakkında, ile ilgili"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "order",
+            "description": "sipariş"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello, I am calling to ask about my ticket.",
+        "tr": "Merhaba, biletimle ilgili bilgi almak için arıyorum.",
+        "context": "Bir seyahat şirketini arayıp biletini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Hello, I am calling to ask about my bill.",
+        "tr": "Merhaba, faturamla ilgili bilgi almak için arıyorum.",
+        "context": "Bir şirketi arayıp ödemen gereken faturayı soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I am calling to ask about my appointment.",
+        "tr": "Merhaba, randevumla ilgili bilgi almak için arıyorum.",
+        "context": "Daha önce aldığın randevuyu sormak için arıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hello, I am calling to check my order.",
+        "tr": "Merhaba, siparişimi kontrol etmek için arıyorum.",
+        "context": "Siparişinin durumuna baktırmak için arıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hello, I am calling to ask about delivery.",
+        "tr": "Merhaba, teslimatla ilgili bilgi almak için arıyorum.",
+        "context": "Bir mağazayı arayıp teslimat hizmetini genel olarak soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hello, I am calling to ask about the price.",
+        "tr": "Merhaba, fiyatla ilgili bilgi almak için arıyorum.",
+        "context": "Konuştuğunuz ürünün fiyatını öğrenmek için arıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hello, I am calling to ask about the course.",
+        "tr": "Merhaba, kursla ilgili bilgi almak için arıyorum.",
+        "context": "Bir eğitim merkezini arayıp bildiğiniz kursu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Hello, I am calling to ask about my package.",
+        "tr": "Merhaba, paketimle ilgili bilgi almak için arıyorum.",
+        "context": "Kargoda olan paketini sormak için arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hello, I am calling to ask about the address.",
+        "tr": "Merhaba, adresle ilgili bilgi almak için arıyorum.",
+        "context": "Konuşulan adresi doğrulatmak için arıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hello, I am calling to ask about my account.",
+        "tr": "Merhaba, hesabımla ilgili bilgi almak için arıyorum.",
+        "context": "Hesap destek hattını arıyorsun."
+      }
+    ]
+  }
+}

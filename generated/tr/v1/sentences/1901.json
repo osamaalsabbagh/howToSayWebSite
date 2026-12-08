@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 1901,
+  "sentence": {
+    "en": "She learned a lot from the training course.",
+    "tr": "Eğitim kursundan çok şey öğrendi.",
+    "context": "Bir kadından söz ediyorsun; katıldığı kurstan neler kazandığını anlat.",
+    "sourceWord": "learn",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She learned a lot from the training course.",
+        "tr": "Eğitim kursundan çok şey öğrendi.",
+        "context": "Bir kadının katıldığı bir eğitim kursundan yeni bilgi ve beceriler edindiğini anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Öğrenme geçmişte olup bitti; bu yüzden learned kullanılır. Türkçede kişi fiilin sonundan anlaşılır, İngilizcede ise She mutlaka söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın için); Türkçede o herkes için kullanılır, İngilizcede kadın için She denir."
+          },
+          {
+            "term": "learned",
+            "description": "öğrendi; learn fiilinin geçmiş hâli."
+          },
+          {
+            "term": "a",
+            "description": "a lot birlikte çok şey demektir; burada tek başına çevrilmez."
+          },
+          {
+            "term": "lot",
+            "description": "çok; a lot: çok şey."
+          },
+          {
+            "term": "from",
+            "description": "-den/-dan; öğrenilen şeyin kaynağını gösterir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada sözü edilen kurs. Türkçede karşılığı yok."
+          },
+          {
+            "term": "training",
+            "description": "eğitim; uygulamalı öğretim."
+          },
+          {
+            "term": "course",
+            "description": "kurs."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He learned a lot from the book.",
+        "tr": "Kitaptan çok şey öğrendi.",
+        "context": "Bir erkekten söz ediyorsun; bilgiyi nereden edindiğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She learned new skills in the course.",
+        "tr": "Kursta yeni beceriler öğrendi.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We learned a lot today.",
+        "tr": "Bugün çok şey öğrendik.",
+        "context": "Başkalarıyla birlikte yararlı bir dersten çıktın."
+      },
+      {
+        "id": 4,
+        "en": "They learned from their mistakes.",
+        "tr": "Hatalarından öğrendiler.",
+        "context": "Bir grup insanın deneyim kazandığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The training course was useful.",
+        "tr": "Eğitim kursu faydalıydı.",
+        "context": "Bir eğitim kursunu değerlendiriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I learned a lot from my teacher.",
+        "tr": "Öğretmenimden çok şey öğrendim.",
+        "context": "Bilgiyi kimden edindiğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She finished the training course.",
+        "tr": "Eğitim kursunu bitirdi.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He learned how to use the program.",
+        "tr": "Programı nasıl kullanacağını öğrendi.",
+        "context": "Bir erkekten söz ediyorsun; uygulamalı bir beceriden bahsediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The course helped her improve.",
+        "tr": "Kurs onun gelişmesine yardım etti.",
+        "context": "Bir kadından söz ediyorsun; kursun ona etkisini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We learned useful information from training.",
+        "tr": "Eğitimden faydalı bilgiler öğrendik.",
+        "context": "Başkalarıyla birlikte bir eğitimin faydasını anlatıyorsun."
+      }
+    ]
+  }
+}

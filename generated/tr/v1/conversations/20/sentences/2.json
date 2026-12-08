@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Not today. I want to stay here and watch the baseball practice.",
+    "tr": "Bugün olmaz. Burada kalıp beyzbol antrenmanını izlemek istiyorum.",
+    "context": "Arkadaşının teklifini reddedip beyzbol takımının çalışmasını izlemek istediğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Not today.",
+        "tr": "Bugün olmaz.",
+        "context": "Teklifi bugün için kısaca ve kibarca reddediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Tam fiili olmayan kısa bir ifadedir; bağlamdan \"bunu bugün yapmayacağım\" anlamı çıkar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Not",
+            "description": "değil, olmaz"
+          },
+          {
+            "term": "today",
+            "description": "bugün"
+          }
+        ]
+      },
+      {
+        "sentence": "I want to stay here and watch the baseball practice.",
+        "tr": "Burada kalıp beyzbol antrenmanını izlemek istiyorum.",
+        "context": "Gitmek yerine ne yapmayı tercih ettiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "want şu anki bir isteği anlatır; ardından to ve and ile istenen iki iş gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "to",
+            "description": "isteği sonraki fiile bağlar"
+          },
+          {
+            "term": "stay",
+            "description": "kalmak"
+          },
+          {
+            "term": "here",
+            "description": "burada"
+          },
+          {
+            "term": "and",
+            "description": "ve, iki fiili bağlar"
+          },
+          {
+            "term": "watch",
+            "description": "izlemek"
+          },
+          {
+            "term": "the",
+            "description": "bilinen antrenmanı belirtir"
+          },
+          {
+            "term": "baseball",
+            "description": "beyzbol"
+          },
+          {
+            "term": "practice",
+            "description": "antrenman, idman"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Not today. I want to rest.",
+        "tr": "Bugün olmaz. Dinlenmek istiyorum.",
+        "context": "Bir planı dinlenmen gerektiği için reddediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I want to stay here and read.",
+        "tr": "Burada kalıp kitap okumak istiyorum.",
+        "context": "Bulunduğun yerde kalmak istediğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I want to watch the football practice.",
+        "tr": "Futbol antrenmanını izlemek istiyorum.",
+        "context": "Bir takımın çalışmasını izlemek istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Not today. I have work.",
+        "tr": "Bugün olmaz. İşim var.",
+        "context": "Meşgul olduğun için bir teklifi reddediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I want to stay home and sleep.",
+        "tr": "Evde kalıp uyumak istiyorum.",
+        "context": "Sadece dinlenmek istediğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I want to watch the basketball game.",
+        "tr": "Basketbol maçını izlemek istiyorum.",
+        "context": "Bir maçı seyretmek istediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Not today. I want to study.",
+        "tr": "Bugün olmaz. Ders çalışmak istiyorum.",
+        "context": "Ders yüzünden dışarı çıkmayı reddediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I want to stay here with my friend.",
+        "tr": "Arkadaşımla burada kalmak istiyorum.",
+        "context": "Bir erkek arkadaşınla birlikte kalmak istediğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I want to watch the team practice.",
+        "tr": "Takımın antrenmanını izlemek istiyorum.",
+        "context": "Bir takımın çalışmasını izlemek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Not today. I will go tomorrow.",
+        "tr": "Bugün olmaz. Yarın gideceğim.",
+        "context": "Planı başka bir güne erteliyorsun."
+      }
+    ]
+  }
+}

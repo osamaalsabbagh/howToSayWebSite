@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Oh no. Do you know what the delay is about?",
+    "tr": "Eyvah. Gecikmenin neyle ilgili olduğunu biliyor musunuz?",
+    "context": "Uçağın geciktiğini duydun; tanımadığın adama sebebini kibarca soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh no.",
+        "tr": "Eyvah.",
+        "context": "Kötü bir haber duyunca hayal kırıklığını kısaca gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım kısa bir ünlemdir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "ah, of; şaşkınlık ya da üzüntü"
+          },
+          {
+            "term": "no",
+            "description": "hayır; burada kötü habere tepki"
+          }
+        ]
+      },
+      {
+        "sentence": "Do you know what the delay is about?",
+        "tr": "Gecikmenin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Tanımadığın birine uçağın geç kalmasının sebebini bilip bilmediğini soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Karşıdakinin şu anda bildiği bir şeyi sorduğu için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soruyu başlatan yardımcı sözcük"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          },
+          {
+            "term": "know",
+            "description": "bilmek"
+          },
+          {
+            "term": "what",
+            "description": "ne"
+          },
+          {
+            "term": "the",
+            "description": "belli olan gecikmeyi gösterir"
+          },
+          {
+            "term": "delay",
+            "description": "gecikme, rötar"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "about",
+            "description": "hakkında; burada sebebi sorar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Oh no. Do you know what the delay is about?",
+        "tr": "Eyvah. Gecikmenin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Uçağın geciktiğini duyar duymaz sebebini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you know what the delay is about?",
+        "tr": "Gecikmenin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Hiç tepki göstermeden doğrudan sebebi soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Oh no. Do you know why the flight is delayed?",
+        "tr": "Eyvah. Uçağın neden geciktiğini biliyor musunuz?",
+        "context": "Aynı sebebi başka bir şekilde soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Oh no. Do you know what the problem is?",
+        "tr": "Eyvah. Sorunun ne olduğunu biliyor musunuz?",
+        "context": "Bir aksaklık var ama ne olduğunu bilmiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Oh no. Do you know what this announcement is about?",
+        "tr": "Eyvah. Bu anonsun neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Havalimanında bir duyuru yapıldı ve anlamadın."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, do you know what the delay is about?",
+        "tr": "Afedersiniz, gecikmenin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Tanımadığın birine daha kibar bir girişle soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Oh no. Do you know what the cancellation is about?",
+        "tr": "Eyvah. İptalin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Uçuş gecikmedi, tamamen iptal edildi."
+      },
+      {
+        "id": 8,
+        "en": "Oh no. Do you know what the long wait is about?",
+        "tr": "Eyvah. Bu uzun beklemenin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Neden bu kadar uzun beklediğinizi anlamıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Oh no. Do you know what the gate change is about?",
+        "tr": "Eyvah. Kapı değişikliğinin neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Biniş kapısının neden değiştiğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Oh no. Do you know what the extra security check is about?",
+        "tr": "Eyvah. Bu ek güvenlik kontrolünün neyle ilgili olduğunu biliyor musunuz?",
+        "context": "Beklenmedik yeni bir kontrol çıktı ve sebebini merak ediyorsun."
+      }
+    ]
+  }
+}

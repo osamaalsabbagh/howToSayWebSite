@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 68,
+  "sentence": {
+    "en": "I think it is very good.",
+    "tr": "Bence çok iyi.",
+    "context": "Bir şey hakkında olumlu görüşünü belirt."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "tr": "Bence",
+        "context": "Kendi görüşünü söylemeye başlarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki görüşünü anlatırken think yalın hâliyle gelir. Türkçede 'Bence' tek kelimedir, İngilizcede ise I think denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "think",
+            "description": "düşünmek; burada 'bence, sanırım' anlamında görüş bildirir."
+          }
+        ]
+      },
+      {
+        "sentence": "it is very good",
+        "tr": "çok iyi",
+        "context": "Görüşünün kendisini, yani o şeyi çok iyi bulduğunu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bir şeyi nitelerken is ile bir sıfat kullanılır. Türkçede 'çok iyi' tek başına yeter ama İngilizcede it is söylenmelidir; very sıfattan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "o; sözü edilen şey. Türkçede söylenmez ama İngilizcede gerekir."
+          },
+          {
+            "term": "is",
+            "description": "tek bir şeyle kullanılır; onu niteliğine bağlar."
+          },
+          {
+            "term": "very",
+            "description": "çok; sıfatı güçlendirir."
+          },
+          {
+            "term": "good",
+            "description": "iyi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it is a good idea.",
+        "tr": "Bence iyi bir fikir.",
+        "context": "Arkadaşının önerisine destek veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She thinks the plan is very useful.",
+        "tr": "Ona göre plan çok faydalı.",
+        "context": "Bir kadının plan hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I think this food is good.",
+        "tr": "Bence bu yemek iyi.",
+        "context": "Yeni bir restoranda yemeği değerlendiriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He thinks the movie is very funny.",
+        "tr": "Ona göre film çok komik.",
+        "context": "Bir erkeğin film hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I think your answer is correct.",
+        "tr": "Bence cevabın doğru.",
+        "context": "Arkadaşının çözdüğü soruya bakıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We think the room is too small.",
+        "tr": "Bize göre oda fazla küçük.",
+        "context": "Ailenle kiralık bir eve bakıyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "I think the price is fair.",
+        "tr": "Bence fiyat makul.",
+        "context": "Pazarda bir satıcının söylediği fiyatı değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They think the teacher is kind.",
+        "tr": "Onlara göre öğretmen nazik.",
+        "context": "Bir grup öğrencinin öğretmenleri hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think the weather is nice today.",
+        "tr": "Bence bugün hava güzel.",
+        "context": "Pencereden dışarı bakıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My father thinks it is very important.",
+        "tr": "Babama göre çok önemli.",
+        "context": "Babanın bir konu hakkındaki düşüncesini aktarıyorsun."
+      }
+    ]
+  }
+}

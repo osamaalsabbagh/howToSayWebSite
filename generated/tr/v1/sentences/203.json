@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": 203,
+  "sentence": {
+    "en": "Turn right.",
+    "tr": "Sağa dön.",
+    "context": "Yol tarif ederken yönü söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Turn right.",
+        "tr": "Sağa dön.",
+        "context": "Yol tarif ederken hangi yöne dönüleceğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emirdir; fiil (turn) yalın hâliyle başa gelir ve özne söylenmez. Türkçede yön fiilden önce gelir, İngilizcede ise sonra."
+        },
+        "wordMeanings": [
+          {
+            "term": "Turn",
+            "description": "dönmek; emir olarak 'dön'."
+          },
+          {
+            "term": "right",
+            "description": "sağa; yönü gösterir, önüne başka bir kelime gerekmez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Turn right.",
+        "tr": "Sağa dön.",
+        "context": "Bir arkadaşına yol tarif ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please turn right.",
+        "tr": "Lütfen sağa dönün.",
+        "context": "Taksi şoförüne kibarca yön veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Turn right at the light.",
+        "tr": "Işıklardan sağa dön.",
+        "context": "Arkadaşına trafik ışıklarını işaret olarak veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Turn right at the second set of traffic lights.",
+        "tr": "İkinci trafik ışıklarından sağa dön.",
+        "context": "Arkadaşına yolda geçeceği ikinci ışıkları işaret olarak veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Turn right after the hotel.",
+        "tr": "Otelden sonra sağa dön.",
+        "context": "Arkadaşına oteli işaret olarak veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Turn right before the station.",
+        "tr": "İstasyondan önce sağa dön.",
+        "context": "Arkadaşına istasyona gelmeden dönmesini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Turn right here.",
+        "tr": "Burada sağa dön.",
+        "context": "Araba kullanan arkadaşın dönüş yerine geldi."
+      },
+      {
+        "id": 8,
+        "en": "Do not turn right.",
+        "tr": "Sağa dönme.",
+        "context": "Arkadaşını yanlış yöne gitmemesi için uyarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Turn right and go straight.",
+        "tr": "Sağa dön ve düz git.",
+        "context": "Arkadaşına iki adımlık bir yol tarifi veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Turn right into the garage.",
+        "tr": "Sağa dönüp garaja gir.",
+        "context": "Araba kullanan arkadaşına garajı gösteriyorsun."
+      }
+    ]
+  }
+}

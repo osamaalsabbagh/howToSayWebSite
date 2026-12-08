@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": 1050,
+  "sentence": {
+    "en": "Hello! Today is my first day. I am really excited to get started.",
+    "tr": "Merhaba! Bugün benim ilk günüm. Başlamak için gerçekten heyecanlıyım.",
+    "context": "Yeni işindeki ilk gününde iş arkadaşlarını selamla."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "tr": "Merhaba",
+        "context": "Herkese söylenebilen genel bir selamdır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıplaşmış bir selamdır ve zaman bildirmez. Hello, resmî ya da samimi her ortamda kullanılabilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "merhaba; herkese söylenebilen genel selam."
+          }
+        ]
+      },
+      {
+        "sentence": "Today is my first day",
+        "tr": "Bugün benim ilk günüm",
+        "context": "Yeni bir işe başladığın günü anlatmak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, bugünle ilgili bir bilgiyi bildirir. İngilizcede is söylenmek zorundadır; Türkçede -üm eki yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "Today",
+            "description": "bugün."
+          },
+          {
+            "term": "is",
+            "description": "bugünü bilgiye bağlar; Türkçede -dir gibi."
+          },
+          {
+            "term": "my",
+            "description": "benim; günün konuşana ait olduğunu gösterir."
+          },
+          {
+            "term": "first",
+            "description": "ilk."
+          },
+          {
+            "term": "day",
+            "description": "gün."
+          }
+        ]
+      },
+      {
+        "sentence": "I am really excited to get started",
+        "tr": "Başlamak için gerçekten heyecanlıyım",
+        "context": "İşe başlamayı sabırsızlıkla beklediğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "am, şu andaki duyguyu I'ya bağlar. get started, başlamak demektir; to ise heyecanın neye olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "am",
+            "description": "-im; I ile kullanılır ve kişiyi duyguya bağlar."
+          },
+          {
+            "term": "really",
+            "description": "gerçekten."
+          },
+          {
+            "term": "excited",
+            "description": "heyecanlı."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; neye heyecanlı olduğunu gösterir."
+          },
+          {
+            "term": "get",
+            "description": "started ile birlikte başlamak demektir."
+          },
+          {
+            "term": "started",
+            "description": "başlamış; get ile birlikte başlamak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello! Today is my first day.",
+        "tr": "Merhaba! Bugün benim ilk günüm.",
+        "context": "İşe ya da okula ilk gelişinde kendini tanıtıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am excited to start.",
+        "tr": "Başlamak için heyecanlıyım.",
+        "context": "Yeni bir işe başlamayı bekliyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Today is my first day at work.",
+        "tr": "Bugün işteki ilk günüm.",
+        "context": "Yeni bir işe başladın."
+      },
+      {
+        "id": 4,
+        "en": "I am ready to get started.",
+        "tr": "Başlamaya hazırım.",
+        "context": "Her şey hazır; işe koyulmak istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hello, I am new here.",
+        "tr": "Merhaba, ben burada yeniyim.",
+        "context": "Yeni bir yerde kendini tanıtıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am really happy to be here.",
+        "tr": "Burada olduğum için gerçekten mutluyum.",
+        "context": "Yeni yerinde olmaktan duyduğun sevinci söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This is my first day.",
+        "tr": "Bu benim ilk günüm.",
+        "context": "Neden henüz deneyimli olmadığını açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I am excited to meet everyone.",
+        "tr": "Herkesle tanışmak için heyecanlıyım.",
+        "context": "Bir grupla yeni bir şeye başlıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am ready to learn.",
+        "tr": "Öğrenmeye hazırım.",
+        "context": "Bir kursa ya da derse başlıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Today is an important day for me.",
+        "tr": "Bugün benim için önemli bir gün.",
+        "context": "Önemli bir işin başlangıcındasın."
+      }
+    ]
+  }
+}

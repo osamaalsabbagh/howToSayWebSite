@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 878,
+  "sentence": {
+    "en": "How are your parents?",
+    "tr": "Annen baban nasıl?",
+    "context": "Bir arkadaşına anne ve babasının hatırını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How are your parents?",
+        "tr": "Annen baban nasıl?",
+        "context": "Bir arkadaşına anne ve babasının hâlini sorarken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "parents çoğul olduğu için is değil are kullanılır. Soru How ile başlar ve are özneden önce gelir; Türkçede ise 'nasıl' sonda söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "nasıl; birinin hâlini sorar."
+          },
+          {
+            "term": "are",
+            "description": "-dir; birden çok kişi için 'olmak' fiili. Soruda özneden önce gelir."
+          },
+          {
+            "term": "your",
+            "description": "senin; 'annen baban'daki -n eki gibi."
+          },
+          {
+            "term": "parents",
+            "description": "anne baba."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How is your mother?",
+        "tr": "Annen nasıl?",
+        "context": "Bir arkadaşına annesinin hâlini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How is your father?",
+        "tr": "Baban nasıl?",
+        "context": "Bir arkadaşına babasının hâlini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Are your children happy at their new school?",
+        "tr": "Çocukların yeni okullarında mutlu mu?",
+        "context": "Bir arkadaşının çocukları okul değiştirdi; onları soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How are your parents doing?",
+        "tr": "Annen baban nasıllar?",
+        "context": "Bir arkadaşına samimi bir şekilde ailesini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Are your parents well?",
+        "tr": "Annen baban iyi mi?",
+        "context": "Bir arkadaşına anne ve babasının sağlığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How is your family after the move to the coast?",
+        "tr": "Sahile taşındıktan sonra ailen nasıl?",
+        "context": "Bir arkadaşının ailesi deniz kenarına taşındı; hâllerini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My parents are fine.",
+        "tr": "Annem babam iyi.",
+        "context": "Arkadaşın ailenin hâlini sordu; ona cevap veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "How are your friends?",
+        "tr": "Arkadaşların nasıl?",
+        "context": "Bir arkadaşına diğer arkadaşlarının hâlini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How are they?",
+        "tr": "Onlar nasıl?",
+        "context": "Bir arkadaşına sözü geçen kişilerin hâlini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Are your parents at home?",
+        "tr": "Annen baban evde mi?",
+        "context": "Bir arkadaşına anne ve babasının nerede olduğunu soruyorsun."
+      }
+    ]
+  }
+}

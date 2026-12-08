@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 3129,
+  "sentence": {
+    "en": "He learned a new word from the lesson.",
+    "tr": "Dersten yeni bir kelime öğrendi.",
+    "context": "Bir erkeğin dersten yeni bir sözcük kazandığını anlat.",
+    "sourceWord": "word",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He learned a new word from the lesson.",
+        "tr": "Dersten yeni bir kelime öğrendi.",
+        "context": "Bir erkeğin bir dersten yeni bir kelime öğrendiğini anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "learned, geçmişte olup biten bir öğrenmeyi anlatır. İngilizcede nereden öğrenildiği (from the lesson) sona gelir; Türkçede ise başa gelebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek ya da erkek çocuk."
+          },
+          {
+            "term": "learned",
+            "description": "öğrendi; learn fiilinin geçmiş hâli."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belli olmayan bir kelimeyi gösterir."
+          },
+          {
+            "term": "new",
+            "description": "yeni; daha önce bilinmeyen."
+          },
+          {
+            "term": "word",
+            "description": "kelime."
+          },
+          {
+            "term": "from",
+            "description": "-den; öğrenilen şeyin nereden geldiğini gösterir."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli dersi gösterir."
+          },
+          {
+            "term": "lesson",
+            "description": "ders."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He learned a new word from the lesson.",
+        "tr": "Dersten yeni bir kelime öğrendi.",
+        "context": "Bir erkeğin dersten ne öğrendiğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She learned a new word from the lesson.",
+        "tr": "Dersten yeni bir kelime öğrendi.",
+        "context": "Bir kadının dersten yeni bir kelime öğrendiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He learned a useful word from the lesson.",
+        "tr": "Dersten işe yarar bir kelime öğrendi.",
+        "context": "Bir erkeğin dersten öğrendiği kelimenin faydalı olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did he learn a new word from the lesson?",
+        "tr": "Dersten yeni bir kelime öğrendi mi?",
+        "context": "Bir erkeğin dersten bir şey öğrenip öğrenmediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He did not learn a new word from the lesson.",
+        "tr": "Dersten yeni bir kelime öğrenmedi.",
+        "context": "Bir erkeğin derste yeni kelime öğrenmediğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He learns a new word every day.",
+        "tr": "Her gün yeni bir kelime öğrenir.",
+        "context": "Bir erkeğin günlük öğrenme alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He is learning a new word now.",
+        "tr": "Şu anda yeni bir kelime öğreniyor.",
+        "context": "Bir erkeğin şu anda ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He will learn a new word in the next lesson.",
+        "tr": "Bir sonraki derste yeni bir kelime öğrenecek.",
+        "context": "Bir erkeğin gelecek derste ne öğreneceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He used the new word after the lesson.",
+        "tr": "Dersten sonra yeni kelimeyi kullandı.",
+        "context": "Bir erkeğin öğrendiği kelimeyi uyguladığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The lesson helped him learn a new word.",
+        "tr": "Ders, yeni bir kelime öğrenmesine yardımcı oldu.",
+        "context": "Bir dersin bir erkeğe ne öğrettiğini anlatıyorsun."
+      }
+    ]
+  }
+}

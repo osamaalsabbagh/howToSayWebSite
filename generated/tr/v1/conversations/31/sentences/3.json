@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Take an umbrella. Which color do you want, blue or black?",
+    "tr": "Bir şemsiye al. Hangi rengi istersin, mavi mi siyah mı?",
+    "context": "Yağmur yüzünden arkadaşına şemsiye almasını söyleyip iki renk arasında seçim yaptırıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Take an umbrella.",
+        "tr": "Bir şemsiye al.",
+        "context": "Yağmur yüzünden arkadaşına doğrudan öğüt veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Take doğrudan bir emir kalıbıdır, bu yüzden ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Take",
+            "description": "al, yanına al"
+          },
+          {
+            "term": "an",
+            "description": "belirsiz tek bir şey için"
+          },
+          {
+            "term": "umbrella",
+            "description": "şemsiye"
+          }
+        ]
+      },
+      {
+        "sentence": "Which color do you want, blue or black?",
+        "tr": "Hangi rengi istersin, mavi mi siyah mı?",
+        "context": "Arkadaşına şemsiyenin rengini seçtiriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do you want, şu anki isteği ya da seçimi sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Which",
+            "description": "hangi, belli seçenekler arasından"
+          },
+          {
+            "term": "color",
+            "description": "renk"
+          },
+          {
+            "term": "do",
+            "description": "geniş zamanda soru kurar"
+          },
+          {
+            "term": "you",
+            "description": "sen, konuştuğun kişi"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "blue",
+            "description": "mavi"
+          },
+          {
+            "term": "or",
+            "description": "yoksa, seçim için"
+          },
+          {
+            "term": "black",
+            "description": "siyah"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Take a coat. Which one do you want?",
+        "tr": "Bir mont al. Hangisini istersin?",
+        "context": "Arkadaşına giyecek seçtiriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Which color do you like, red or blue?",
+        "tr": "Hangi rengi seversin, kırmızı mı mavi mi?",
+        "context": "Arkadaşına sevdiği rengi soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Take an umbrella before you leave.",
+        "tr": "Çıkmadan önce bir şemsiye al.",
+        "context": "Yağmurda dışarı çıkacak birine öğüt veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you want the black umbrella?",
+        "tr": "Siyah şemsiyeyi ister misin?",
+        "context": "Arkadaşına belirli bir seçenek sunuyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Which bag do you want?",
+        "tr": "Hangi çantayı istersin?",
+        "context": "Arkadaşına eşyalar arasından seçim yaptırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Blue is easier to see.",
+        "tr": "Mavi daha kolay görünür.",
+        "context": "Göze çarpan bir rengi seçiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Take this umbrella with you.",
+        "tr": "Bu şemsiyeyi yanına al.",
+        "context": "Elindeki şemsiyeyi vererek birini yağmurdan korumak istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you want blue or green?",
+        "tr": "Mavi mi istersin yeşil mi?",
+        "context": "Arkadaşına iki renk sunuyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Which color is yours?",
+        "tr": "Seninki hangi renk?",
+        "context": "Birçok eşya arasından arkadaşınınkini ayırt etmeye çalışıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Black looks good in the rain.",
+        "tr": "Siyah yağmurda güzel durur.",
+        "context": "Yağmurlu havaya uygun bir renkten bahsediyorsun."
+      }
+    ]
+  }
+}

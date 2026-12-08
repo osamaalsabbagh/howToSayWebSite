@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 987,
+  "sentence": {
+    "en": "I need some help, please.",
+    "tr": "Biraz yardıma ihtiyacım var, lütfen.",
+    "context": "Birinden kibarca yardım iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need some help",
+        "tr": "Biraz yardıma ihtiyacım var",
+        "context": "Yardıma ihtiyacın olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need bir ihtiyacı anlatır; Türkçedeki ihtiyacım var gibidir. some, miktarı belli olmayan biraz demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacı olmak."
+          },
+          {
+            "term": "some",
+            "description": "biraz; miktarı belli değil."
+          },
+          {
+            "term": "help",
+            "description": "yardım."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "tr": "lütfen",
+        "context": "Yardım isteğini daha kibar yapmak için eklenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "please kalıplaşmış bir nezaket sözüdür; zaman bildirmez ve isteği yumuşatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "lütfen; isteği yumuşatır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need help, please.",
+        "tr": "Yardıma ihtiyacım var, lütfen.",
+        "context": "Birinden doğrudan yardım istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I need some water, please.",
+        "tr": "Biraz suya ihtiyacım var, lütfen.",
+        "context": "Çok susadın; kibarca su istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I need some time, please.",
+        "tr": "Biraz zamana ihtiyacım var, lütfen.",
+        "context": "Karar vermeden önce düşünmek istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I need your help to move the cupboard away from the wall.",
+        "tr": "Dolabı duvardan uzaklaştırmak için yardımına ihtiyacım var.",
+        "context": "Bir arkadaşından ağır bir dolabı çekmene yardım etmesini istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We need some help, please.",
+        "tr": "Biraz yardıma ihtiyacımız var, lütfen.",
+        "context": "Bir grup adına konuşuyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need help with this bag.",
+        "tr": "Bu çanta için yardıma ihtiyacım var.",
+        "context": "Elindeki çanta sana zor geliyor."
+      },
+      {
+        "id": 7,
+        "en": "I need help with the address.",
+        "tr": "Adres konusunda yardıma ihtiyacım var.",
+        "context": "Bir yeri bulmakta zorlanıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need some advice, please.",
+        "tr": "Biraz tavsiyeye ihtiyacım var, lütfen.",
+        "context": "Bir konuda birinin fikrini almak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I need a little help fastening this necklace.",
+        "tr": "Bu kolyenin kilidini kapatmak için biraz yardıma ihtiyacım var.",
+        "context": "Kolyenin iki ucunu ensende birleştiremiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I need help right now.",
+        "tr": "Hemen yardıma ihtiyacım var.",
+        "context": "Acil bir durumdasın."
+      }
+    ]
+  }
+}

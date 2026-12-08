@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2936,
+  "sentence": {
+    "en": "The train arrived on time.",
+    "tr": "Tren zamanında geldi.",
+    "context": "Trenin gecikmeden vardığını söyle.",
+    "sourceWord": "train",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The train arrived on time.",
+        "tr": "Tren zamanında geldi.",
+        "context": "Trenin gecikmeden, beklenen saatte geldiğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Varış geçmişte oldu ve bitti; bu yüzden arrive fiili -d alarak arrived olur. on time birlikte 'zamanında' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli treni gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "train",
+            "description": "tren."
+          },
+          {
+            "term": "arrived",
+            "description": "geldi, vardı; arrive fiilinin geçmiş hâli."
+          },
+          {
+            "term": "on",
+            "description": "on time kalıbının parçası; burada 'üstünde' demek değil."
+          },
+          {
+            "term": "time",
+            "description": "zaman; on time birlikte 'zamanında' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The train arrived on time.",
+        "tr": "Tren zamanında geldi.",
+        "context": "Trenin gecikmediğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The bus arrived on time.",
+        "tr": "Otobüs zamanında geldi.",
+        "context": "Otobüsün gecikmediğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The train arrived late.",
+        "tr": "Tren geç geldi.",
+        "context": "Trenin geliş saatinden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The train did not arrive on time.",
+        "tr": "Tren zamanında gelmedi.",
+        "context": "Trenin geliş saatinden şikâyet ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the train arrive on time?",
+        "tr": "Tren zamanında geldi mi?",
+        "context": "Trenin gecikip gecikmediğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The train arrives on time every day.",
+        "tr": "Tren her gün zamanında gelir.",
+        "context": "Trenin her zamanki durumunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The train will arrive on time.",
+        "tr": "Tren zamanında gelecek.",
+        "context": "Trenin gecikmeyeceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The train arrived on time, so we were not late.",
+        "tr": "Tren zamanında geldi, o yüzden geç kalmadık.",
+        "context": "Yanındakilerle neden geç kalmadığınızı söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The train arrived on time despite the rain.",
+        "tr": "Yağmura rağmen tren zamanında geldi.",
+        "context": "Trenin bir engele rağmen gecikmediğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I was happy because the train arrived on time.",
+        "tr": "Tren zamanında geldiği için mutluydum.",
+        "context": "Trenin gecikmemesine sevindiğini söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1012,
+  "sentence": {
+    "en": "Do you know where I can buy this?",
+    "tr": "Bunu nereden satın alabileceğimi biliyor musun?",
+    "context": "Elindeki bir ürünü satın alabileceğin yeri sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "tr": "biliyor musun",
+        "context": "Karşındakinin bir bilgiyi bilip bilmediğini sorarak soruya kibarca başlamak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Do, know ile soru kurar; Türkçede karşılığı yoktur. İngilizcede soru Do you know ile başlar, asıl istenen bilgi arkadan gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "yardımcı kelime; soruyu kurar, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen ya da siz; karşındaki kişi."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "where I can buy this",
+        "tr": "Bunu nereden satın alabileceğimi",
+        "context": "Asıl öğrenmek istediğin şeyi, yani ürünü alabileceğin yeri söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bölüm başka bir sorunun içinde durduğu için düz cümle sırasıyla gelir: can I değil, I can. can burada imkân bildirir."
+        },
+        "wordMeanings": [
+          {
+            "term": "where",
+            "description": "nerede, nereden; yeri gösterir."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek; bir şeyin mümkün olduğunu bildirir."
+          },
+          {
+            "term": "buy",
+            "description": "satın almak."
+          },
+          {
+            "term": "this",
+            "description": "bunu; elindeki ürün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know where I can find this?",
+        "tr": "Bunu nerede bulabileceğimi biliyor musun?",
+        "context": "Bir arkadaşına aradığın bir eşyayı gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you know where I can buy tickets?",
+        "tr": "Nereden bilet satın alabileceğimi biliyor musun?",
+        "context": "Bir arkadaşına bilet satılan yeri soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you know where the store is?",
+        "tr": "Mağazanın nerede olduğunu biliyor musun?",
+        "context": "Aradığın dükkânın yerini bilmiyorsun; yanındakine soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you know where I can buy a replacement handle for this bag?",
+        "tr": "Bu çanta için yedek bir sapı nereden satın alabileceğimi biliyor musun?",
+        "context": "Çantanın sapı koptu; yerine yenisini takmak istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you know a place that sells this?",
+        "tr": "Bunu satan bir yer biliyor musun?",
+        "context": "Elindeki ürünün aynısını almak istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you know where I can get food?",
+        "tr": "Nereden yemek bulabileceğimi biliyor musun?",
+        "context": "Acıktın ve bu bölgeyi tanımıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you know where I can buy medicine?",
+        "tr": "Nereden ilaç satın alabileceğimi biliyor musun?",
+        "context": "Hastasın ve bir eczane arıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you know where I can pay?",
+        "tr": "Nerede ödeme yapabileceğimi biliyor musun?",
+        "context": "Mağazada kasayı göremiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you know where I can rent a car?",
+        "tr": "Nereden araba kiralayabileceğimi biliyor musun?",
+        "context": "Yolculuk sırasında bir araç tutmak istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you know where I can ask?",
+        "tr": "Nerede sorabileceğimi biliyor musun?",
+        "context": "Bilgi alabileceğin bir danışma masası arıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 30,
+  "sentence": {
+    "en": "The teacher must be about, I just heard her voice.",
+    "tr": "Öğretmen buralarda olmalı, az önce sesini duydum.",
+    "context": "Kadın öğretmenin genel olarak bu yerde, yakınlarda olduğunu söylüyorsun. Bu kullanım daha çok İngilizlere özgü; Amerikalılar başka bir kelime tercih eder."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The teacher must be about",
+        "tr": "Öğretmen buralarda olmalı",
+        "context": "Kadın öğretmenin yakında olduğuna dair güçlü bir tahmini anlatır.",
+        "grammar": {
+          "tense": "Çıkarım kalıbı",
+          "tenseEn": null,
+          "reason": "Must be güçlü bir çıkarım bildirir; about burada “buralarda” demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Belli bir kişiyi ya da şeyi gösteren belirlilik kelimesi."
+          },
+          {
+            "term": "teacher",
+            "description": "Öğretmen; kadın ya da erkek olabilir."
+          },
+          {
+            "term": "must",
+            "description": "-meli; burada güçlü bir tahmin bildiren kip fiili."
+          },
+          {
+            "term": "be",
+            "description": "Olmak."
+          },
+          {
+            "term": "about",
+            "description": "Burada “buralarda, yakında bir yerde”."
+          }
+        ]
+      },
+      {
+        "sentence": "I just heard her voice",
+        "tr": "az önce sesini duydum",
+        "context": "Konuşanın, öğretmenin orada olduğu sonucuna varmasını sağlayan kanıtı verir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Heard konuşmadan hemen önce olmuş bir duymayı anlatır (basit geçmiş zaman); just bunun şu ana çok yakın olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Ben."
+          },
+          {
+            "term": "just",
+            "description": "Az önce, ya da duruma göre sadece."
+          },
+          {
+            "term": "heard",
+            "description": "Duydum."
+          },
+          {
+            "term": "her",
+            "description": "Onun (kadın)."
+          },
+          {
+            "term": "voice",
+            "description": "Ses (insan sesi)."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The workers were standing around outside.",
+        "tr": "İşçiler dışarıda öylece dikiliyordu.",
+        "context": "Belli bir iş yapmadan bekleyen insanları anlatmak için."
+      },
+      {
+        "id": 2,
+        "en": "Is the doctor about today?",
+        "tr": "Doktor bugün buralarda mı?",
+        "context": "Birinin orada olup olmadığını İngilizlere özgü bir söyleyişle sormak için."
+      },
+      {
+        "id": 3,
+        "en": "There are many students about this morning.",
+        "tr": "Bu sabah buralarda çok öğrenci var.",
+        "context": "Bir yerde insanların bulunduğunu anlatmak için."
+      },
+      {
+        "id": 4,
+        "en": "The guard must be about somewhere.",
+        "tr": "Bekçi buralarda bir yerde olmalı.",
+        "context": "Bir erkeğin yakında olduğu sonucuna varmak için."
+      },
+      {
+        "id": 5,
+        "en": "People were waiting about after the show.",
+        "tr": "Gösteriden sonra insanlar ortalıkta öylece bekliyordu.",
+        "context": "Bir etkinlik bittikten sonra insanların orada kaldığını anlatmak için."
+      },
+      {
+        "id": 6,
+        "en": "Is your brother about this evening?",
+        "tr": "Erkek kardeşin bu akşam buralarda mı?",
+        "context": "Birinin orada olup olmadığını samimi bir dille sormak için."
+      },
+      {
+        "id": 7,
+        "en": "There are reporters about the building.",
+        "tr": "Binanın etrafında gazeteciler var.",
+        "context": "Bir yerin çevresinde insanların bulunduğunu anlatmak için."
+      },
+      {
+        "id": 8,
+        "en": "She must be about because her car is here.",
+        "tr": "Buralarda olmalı, çünkü arabası burada.",
+        "context": "Bir kanıta bakarak bir kadının yakında olduğu sonucuna varmak için."
+      },
+      {
+        "id": 9,
+        "en": "They were sitting about with nothing to do.",
+        "tr": "Yapacak hiçbir şey olmadan ortalıkta oturuyorlardı.",
+        "context": "Belli bir işi olmadan geçen bir zamanı anlatmak için."
+      },
+      {
+        "id": 10,
+        "en": "Is anyone about in the office?",
+        "tr": "Ofiste buralarda kimse var mı?",
+        "context": "Bir yerde birinin olup olmadığını sormak için."
+      }
+    ]
+  }
+}

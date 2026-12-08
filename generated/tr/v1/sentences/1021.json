@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1021,
+  "sentence": {
+    "en": "I would like to buy a ticket, please.",
+    "tr": "Bir bilet satın almak isterim, lütfen.",
+    "context": "Gişede kibarca bilet iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to buy a ticket",
+        "tr": "Bir bilet satın almak isterim",
+        "context": "Gişede kibarca bilet almak istediğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like bir isteği kibarca söyler; to'dan sonra yapılacak iş (buy) gelir. İngilizcede I mutlaka söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşer ama İngilizcede söylenir."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapar; like ile birlikte -mek isterim demektir."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile birlikte kibar bir istek bildirir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; Türkçedeki -mek eki gibi."
+          },
+          {
+            "term": "buy",
+            "description": "satın almak."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir bilet."
+          },
+          {
+            "term": "ticket",
+            "description": "bilet."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "tr": "lütfen",
+        "context": "İsteği daha nazik yapmak için eklenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "please kalıplaşmış bir nezaket sözüdür; zaman bildirmez ve isteği yumuşatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "lütfen; isteği yumuşatır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to buy two tickets, please.",
+        "tr": "İki bilet satın almak isterim, lütfen.",
+        "context": "Gişede kendin ve arkadaşın için kibarca konuşuyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like a bus ticket, please.",
+        "tr": "Bir otobüs bileti isterim, lütfen.",
+        "context": "Otobüs terminalinde gişedesin."
+      },
+      {
+        "id": 3,
+        "en": "I would like a train ticket, please.",
+        "tr": "Bir tren bileti isterim, lütfen.",
+        "context": "Tren istasyonunda gişedesin."
+      },
+      {
+        "id": 4,
+        "en": "Can I buy a ticket here?",
+        "tr": "Burada bilet satın alabilir miyim?",
+        "context": "Bilet satılıp satılmadığını bilmediğin bir yerdesin."
+      },
+      {
+        "id": 5,
+        "en": "Where can I buy a ticket that includes the return journey?",
+        "tr": "Dönüşü de içeren bir bileti nereden satın alabilirim?",
+        "context": "Yolculuğun sonunda geri döneceksin ve hepsini tek seferde ödemek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need a ticket for today.",
+        "tr": "Bugün için bir bilete ihtiyacım var.",
+        "context": "Hemen yolculuk yapman gerekiyor."
+      },
+      {
+        "id": 7,
+        "en": "I would like to pay for a ticket.",
+        "tr": "Bir biletin ücretini ödemek isterim.",
+        "context": "Gişede ödeme yapmaya hazırsın."
+      },
+      {
+        "id": 8,
+        "en": "I would like a one-way ticket.",
+        "tr": "Tek yön bir bilet isterim.",
+        "context": "Gideceğin yerden geri dönmeyeceksin."
+      },
+      {
+        "id": 9,
+        "en": "I would like a return ticket.",
+        "tr": "Gidiş-dönüş bir bilet isterim.",
+        "context": "Gideceğin yerden aynı yolla geri döneceksin."
+      },
+      {
+        "id": 10,
+        "en": "Could I buy a ticket, please?",
+        "tr": "Bir bilet satın alabilir miyim, lütfen?",
+        "context": "Gişede görevliden çok kibarca istiyorsun."
+      }
+    ]
+  }
+}

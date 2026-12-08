@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 1837,
+  "sentence": {
+    "en": "The price includes breakfast.",
+    "tr": "Fiyata kahvaltı dahil.",
+    "context": "Bir otelde ücrete sabah yemeğinin de dahil olduğunu söyle.",
+    "sourceWord": "include",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The price includes breakfast.",
+        "tr": "Fiyata kahvaltı dahil.",
+        "context": "Ödenen ücretin içinde kahvaltının da olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "includes, her zaman geçerli bir durumu anlatır; price tek olduğu için fiil -s alır. Türkçede \"fiyata dahil\" denir ama İngilizcede özne The price başa gelir, fiil ondan sonra."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; konuşulan fiyat. Türkçede karşılığı yok."
+          },
+          {
+            "term": "price",
+            "description": "fiyat, ücret."
+          },
+          {
+            "term": "includes",
+            "description": "içerir, dahil eder; tek bir özneyle -s alır."
+          },
+          {
+            "term": "breakfast",
+            "description": "kahvaltı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The price includes dinner.",
+        "tr": "Fiyata akşam yemeği dahil.",
+        "context": "Ücrete nelerin girdiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The ticket includes lunch.",
+        "tr": "Bilete öğle yemeği dahil.",
+        "context": "Biletin neleri kapsadığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The room includes breakfast.",
+        "tr": "Odaya kahvaltı dahil.",
+        "context": "Bir otel rezervasyonundan söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "This price includes tax.",
+        "tr": "Bu fiyata vergi dahil.",
+        "context": "Bir ürünün ücretini açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The package includes a guide.",
+        "tr": "Pakete bir rehber dahil.",
+        "context": "Bir tur paketini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Breakfast is included in the price.",
+        "tr": "Kahvaltı fiyata dahil.",
+        "context": "Kahvaltı için ayrıca ödeme yapılmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The fee includes all books.",
+        "tr": "Ücrete bütün kitaplar dahil.",
+        "context": "Bir kursun ücretinden söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The hotel price includes parking.",
+        "tr": "Otel fiyatına otopark dahil.",
+        "context": "Otelin sunduğu bir hizmetten söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The meal includes a drink.",
+        "tr": "Yemeğe bir içecek dahil.",
+        "context": "Bir menüyü anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The offer includes free breakfast.",
+        "tr": "Kampanyaya ücretsiz kahvaltı dahil.",
+        "context": "Özel bir teklifi anlatıyorsun."
+      }
+    ]
+  }
+}

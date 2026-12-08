@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 318,
+  "sentence": {
+    "en": "Hi, is Mrs. Smith there, please?",
+    "tr": "Selam, Bayan Smith orada mı, lütfen?",
+    "context": "Telefonda samimi bir selamla evli bir kadının orada olup olmadığını kibarca sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi",
+        "tr": "Selam",
+        "context": "Telefonda konuşmaya samimi ve kısa bir selamla başlamak için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Hi kısa ve samimi bir selamdır; içinde fiil yoktur. Herkese söylenebilen Hello'dan daha rahat bir selamdır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam; kısa ve samimi bir selamlama."
+          }
+        ]
+      },
+      {
+        "sentence": "is Mrs. Smith there, please?",
+        "tr": "Bayan Smith orada mı, lütfen?",
+        "context": "Telefonda evli bir kadının orada olup olmadığını kibarca sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is ile birinin şu anda orada olup olmadığı sorulur; soruda is öznenin (Mrs. Smith) önüne geçer. please soruyu kibar yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "is",
+            "description": "soruda öne geçer; birinin şu anda bir yerde olup olmadığını sorar."
+          },
+          {
+            "term": "Mrs",
+            "description": "Bayan, Hanım; evli bir kadının soyadından önce kullanılan saygılı unvan."
+          },
+          {
+            "term": "Smith",
+            "description": "soyadı; aranan kişinin aile adı."
+          },
+          {
+            "term": "there",
+            "description": "orada; burada telefonun öbür ucunda, konuşabilecek durumda."
+          },
+          {
+            "term": "please",
+            "description": "lütfen; soruyu kibar yapar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi, is John there, please?",
+        "tr": "Selam, John orada mı, lütfen?",
+        "context": "Telefonda John adlı bir erkeği samimi bir dille soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Hello, is the manager there, please?",
+        "tr": "Merhaba, müdür orada mı, lütfen?",
+        "context": "Bir iş yerini arayıp yöneticiyi kibarca istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hi, is your mother there?",
+        "tr": "Selam, annen orada mı?",
+        "context": "Bir arkadaşını arayıp annesini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hello, is Mr. Brown there?",
+        "tr": "Merhaba, Bay Brown orada mı?",
+        "context": "Telefonda bir erkeği soyadıyla soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hi, is Sarah available, please?",
+        "tr": "Selam, Sarah müsait mi, lütfen?",
+        "context": "Telefonda bir kadın arkadaşının konuşabilir durumda olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hello, is someone from customer service there?",
+        "tr": "Merhaba, müşteri hizmetlerinden biri orada mı?",
+        "context": "Bir şirketi arayıp yardım edecek bir çalışan arıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hi, is the doctor there, please?",
+        "tr": "Selam, doktor orada mı, lütfen?",
+        "context": "Muayenehaneyi arayıp doktoru soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Hello, is your brother there?",
+        "tr": "Merhaba, erkek kardeşin orada mı?",
+        "context": "Bir arkadaşını arayıp kardeşini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi, is the teacher there, please?",
+        "tr": "Selam, öğretmen orada mı, lütfen?",
+        "context": "Okulu arayıp öğretmeni soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hello, is Mrs. Jones available?",
+        "tr": "Merhaba, Bayan Jones müsait mi?",
+        "context": "Telefonda evli bir kadını soyadıyla soruyorsun."
+      }
+    ]
+  }
+}

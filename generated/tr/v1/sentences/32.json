@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 32,
+  "sentence": {
+    "en": "I do not want to bother you.",
+    "tr": "Seni rahatsız etmek istemiyorum.",
+    "context": "Birini rahatsız etmekten çekindiğini söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I do not want",
+        "tr": "istemiyorum",
+        "context": "Ne yapmak istemediğini anlatmaya başlarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki isteğini olumsuz anlatmak için fiilden önce do not gelir. Türkçede 'istemiyorum' cümlenin sonundadır, İngilizcede ise I do not want başa gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "do",
+            "description": "olumsuz cümle kurmaya yarayan yardımcı kelime; tek başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; fiili olumsuz yapar."
+          },
+          {
+            "term": "want",
+            "description": "istemek."
+          }
+        ]
+      },
+      {
+        "sentence": "to bother you",
+        "tr": "Seni rahatsız etmek",
+        "context": "İstemediğin işi, yani karşındakini rahatsız etmeyi açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "to ile fiil, istenmeyen işi gösterir ve Türkçedeki '-mek' eki gibi çalışır. you fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; Türkçedeki '-mek' eki gibi."
+          },
+          {
+            "term": "bother",
+            "description": "rahatsız etmek; birini meşgul edip sıkmak."
+          },
+          {
+            "term": "you",
+            "description": "seni; konuştuğun kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I do not want to disturb you.",
+        "tr": "Seni rahatsız etmek istemiyorum.",
+        "context": "Ders çalışan arkadaşının odasına sessizce giriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I do not want to waste your time.",
+        "tr": "Vaktini boşa harcamak istemiyorum.",
+        "context": "Meşgul bir arkadaşınla kısa konuşmaya çalışıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She does not want to bother her teacher.",
+        "tr": "Öğretmenini rahatsız etmek istemiyor.",
+        "context": "Bir kız öğrenciden söz ediyorsun; öğretmenine soru sormaya çekiniyor."
+      },
+      {
+        "id": 4,
+        "en": "We do not want to make noise.",
+        "tr": "Gürültü yapmak istemiyoruz.",
+        "context": "Gece arkadaşlarınla eve sessizce giriyorsunuz."
+      },
+      {
+        "id": 5,
+        "en": "He does not want to ask again.",
+        "tr": "Tekrar sormak istemiyor.",
+        "context": "Bir erkekten söz ediyorsun; aynı soruyu sormaya utanıyor."
+      },
+      {
+        "id": 6,
+        "en": "I do not want to call too late.",
+        "tr": "Çok geç aramak istemiyorum.",
+        "context": "Saat ilerledi; arkadaşın uyuyor olabilir."
+      },
+      {
+        "id": 7,
+        "en": "They do not want to cause a problem.",
+        "tr": "Sorun çıkarmak istemiyorlar.",
+        "context": "Bir grup komşunun tartışmadan kaçındığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I do not want to interrupt the meeting.",
+        "tr": "Toplantıyı bölmek istemiyorum.",
+        "context": "Kapıda bekliyorsun; içeride bir toplantı sürüyor."
+      },
+      {
+        "id": 9,
+        "en": "My brother does not want to bother anyone.",
+        "tr": "Erkek kardeşim kimseyi rahatsız etmek istemiyor.",
+        "context": "Kardeşinin çekingen ve düşünceli olduğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I do not want to be rude.",
+        "tr": "Kaba olmak istemiyorum.",
+        "context": "Bir teklifi geri çevirirken nazik kalmaya çalışıyorsun."
+      }
+    ]
+  }
+}

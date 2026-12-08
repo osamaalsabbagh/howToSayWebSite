@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 745,
+  "sentence": {
+    "en": "Do you know what this means?",
+    "tr": "Bunun ne demek olduğunu biliyor musun?",
+    "context": "Elindeki bir yazıyı gösterip arkadaşına anlamını bilip bilmediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "tr": "biliyor musun",
+        "context": "Bir şeyin anlamını sormadan önce, karşındakinin bunu bilip bilmediğini öğrenmek için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru olduğu için başa Do gelir ve know değişmez. İngilizcede önce 'biliyor musun' söylenir, sorulan bilgi arkasından gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soruyu kuran yardımcı kelime; Türkçe karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "what this means",
+        "tr": "Bunun ne demek olduğunu",
+        "context": "Sorulan bilginin, gösterilen şeyin anlamı olduğunu belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu bölüm kendi başına soru olmadığı için normal sırayla dizilir: önce this, sonra means. means, this ile kullanıldığı için sonuna -s alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "ne; sorulan şeyi gösterir."
+          },
+          {
+            "term": "this",
+            "description": "bu; elindeki ya da gösterilen şey."
+          },
+          {
+            "term": "means",
+            "description": "demek, bir anlamı olmak; this ile -s alır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know what this word means?",
+        "tr": "Bu kelimenin ne demek olduğunu biliyor musun?",
+        "context": "Kitapta bilmediğin bir kelime gördün."
+      },
+      {
+        "id": 2,
+        "en": "Do you know what this sign means?",
+        "tr": "Bu tabelanın ne anlama geldiğini biliyor musun?",
+        "context": "Yolda anlamadığın bir işaret levhası var."
+      },
+      {
+        "id": 3,
+        "en": "Do you know what his answer means?",
+        "tr": "Onun cevabının ne anlama geldiğini biliyor musun?",
+        "context": "Bir erkeğin verdiği yanıtı anlamaya çalışıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you know what this symbol means?",
+        "tr": "Bu simgenin ne anlama geldiğini biliyor musun?",
+        "context": "Bir cihazın üstünde tanımadığın bir işaret var."
+      },
+      {
+        "id": 5,
+        "en": "Do you know what the message means?",
+        "tr": "Mesajın ne anlama geldiğini biliyor musun?",
+        "context": "Arkadaşınla gelen bir mesajı anlamaya çalışıyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "Do you know what this rule means?",
+        "tr": "Bu kuralın ne anlama geldiğini biliyor musun?",
+        "context": "Bir oyunun kurallarını okuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you know what this number means?",
+        "tr": "Bu sayının ne anlama geldiğini biliyor musun?",
+        "context": "Bir formdaki rakamı anlamaya çalışıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you know what her look means?",
+        "tr": "Onun bakışının ne anlama geldiğini biliyor musun?",
+        "context": "Bir kadın sana tuhaf bir şekilde baktı."
+      },
+      {
+        "id": 9,
+        "en": "Do you know what this sound means?",
+        "tr": "Bu sesin ne anlama geldiğini biliyor musun?",
+        "context": "Arabandan tuhaf bir ses geliyor."
+      },
+      {
+        "id": 10,
+        "en": "Do you know what this name means?",
+        "tr": "Bu ismin ne anlama geldiğini biliyor musun?",
+        "context": "Arkadaşına bir ismin anlamını soruyorsun."
+      }
+    ]
+  }
+}

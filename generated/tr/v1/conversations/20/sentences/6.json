@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That sounds great. Let us go there tomorrow.",
+    "tr": "Kulağa harika geliyor. Yarın oraya gidelim.",
+    "context": "Arkadaşının önerisini hevesle kabul edip yarın gitmeyi öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That sounds great.",
+        "tr": "Kulağa harika geliyor.",
+        "context": "Bir öneriyi hevesle kabul ediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "sounds, öneri hakkındaki şu anki izlenimi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "bu, o; öneriyi gösterir"
+          },
+          {
+            "term": "sounds",
+            "description": "kulağa gelmek, izlenim vermek"
+          },
+          {
+            "term": "great",
+            "description": "harika, çok güzel"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us go there tomorrow.",
+        "tr": "Yarın oraya gidelim.",
+        "context": "Planı ertesi gün yapmayı öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us ortak bir öneri kalıbıdır; tomorrow da zamanını belirler."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "-elim, birlikte yapmayı önerir"
+          },
+          {
+            "term": "us",
+            "description": "biz"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "there",
+            "description": "oraya"
+          },
+          {
+            "term": "tomorrow",
+            "description": "yarın"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That sounds great. Let us start tomorrow.",
+        "tr": "Kulağa harika geliyor. Yarın başlayalım.",
+        "context": "Bir planı hevesle kabul ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That sounds good to me.",
+        "tr": "Bence kulağa iyi geliyor.",
+        "context": "Bir öneriyi doğal bir şekilde kabul ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Let us go there after lunch.",
+        "tr": "Öğle yemeğinden sonra oraya gidelim.",
+        "context": "Gitmek için bir zaman öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "That sounds great for the weekend.",
+        "tr": "Hafta sonu için kulağa harika geliyor.",
+        "context": "Hafta sonu planını değerlendiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Let us meet there tomorrow.",
+        "tr": "Yarın orada buluşalım.",
+        "context": "Belli bir yerde buluşmayı ayarlıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "That sounds exciting.",
+        "tr": "Kulağa heyecanlı geliyor.",
+        "context": "Bir fikre heves duyduğunu gösteriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Let us go tomorrow morning.",
+        "tr": "Yarın sabah gidelim.",
+        "context": "Gitmek için net bir zaman öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "That sounds great, but I need time.",
+        "tr": "Kulağa harika geliyor ama zamana ihtiyacım var.",
+        "context": "Fikri kabul edip biraz süre istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Let us try that place tomorrow.",
+        "tr": "Yarın o mekânı deneyelim.",
+        "context": "Yeni bir yere gitmeyi öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "That sounds great for our group.",
+        "tr": "Grubumuz için kulağa harika geliyor.",
+        "context": "Herkese uygun bir öneriyi değerlendiriyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1255,
+  "sentence": {
+    "en": "I cannot eat any more, I am full.",
+    "tr": "Daha fazla yiyemem, doydum.",
+    "context": "Sana yine yemek ikram ediliyor; karnın tok olduğu için kibarca reddet."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I cannot eat any more",
+        "tr": "Daha fazla yiyemem",
+        "context": "Fazladan ikram edilen yemeği reddetmek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Cannot 'yapamam' anlamı verir ve fiilden (eat) önce gelir. Türkçede bu olumsuzluk fiilin sonuna eklenir: yiyemem."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "cannot",
+            "description": "-emem, yapamam; can kelimesinin olumsuzu."
+          },
+          {
+            "term": "eat",
+            "description": "yemek."
+          },
+          {
+            "term": "any",
+            "description": "olumsuz cümlede more ile birlikte 'artık, daha' anlamı verir."
+          },
+          {
+            "term": "more",
+            "description": "daha fazla."
+          }
+        ]
+      },
+      {
+        "sentence": "I am full",
+        "tr": "Doydum",
+        "context": "Neden daha fazla yemediğini açıklamak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede bu durum am ve bir sıfatla anlatılır: I am full, yani 'tokum'. Türkçede ise 'doydum' denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "am",
+            "description": "be fiilinin I ile kullanılan biçimi; durumu bildirir."
+          },
+          {
+            "term": "full",
+            "description": "tok, dolu; burada karnı doymuş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am full, thank you.",
+        "tr": "Doydum, teşekkür ederim.",
+        "context": "Sana ikram edilen yemeği kibarca reddediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I cannot eat another bite.",
+        "tr": "Bir lokma daha yiyemem.",
+        "context": "Çok yediğin için daha fazlasını alamıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No more food for me.",
+        "tr": "Benim için artık yemek yok.",
+        "context": "Rahat bir dille daha fazla yemek istemediğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have had enough.",
+        "tr": "Yeterince yedim.",
+        "context": "Doyduğun için tabağını bırakıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The meal was very filling.",
+        "tr": "Yemek çok doyurucuydu.",
+        "context": "Yediğin yemeği anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I do not need dessert.",
+        "tr": "Tatlıya ihtiyacım yok.",
+        "context": "Sana sunulan tatlıyı reddediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am too full to eat.",
+        "tr": "Yemek yiyemeyecek kadar tokum.",
+        "context": "Karnın çok dolu olduğu için yemiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Thank you, but I am full.",
+        "tr": "Teşekkür ederim ama doydum.",
+        "context": "Bir ikramı kibarca reddediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I ate too much.",
+        "tr": "Çok fazla yedim.",
+        "context": "Büyük bir yemekten sonra konuşuyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I cannot finish this plate.",
+        "tr": "Bu tabağı bitiremem.",
+        "context": "Tabağında yemek kaldı ama artık yiyemiyorsun."
+      }
+    ]
+  }
+}

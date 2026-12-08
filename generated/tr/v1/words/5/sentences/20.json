@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 20,
+  "sentence": {
+    "en": "What about a cup of coffee before we leave?",
+    "tr": "Biz gitmeden önce bir fincan kahveye ne dersin?",
+    "context": "Bir arkadaşına seçeneklerden biri olarak bir şey öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What about a cup of coffee",
+        "tr": "Bir fincan kahveye ne dersin",
+        "context": "Zaman bildiren kısma geçmeden önce basit bir öneri sunan bölüm.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "What about öneri için kullanılan kalıp bir sözdür; burada ardından bir isim gelir: a cup of coffee."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "Burada “… ne dersin?” anlamındaki öneri kalıbının parçası."
+          },
+          {
+            "term": "about",
+            "description": "Hakkında; öneri kalıbını tamamlar."
+          },
+          {
+            "term": "a",
+            "description": "Belirsiz tek bir şey için “bir”."
+          },
+          {
+            "term": "cup",
+            "description": "Fincan, bardak."
+          },
+          {
+            "term": "of",
+            "description": "Fincanı içindekine bağlar; “… dolusu”."
+          },
+          {
+            "term": "coffee",
+            "description": "Kahve; önerilen içecek."
+          }
+        ]
+      },
+      {
+        "sentence": "before we leave?",
+        "tr": "gitmeden önce?",
+        "context": "Önerinin zamanını, yani ayrılmadan önce olduğunu belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Before'dan sonra, zaman bildiren yan cümlede gelecekteki bir olay için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "Önce; başka bir şey olmadan önce."
+          },
+          {
+            "term": "we",
+            "description": "Biz."
+          },
+          {
+            "term": "leave",
+            "description": "Ayrılmak, gitmek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What about tea before we start?",
+        "tr": "Başlamadan önce çaya ne dersin?",
+        "context": "Bir işe başlamadan önce içecek önerisi."
+      },
+      {
+        "id": 2,
+        "en": "What about lunch before we go?",
+        "tr": "Biz gitmeden önce öğle yemeğine ne dersin?",
+        "context": "Birlikte yola çıkmadan önce yemek yeme önerisi."
+      },
+      {
+        "id": 3,
+        "en": "What about a short break before class?",
+        "tr": "Dersten önce kısa bir molaya ne dersin?",
+        "context": "Dersten önce dinlenme önerisi."
+      },
+      {
+        "id": 4,
+        "en": "What about some water before the trip?",
+        "tr": "Yolculuktan önce biraz suya ne dersin?",
+        "context": "Yola çıkmadan önce faydalı bir şey önerisi."
+      },
+      {
+        "id": 5,
+        "en": "What about a photo before we leave?",
+        "tr": "Gitmeden önce bir fotoğrafa ne dersin?",
+        "context": "Ayrılmadan önce fotoğraf çekme önerisi."
+      },
+      {
+        "id": 6,
+        "en": "What about dessert after dinner?",
+        "tr": "Akşam yemeğinden sonra tatlıya ne dersin?",
+        "context": "Bir öğünden sonra ek bir seçenek önerisi."
+      },
+      {
+        "id": 7,
+        "en": "What about a taxi before it rains?",
+        "tr": "Yağmur yağmadan önce bir taksiye ne dersin?",
+        "context": "Hava bozmadan önce pratik bir öneri."
+      },
+      {
+        "id": 8,
+        "en": "What about coffee after the meeting?",
+        "tr": "Toplantıdan sonra kahveye ne dersin?",
+        "context": "İşten sonra kısa bir buluşma önerisi."
+      },
+      {
+        "id": 9,
+        "en": "What about a call before you travel?",
+        "tr": "Sen yolculuğa çıkmadan önce bir telefon görüşmesine ne dersin?",
+        "context": "Karşındakine, yola çıkmadan önce haberleşmeyi öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What about breakfast before school?",
+        "tr": "Okuldan önce kahvaltıya ne dersin?",
+        "context": "Çıkmadan önce bir şey yeme önerisi."
+      }
+    ]
+  }
+}

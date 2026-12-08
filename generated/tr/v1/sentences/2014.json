@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 2014,
+  "sentence": {
+    "en": "More than a million people live in this city.",
+    "tr": "Bu şehirde bir milyondan fazla insan yaşıyor.",
+    "context": "Bir şehrin nüfusunun ne kadar büyük olduğunu anlat.",
+    "sourceWord": "million",
+    "sourcePos": "number",
+    "enSpeech": {
+      "en-US": {
+        "5": "liv"
+      },
+      "en-GB": {
+        "5": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "More than a million people live in this city.",
+        "tr": "Bu şehirde bir milyondan fazla insan yaşıyor.",
+        "context": "Bir şehirde çok sayıda insanın yaşadığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "live genel bir durumu anlatır; people çoğul olduğu için fiil -s almaz. More than 'den fazla' demektir ve İngilizcede sayıdan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "More",
+            "description": "daha fazla."
+          },
+          {
+            "term": "than",
+            "description": "-den; karşılaştırmada kullanılır."
+          },
+          {
+            "term": "a",
+            "description": "bir; a million 'bir milyon' demektir."
+          },
+          {
+            "term": "million",
+            "description": "milyon."
+          },
+          {
+            "term": "people",
+            "description": "insanlar; person kelimesinin çoğulu."
+          },
+          {
+            "term": "live",
+            "description": "yaşıyor, oturuyor."
+          },
+          {
+            "term": "in",
+            "description": "-de/-da; içinde."
+          },
+          {
+            "term": "this",
+            "description": "bu."
+          },
+          {
+            "term": "city",
+            "description": "şehir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "More than a thousand people attended.",
+        "tr": "Binden fazla kişi katıldı.",
+        "context": "Bir şeye katılanların sayısını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Many people live in this city.",
+        "tr": "Bu şehirde çok insan yaşıyor.",
+        "context": "Bulunduğun şehri anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "A million people watched the game.",
+        "tr": "Maçı bir milyon kişi izledi.",
+        "context": "Belli bir maçı izleyenlerin sayısını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "More than ten students joined.",
+        "tr": "Ondan fazla öğrenci katıldı.",
+        "context": "Bir gruba katılanları sayıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This city has a million residents.",
+        "tr": "Bu şehrin bir milyon sakini var.",
+        "context": "Bir şehrin nüfusunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "People live near the river.",
+        "tr": "İnsanlar nehrin yakınında yaşıyor.",
+        "context": "Belli bir nehrin çevresini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "More than a million users joined.",
+        "tr": "Bir milyondan fazla kullanıcı katıldı.",
+        "context": "Kullanıcı sayısındaki artışı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The city is very large.",
+        "tr": "Şehir çok büyük.",
+        "context": "Belli bir şehri anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "More than fifty people came.",
+        "tr": "Elliden fazla kişi geldi.",
+        "context": "Gelenlerin sayısını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They live in a busy city.",
+        "tr": "Hareketli bir şehirde yaşıyorlar.",
+        "context": "Bir grup insandan söz ediyorsun."
+      }
+    ]
+  }
+}

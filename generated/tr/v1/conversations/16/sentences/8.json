@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "Good. Let us get some ice cream, and then we will go to the lion area.",
+    "tr": "Güzel. Biraz dondurma alalım, sonra aslan bölümüne gideceğiz.",
+    "context": "Babasın; oğlunun sakinleşmesine seviniyor ve gezinin devamını planlıyorsun: önce dondurma, sonra aslanların olduğu bölüm."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good.",
+        "tr": "Güzel.",
+        "context": "Oğlunun sakinleşmesini kısaca onaylıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Good burada zamansız kısa bir onay ya da değerlendirme kelimesidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi, güzel"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us get some ice cream",
+        "tr": "Biraz dondurma alalım",
+        "context": "Geziye devam etmeden önce birlikte dondurma almayı öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us bir öneri kalıbıdır, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "bırak; öneri kurar (-elim)"
+          },
+          {
+            "term": "us",
+            "description": "biz"
+          },
+          {
+            "term": "get",
+            "description": "almak, edinmek"
+          },
+          {
+            "term": "some",
+            "description": "biraz"
+          },
+          {
+            "term": "ice",
+            "description": "buz; ice cream'in parçası"
+          },
+          {
+            "term": "cream",
+            "description": "krema; ice cream'in parçası"
+          }
+        ]
+      },
+      {
+        "sentence": "and then we will go to the lion area.",
+        "tr": "sonra aslan bölümüne gideceğiz.",
+        "context": "Planın bir sonraki adımını söylüyorsun: aslanların bulunduğu bölüm.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Future Simple, will go dondurmadan sonraki yakın bir planı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "then",
+            "description": "sonra"
+          },
+          {
+            "term": "we",
+            "description": "biz"
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "to",
+            "description": "-e (gidilen yer)"
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir"
+          },
+          {
+            "term": "lion",
+            "description": "aslan"
+          },
+          {
+            "term": "area",
+            "description": "bölüm, alan"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please do not run ahead.",
+        "tr": "Lütfen önden koşma.",
+        "context": "Çocuğunu uzaklaşmaması için uyarıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am angry now.",
+        "tr": "Şu an kızgınım.",
+        "context": "Şu anki öfkeni açıkça söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Yelling will not help.",
+        "tr": "Bağırmak yardımcı olmayacak.",
+        "context": "Bir sorunla nasıl başa çıkılacağına dair öğüt veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will be calm.",
+        "tr": "Sakin olacağım.",
+        "context": "Sinirlendikten sonra sakin kalmaya karar veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Let us get some water.",
+        "tr": "Biraz su alalım.",
+        "context": "Yürüyüşten yorulunca birlikte su almayı öneriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Then we will go to the elephant area.",
+        "tr": "Sonra fil bölümüne gideceğiz.",
+        "context": "Gezinin sırasını planlıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He was wrong, but stay calm.",
+        "tr": "O hatalıydı, ama sakin kal.",
+        "context": "Bir erkek çocuğun hatasını kabul edip oğluna sakin kalmasını öğütlüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I still want to see the lions.",
+        "tr": "Hâlâ aslanları görmek istiyorum.",
+        "context": "İsteğinin devam ettiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do not get lost in the crowd.",
+        "tr": "Kalabalıkta kaybolma.",
+        "context": "Kalabalık bir yerde çocuğunu uyarıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We will go after ice cream.",
+        "tr": "Dondurmadan sonra gideceğiz.",
+        "context": "Olayların sırasını söylüyorsun."
+      }
+    ]
+  }
+}

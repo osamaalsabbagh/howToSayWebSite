@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3041,
+  "sentence": {
+    "en": "He painted the wall yesterday.",
+    "tr": "Dün duvarı boyadı.",
+    "context": "Bir erkeğin dün duvarın rengini değiştirdiğini anlat.",
+    "sourceWord": "wall",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He painted the wall yesterday.",
+        "tr": "Dün duvarı boyadı.",
+        "context": "Bir erkeğin dün duvarı boyadığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "painted, boyamanın geçmişte olup bittiğini gösterir; paint fiiline -ed eklenir. İngilizcede fiil nesneden önce gelir, yesterday sona konur."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek ya da oğlan için. Kadın için she denir."
+          },
+          {
+            "term": "painted",
+            "description": "boyadı; paint fiilinin geçmiş hali."
+          },
+          {
+            "term": "the",
+            "description": "belli duvarı gösterir; Türkçede -ı ekiyle anlaşılır (duvarı)."
+          },
+          {
+            "term": "wall",
+            "description": "duvar."
+          },
+          {
+            "term": "yesterday",
+            "description": "dün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He painted the wall yesterday.",
+        "tr": "Dün duvarı boyadı.",
+        "context": "Bir erkeğin dün duvarın rengini değiştirdiğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She painted the wall yesterday.",
+        "tr": "Dün duvarı boyadı.",
+        "context": "Bir kadının dün ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He painted the door yesterday.",
+        "tr": "Dün kapıyı boyadı.",
+        "context": "Bir erkeğin dün neyi boyadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He did not paint the wall yesterday.",
+        "tr": "Dün duvarı boyamadı.",
+        "context": "Bir erkeğin dün ne yapmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did he paint the wall yesterday?",
+        "tr": "Dün duvarı boyadı mı?",
+        "context": "Bir erkeğin dün ne yaptığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He paints walls for work.",
+        "tr": "İş olarak duvar boyar.",
+        "context": "Bir erkeğin mesleğini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He will paint the wall tomorrow.",
+        "tr": "Yarın duvarı boyayacak.",
+        "context": "Bir erkeğin ertesi günkü işini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He painted the wall yesterday in white.",
+        "tr": "Dün duvarı beyaza boyadı.",
+        "context": "Bir erkeğin duvarı hangi renge boyadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He painted the wall yesterday because it looked old.",
+        "tr": "Eski göründüğü için dün duvarı boyadı.",
+        "context": "Bir erkeğin duvarı neden boyadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "After he painted the wall yesterday, the room looked clean.",
+        "tr": "Dün duvarı boyadıktan sonra oda temiz göründü.",
+        "context": "Bir erkeğin boyamasının sonucunu anlatıyorsun."
+      }
+    ]
+  }
+}

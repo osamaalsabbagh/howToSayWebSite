@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 1134,
+  "sentence": {
+    "en": "I generally work part-time, but a colleague is on maternity leave, so I am covering her shift.",
+    "tr": "Genelde yarı zamanlı çalışıyorum ama bir iş arkadaşım doğum izninde, bu yüzden onun vardiyasına ben giriyorum.",
+    "context": "Bir kadın iş arkadaşının yokluğu yüzünden çalışma saatlerinin geçici olarak değiştiğini anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I generally work part-time",
+        "tr": "Genelde yarı zamanlı çalışıyorum",
+        "context": "Her zamanki çalışma düzenini anlatır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Genel bir alışkanlık anlatıldığı için fiil yalın hâliyle gelir (work). generally 'genelde' demektir ve özneyle fiilin arasına girer."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "generally",
+            "description": "genelde, çoğunlukla."
+          },
+          {
+            "term": "work",
+            "description": "çalışmak."
+          },
+          {
+            "term": "part",
+            "description": "parça; time ile birlikte 'yarı zamanlı' anlamı verir."
+          },
+          {
+            "term": "time",
+            "description": "zaman; part ile birlikte 'yarı zamanlı' demektir."
+          }
+        ]
+      },
+      {
+        "sentence": "but a colleague is on maternity leave",
+        "tr": "ama bir iş arkadaşım doğum izninde",
+        "context": "İş yerindeki geçici değişikliğin sebebini anlatır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is şu anki durumu gösterir. on leave 'izinde' demektir; Türkçede bir ek (-de) yeterken İngilizcede on kelimesi gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama."
+          },
+          {
+            "term": "a",
+            "description": "bir; belirsiz tek bir kişi."
+          },
+          {
+            "term": "colleague",
+            "description": "iş arkadaşı."
+          },
+          {
+            "term": "is",
+            "description": "olmak; şu anki durumu gösterir."
+          },
+          {
+            "term": "on",
+            "description": "leave ile birlikte 'izinde' anlamı verir."
+          },
+          {
+            "term": "maternity",
+            "description": "doğumla, annelikle ilgili."
+          },
+          {
+            "term": "leave",
+            "description": "izin."
+          }
+        ]
+      },
+      {
+        "sentence": "so I am covering her shift",
+        "tr": "bu yüzden onun vardiyasına ben giriyorum",
+        "context": "İş arkadaşının yokluğunda geçici olarak üstlendiğin işi anlatır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am + covering, bu dönem geçici olarak süren bir durumu anlatır. her bir kadına ait olduğunu gösterir; erkek için his kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "so",
+            "description": "bu yüzden."
+          },
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılan 'olmak' biçimi; -ing'li fiille şu sıralar süren işi gösterir."
+          },
+          {
+            "term": "covering",
+            "description": "birinin yerine bakmak, onun işini üstlenmek."
+          },
+          {
+            "term": "her",
+            "description": "onun; bir kadın için."
+          },
+          {
+            "term": "shift",
+            "description": "vardiya."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I usually work mornings, but I am covering the evening shift.",
+        "tr": "Genelde sabahları çalışıyorum ama akşam vardiyasına ben giriyorum.",
+        "context": "Vardiyanda geçici bir değişiklik var."
+      },
+      {
+        "id": 2,
+        "en": "My colleague is on leave, so I am doing her tasks.",
+        "tr": "İş arkadaşım izinde, bu yüzden onun işlerini ben yapıyorum.",
+        "context": "İzindeki bir kadın iş arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I work part-time during the week.",
+        "tr": "Hafta içi yarı zamanlı çalışıyorum.",
+        "context": "Her zamanki çalışma düzenini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is on maternity leave this month.",
+        "tr": "O bu ay doğum izninde.",
+        "context": "Bir kadının geçici yokluğunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I am covering for a coworker today.",
+        "tr": "Bugün bir iş arkadaşımın yerine çalışıyorum.",
+        "context": "Başka birinin yerine çalıştığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He usually works nights, but he is working days now.",
+        "tr": "O genelde geceleri çalışır ama şimdi gündüzleri çalışıyor.",
+        "context": "Bir erkeğin alışkanlığını geçici bir değişiklikle karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We are short-staffed, so I am taking extra hours.",
+        "tr": "Elemanımız eksik, bu yüzden fazladan saat çalışıyorum.",
+        "context": "Çalışan eksikliği yüzünden işin arttı."
+      },
+      {
+        "id": 8,
+        "en": "I generally work three days a week.",
+        "tr": "Genelde haftada üç gün çalışıyorum.",
+        "context": "Olağan çalışma düzenini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "A colleague is sick, so I am helping today.",
+        "tr": "Bir iş arkadaşım hasta, bu yüzden bugün ben yardım ediyorum.",
+        "context": "Geçici olarak yardım ettiğini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am working her shift until she returns.",
+        "tr": "O dönene kadar onun vardiyasında çalışıyorum.",
+        "context": "Yokluğundaki bir kadın iş arkadaşının yerine çalışıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 5912,
+  "sentence": {
+    "en": "One day it was sunny, and the next it was snowing.",
+    "tr": "Bir gün güneşliydi, ertesi gün kar yağıyordu.",
+    "context": "Havanın birden nasıl değiştiğini anlat.",
+    "sourceWord": "next",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "One day it was sunny,",
+        "tr": "Bir gün güneşliydi",
+        "context": "Havanın güneşli olduğu bir günü anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "was geçmişteki bir durumu anlatır. Hava için İngilizcede it özne olarak kullanılır; Türkçede bunun karşılığı söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "One",
+            "description": "bir; günlerden birini gösterir."
+          },
+          {
+            "term": "day",
+            "description": "gün."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede söylenmez."
+          },
+          {
+            "term": "was",
+            "description": "idi; geçmişteki durumu anlatır."
+          },
+          {
+            "term": "sunny",
+            "description": "güneşli."
+          }
+        ]
+      },
+      {
+        "sentence": "and the next it was snowing.",
+        "tr": "ertesi gün kar yağıyordu",
+        "context": "Güneşli günün ardından gelen günde kar yağdığını anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geçmişte süregelen zaman",
+          "tenseEn": "Past Continuous",
+          "reason": "was snowing, o gün bir süre devam eden bir olayı anlatır: kar yağıyordu. the next, 'the next day' demektir; day söylenmeden de anlaşılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki durumu bağlar."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli günü, yani ertesi günü gösterir."
+          },
+          {
+            "term": "next",
+            "description": "sonraki; burada ertesi gün."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede söylenmez."
+          },
+          {
+            "term": "was",
+            "description": "snowing ile birlikte geçmişte süren olayı anlatır."
+          },
+          {
+            "term": "snowing",
+            "description": "kar yağıyor(du)."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "One day it was sunny, and the next it was snowing.",
+        "tr": "Bir gün güneşliydi, ertesi gün kar yağıyordu.",
+        "context": "Havanın birden nasıl değiştiğini anlat."
+      },
+      {
+        "id": 2,
+        "en": "What is next on the agenda after the budget discussion?",
+        "tr": "Bütçe görüşmesinden sonra gündemde sırada ne var?",
+        "context": "Bir toplantıda sıradaki konuyu soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The next in line held up her ticket and approached the desk.",
+        "tr": "Sıradaki kişi biletini havaya kaldırıp bankoya yaklaştı.",
+        "context": "Bir kadından söz ediyorsun; sırası geldi."
+      },
+      {
+        "id": 4,
+        "en": "One chapter describes the journey; the next explains what the travelers found.",
+        "tr": "Bir bölüm yolculuğu anlatıyor; bir sonraki yolcuların ne bulduğunu açıklıyor.",
+        "context": "Bir kitabın art arda iki bölümünü anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We have completed one stage and are waiting for instructions for the next.",
+        "tr": "Bir aşamayı tamamladık ve bir sonraki için talimat bekliyoruz.",
+        "context": "Başkalarıyla birlikte yürüttüğün bir işin durumunu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The next of the four performers is warming up behind the curtain.",
+        "tr": "Dört sanatçıdan sıradaki, perdenin arkasında ısınıyor.",
+        "context": "Bir gösteride sırası yaklaşan birini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The team will move the display from one gallery to the next.",
+        "tr": "Ekip, sergiyi bir salondan bir sonrakine taşıyacak.",
+        "context": "Bir ekibin yapacağı işi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "One train was canceled, so we booked seats on the next.",
+        "tr": "Bir tren iptal edildi, biz de bir sonrakinde yer ayırttık.",
+        "context": "Başkalarıyla birlikte yaptığın bir yolculuk planını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The next on the list had already accepted another offer.",
+        "tr": "Listede sıradaki kişi zaten başka bir teklifi kabul etmişti.",
+        "context": "Bir listede sırası gelen adaydan söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The display changes from one image to the next.",
+        "tr": "Ekran bir görselden bir sonrakine geçiyor.",
+        "context": "Art arda gösterilen görselleri anlatıyorsun."
+      }
+    ]
+  }
+}

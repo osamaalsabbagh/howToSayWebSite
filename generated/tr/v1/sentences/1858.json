@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": 1858,
+  "sentence": {
+    "en": "I like this book because it is easy to read.",
+    "tr": "Bu kitabı beğeniyorum çünkü okuması kolay.",
+    "context": "Elindeki bir kitaptan neden hoşlandığını söyle; büyük bir tutku değil.",
+    "sourceWord": "it",
+    "sourcePos": "pron.",
+    "enSpeech": {
+      "en-US": {
+        "9": "reed."
+      },
+      "en-GB": {
+        "9": "reed."
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I like this book",
+        "tr": "Bu kitabı beğeniyorum",
+        "context": "Elindeki bir kitap hakkındaki fikrini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "like, şu anki bir beğeniyi anlatır ve -ing almaz. İngilizcede fiil nesneden önce gelir: önce like, sonra this book."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "like",
+            "description": "beğenmek, hoşlanmak."
+          },
+          {
+            "term": "this",
+            "description": "bu; yakındaki ya da elindeki şey."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          }
+        ]
+      },
+      {
+        "sentence": "because it is easy to read.",
+        "tr": "çünkü okuması kolay.",
+        "context": "Kitabı neden beğendiğini açıklar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "because sebebi başlatır; it burada kitabı gösterir. easy to read \"okuması kolay\" demektir; to'dan sonra fiil ek almaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü."
+          },
+          {
+            "term": "it",
+            "description": "o; burada kitap. İngilizcede bir eşya için it kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "-dir; it'i kolay kelimesine bağlar."
+          },
+          {
+            "term": "easy",
+            "description": "kolay."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; neyin kolay olduğunu söyler."
+          },
+          {
+            "term": "read",
+            "description": "okumak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I like this story because it is short.",
+        "tr": "Bu hikâyeyi beğeniyorum çünkü kısa.",
+        "context": "Bir hikâyeyi neden beğendiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She likes the app because it is easy to use.",
+        "tr": "Uygulamayı beğeniyor çünkü kullanması kolay.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I like this chair because it is comfortable.",
+        "tr": "Bu sandalyeyi beğeniyorum çünkü rahat.",
+        "context": "Bir eşyayı neden sevdiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He likes this book.",
+        "tr": "Bu kitabı beğeniyor.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This book is easy to read.",
+        "tr": "Bu kitabın okuması kolay.",
+        "context": "Bir kitabı tanıtıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I like the lesson because it is clear.",
+        "tr": "Dersi beğeniyorum çünkü anlaşılır.",
+        "context": "Bir dersi değerlendiriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They like the hotel because it is quiet.",
+        "tr": "Oteli beğeniyorlar çünkü sakin.",
+        "context": "Bir grup insandan söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I bought it because it was cheap.",
+        "tr": "Onu ucuz olduğu için aldım.",
+        "context": "Bir eşyayı neden aldığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She read the book because it was interesting.",
+        "tr": "Kitabı ilginç olduğu için okudu.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I like this phone because it is small.",
+        "tr": "Bu telefonu beğeniyorum çünkü küçük.",
+        "context": "Bir telefonu neden sevdiğini söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1609,
+  "sentence": {
+    "en": "Schools usually close in February for winter break.",
+    "tr": "Okullar genellikle kış tatili için şubatta kapanır.",
+    "context": "Okul yılı içindeki birkaç günlük, en fazla iki haftalık kısa kış arasından söz ediyorsun; uzun yaz tatili değil.",
+    "sourceWord": "February",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "cloze"
+      },
+      "en-GB": {
+        "2": "cloze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Schools usually close in February for winter break.",
+        "tr": "Okullar genellikle kış tatili için şubatta kapanır.",
+        "context": "Okulların her yıl tekrarlanan bir kapanma zamanını anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her yıl tekrarlanan bir durumu anlattığı için close yalın hâlde kullanılır; usually 'genellikle' anlamını katar ve fiilden hemen önce gelir: usually close."
+        },
+        "wordMeanings": [
+          {
+            "term": "Schools",
+            "description": "okullar."
+          },
+          {
+            "term": "usually",
+            "description": "genellikle, çoğunlukla."
+          },
+          {
+            "term": "close",
+            "description": "kapanmak; bir süre ders vermeyi durdurmak."
+          },
+          {
+            "term": "in",
+            "description": "-da/-de; aylarla kullanılır."
+          },
+          {
+            "term": "February",
+            "description": "şubat; yılın ikinci ayı."
+          },
+          {
+            "term": "for",
+            "description": "için."
+          },
+          {
+            "term": "winter",
+            "description": "kış."
+          },
+          {
+            "term": "break",
+            "description": "ara, kısa tatil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Schools usually close for summer break.",
+        "tr": "Okullar genellikle yaz tatili için kapanır.",
+        "context": "Okul tatillerinden söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The school closes in February.",
+        "tr": "Okul şubatta kapanır.",
+        "context": "Bir okulun ne zaman kapandığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Students usually rest during winter break.",
+        "tr": "Öğrenciler kış tatilinde genellikle dinlenir.",
+        "context": "Tatilde ne yapıldığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Winter break lasts one week here.",
+        "tr": "Burada kış tatili bir hafta sürer.",
+        "context": "Tatilin ne kadar sürdüğünü söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Schools open again after the break.",
+        "tr": "Okullar tatilden sonra yeniden açılır.",
+        "context": "Tatilin bitişinden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We usually travel in February.",
+        "tr": "Genellikle şubatta seyahat ederiz.",
+        "context": "Alışkanlığınızı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The break is short this year.",
+        "tr": "Bu yıl tatil kısa.",
+        "context": "Tatilin süresinden söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Schools close when the weather is dangerous.",
+        "tr": "Hava tehlikeli olduğunda okullar kapanır.",
+        "context": "Okulların neden kapanabileceğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "February is often cold.",
+        "tr": "Şubat çoğu zaman soğuk olur.",
+        "context": "Kış aylarından söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The winter break starts next Monday.",
+        "tr": "Kış tatili gelecek pazartesi başlıyor.",
+        "context": "Tatilin ne zaman başladığını söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Can you warm up this bread? I like to eat warm bread for breakfast.",
+    "tr": "Bu ekmeği ısıtabilir misin? Kahvaltıda sıcak ekmek yemeyi severim.",
+    "context": "David'den elindeki ekmeği ısıtmasını istiyorsun; sabahları ekmeği sıcak yemeyi seviyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you warm up this bread",
+        "tr": "Bu ekmeği ısıtabilir misin?",
+        "context": "Yakınındaki birinden elindeki ekmeği biraz ısıtmasını rica ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can you nazik bir rica için kullanılır; warm up ise biraz ısıtmak anlamında birleşik bir fiildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir misin, rica için"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "warm",
+            "description": "ısıtmak; ya da sıcak"
+          },
+          {
+            "term": "up",
+            "description": "fiilin anlamını tamamlar"
+          },
+          {
+            "term": "this",
+            "description": "bu, yakındaki"
+          },
+          {
+            "term": "bread",
+            "description": "ekmek"
+          }
+        ]
+      },
+      {
+        "sentence": "I like to eat warm bread for breakfast",
+        "tr": "Kahvaltıda sıcak ekmek yemeyi severim.",
+        "context": "İsteğinin sebebini, sabahlara dair genel bir alışkanlığını söyleyerek açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "like, genel bir tercihi ya da alışkanlığı anlatmak için geniş zamanda kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "like",
+            "description": "sevmek, tercih etmek"
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir, -mek"
+          },
+          {
+            "term": "eat",
+            "description": "yemek"
+          },
+          {
+            "term": "warm",
+            "description": "sıcak, ılık"
+          },
+          {
+            "term": "bread",
+            "description": "ekmek"
+          },
+          {
+            "term": "for",
+            "description": "için; burada -de"
+          },
+          {
+            "term": "breakfast",
+            "description": "kahvaltı"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you warm up this soup",
+        "tr": "Bu çorbayı ısıtabilir misin?",
+        "context": "Arkadaşından yemeği ısıtmasını nazikçe istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please put it here",
+        "tr": "Lütfen onu buraya koy.",
+        "context": "Bir eşyayı yanına bırakmasını kibarca istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This is clear now",
+        "tr": "Bu artık açık.",
+        "context": "Bir açıklamadan sonra konu sana netleşti."
+      },
+      {
+        "id": 4,
+        "en": "There are two cups on the table",
+        "tr": "Masada iki fincan var.",
+        "context": "Bir yerde duran eşyaları anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I can help you now",
+        "tr": "Artık sana yardım edebilirim.",
+        "context": "Arkadaşına yardım teklif ediyorsun; az önce müsait değildin."
+      },
+      {
+        "id": 6,
+        "en": "It is safe inside",
+        "tr": "İçeride güvende.",
+        "context": "Korunan bir eşyadan bahsediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They are ready outside",
+        "tr": "Onlar dışarıda hazır.",
+        "context": "Birkaç kişinin dışarıda beklediğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Now close the box tightly",
+        "tr": "Şimdi kutuyu sıkıca kapat.",
+        "context": "İçindekini korumak için talimat veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I understand the idea",
+        "tr": "Fikri anlıyorum.",
+        "context": "Anlatılan düşünce sana netleşti."
+      },
+      {
+        "id": 10,
+        "en": "That makes sense",
+        "tr": "Bu mantıklı.",
+        "context": "Az önce söylenen sana akla yatkın geliyor."
+      }
+    ]
+  }
+}

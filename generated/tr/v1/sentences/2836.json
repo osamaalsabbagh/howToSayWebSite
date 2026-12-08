@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2836,
+  "sentence": {
+    "en": "I have ten minutes.",
+    "tr": "On dakikam var.",
+    "context": "Ne kadar vaktin olduğunu söyle.",
+    "sourceWord": "ten",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have ten minutes.",
+        "tr": "On dakikam var.",
+        "context": "Birine ne kadar boş vaktin olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have burada 'sahip olmak' demektir: elinde on dakika vakit var. Türkçe bunu '-im var' diye söyler; İngilizcede ise kişi (I) ve fiil (have) ayrı söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada '-im var' anlamında."
+          },
+          {
+            "term": "ten",
+            "description": "on; 10 sayısı."
+          },
+          {
+            "term": "minutes",
+            "description": "dakikalar; sondaki -s çoğul yapar, Türkçede ise sayıdan sonra çoğul eki gelmez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have ten minutes.",
+        "tr": "On dakikam var.",
+        "context": "Birine kısa bir boş vaktin olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have five minutes.",
+        "tr": "Beş dakikam var.",
+        "context": "Daha da kısa bir vaktin olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She has ten minutes before class.",
+        "tr": "Dersten önce on dakikası var.",
+        "context": "Bir kadının dersten önceki boş vaktini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have ten minutes to finish.",
+        "tr": "Bitirmek için on dakikamız var.",
+        "context": "Yanındakilerle işi bitirmek için kalan süreyi söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you have ten minutes?",
+        "tr": "On dakikan var mı?",
+        "context": "Bir arkadaşına kısa bir boş vakti olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I do not have ten minutes.",
+        "tr": "On dakikam yok.",
+        "context": "Yeterli vaktin olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He has only ten minutes.",
+        "tr": "Sadece on dakikası var.",
+        "context": "Bir erkeğin vaktinin ne kadar kısa olduğunu vurguluyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The meeting starts in ten minutes.",
+        "tr": "Toplantı on dakika sonra başlıyor.",
+        "context": "Toplantının ne zaman başlayacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have ten minutes for a quick call.",
+        "tr": "Kısa bir arama için on dakikam var.",
+        "context": "Bir arama için ayırabileceğin süreyi söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We have ten minutes left.",
+        "tr": "On dakikamız kaldı.",
+        "context": "Yanındakilerle kalan süreyi söylüyorsun."
+      }
+    ]
+  }
+}

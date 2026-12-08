@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Got it. That breed is available at our other location.",
+    "tr": "Anladım. O cins diğer şubemizde var.",
+    "context": "Müşteriye istediği cinsin başka bir şubenizde bulunduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Got it",
+        "tr": "Anladım.",
+        "context": "Müşterinin isteğini anladığını kısaca belirtiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Got it, anladığını ya da kabul ettiğini bildiren kalıplaşmış bir ifadedir, ayrı bir zamana ihtiyaç duymaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Got",
+            "description": "bu ifadede \"anladım\""
+          },
+          {
+            "term": "it",
+            "description": "onu (söylenen istek)"
+          }
+        ]
+      },
+      {
+        "sentence": "That breed is available at our other location",
+        "tr": "O cins diğer şubemizde var.",
+        "context": "İstenen cinsin nerede bulunduğunu açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is available, başka bir şubedeki şu anki bulunma durumunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "o (belirli şey)"
+          },
+          {
+            "term": "breed",
+            "description": "cins, ırk"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "available",
+            "description": "mevcut, bulunan"
+          },
+          {
+            "term": "at",
+            "description": "-de, -da (yer)"
+          },
+          {
+            "term": "our",
+            "description": "bizim"
+          },
+          {
+            "term": "other",
+            "description": "diğer, öbür"
+          },
+          {
+            "term": "location",
+            "description": "yer, şube"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Got it. That color is available",
+        "tr": "Anladım. O renk mevcut.",
+        "context": "Müşterinin isteğini anladıktan sonra söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That breed is available today",
+        "tr": "O cins bugün mevcut.",
+        "context": "Bir şeyin bulunduğunu onaylıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "It is available at our other store",
+        "tr": "Diğer mağazamızda var.",
+        "context": "Müşteriyi başka bir şubeye yönlendiriyorsun; sözü geçen bir üründen bahsediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Got it. I can check the location",
+        "tr": "Anladım. Şubeyi kontrol edebilirim.",
+        "context": "Müşteriye yardım ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The product is available online",
+        "tr": "Ürün internette mevcut.",
+        "context": "Başka bir satın alma yolundan söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Our other location is downtown",
+        "tr": "Diğer şubemiz şehir merkezinde.",
+        "context": "Bir şubenin yerini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That size is not available here",
+        "tr": "O beden burada yok.",
+        "context": "Müşterinin istediği şey dükkânda bulunmuyor."
+      },
+      {
+        "id": 8,
+        "en": "Got it. You want a light color",
+        "tr": "Anladım. Açık bir renk istiyorsunuz.",
+        "context": "Müşterinin isteğini anladığını teyit ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The cat is at our other location",
+        "tr": "Kedi diğer şubemizde.",
+        "context": "Müşteriyi hayvanın bulunduğu yere yönlendiriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "That breed is popular here",
+        "tr": "O cins burada popüler.",
+        "context": "Çok istenen bir türden söz ediyorsun."
+      }
+    ]
+  }
+}

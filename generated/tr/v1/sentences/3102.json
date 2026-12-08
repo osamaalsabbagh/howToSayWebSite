@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 3102,
+  "sentence": {
+    "en": "She is the one who helped me.",
+    "tr": "Bana yardım eden kişi o.",
+    "context": "Bir kadını gösterip sana yardım edenin tam olarak o olduğunu belirt.",
+    "sourceWord": "who",
+    "sourcePos": "pron."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is the one",
+        "tr": "kişi o.",
+        "context": "Birkaç kişi arasından bir kadını gösterirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, şu anda kimden söz edildiğini belirtir. the one, kişiyi tekrar söylememek için kullanılır: o kişi."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız için. Erkek için he denir."
+          },
+          {
+            "term": "is",
+            "description": "olmak; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "the",
+            "description": "belli olanı gösterir; burada aranan kişi."
+          },
+          {
+            "term": "one",
+            "description": "kişi, biri; the one: o kişi."
+          }
+        ]
+      },
+      {
+        "sentence": "who helped me.",
+        "tr": "Bana yardım eden",
+        "context": "O kadının daha önce sana yardım ettiğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "helped, yardımın geçmişte olup bittiğini gösterir. who, kişiyi anlatan parçayı one kelimesine bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "who",
+            "description": "-en; kişiyi anlatan parçayı bağlar, burada soru sormaz."
+          },
+          {
+            "term": "helped",
+            "description": "yardım etti; help fiilinin geçmiş hali."
+          },
+          {
+            "term": "me",
+            "description": "bana."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is the one who helped me.",
+        "tr": "Bana yardım eden kişi o.",
+        "context": "Bir kadını gösterip sana kimin yardım ettiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is the one who helped me.",
+        "tr": "Bana yardım eden kişi o.",
+        "context": "Bir erkeği gösterip sana kimin yardım ettiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She is the one who called me.",
+        "tr": "Beni arayan kişi o.",
+        "context": "Bir kadını gösterip seni kimin aradığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is the one who helped my sister.",
+        "tr": "Kız kardeşime yardım eden kişi o.",
+        "context": "Bir kadını gösterip kardeşine kimin yardım ettiğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is she the one who helped me?",
+        "tr": "Bana yardım eden kişi o mu?",
+        "context": "Bir kadının sana yardım eden kişi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She is not the one who helped me.",
+        "tr": "Bana yardım eden kişi o değil.",
+        "context": "Bir kadının sana yardım eden kişi olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She was the one who helped me yesterday.",
+        "tr": "Dün bana yardım eden kişi oydu.",
+        "context": "Bir kadının sana yardım ettiğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She will be the one who helps me tomorrow.",
+        "tr": "Yarın bana yardım edecek kişi o olacak.",
+        "context": "Bir kadının sana ileride yardım edeceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I know she is the one who helped me.",
+        "tr": "Bana yardım eden kişinin o olduğunu biliyorum.",
+        "context": "Bir kadının sana yardım ettiğinden emin olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Thank the one who helped me.",
+        "tr": "Bana yardım eden kişiye teşekkür et.",
+        "context": "Bir arkadaşından sana yardım edene teşekkür etmesini istiyorsun."
+      }
+    ]
+  }
+}

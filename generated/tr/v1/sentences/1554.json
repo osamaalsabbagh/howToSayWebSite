@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1554,
+  "sentence": {
+    "en": "I read every page of the book carefully.",
+    "tr": "Kitabın her sayfasını dikkatle okudum.",
+    "context": "Kitabı baştan sona hiçbir yerini atlamadan bitirdiğini anlat.",
+    "sourceWord": "every",
+    "sourcePos": "det.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read every page of the book carefully.",
+        "tr": "Kitabın her sayfasını dikkatle okudum.",
+        "context": "Bir kitabı baştan sona dikkatle okuyup bitirdiğini vurgulamak için söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Okuma geçmişte bittiği için read kullanılır; read'in geçmiş hâli aynı yazılır ama 'red' diye okunur. carefully nasıl okunduğunu anlatır ve cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede söylenmelidir."
+          },
+          {
+            "term": "read",
+            "description": "okudum; read fiilinin geçmiş hâli, yazılışı aynı, okunuşu 'red'."
+          },
+          {
+            "term": "every",
+            "description": "her; hiçbirini dışarıda bırakmadan."
+          },
+          {
+            "term": "page",
+            "description": "sayfa."
+          },
+          {
+            "term": "of",
+            "description": "-in; sayfayı kitaba bağlar (kitabın sayfası)."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada sözü edilen kitap. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          },
+          {
+            "term": "carefully",
+            "description": "dikkatle, özenle."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read every line carefully.",
+        "tr": "Her satırı dikkatle okudum.",
+        "context": "Bir yazıyı ayrıntılı incelediğini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She checked every page of the report.",
+        "tr": "Raporun her sayfasını kontrol etti.",
+        "context": "Bir kadından söz ediyorsun; raporu baştan sona inceledi."
+      },
+      {
+        "id": 3,
+        "en": "We read the book slowly.",
+        "tr": "Kitabı yavaş yavaş okuduk.",
+        "context": "Bir kitabı nasıl okuduğunuzu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He studied every chapter carefully.",
+        "tr": "Her bölümü dikkatle çalıştı.",
+        "context": "Bir erkekten söz ediyorsun; iyi hazırlandı."
+      },
+      {
+        "id": 5,
+        "en": "I finished every page yesterday.",
+        "tr": "Dün her sayfayı bitirdim.",
+        "context": "Okuman gereken sayfaları tamamladığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They read the instructions carefully.",
+        "tr": "Talimatları dikkatle okudular.",
+        "context": "Bir grubun bir işe başlamadan önce ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I wrote notes on every page.",
+        "tr": "Her sayfaya notlar yazdım.",
+        "context": "Bir metni nasıl çalıştığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The teacher read every answer.",
+        "tr": "Öğretmen her cevabı okudu.",
+        "context": "Öğretmenin öğrencilerin cevaplarına baktığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please read the form carefully.",
+        "tr": "Lütfen formu dikkatle oku.",
+        "context": "Bir arkadaşından ayrıntılara dikkat etmesini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I understood every part of the book.",
+        "tr": "Kitabın her kısmını anladım.",
+        "context": "Bir kitabı tamamen anladığını söylüyorsun."
+      }
+    ]
+  }
+}

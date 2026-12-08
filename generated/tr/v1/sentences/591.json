@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 591,
+  "sentence": {
+    "en": "Where did you work before you worked here?",
+    "tr": "Burada çalışmadan önce nerede çalıştın?",
+    "context": "Yeni bir iş arkadaşına buraya gelmeden önce hangi işyerinde çalıştığını sade bir dille sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Where did you work",
+        "tr": "nerede çalıştın",
+        "context": "Birinin geçmişte hangi iş yerinde çalıştığını sormak için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişi sorarken did kullanılır ve work yalın kalır. Soru where ile başlar, ardından did ve you gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Where",
+            "description": "nerede."
+          },
+          {
+            "term": "did",
+            "description": "geçmişteki bir şeyi sormak için kullanılır."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          },
+          {
+            "term": "work",
+            "description": "çalışmak; did'den sonra yalın kalır."
+          }
+        ]
+      },
+      {
+        "sentence": "before you worked here?",
+        "tr": "Burada çalışmadan önce",
+        "context": "Sorulan zamanın, kişinin şimdiki işinden önceki dönem olduğunu gösterir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "before'dan sonra kendi öznesi ve fiili olan tam bir cümle gelir: you worked. Türkçede '-madan önce' eki yeterlidir, özne yeniden söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce, -den önce; bir olayı zaman olarak öncesine yerleştirir."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          },
+          {
+            "term": "worked",
+            "description": "çalıştın; work fiilinin geçmiş hâli."
+          },
+          {
+            "term": "here",
+            "description": "burada."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Where did you live before you moved here?",
+        "tr": "Buraya taşınmadan önce nerede yaşadın?",
+        "context": "Yeni komşuna eski evinin nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Where did she work before this job?",
+        "tr": "O, bu işten önce nerede çalıştı?",
+        "context": "Bir kadının önceki iş yerini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I worked at a hotel before I worked here.",
+        "tr": "Burada çalışmadan önce bir otelde çalıştım.",
+        "context": "Yeni iş arkadaşlarına eski işini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Where did he study before college?",
+        "tr": "O, üniversiteden önce nerede okudu?",
+        "context": "Bir erkeğin üniversiteye başlamadan önceki okulunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They worked in Boston before they moved.",
+        "tr": "Taşınmadan önce Boston'da çalıştılar.",
+        "context": "Bir ailenin şehir değiştirmeden önceki işlerini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Where did you work last year?",
+        "tr": "Geçen yıl nerede çalıştın?",
+        "context": "Bir arkadaşına önceki yılki işini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I worked in a bank before this company.",
+        "tr": "Bu şirketten önce bir bankada çalıştım.",
+        "context": "Yeni iş yerinde eski işini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Where did your father work before retirement?",
+        "tr": "Baban emekli olmadan önce nerede çalıştı?",
+        "context": "Bir arkadaşına babasının eski işini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She worked here before she moved away.",
+        "tr": "O, taşınıp gitmeden önce burada çalıştı.",
+        "context": "Bir kadından söz ediyorsun; artık başka bir yerde yaşıyor."
+      },
+      {
+        "id": 10,
+        "en": "Where did you go before you came here?",
+        "tr": "Buraya gelmeden önce nereye gittin?",
+        "context": "Geç kalan bir arkadaşına yolda nereye uğradığını soruyorsun."
+      }
+    ]
+  }
+}

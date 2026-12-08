@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 48,
+  "sentence": {
+    "en": "I am cleaning my room.",
+    "tr": "Odamı temizliyorum.",
+    "context": "Şu anda yaptığın işi anlat: odanı temizlemekle meşgulsün."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am cleaning my room.",
+        "tr": "Odamı temizliyorum.",
+        "context": "Şu anda ne yaptığını, yani odanı temizlemekle meşgul olduğunu anlatmak için kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Şu anda süren bir işi anlatmak için am ile fiilin -ing'li hâli kullanılır: am cleaning. Türkçedeki '-iyor' ekinin işini bu yapı görür."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; -ing'li fiille birlikte işin şu anda sürdüğünü gösterir."
+          },
+          {
+            "term": "cleaning",
+            "description": "temizliyor; clean (temizlemek) fiilinin şu anda süren işi gösteren hâli."
+          },
+          {
+            "term": "my",
+            "description": "benim; sahipliği gösterir."
+          },
+          {
+            "term": "room",
+            "description": "oda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am cleaning the kitchen.",
+        "tr": "Mutfağı temizliyorum.",
+        "context": "Biri seni arıyor; elinde sünger var."
+      },
+      {
+        "id": 2,
+        "en": "She is cleaning her desk.",
+        "tr": "Masasını temizliyor.",
+        "context": "Bir kadından söz ediyorsun; şu anda bu işle meşgul."
+      },
+      {
+        "id": 3,
+        "en": "We are cleaning the house.",
+        "tr": "Evi temizliyoruz.",
+        "context": "Ailenle hafta sonu hep birlikte çalışıyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "He is washing his car.",
+        "tr": "Arabasını yıkıyor.",
+        "context": "Bir erkekten söz ediyorsun; şu an bahçede."
+      },
+      {
+        "id": 5,
+        "en": "I am organizing my books.",
+        "tr": "Kitaplarımı düzenliyorum.",
+        "context": "Rafındaki dağınıklığı şu an topluyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They are painting the room.",
+        "tr": "Odayı boyuyorlar.",
+        "context": "Ustalar şu anda içeride çalışıyor."
+      },
+      {
+        "id": 7,
+        "en": "I am making my bed.",
+        "tr": "Yatağımı topluyorum.",
+        "context": "Sabah yeni kalktın."
+      },
+      {
+        "id": 8,
+        "en": "My brother is cleaning the bathroom.",
+        "tr": "Erkek kardeşim banyoyu temizliyor.",
+        "context": "Biri kardeşinin ne yaptığını soruyor."
+      },
+      {
+        "id": 9,
+        "en": "I am fixing my room today.",
+        "tr": "Bugün odamı topluyorum.",
+        "context": "Bugünkü işini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The children are cleaning their toys.",
+        "tr": "Çocuklar oyuncaklarını temizliyor.",
+        "context": "Çocukların şu anda ne yaptığını anlatıyorsun."
+      }
+    ]
+  }
+}

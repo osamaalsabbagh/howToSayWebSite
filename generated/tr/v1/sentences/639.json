@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 639,
+  "sentence": {
+    "en": "Sorry, we do not have any.",
+    "tr": "Üzgünüm, bizde hiç yok.",
+    "context": "Bir mağaza çalışanı olarak müşteriye istediği üründen dükkânda hiç bulunmadığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry,",
+        "tr": "Üzgünüm,",
+        "context": "Kötü bir haber vermeden önce kibarca özür dilemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorry, kısa bir özür sözüdür; fiil ya da özne almadan tek başına söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "üzgünüm, kusura bakmayın; özür dilemek için."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not have any.",
+        "tr": "bizde hiç yok.",
+        "context": "Bir dükkânda istenen şeyden hiç kalmadığını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede olumsuzluk do not ile yapılır, sonra fiil gelir: do not have. Türkçede 'bizde yok' denir, İngilizcede ise 'biz sahip değiliz' gibi kurulur."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; burada dükkân ve çalışanları."
+          },
+          {
+            "term": "do",
+            "description": "yardımcı kelime; not ile olumsuzluk yapar, tek başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; Türkçedeki 'bizde var' gibi."
+          },
+          {
+            "term": "any",
+            "description": "hiç; olumsuz cümlede istenen şeyin yerine geçer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not have rooms.",
+        "tr": "Üzgünüm, bizde oda yok.",
+        "context": "Otel görevlisi olarak müşteriye kibarca cevap veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we do not have tickets.",
+        "tr": "Üzgünüm, biletimiz yok.",
+        "context": "Gişe görevlisi olarak müşteriye cevap veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We do not have any water.",
+        "tr": "Hiç suyumuz yok.",
+        "context": "Sen ve ailen evde su kalmadığını fark ettiniz."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we are full.",
+        "tr": "Üzgünüm, doluyuz.",
+        "context": "Restoran çalışanı olarak gelen müşteriye boş yer olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I do not have any.",
+        "tr": "Bende hiç yok.",
+        "context": "Biri senden bir şey istiyor ama sende kalmadı."
+      },
+      {
+        "id": 6,
+        "en": "They do not have any coffee.",
+        "tr": "Onlarda hiç kahve yok.",
+        "context": "Başka bir dükkândan söz ediyorsun; kahveleri bitmiş."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, we do not sell that.",
+        "tr": "Üzgünüm, onu satmıyoruz.",
+        "context": "Mağaza çalışanı olarak müşterinin sorduğu ürün için cevap veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We do not have any vacancies.",
+        "tr": "Hiç boş odamız yok.",
+        "context": "Otel görevlisi olarak müşteriye otelin dolu olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, I do not know.",
+        "tr": "Üzgünüm, bilmiyorum.",
+        "context": "Biri sana yol soruyor ama cevabı bilmiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, we do not have that size.",
+        "tr": "Üzgünüm, o beden bizde yok.",
+        "context": "Giyim mağazası çalışanı olarak müşteriye cevap veriyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 1219,
+  "sentence": {
+    "en": "I am looking for the VA Hospital. Can you point me in the right direction?",
+    "tr": "VA Hastanesini arıyorum. Beni doğru yöne yönlendirebilir misin?",
+    "context": "Sokakta yürürken samimi bir dille birinden Amerika'daki eski askerler hastanesine giden yolu kabaca göstermesini iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am looking for the VA Hospital",
+        "tr": "VA Hastanesini arıyorum",
+        "context": "Ulaşmaya çalıştığın yeri söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Şu anda süren bir arayış olduğu için am + looking kullanılır. look for birlikte 'aramak' demektir; for olmadan anlam değişir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; looking ile birlikte şu an süren durumu anlatır."
+          },
+          {
+            "term": "looking",
+            "description": "bakıyorum; for ile birlikte 'arıyorum'."
+          },
+          {
+            "term": "for",
+            "description": "look for kalıbının parçası; aranan şeyi gösterir."
+          },
+          {
+            "term": "the",
+            "description": "bilinen, belirli bir yeri gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "VA",
+            "description": "ABD'de eski askerlerle ilgilenen kurumun kısaltması."
+          },
+          {
+            "term": "Hospital",
+            "description": "hastane."
+          }
+        ]
+      },
+      {
+        "sentence": "Can you point me in the right direction",
+        "tr": "Beni doğru yöne yönlendirebilir misin",
+        "context": "Birinden kabaca yol göstermesini rica etmek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Rica eden soru Can ile başlar ve can öznenin (you) önüne geçer. point me in the right direction bir kalıptır: 'bana kabaca yolu göster' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilmek; burada yardım istemek için."
+          },
+          {
+            "term": "you",
+            "description": "sen; karşındaki kişi."
+          },
+          {
+            "term": "point",
+            "description": "göstermek, yönlendirmek."
+          },
+          {
+            "term": "me",
+            "description": "beni."
+          },
+          {
+            "term": "in",
+            "description": "-e; kalıbın parçası, yönü gösterir."
+          },
+          {
+            "term": "the",
+            "description": "bilinen, belirli bir şeyi gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "right",
+            "description": "doğru."
+          },
+          {
+            "term": "direction",
+            "description": "yön."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am looking for the clinic.",
+        "tr": "Kliniği arıyorum.",
+        "context": "Bir sağlık kuruluşunu arıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can you point me to the exit?",
+        "tr": "Bana çıkışı gösterebilir misin?",
+        "context": "Birinden yol soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am looking for the main office.",
+        "tr": "Ana ofisi arıyorum.",
+        "context": "Bir binanın içinde yolunu arıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you show me the right direction?",
+        "tr": "Bana doğru yönü gösterebilir misin?",
+        "context": "Kaybolunca birinden yardım istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Where is the hospital entrance for visitors on foot?",
+        "tr": "Yaya ziyaretçiler için hastane girişi nerede?",
+        "context": "Hastaneye yürüyerek geldin; girişi arıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need directions to the hospital.",
+        "tr": "Hastaneye yol tarifine ihtiyacım var.",
+        "context": "Birinden yardım istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The hospital is down this street.",
+        "tr": "Hastane bu sokağın ilerisinde.",
+        "context": "Birine yol tarif ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you help me find this building?",
+        "tr": "Bu binayı bulmama yardım edebilir misin?",
+        "context": "Bir yeri ararken yardım istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think I am going the wrong way.",
+        "tr": "Galiba yanlış yoldan gidiyorum.",
+        "context": "Yolundan şüphe ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please point me toward the entrance.",
+        "tr": "Lütfen bana girişin yönünü göster.",
+        "context": "Bir binada yolunu soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2400,
+  "sentence": {
+    "en": "Heavy rain caused delays.",
+    "tr": "Yoğun yağmur gecikmelere neden oldu.",
+    "context": "Çok fazla miktarda yağan yağmurun işlerin geç kalmasına yol açtığını anlatıyorsun.",
+    "sourceWord": "rain",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Heavy rain caused delays.",
+        "tr": "Yoğun yağmur gecikmelere neden oldu.",
+        "context": "Çok fazla miktarda yağan yağmurun işlerin geç kalmasına yol açtığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişte olduğu için cause fiili -d alır: caused. Yağmur genel olarak söylendiği için başında the yoktur; birden çok gecikme olduğu için delays -s alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Heavy",
+            "description": "yoğun, şiddetli; yağmur için kullanılır."
+          },
+          {
+            "term": "rain",
+            "description": "yağmur."
+          },
+          {
+            "term": "caused",
+            "description": "neden oldu, yol açtı."
+          },
+          {
+            "term": "delays",
+            "description": "gecikmeler."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Heavy rain caused delays.",
+        "tr": "Yoğun yağmur gecikmelere neden oldu.",
+        "context": "Çok fazla miktarda yağan yağmurun işlerin geç kalmasına yol açtığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Heavy snow caused delays.",
+        "tr": "Yoğun kar gecikmelere neden oldu.",
+        "context": "Kötü havanın işleri aksattığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The heavy rain delayed the trains.",
+        "tr": "Yoğun yağmur trenleri geciktirdi.",
+        "context": "Sözü edilen yağmurun trenleri nasıl etkilediğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did heavy rain cause delays?",
+        "tr": "Yoğun yağmur gecikmelere neden oldu mu?",
+        "context": "Gecikmelerin sebebinin hava olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Heavy rain did not cause delays this time.",
+        "tr": "Yoğun yağmur bu sefer gecikmelere neden olmadı.",
+        "context": "Yağışın bu kez işleri aksatmadığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Heavy rain caused delays at the airport.",
+        "tr": "Yoğun yağmur havalimanında gecikmelere neden oldu.",
+        "context": "Yağışın bir yerdeki etkisini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The delays were caused by heavy rain.",
+        "tr": "Gecikmeler yoğun yağmurdan kaynaklandı.",
+        "context": "Gecikmelerin sebebini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Heavy rain caused long delays on the road.",
+        "tr": "Yoğun yağmur yolda uzun gecikmelere neden oldu.",
+        "context": "Yağışın trafiğe etkisini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Flights were late because of heavy rain.",
+        "tr": "Yoğun yağmur yüzünden uçuşlar gecikti.",
+        "context": "Uçakların neden zamanında kalkmadığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The heavy rain made everyone late.",
+        "tr": "Yoğun yağmur yüzünden herkes geç kaldı.",
+        "context": "Yağışın insanlara etkisini anlatıyorsun."
+      }
+    ]
+  }
+}

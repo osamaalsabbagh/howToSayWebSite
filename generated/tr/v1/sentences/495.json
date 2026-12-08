@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 495,
+  "sentence": {
+    "en": "Where is there a doctor who speaks English?",
+    "tr": "Nerede İngilizce konuşan bir doktor var?",
+    "context": "Yabancı bir ülkede hastalandın; seninle bu dilde konuşabilecek herhangi bir doktor arıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Where is there a doctor",
+        "tr": "Nerede bir doktor var",
+        "context": "Herhangi bir doktorun nerede bulunduğunu sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is there, bir şeyin var olup olmadığını sorar; where ile birlikte yerini de sorar. İngilizce soruda is, there'dan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Where",
+            "description": "nerede; yeri sorar."
+          },
+          {
+            "term": "is",
+            "description": "tek bir şeyle kullanılır; soruda there'dan önce gelir."
+          },
+          {
+            "term": "there",
+            "description": "'var' yapısının parçası; burada 'orada' anlamı taşımaz."
+          },
+          {
+            "term": "a",
+            "description": "bir; belli olmayan herhangi bir doktoru gösterir."
+          },
+          {
+            "term": "doctor",
+            "description": "doktor, hekim."
+          }
+        ]
+      },
+      {
+        "sentence": "who speaks English?",
+        "tr": "İngilizce konuşan",
+        "context": "Aradığın doktorun İngilizce bilmesi gerektiğini belirtirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "who, doktoru anlatan bir açıklama başlatır ve Türkçedeki '-an' ekinin işini görür. speaks sonuna -s alır, çünkü konuşan tek bir kişidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "who",
+            "description": "kişiyi anlatan açıklamayı başlatır; Türkçedeki '-an' eki ('konuşan') gibi."
+          },
+          {
+            "term": "speaks",
+            "description": "konuşur; tek bir kişi için fiile -s eklenir."
+          },
+          {
+            "term": "English",
+            "description": "İngilizce."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Where is there a doctor?",
+        "tr": "Nerede doktor var?",
+        "context": "Yabancı bir şehirde hastalandın; herhangi bir doktor arıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I need a doctor who speaks English.",
+        "tr": "İngilizce konuşan bir doktora ihtiyacım var.",
+        "context": "Yurt dışında hastalandın ve oranın dilini bilmiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is there a nurse who speaks English?",
+        "tr": "İngilizce konuşan bir hemşire var mı?",
+        "context": "Hastanede görevliye kibarca soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The doctor speaks English.",
+        "tr": "Doktor İngilizce konuşuyor.",
+        "context": "Endişeli bir turiste doktorla rahatça anlaşabileceğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Where can I find an English-speaking dentist?",
+        "tr": "İngilizce konuşan bir diş doktorunu nerede bulabilirim?",
+        "context": "Yurt dışında dişin ağrıyor; otel görevlisine soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is an English-speaking doctor at the hotel clinic.",
+        "tr": "Otelin kliniğinde İngilizce konuşan bir doktor var.",
+        "context": "Otel görevlisi olarak hasta bir misafire bilgi veriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She knows a doctor who speaks English.",
+        "tr": "İngilizce konuşan bir doktor tanıyor.",
+        "context": "Bir kadından söz ediyorsun; sana yardım edebilir."
+      },
+      {
+        "id": 8,
+        "en": "Does the doctor speak enough English to explain the treatment?",
+        "tr": "Doktor, tedaviyi anlatacak kadar İngilizce konuşuyor mu?",
+        "context": "Hastanede görevliye kibarca soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I need help from a doctor.",
+        "tr": "Bir doktorun yardımına ihtiyacım var.",
+        "context": "Kendini çok kötü hissediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Where is there a clinic?",
+        "tr": "Nerede klinik var?",
+        "context": "Yabancı bir şehirde muayene olabileceğin herhangi bir yer arıyorsun."
+      }
+    ]
+  }
+}

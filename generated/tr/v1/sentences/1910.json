@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1910,
+  "sentence": {
+    "en": "We learned an important lesson today.",
+    "tr": "Bugün önemli bir ders aldık.",
+    "context": "Yaşadığınız bir deneyimden çıkardığınız sonucu anlat; okuldaki bir dersten söz etmiyorsun.",
+    "sourceWord": "lesson",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We learned an important lesson today.",
+        "tr": "Bugün önemli bir ders aldık.",
+        "context": "Bir grubun bugün yaşadığı bir deneyimden önemli bir sonuç çıkardığını anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Öğrenme bugün daha önce olup bitti; bu yüzden learned kullanılır. lesson burada okul dersi değil, bir deneyimden çıkarılan derstir; Türkçede ders almak deriz."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz; İngilizcede söylenmesi gerekir, Türkçede aldık sözündeki -k eki bunu gösterir."
+          },
+          {
+            "term": "learned",
+            "description": "öğrendik; burada ders aldık. learn fiilinin geçmiş hâli."
+          },
+          {
+            "term": "an",
+            "description": "bir; tek ve belirsiz bir şeyi gösterir. Sesli harfle başlayan kelimeden önce a yerine an gelir."
+          },
+          {
+            "term": "important",
+            "description": "önemli."
+          },
+          {
+            "term": "lesson",
+            "description": "ders; burada bir deneyimden çıkarılan sonuç."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I learned an important lesson yesterday.",
+        "tr": "Dün önemli bir ders aldım.",
+        "context": "Yaşadığın bir deneyimden söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She learned a lesson from her mistake.",
+        "tr": "Hatasından ders aldı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We learned a lesson about checking the weather before a mountain walk.",
+        "tr": "Dağ yürüyüşünden önce havayı kontrol etme konusunda ders aldık.",
+        "context": "Başkalarıyla birlikte yaşadığın bir deneyimi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The lesson was important.",
+        "tr": "Ders önemliydi.",
+        "context": "Bir deneyimden çıkan dersi değerlendiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They learned from the experience.",
+        "tr": "Bu deneyimden öğrendiler.",
+        "context": "Birkaç kişiden söz ediyorsun; yaşadıkları bir olayı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This mistake taught us a lesson.",
+        "tr": "Bu hata bize bir ders verdi.",
+        "context": "Başkalarıyla birlikte yaptığın bir hatadan söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He learned an important fact.",
+        "tr": "Önemli bir gerçeği öğrendi.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We had a lesson today.",
+        "tr": "Bugün dersimiz vardı.",
+        "context": "Başkalarıyla birlikte okuldaki gününü anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The trip taught us patience.",
+        "tr": "Yolculuk bize sabrı öğretti.",
+        "context": "Başkalarıyla birlikte yaptığın bir yolculuktan söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I will remember this lesson.",
+        "tr": "Bu dersi hatırlayacağım.",
+        "context": "Bir deneyimden aldığın dersten söz ediyorsun."
+      }
+    ]
+  }
+}

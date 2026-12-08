@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That is true. This is my first time here. I usually drink my coffee at home.",
+    "tr": "Doğru. Buraya ilk kez geliyorum. Kahvemi genelde evde içerim.",
+    "context": "Arkadaşının az önce söylediğini onaylıyor, bu kafenin senin için yeni olduğunu ve her zamanki alışkanlığını anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is true.",
+        "tr": "Doğru.",
+        "context": "Arkadaşının az önce söylediğini onaylıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Simple Present",
+          "reason": "is, şu anki bir gerçeği veya onayı belirtir."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "o, söylenen şey"
+          },
+          {
+            "term": "is",
+            "description": "-dir (şu anki durum)"
+          },
+          {
+            "term": "true",
+            "description": "doğru"
+          }
+        ]
+      },
+      {
+        "sentence": "This is my first time here.",
+        "tr": "Buraya ilk kez geliyorum.",
+        "context": "İçinde bulunduğun kafenin senin için yeni olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Simple Present",
+          "reason": "is, şu anki durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu"
+          },
+          {
+            "term": "is",
+            "description": "-dir (şu anki durum)"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "first",
+            "description": "ilk"
+          },
+          {
+            "term": "time",
+            "description": "kez, sefer"
+          },
+          {
+            "term": "here",
+            "description": "burada"
+          }
+        ]
+      },
+      {
+        "sentence": "I usually drink my coffee at home.",
+        "tr": "Kahvemi genelde evde içerim.",
+        "context": "Her zamanki kahve alışkanlığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Simple Present",
+          "reason": "drink, usually ile her zamanki bir alışkanlığı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "usually",
+            "description": "genelde"
+          },
+          {
+            "term": "drink",
+            "description": "içmek"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "coffee",
+            "description": "kahve"
+          },
+          {
+            "term": "at",
+            "description": "-de"
+          },
+          {
+            "term": "home",
+            "description": "ev"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is true.",
+        "tr": "Doğru.",
+        "context": "Birinin söylediğini onaylıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This is my first visit.",
+        "tr": "Bu benim ilk ziyaretim.",
+        "context": "Bir yere ilk defa geldiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I usually eat at home.",
+        "tr": "Genelde evde yemek yerim.",
+        "context": "Her zamanki alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She usually drinks tea.",
+        "tr": "Genelde çay içer.",
+        "context": "Bir kadının her zamanki alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This is my coffee.",
+        "tr": "Bu benim kahvem.",
+        "context": "Elindeki içeceğin sana ait olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is here now.",
+        "tr": "O şimdi burada.",
+        "context": "Bir erkeğin şu anda bulunduğu yeri söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I drink water at work.",
+        "tr": "İş yerinde su içerim.",
+        "context": "İş yerindeki bir alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This is our first time.",
+        "tr": "Bu bizim ilk seferimiz.",
+        "context": "Arkadaşınla bir şeyi ilk defa yaptığınızı söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We usually meet here.",
+        "tr": "Genelde burada buluşuruz.",
+        "context": "Arkadaşlarınla her zamanki alışkanlığınızı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My home is quiet.",
+        "tr": "Evim sessiz.",
+        "context": "Yaşadığın yerin hâlini anlatıyorsun."
+      }
+    ]
+  }
+}

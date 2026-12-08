@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 2883,
+  "sentence": {
+    "en": "I am thirsty and I need to drink some water.",
+    "tr": "Susadım, biraz su içmem lazım.",
+    "context": "Şu anda susuzluk hissettiğini ve hemen su içme ihtiyacı duyduğunu söyle.",
+    "sourceWord": "thirsty",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am thirsty",
+        "tr": "Susadım",
+        "context": "Bu bölüm, şu anda susuzluk hissettiğini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "am, şu anki durumu anlatır; I ile am kullanılır. Türkçe 'susadım' der, İngilizce ise 'susamış' anlamındaki thirsty sözünü am ile kullanır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "olmak; I ile kullanılan şekli."
+          },
+          {
+            "term": "thirsty",
+            "description": "susamış, susuz."
+          }
+        ]
+      },
+      {
+        "sentence": "and I need to drink some water.",
+        "tr": "biraz su içmem lazım.",
+        "context": "Bu bölüm, susamanın sonucunu söyler: su içme ihtiyacı.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need to, bir şeye ihtiyaç duyduğunu anlatır; to'dan sonra fiil değişmeden gelir (drink). İngilizcede ikinci cümlede de özne (I) yeniden söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki cümleyi bağlar."
+          },
+          {
+            "term": "I",
+            "description": "ben; özne burada yeniden söylenir."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyaç duymak; to ile 'yapmam lazım' anlamını verir."
+          },
+          {
+            "term": "to",
+            "description": "need'i arkasındaki fiile bağlar; Türkçede '-mem lazım' ile karşılanır."
+          },
+          {
+            "term": "drink",
+            "description": "içmek."
+          },
+          {
+            "term": "some",
+            "description": "biraz; miktarı belli olmayan su için."
+          },
+          {
+            "term": "water",
+            "description": "su."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am thirsty and I need to drink some water.",
+        "tr": "Susadım, biraz su içmem lazım.",
+        "context": "Susadığını ve bu yüzden su içmen gerektiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is thirsty and needs some water.",
+        "tr": "Susadı, biraz suya ihtiyacı var.",
+        "context": "Bir kadının şu anki ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am tired and I need to rest.",
+        "tr": "Yoruldum, dinlenmem lazım.",
+        "context": "Şu anki yorgunluğunu ve ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He is thirsty after running.",
+        "tr": "Koştuktan sonra susadı.",
+        "context": "Bir erkeğin neden susadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I need to drink water now.",
+        "tr": "Şimdi su içmem lazım.",
+        "context": "Hemen su içme ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am not thirsty now.",
+        "tr": "Şu an susamadım.",
+        "context": "Su içmeye şimdilik gerek olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Are you thirsty enough to stop for a drink now?",
+        "tr": "Şimdi durup bir şey içecek kadar susadın mı?",
+        "context": "Bir arkadaşına içmek için mola gerekip gerekmediğini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The children are thirsty and need water.",
+        "tr": "Çocuklar susadı, suya ihtiyaçları var.",
+        "context": "Çocukların şu anki ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am thirsty because the weather is hot.",
+        "tr": "Hava sıcak olduğu için susadım.",
+        "context": "Neden susadığını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please give me some water because I am thirsty.",
+        "tr": "Lütfen bana biraz su ver, çünkü susadım.",
+        "context": "Susadığın için birinden kibarca su istiyorsun."
+      }
+    ]
+  }
+}

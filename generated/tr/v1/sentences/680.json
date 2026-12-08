@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 680,
+  "sentence": {
+    "en": "Sorry, I did not hear clearly.",
+    "tr": "Pardon, tam duymadım.",
+    "context": "Karşındakinin söylediğini iyi işitmediğin için kısaca özür dile."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry,",
+        "tr": "Pardon,",
+        "context": "Sorunu açıklamadan önce kısa bir özürle söze başlarken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir özür kelimesidir, zaman bildirmez; cümlenin başına gelip konuşmayı yumuşatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "pardon, özür dilerim."
+          }
+        ]
+      },
+      {
+        "sentence": "I did not hear clearly.",
+        "tr": "tam duymadım.",
+        "context": "Karşındakinin az önce söylediğini iyi duymadığını anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Duymama az önce olduğu için did not ile geçmişte olumsuz cümle kurulur. did not'tan sonra fiil yalın hâliyle gelir: hear."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "did",
+            "description": "geçmişte olumsuz cümle kurmaya yarar; kendi başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; cümleyi olumsuz yapar, Türkçedeki -me ekini karşılar."
+          },
+          {
+            "term": "hear",
+            "description": "duymak, işitmek."
+          },
+          {
+            "term": "clearly",
+            "description": "açıkça, net olarak; Türkçe cümlede 'tam' ile karşılanır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I did not understand.",
+        "tr": "Pardon, anlamadım.",
+        "context": "Karşındakinin söylediğini kavrayamadın."
+      },
+      {
+        "id": 2,
+        "en": "I did not hear the name of the station.",
+        "tr": "İstasyonun adını duymadım.",
+        "context": "Anonsta az önce okunan durak adını kaçırdın."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, can you say that again?",
+        "tr": "Pardon, tekrar söyleyebilir misin?",
+        "context": "Bir arkadaşının söylediğini kaçırdın."
+      },
+      {
+        "id": 4,
+        "en": "I cannot hear you clearly over the engine noise.",
+        "tr": "Motorun gürültüsünden seni net duyamıyorum.",
+        "context": "Çalışan bir motorun yanında bir arkadaşınla konuşuyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, I heard something else.",
+        "tr": "Pardon, başka bir şey duydum.",
+        "context": "Karşındakinin sözünü yanlış işittiğini fark ettin."
+      },
+      {
+        "id": 6,
+        "en": "We did not hear clearly.",
+        "tr": "Tam duymadık.",
+        "context": "Arkadaşlarınla birlikte bir anonsu kaçırdınız."
+      },
+      {
+        "id": 7,
+        "en": "Please speak more loudly.",
+        "tr": "Lütfen daha yüksek sesle konuşun.",
+        "context": "Karşındakinin sesi sana zor ulaşıyor; kibarca rica ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, did you say the bus leaves at four?",
+        "tr": "Pardon, otobüs dörtte kalkıyor mu dediniz?",
+        "context": "Bir görevlinin söylediği kalkış saatinden emin olmak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I did not hear the question.",
+        "tr": "Soruyu duymadım.",
+        "context": "Derste öğretmenin sorusunu kaçırdın."
+      },
+      {
+        "id": 10,
+        "en": "She did not hear clearly.",
+        "tr": "O tam duymadı.",
+        "context": "Bir kadından söz ediyorsun; söyleneni iyi işitemedi."
+      }
+    ]
+  }
+}

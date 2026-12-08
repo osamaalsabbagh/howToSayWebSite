@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2732,
+  "sentence": {
+    "en": "The class starts at nine.",
+    "tr": "Ders dokuzda başlıyor.",
+    "context": "Dersin her gün belli bir saatte başladığını söyle.",
+    "sourceWord": "start",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The class starts at nine.",
+        "tr": "Ders dokuzda başlıyor.",
+        "context": "Ders programındaki sabit başlama saatini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Ders programı gibi değişmeyen saatler için fiilin yalın hâli kullanılır; tek bir şeyden söz edildiği için fiilin sonuna -s gelir: starts. İngilizcede fiil, saatten önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; burada herkesin bildiği ders. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "class",
+            "description": "ders; bir grubun birlikte gördüğü ders saati."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor; start (başlamak) fiilinin tek kişi ya da şey için hâli."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; saatten önce kullanılır: at nine (dokuzda)."
+          },
+          {
+            "term": "nine",
+            "description": "dokuz; burada saat dokuz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The meeting starts at ten.",
+        "tr": "Toplantı onda başlıyor.",
+        "context": "Bir toplantının programdaki saatini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The bus tour starts outside the museum every morning.",
+        "tr": "Otobüs turu her sabah müzenin önünden başlıyor.",
+        "context": "Düzenli yapılan bir turun nereden başladığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "School starts at seven thirty.",
+        "tr": "Okul yedi buçukta başlıyor.",
+        "context": "Okul gününün başlama saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The lesson starts after lunch.",
+        "tr": "Ders öğle yemeğinden sonra başlıyor.",
+        "context": "Dersin günün hangi bölümünde başladığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The train leaves at nine.",
+        "tr": "Tren dokuzda kalkıyor.",
+        "context": "Tarifedeki tren saatini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The exam starts at noon.",
+        "tr": "Sınav öğlen başlıyor.",
+        "context": "Öğrencilere sınavın saatini hatırlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The workshop starts tomorrow morning.",
+        "tr": "Atölye yarın sabah başlıyor.",
+        "context": "Programa alınmış bir atölye çalışmasından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My shift starts at six.",
+        "tr": "Vardiyam altıda başlıyor.",
+        "context": "İşe başlama saatini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The class ends at eleven.",
+        "tr": "Ders on birde bitiyor.",
+        "context": "Dersin bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The game starts at nine tonight.",
+        "tr": "Maç bu akşam dokuzda başlıyor.",
+        "context": "Bir maçın saatini söylüyorsun."
+      }
+    ]
+  }
+}

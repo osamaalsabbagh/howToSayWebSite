@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "I live above the bookstore on Main Street. I am 28.",
+    "tr": "Main Street'teki kitapçının üstünde oturuyorum. 28 yaşındayım.",
+    "context": "Görevliye evinin yerini bir kitapçıya göre tarif ediyor ve yaşını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I live above the bookstore on Main Street.",
+        "tr": "Main Street'teki kitapçının üstünde oturuyorum.",
+        "context": "Kayıt için evinin nerede olduğunu, altındaki dükkâna göre anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki ve kalıcı sayılan oturduğu yeri söylediği için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "live",
+            "description": "oturmak, yaşamak"
+          },
+          {
+            "term": "above",
+            "description": "üstünde, yukarısında"
+          },
+          {
+            "term": "the",
+            "description": "belli olan kitapçıyı gösterir"
+          },
+          {
+            "term": "bookstore",
+            "description": "kitapçı"
+          },
+          {
+            "term": "on",
+            "description": "-de; hangi caddede olduğunu gösterir"
+          },
+          {
+            "term": "Main",
+            "description": "cadde adının parçası"
+          },
+          {
+            "term": "Street",
+            "description": "cadde, sokak"
+          }
+        ]
+      },
+      {
+        "sentence": "I am 28.",
+        "tr": "28 yaşındayım.",
+        "context": "Kayıt için kaç yaşında olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki yaşını söylediği için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "-im, olmak"
+          },
+          {
+            "term": "28",
+            "description": "28"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I live above the cafe on River Street.",
+        "tr": "River Street'teki kafenin üstünde oturuyorum.",
+        "context": "Evinin yerini bilinen bir yere göre tarif ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I live near the gym.",
+        "tr": "Spor salonunun yakınında oturuyorum.",
+        "context": "Evinin bilinen bir yere yakın olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am 30.",
+        "tr": "30 yaşındayım.",
+        "context": "Bir formda ya da sohbette yaşını kısaca söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I live on Park Street.",
+        "tr": "Park Street'te oturuyorum.",
+        "context": "Sadece sokağın adını veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I live above a small store.",
+        "tr": "Küçük bir dükkânın üstünde oturuyorum.",
+        "context": "Evinin yerini bir dükkâna göre söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am 22, and I live nearby.",
+        "tr": "22 yaşındayım ve yakınlarda oturuyorum.",
+        "context": "Yaşını ve evinin yerini tek cevapta söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I live across from the library.",
+        "tr": "Kütüphanenin karşısında oturuyorum.",
+        "context": "Evinin yerini karşısındaki binaya göre tarif ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I am 28 years old.",
+        "tr": "28 yaşındayım.",
+        "context": "Yaşını tam ve uzun şekliyle söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I live in an apartment above the bakery.",
+        "tr": "Fırının üstündeki bir dairede oturuyorum.",
+        "context": "Ne tür bir evde ve nerede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I live on the second floor.",
+        "tr": "İkinci katta oturuyorum.",
+        "context": "Sokak yerine katı söylüyorsun."
+      }
+    ]
+  }
+}

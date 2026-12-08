@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 341,
+  "sentence": {
+    "en": "What is the area code?",
+    "tr": "Alan kodu ne?",
+    "context": "Bir telefon numarasının şehir kodunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the area code?",
+        "tr": "Alan kodu ne?",
+        "context": "Bir numarayı ararken başına eklenen şehir ya da bölge kodunu sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "What is bir bilgiyi sorar; soruda is, özneden (the area code) önce gelir. Türkçede soru kelimesi 'ne' sona gelir, İngilizcede ise What başa gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; soru kelimesi."
+          },
+          {
+            "term": "is",
+            "description": "olmak; tek bir şey sorulduğu için kullanılır."
+          },
+          {
+            "term": "the",
+            "description": "bilinen, belli bir şeyi gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "area",
+            "description": "bölge, alan."
+          },
+          {
+            "term": "code",
+            "description": "kod; numaranın başına eklenen rakamlar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the phone number?",
+        "tr": "Telefon numarası ne?",
+        "context": "Bir yeri aramak için numarasını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What is the country code?",
+        "tr": "Ülke kodu ne?",
+        "context": "Yurt dışını arayacaksın."
+      },
+      {
+        "id": 3,
+        "en": "What is the zip code?",
+        "tr": "Posta kodu ne?",
+        "context": "Bir adres formunu dolduruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What is the code for this city?",
+        "tr": "Bu şehrin kodu ne?",
+        "context": "Belli bir şehri aramak için gereken rakamları soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What is the area code for your office number?",
+        "tr": "Ofis numaranızın alan kodu ne?",
+        "context": "Bir müşteriden iş numarasının bölge kodunu kibarca istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What is the extension number?",
+        "tr": "Dahili numara ne?",
+        "context": "Bir şirketi arıyorsun ve belli bir kişiye bağlanmak istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do I need the area code?",
+        "tr": "Alan koduna ihtiyacım var mı?",
+        "context": "Bir numarayı aramadan önce soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The area code is 212.",
+        "tr": "Alan kodu 212.",
+        "context": "Birine bölge kodunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please include the area code.",
+        "tr": "Lütfen alan kodunu ekleyin.",
+        "context": "Birinden numarasını eksiksiz yazmasını kibarca istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What is the local code?",
+        "tr": "Yerel kod ne?",
+        "context": "Bir ülke içindeki arama kodunu soruyorsun."
+      }
+    ]
+  }
+}

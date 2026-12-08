@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 1911,
+  "sentence": {
+    "en": "The first lesson starts at 9 a.m.",
+    "tr": "İlk ders sabah 9'da başlıyor.",
+    "context": "Okulun ders programından söz et.",
+    "sourceWord": "lesson",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The first lesson starts at 9 a.m.",
+        "tr": "İlk ders sabah 9'da başlıyor.",
+        "context": "Okulda ilk dersin sabah saat kaçta başladığını bildirir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Ders saati belli bir programa bağlı olduğu için starts kullanılır; The first lesson tek bir şey olduğu için fiil -s alır. at 9 a.m. saati gösterir; a.m. sabah saatleri için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; burada programdaki ilk ders. Türkçede karşılığı yok."
+          },
+          {
+            "term": "first",
+            "description": "ilk, birinci."
+          },
+          {
+            "term": "lesson",
+            "description": "ders."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor; start fiili The first lesson ile -s alır."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; saatlerle kullanılır (at 9: 9'da)."
+          },
+          {
+            "term": "9",
+            "description": "dokuz; saat 9."
+          },
+          {
+            "term": "a",
+            "description": "a.m. kısaltmasının ilk harfi; gece yarısından öğlene kadarki saatleri gösterir."
+          },
+          {
+            "term": "m",
+            "description": "a.m. kısaltmasının ikinci harfi; a ile birlikte sabah saatlerini gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The class starts at 8 a.m.",
+        "tr": "Ders sabah 8'de başlıyor.",
+        "context": "Okuldaki ders saatini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The first lesson starts at nine, but the doors open half an hour earlier.",
+        "tr": "İlk ders dokuzda başlıyor ama kapılar yarım saat önce açılıyor.",
+        "context": "Okulun sabah düzenini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The first bus leaves at seven.",
+        "tr": "İlk otobüs yedide kalkıyor.",
+        "context": "Otobüs saatlerinden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The lesson starts after breakfast.",
+        "tr": "Ders kahvaltıdan sonra başlıyor.",
+        "context": "Günün programını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "School starts at nine.",
+        "tr": "Okul dokuzda başlıyor.",
+        "context": "Okulun başlama saatini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The last lesson ends at noon.",
+        "tr": "Son ders öğlen bitiyor.",
+        "context": "Okul programından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The first lesson is easy.",
+        "tr": "İlk ders kolay.",
+        "context": "Bir dizi dersin ilkini değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We arrive before 9 a.m.",
+        "tr": "Sabah 9'dan önce varıyoruz.",
+        "context": "Başkalarıyla birlikte varış saatini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The course starts tomorrow.",
+        "tr": "Kurs yarın başlıyor.",
+        "context": "Bir kursun başlama gününü söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The lesson starts on time.",
+        "tr": "Ders zamanında başlıyor.",
+        "context": "Dersin saatine uyulduğunu söylüyorsun."
+      }
+    ]
+  }
+}
