@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOW TO SAY Uygulaması - Yapay Zekâ Desteğiyle İngilizce Öğren</title>
+    <meta name="description" content="İngilizceyi doğal ve kolay bir yoldan öğren! Yapay zekâ destekli HOW TO SAY uygulamasıyla dinle, pratik yap ve kendinden emin konuş. Hemen dene ve akıcılığa giden yolculuğuna başla." />
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="alternate" hreflang="ar" href="https://howtosay.app/">
+    <link rel="alternate" hreflang="tr" href="https://howtosay.app/index-tr.html">
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="HOW TO SAY Uygulaması - Yapay Zekâ Desteğiyle İngilizce Öğren">
+    <meta property="og:description" content="İngilizceyi doğal ve kolay bir yoldan öğren! Yapay zekâ destekli HOW TO SAY uygulamasıyla dinle, pratik yap ve kendinden emin konuş. Hemen dene ve akıcılığa giden yolculuğuna başla.">
+    <meta property="og:image" content="https://howtosay.app/images/topImage2.png">
+    <meta property="og:url" content="https://howtosay.app/index-tr.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image:alt" content="HOW TO SAY uygulamasının logosu">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HOW TO SAY Uygulaması - Yapay Zekâ Desteğiyle İngilizce Öğren">
+    <meta name="twitter:description" content="İngilizceyi doğal ve kolay bir yoldan öğren! Yapay zekâ destekli HOW TO SAY uygulamasıyla dinle, pratik yap ve kendinden emin konuş. Hemen dene ve akıcılığa giden yolculuğuna başla.">
+    <meta name="twitter:image" content="https://howtosay.app/images/topImage2.png">
+    <meta name="twitter:site" content="@HowToSayApp">
+
+    <!-- Twitter App Card -->
+    <meta name="twitter:card" content="app">
+    <meta name="twitter:site" content="@HowToSayApp">
+    <meta name="twitter:app:name:iphone" content="HOW TO SAY">
+    <meta name="twitter:app:id:iphone" content="id6745604243">
+    <meta name="twitter:app:name:ipad" content="HOW TO SAY">
+    <meta name="twitter:app:id:ipad" content="id6745604243">
+    <meta name="twitter:app:name:googleplay" content="HOW TO SAY">
+    <meta name="twitter:app:id:googleplay" content="com.howtosay.app">
+
+    <meta property="og:site_name" content="HOW TO SAY">
+    <meta property="og:locale" content="tr_TR">
+
+    <meta name="apple-itunes-app" content="app-id=6745604243">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXKQT2T87V"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){ dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-HXKQT2T87V');
+    </script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            line-height: 1.8;
+            direction: ltr;
+            background-color: #4b004f;
+            margin: 0;
+            padding: 0;
+            color: white;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        }
+        .appDescription{
+            padding: 0 30px 30px 30px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .topImage {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            text-align: center;
+        }
+
+        p{
+            max-width: 600px;
+            padding: 0 10px;
+        }
+
+        .download-buttons,.appDescriptionContainer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .appDescriptionContainer{
+            margin-top: 0;
+            background-color: #14405e;
+        }
+        .download-buttons a {
+            line-height: 0;
+        }
+
+        .downloadButton img {
+            height: 60px;
+            width: 180px;
+            line-height: 0;
+        }
+        footer {
+            margin: 40px 0 20px;
+            font-size: 0.9em;
+        }
+        a{
+            color: white;
+        }
+
+        .video-wrapper {
+            flex-basis: 100%;
+            flex-grow: 0;
+            flex-shrink: 0;
+        }
+
+        /* Hero download block under video */
+        .download-hero{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            flex-wrap:wrap;
+            padding: 0 12px 6px;
+            flex-direction: column;
+        }
+        .download-section{
+            background-color: #1f4a2d;
+            padding-bottom: 10px;
+            flex: 100% 0 0;
+        }
+        .download-section h2{
+            text-align: center;
+            margin: 12px 30px 4px;
+            flex-basis: 100%;
+            flex-grow: 0;
+            flex-shrink: 0;
+        }
+        .qr{
+            width:140px;
+            height:140px;
+            border-radius:12px;
+            overflow:hidden;
+            background:#fff;
+            box-shadow:0 6px 16px rgba(0,0,0,.25);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+        .qr img{ width:140px; height:140px; display:block; }
+        .smart-link{
+            padding:8px 16px;
+            border-radius:15px;
+            border:1px solid #a6a6a6;
+            background-color: black;
+            font-weight: bold;
+            box-shadow:0 6px 16px rgba(0,0,0,.15);
+            display: flex;
+            align-content: center;
+            align-items: center;
+            height: 43px;
+            line-height: 1.3 !important;
+            text-decoration: none;
+        }
+        .youtube-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 */
+            height: 0;
+            margin: auto;
+            width: 100%;
+        }
+
+        .youtube-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        
+        @media (min-width: 800px) {
+            .video-wrapper {
+                flex-basis: 800px;
+            }
+        }
+        .downloadButtonsSeparator{
+            display: none;
+        }
+        
+        @media (max-width: 800px) {
+            .downloadButtonsSeparator{
+                display: flex;
+                flex: 100% 0 0;
+            }
+        }
+        .firstRow{
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            align-content: center;
+            width: 100%;
+            justify-content: center;
+        }
+        /* Store buttons drawn as text (the image badges are in Arabic). */
+        .store-button{
+            width: 180px;
+            box-sizing: border-box;
+            justify-content: center;
+            height: 60px;
+        }
+        .store-button div{
+            text-align: left;
+        }
+        .store-button strong{
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+<div class="firstRow">
+    <!-- The Arabic page shows the app video here; the video is in Arabic, so this page shows the picture. -->
+    <div class="video-wrapper">
+        <img class="topImage" src="images/topImage2.png" alt="Uygulamayı anlatan görsel">
+    </div>
+    <section class="download-section" aria-label="Uygulamayı indir">
+        <h2>Uygulamayı hemen indir</h2>
+        <p style="text-align: center; max-width: none;margin: 0">
+            Telefonunun mağaza düğmesine ya da akıllı yönlendirme düğmesine dokun veya QR kodunu tara.
+        </p>
+        <div class="download-hero">
+            <div class="download-buttons">
+                <!-- Direct store links (with GA4 tracking) -->
+                <a id="btn-play-direct" class="smart-link store-button" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=tr" target="_blank" rel="noopener" aria-label="Uygulamayı Google Play'den indir">
+                    <div>
+                        <span style="font-size: 13px">
+                            Buradan indir:
+                        </span>
+                        <br>
+                        <strong>Google Play</strong>
+                    </div>
+                </a>
+                <a id="btn-appstore-direct" class="smart-link store-button" href="https://apps.apple.com/app/apple-store/id6745604243" target="_blank" rel="noopener" aria-label="Uygulamayı App Store'dan indir">
+                    <div>
+                        <span style="font-size: 13px">
+                            Buradan indir:
+                        </span>
+                        <br>
+                        <strong>App Store</strong>
+                    </div>
+                </a>
+                <a class="smart-link" id="smart-link" href="https://howtosay.app/download.html">
+                    <div style="text-align: left">
+                        <span style="font-size: 13px">
+                            Buradan indir:
+                        </span>
+                        <br>
+                        🚀 Akıllı yönlendirme sayfası
+                    </div>
+                </a>
+                <div class="downloadButtonsSeparator"></div>
+                <a class="qr" title="Akıllı yönlendirme sayfasını açmak için telefonunla tara" id="qr-link" href="https://howtosay.app/download.html" aria-label="Akıllı yönlendirme sayfasını aç">
+                    <img id="qr" src="https://howtosay.app/images/qr-code.png" alt="Akıllı yönlendirme sayfasının QR kodu">
+                </a>
+            </div>
+            <div class="download-buttons" style="flex-direction: column;">
+                <h2>Bizi sosyal medyada takip et:</h2>
+                <div style="display: flex; justify-content: center; gap: 15px; margin-top: 10px;flex-wrap: wrap;">
+                    <a href="https://www.facebook.com/HowToSayApp" target="_blank" aria-label="Bizi Facebook'ta takip et">
+                        <img src="images/logo-facebook.svg" alt="Facebook" style="width:40px; height:40px;">
+                    </a>
+                    <a href="https://www.instagram.com/howtosay.app/" target="_blank" aria-label="Bizi Instagram'da takip et">
+                        <img src="images/logo-instagram.svg" alt="Instagram" style="width:40px; height:40px;">
+                    </a>
+                    <a href="https://x.com/HowToSayApp" target="_blank" aria-label="Bizi X'te takip et">
+                        <img src="images/logo-twitter.svg" alt="X" style="width:40px; height:40px;">
+                    </a>
+                    <a href="https://www.youtube.com/@HowToSayApp" target="_blank" aria-label="Bizi YouTube'da takip et">
+                        <img src="images/logo-youtube.svg" alt="YouTube" style="width:40px; height:40px;">
+                    </a>
+                    <a href="https://www.tiktok.com/@howtosay.app" target="_blank" aria-label="Bizi TikTok'ta takip et">
+                        <img src="images/logo-tiktok.svg" alt="TikTok" style="width:40px; height:40px;">
+                    </a>
+                    <a href="https://linkedin.com/company/how-to-say" target="_blank" aria-label="Bizi LinkedIn'de takip et">
+                        <img src="images/logo-linkedin.svg" alt="LinkedIn" style="width:40px; height:40px;">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div class="appDescriptionContainer">
+    <div class="appDescription">
+        <h1>HOW TO SAY</h1>
+        <h2>İngilizceyi, İngilizce konuşulan bir ortamda yaşıyormuş gibi öğren:</h2>
+        <p>
+            Uygulama seni ana dilinde anlatılan gerçek hayat durumlarına sokar; böylece o anları gerçekten yaşıyormuş gibi hissedersin.
+            Bu da sana, etrafın İngilizce konuşan insanlarla çevriliymiş gibi gerçeğe çok yakın bir deneyim sunar ve dili doğal bir şekilde kullanmana yardımcı olur.
+            <br>
+            Amaç, zihnini cümleleri pratik etmeye ve onları durumlarla ilişkilendirmeye alıştırmaktır. Böylece cevapların zihninin bilinçaltı kısmına yerleşir ve aynı durumla tekrar karşılaştığında kendiliğinden akıcı konuşursun.
+        </p>
+
+        <h2>Neden HOW TO SAY?</h2>
+        <p>
+            <em>Bazıları şöyle der:</em><br>
+            <strong>İngilizceyi ancak o dili konuşan insanlarla iç içe olup aralarında yaşayarak öğrenebilirsin.</strong>
+        </p>
+
+        <p>
+            <strong>Peki bu iç içe olmak neden bu kadar önemli?</strong>
+        </p>
+
+        <p>
+            <strong>Cevap basit:</strong><br>
+            Dili konuşan insanlarla gerçek durumlara girdiğinde pratik yapmak zorunda kalırsın.<br>
+            Bu doğal baskı da seni hızlı ve etkili bir şekilde ilerlemeye iter.
+        </p>
+
+        <p>
+            Ama ya o dili konuşanlarla birlikte yaşama fırsatın olmadıysa?<br>
+            Ya da konuşmaktan çekiniyor, kekeliyor veya nereden başlayacağını bilmiyorsan?<br>
+            Bu durumda, İngilizce konuşulan bir ülkede yaşasan bile insanlarla iletişimden tamamen kaçınabilirsin.
+        </p>
+
+        <p>
+            Hatta o dili konuşanlarla iletişim kursan bile doğru konuştuğunu nereden bileceksin?<br>
+            Dinleyenler hatalarını düzeltmeyebilir; bu da farkında olmadan aynı hataları yapmaya devam etmene yol açar.<br>
+            Ta ki aynı cümleleri daha sonra duyup hatanı iş işten geçtikten sonra fark edene kadar.
+        </p>
+
+        <p>
+            <strong>Peki çözüm ne?</strong>
+        </p>
+
+        <p>
+            İşte burada <strong>HOW TO SAY</strong> uygulaması devreye giriyor.
+        </p>
+
+        <h2>Uygulamanın temelleri:</h2>
+        <p>
+            Bu uygulama, herhangi bir dilde akıcılığın üç temel yönün düzenli pratiğiyle kazanılan bir beceri olduğu ilkesine dayanır:
+        </p>
+        <ol>
+            <li>
+                <strong>Kulağı dinlemeye alıştırmak:</strong>
+                Öğrenci, cümleleri ve gerçek durumları tekrar tekrar dinleyerek doğru telaffuzu öğrenir.
+            </li>
+            <li>
+                <strong>Dili telaffuza alıştırmak:</strong>
+                Her dilin kendine özgü ses özellikleri vardır ve bunlar ancak taklit ve tekrarla öğrenilebilir.
+            </li>
+            <li>
+                <strong>Zihni cümleleri durumlarla ilişkilendirmeye alıştırmak:</strong>
+                Böylece cümleler, kelime kelime nasıl kurulacaklarını düşünmeden, gerektiğinde zihninde hazır olur.
+            </li>
+        </ol>
+
+        <h2>Uygulama nasıl çalışır?</h2>
+        <p>
+            Uygulama seni ana dilinde anlatılan gerçek durumlarla çalıştırır; onları gerçekten yaşıyormuş gibi hissedersin, ama hiçbir utanç ya da kaygı duymadan.
+        </p>
+        <h3>Her durumda üç ihtimal vardır:</h3>
+        <ol>
+            <li>
+                <strong>Ne diyeceğini bilmiyorsun:</strong>
+                Uygulama cümleyi istediğin kadar dinlemeni sağlar. Yapay zekâ da kelimelerin anlamlarını, cümlenin zamanını, bu bağlamda ve başka bağlamlarda nasıl kullanıldığını ayrıntılı olarak açıklar.
+            </li>
+            <li>
+                <strong>Cümleyi biliyorsun ama yanlış söylüyorsun:</strong>
+                Uygulama hatanı bulmana yardım eder ve cevabınla doğru cümle arasındaki farkı gösteren bir karşılaştırma sunar.
+            </li>
+            <li>
+                <strong>Cümleyi doğru biliyorsun:</strong>
+                Doğrudan pratik yapar ve sonraki cümleye geçersin. Farklı bir ifade bulursan, kelime dağarcığını genişletmek için yapay zekâya danışabilirsin.
+            </li>
+        </ol>
+
+        <h2>Uygulamanın özellikleri:</h2>
+        <ul>
+            <li>Uygulamada çok sayıda günlük cümle bulunur.</li>
+            <li>Pratik yaparak, uygulamalı öğrenme.</li>
+            <li>Seviyeni geliştirmek için yapay zekâ destekli analiz ve düzeltme.</li>
+            <li>Dinleyerek ve mikrofonu kullanarak doğru telaffuzunu geliştirmene yardımcı olur.</li>
+            <li>
+                Başlangıçtan ileri seviyeye kadar her seviyeye uygundur:
+                <br>
+                Yeni başlıyorsan öğrenerek başla, iyi bir temelin varsa doğrudan pratik yap.
+            </li>
+            <li>Sade ve kullanımı kolay bir arayüz.</li>
+            <li>Sohbetler, konuşmalar, hikâyeler, özel günler ve mekânlar üzerinden İngilizce pratiği.</li>
+            <li>Aksanı ve sevdiğin sesi seçmek için gelişmiş ayarlar, kısaltmaların gösterimini de kontrol edebilirsin.</li>
+            <li>Herhangi bir metni kolayca öğrenip pratik etmek için öğrenme araçları bölümü.</li>
+            <li>Şu anda Türkçe ve Arapçayı destekliyor, başka diller de yolda.</li>
+        </ul>
+
+        <h2>Uygulamanın amacı:</h2>
+        <p>İngilizceyi gerçek pratikle, doğal bir yoldan öğrenmen ve kendinden emin, tereddüt etmeden konuşabildiğin bir noktaya ulaşman.</p>
+        <h2>Bize ulaş:</h2>
+        <p>
+            Aklına takılan bir soru olursa bize şu e-posta adresinden yazabilirsin:
+            <a href="mailto:osama.al.sabb@gmail.com">osama.al.sabb@gmail.com</a>
+            <br><br>
+            Daha fazla bilgi için <a href="/privacy-policy-tr.html" target="_blank">gizlilik politikamıza</a> da göz atabilirsin.
+        </p>
+    </div>
+</div>
+
+<footer>
+    &copy; 2025 Tüm hakları saklıdır - HOW TO SAY
+</footer>
+
+<!-- Tracking: preserve UTM for /download.html + GA4 click events -->
+<script src="links-2025-09-11.js"></script>
+<script>
+    (function () {
+        const smartLink = document.getElementById("smart-link");
+        const qrLink = document.getElementById("qr-link");
+        const playBtn = document.getElementById("btn-play-direct");
+        const appstoreBtn = document.getElementById("btn-appstore-direct");
+        const qrImg = document.getElementById("qr");
+        const utm = linkUtils.getUtmParams();
+        // The Play store page in Turkish.
+        linkUtils.updateStoreButtonLink(playBtn, linkUtils.buildPlayUrl(utm) + '&hl=tr', 'click_play_direct', utm);
+        linkUtils.updateStoreButtonLink(appstoreBtn, linkUtils.buildAppleUrl(utm), 'click_appstore_direct', utm);
+        const downloadUrl = linkUtils.buildDownloadUrl();
+        linkUtils.updateQrImageSrc(qrImg, downloadUrl);
+        linkUtils.updateStoreButtonLink(smartLink, downloadUrl, 'click_smart_redirect', utm);
+        linkUtils.updateStoreButtonLink(qrLink, downloadUrl, 'click_qr_smart_redirect', utm);
+    })();
+</script>
+
+</body>
+</html>
