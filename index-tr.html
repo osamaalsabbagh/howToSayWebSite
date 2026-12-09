@@ -101,9 +101,10 @@
             line-height: 0;
         }
 
+        /* The official Turkish badges, unchanged: the same height as the Arabic page's, each at its own width. */
         .downloadButton img {
             height: 60px;
-            width: 180px;
+            width: auto;
             line-height: 0;
         }
         footer {
@@ -207,19 +208,6 @@
             width: 100%;
             justify-content: center;
         }
-        /* Store buttons drawn as text (the image badges are in Arabic). */
-        .store-button{
-            width: 180px;
-            box-sizing: border-box;
-            justify-content: center;
-            height: 60px;
-        }
-        .store-button div{
-            text-align: left;
-        }
-        .store-button strong{
-            font-size: 20px;
-        }
     </style>
 </head>
 <body>
@@ -236,23 +224,11 @@
         <div class="download-hero">
             <div class="download-buttons">
                 <!-- Direct store links (with GA4 tracking) -->
-                <a id="btn-play-direct" class="smart-link store-button" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=tr" target="_blank" rel="noopener" aria-label="Uygulamayı Google Play'den indir">
-                    <div>
-                        <span style="font-size: 13px">
-                            Buradan indir:
-                        </span>
-                        <br>
-                        <strong>Google Play</strong>
-                    </div>
+                <a id="btn-play-direct" class="downloadButton" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=tr" target="_blank" rel="noopener">
+                    <img src="images/google-play-download-tr.png" alt="Uygulamayı Google Play'den indir">
                 </a>
-                <a id="btn-appstore-direct" class="smart-link store-button" href="https://apps.apple.com/app/apple-store/id6745604243" target="_blank" rel="noopener" aria-label="Uygulamayı App Store'dan indir">
-                    <div>
-                        <span style="font-size: 13px">
-                            Buradan indir:
-                        </span>
-                        <br>
-                        <strong>App Store</strong>
-                    </div>
+                <a id="btn-appstore-direct" class="downloadButton" href="https://apps.apple.com/app/apple-store/id6745604243" target="_blank" rel="noopener">
+                    <img src="images/app-store-download-tr.svg" alt="Uygulamayı App Store'dan indir">
                 </a>
                 <a class="smart-link" id="smart-link" href="https://howtosay.app/download.html">
                     <div style="text-align: left">
