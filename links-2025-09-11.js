@@ -81,8 +81,9 @@
         return url.toString();
     }
 
-    function buildDownloadUrl(){
-        return window.location.origin + DOWNLOAD_PATH + (window.location.search || '');
+    // path: the smart download page of a language (default the Arabic one; '/download-tr.html' for Turkish).
+    function buildDownloadUrl(path){
+        return window.location.origin + (path || DOWNLOAD_PATH) + (window.location.search || '');
     }
 
     function updateStoreButtonLink(linkElement, url, eventName, utm){
@@ -95,11 +96,12 @@
         });
     }
 
-    function updateQrImageSrc(imageElement, url){
+    // fallbackSrc: the page's own static QR image (default the Arabic page's).
+    function updateQrImageSrc(imageElement, url, fallbackSrc){
         imageElement.src = 'https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=' + encodeURIComponent(url);
         imageElement.onerror = function(){
             imageElement.onerror = null;
-            imageElement.src = 'images/qr-code.png';
+            imageElement.src = fallbackSrc || 'images/qr-code.png';
         };
     }
 

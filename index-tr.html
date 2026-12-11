@@ -238,7 +238,7 @@
                 <a id="btn-appstore-direct" class="downloadButton" href="https://apps.apple.com/app/apple-store/id6745604243" target="_blank" rel="noopener">
                     <img src="images/app-store-download-tr.svg" alt="Uygulamayı App Store'dan indir">
                 </a>
-                <a class="smart-link" id="smart-link" href="https://howtosay.app/download.html">
+                <a class="smart-link" id="smart-link" href="https://howtosay.app/download-tr.html">
                     <div style="text-align: left">
                         <span style="font-size: 13px">
                             Buradan indir:
@@ -248,8 +248,8 @@
                     </div>
                 </a>
                 <div class="downloadButtonsSeparator"></div>
-                <a class="qr" title="Akıllı yönlendirme sayfasını açmak için telefonunla tara" id="qr-link" href="https://howtosay.app/download.html" aria-label="Akıllı yönlendirme sayfasını aç">
-                    <img id="qr" src="https://howtosay.app/images/qr-code.png" alt="Akıllı yönlendirme sayfasının QR kodu">
+                <a class="qr" title="Akıllı yönlendirme sayfasını açmak için telefonunla tara" id="qr-link" href="https://howtosay.app/download-tr.html" aria-label="Akıllı yönlendirme sayfasını aç">
+                    <img id="qr" src="https://howtosay.app/images/qr-code-tr.png" alt="Akıllı yönlendirme sayfasının QR kodu">
                 </a>
             </div>
             <div class="download-buttons" style="flex-direction: column;">
@@ -399,7 +399,7 @@
     &copy; 2025 Tüm hakları saklıdır - HOW TO SAY
 </footer>
 
-<!-- Tracking: preserve UTM for /download.html + GA4 click events -->
+<!-- Tracking: preserve UTM for /download-tr.html + GA4 click events -->
 <script src="links-2025-09-11.js"></script>
 <script>
     (function () {
@@ -412,8 +412,9 @@
         // The Play store page in Turkish.
         linkUtils.updateStoreButtonLink(playBtn, linkUtils.buildPlayUrl(utm) + '&hl=tr', 'click_play_direct', utm);
         linkUtils.updateStoreButtonLink(appstoreBtn, linkUtils.buildAppleUrl(utm), 'click_appstore_direct', utm);
-        const downloadUrl = linkUtils.buildDownloadUrl();
-        linkUtils.updateQrImageSrc(qrImg, downloadUrl);
+        // The Turkish smart download page.
+        const downloadUrl = linkUtils.buildDownloadUrl('/download-tr.html');
+        linkUtils.updateQrImageSrc(qrImg, downloadUrl, 'images/qr-code-tr.png');
         linkUtils.updateStoreButtonLink(smartLink, downloadUrl, 'click_smart_redirect', utm);
         linkUtils.updateStoreButtonLink(qrLink, downloadUrl, 'click_qr_smart_redirect', utm);
     })();

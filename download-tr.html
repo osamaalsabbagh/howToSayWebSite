@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>HOW TO SAY uygulamasını indir – Akıllı yönlendirme</title>
+    <meta name="description" content="Akıllı indirme sayfası: cihazını algılar ve seni doğrudan uygun mağazaya yönlendirir.">
+    <link rel="alternate" hreflang="ar" href="https://howtosay.app/download.html">
+    <link rel="alternate" hreflang="tr" href="https://howtosay.app/download-tr.html">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="HOW TO SAY uygulamasını indir – Uygun mağazaya otomatik yönlendirme">
+    <meta property="og:description" content="Akıllı indirme sayfası: cihazını algılar ve seni doğrudan uygun uygulama mağazasına yönlendirir.">
+    <meta property="og:image" content="https://howtosay.app/images/ogImage2.png">
+    <meta property="og:url" content="https://howtosay.app/download-tr.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image:alt" content="HOW TO SAY uygulamasının logosu">
+    <meta property="og:site_name" content="HOW TO SAY">
+    <meta property="og:locale" content="tr_TR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HOW TO SAY uygulamasını indir – Uygun mağazaya otomatik yönlendirme">
+    <meta name="twitter:description" content="Akıllı indirme sayfası: cihazını algılar ve seni doğrudan uygun uygulama mağazasına yönlendirir.">
+    <meta name="twitter:image" content="https://howtosay.app/images/ogImage2.png">
+    <meta name="twitter:site" content="@HowToSayApp">
+
+    <!-- App Links -->
+    <meta name="apple-itunes-app" content="app-id=6745604243">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXKQT2T87V"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-HXKQT2T87V');
+    </script>
+
+    <style>
+        :root { --brand:#4b004f; --text:#ffffff; --shadow:rgba(0,0,0,.7); }
+        *{box-sizing:border-box}
+        body {
+            margin:0; padding:0; font-family: Arial, sans-serif;
+            line-height:1.8; color: var(--text); background-color: var(--brand);
+            text-shadow:1px 1px 3px var(--shadow);
+        }
+        a { color:#fff; text-decoration:none; }
+        h1,h2 { margin:8px 0 12px; text-align:center; }
+        h1 { font-size:2.2rem; }
+        p { max-width:720px; margin:0 auto 16px; text-align:center; }
+        .wrap { min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:24px; }
+        .card {
+            width:100%; max-width:900px; padding:24px; border-radius:18px;
+            background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);
+            box-shadow:0 10px 30px rgba(0,0,0,.25);
+        }
+        .row { display:flex; gap:15px; flex-wrap:wrap; justify-content:center; align-items:center; }
+        .row a{
+            line-height: 0;
+        }
+        .stack { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+        /* The official Turkish badges, unchanged: the same height as the Arabic page's, each at its own width. */
+        .download-buttons img { height:60px; width:auto; }
+        .qr { width:140px; height:140px; overflow:hidden; border-radius:12px; background:#fff; box-shadow:0 6px 16px rgba(0,0,0,.25); }
+        .badge {
+            display:inline-flex; align-items:center; justify-content:center; gap:6px;
+            padding:8px 12px; line-height:1.5; text-align:center;
+            white-space:normal; word-break:break-word;
+            background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18);
+            border-radius:999px; font-size:.9rem; margin:6px 6px 0;
+        }
+        .badge--link {
+            cursor:pointer; background:rgba(255,255,255,.18); border-color:rgba(255,255,255,.3);
+            transition:transform .08s ease, background .12s ease;
+        }
+        .badge--link:active { transform:translateY(0); }
+        .controls { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+        .hint { opacity:.9; font-size:.95rem; }
+        /*.muted { opacity:.8; }*/
+        .hr { height:1px; max-width:720px; margin:18px auto; background:rgba(255,255,255,.15); }
+        .footer { margin-top:16px; text-align:center; font-size:.9rem; opacity:.85; }
+        @media (max-width:480px){
+            .controls { display:grid; grid-template-columns:1fr; width:100%; }
+            .controls .badge,.controls a.badge,.badge { width:100%; }
+            .card { padding:18px; }
+        }
+        .downloadButtonsSeparator{
+            display: none;
+        }
+        /* Below 800px the QR code goes to its own row. */
+        @media (max-width: 800px) {
+            .downloadButtonsSeparator{
+                display: flex;
+                flex: 100% 0 0;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="wrap">
+    <div class="card">
+        <h1>HOW TO SAY</h1>
+        <h2>Cihazına uygun mağazaya akıllı yönlendirme</h2>
+        <p class="hint" id="hint">
+            Otomatik yönlendirme olmazsa uygun mağaza düğmesine dokun veya QR kodunu tara.
+        </p>
+
+        <div class="hr"></div>
+
+        <div class="row">
+            <div class="download-buttons stack">
+                <a id="btn-android" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=tr"
+                   target="_blank" rel="noopener"><img src="images/google-play-download-tr.png" alt="Uygulamayı Google Play'den indir"></a>
+            </div>
+            <div class="download-buttons stack">
+                <a id="btn-ios" href="https://apps.apple.com/app/apple-store/id6745604243"
+                   target="_blank" rel="noopener"><img src="images/app-store-download-tr.svg" alt="Uygulamayı App Store'dan indir"></a>
+            </div>
+            <div class="downloadButtonsSeparator"></div>
+            <div class="qr">
+                <img src="https://howtosay.app/images/qr-code-tr.png" id="qr" alt="Akıllı yönlendirme sayfasının QR kodu" width="140" height="140" />
+            </div>
+        </div>
+
+        <div class="controls" style="margin-top:12px">
+            <span class="badge" id="detected">📱 Cihaz: -</span>
+            <span class="badge" id="countdown">⏳ Yönlendirme hazırlanıyor…</span>
+            <a class="badge badge--link" href="#" id="open-newtab" style="display:none">🚀 Uygun mağazayı aç</a>
+            <a class="badge badge--link" href="#" id="stop">✋ Yönlendirmeyi durdur</a>
+            <a class="badge badge--link" href="/index-tr.html" id="home">🏠 Ana sayfa</a>
+        </div>
+
+        <div class="hr"></div>
+<!--        <p class="muted">Tip: ?force=android or ?force=ios picks the store by hand. ?noRedirect=1 turns off the automatic redirect.</p>-->
+        <div class="footer">&copy; 2025 Tüm hakları saklıdır - HOW TO SAY</div>
+    </div>
+</div>
+
+<script src="links-2025-09-11.js"></script>
+<script>
+    (function(){
+        function detectOS(){
+            const ua = navigator.userAgent || "";
+            if(/Android/i.test(ua)) return "android";
+            if(/iPhone|iPad|iPod/i.test(ua) || (ua.includes("Mac") && "ontouchend" in document)) return "ios";
+            return "desktop";
+        }
+        const androidBtn = document.getElementById("btn-android");
+        const iosBtn = document.getElementById("btn-ios");
+        const hintEl = document.getElementById("hint");
+        const detectedEl = document.getElementById("detected");
+        const countdownEl = document.getElementById("countdown");
+        const stopEl = document.getElementById("stop");
+        const ctaEl = document.getElementById("open-newtab");
+        const qrImg = document.getElementById("qr");
+
+        const utm = linkUtils.getUtmParams();
+        const params = new URLSearchParams(window.location.search);
+
+        // The Play store page in Turkish.
+        const playURL = linkUtils.buildPlayUrl(utm) + '&hl=tr';
+        const appleURL = linkUtils.buildAppleUrl(utm);
+
+
+        linkUtils.updateStoreButtonLink(androidBtn, playURL, 'click_play_direct', utm);
+        linkUtils.updateStoreButtonLink(iosBtn, appleURL, 'click_appstore_direct', utm);
+
+
+        const force = (params.get("force")||"").toLowerCase();
+        const noRedirect = params.get("noRedirect")==="1";
+        const os = ["android","ios","desktop"].includes(force) ? force : detectOS();
+
+
+
+        detectedEl.textContent = `📱 Cihaz: ${os.toUpperCase()}`;
+
+        linkUtils.updateQrImageSrc(qrImg, linkUtils.buildDownloadUrl('/download-tr.html'), 'images/qr-code-tr.png');
+
+        if(os === "desktop"){
+            hintEl.textContent = "Bu cihaz için otomatik yönlendirme yok. Uygulamayı indirmek için uygun mağaza düğmesine dokun veya QR kodunu telefonunla tara.";
+            countdownEl.style.display = "none";
+            stopEl.style.display = "none";
+            ctaEl.style.display = "none";
+            return;
+        }
+
+        const storeURL = os === "android" ? playURL : appleURL;
+
+        ctaEl.style.display = "inline-flex";
+        ctaEl.addEventListener("click", function(e){
+            e.preventDefault();
+            const w = window.open(storeURL, "_blank", "noopener");
+            if (!w) {
+                countdownEl.textContent = "⚠️ Mağaza otomatik olarak açılamadı. Yukarıdaki mağaza düğmesine dokun.";
+            } else {
+                window.gtag && gtag('event','redirect_to_store', Object.assign({store: os, link_url: storeURL}, utm));
+            }
+        });
+
+        let stopped = false;
+        stopEl.addEventListener("click", function(e){
+            e.preventDefault();
+            stopped = true;
+            countdownEl.style.display = "none";
+            stopEl.style.display = "none";
+        });
+
+        if (!noRedirect) {
+            let sec = 3;
+            countdownEl.textContent = `⏳ ${sec} sn içinde yönlendirileceksin (aynı sekmede)`;
+            const t = setInterval(function(){
+                if (stopped) { clearInterval(t); return; }
+                sec--;
+                if (sec <= 0) {
+                    clearInterval(t);
+                    countdownEl.textContent = "🚀 Yönlendiriliyor…";
+                    window.gtag && gtag('event','redirect_to_store', Object.assign({store: os, auto: true, link_url: storeURL}, utm));
+                    window.location.href = storeURL;
+                    countdownEl.style.display = "none";
+                    stopEl.style.display = "none";
+                } else {
+                    countdownEl.textContent = `⏳ ${sec} sn içinde yönlendirileceksin (aynı sekmede)`;
+                }
+            }, 1000);
+        }
+    })();
+</script>
+</body>
+</html>
