@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Really? Is it big or small?",
+    "tr": "Gerçekten mi? Büyük mü, küçük mü?",
+    "context": "Arkadaşının yeni bisikletine şaşırıyor ve boyutunu soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "tr": "Gerçekten mi?",
+        "context": "Duyduğun habere şaşırdığını ve ilgilendiğini gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir cevap kelimesidir, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "gerçekten, cidden"
+          }
+        ]
+      },
+      {
+        "sentence": "Is it big or small?",
+        "tr": "Büyük mü, küçük mü?",
+        "context": "Arkadaşının aldığı bisikletin boyutunu iki seçenekle soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru başındaki Is, şeyin şu anki bir özelliğini sorar (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "özellik sorusunu başlatır"
+          },
+          {
+            "term": "it",
+            "description": "bisikleti gösterir"
+          },
+          {
+            "term": "big",
+            "description": "büyük"
+          },
+          {
+            "term": "or",
+            "description": "veya, mı"
+          },
+          {
+            "term": "small",
+            "description": "küçük"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? Is it new or old?",
+        "tr": "Gerçekten mi? Yeni mi, eski mi?",
+        "context": "Arkadaşının bahsettiği bir eşyanın durumunu soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is the bicycle big or small?",
+        "tr": "Bisiklet büyük mü, küçük mü?",
+        "context": "Bisikletin boyutunu soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Really? Is it fast?",
+        "tr": "Gerçekten mi? Hızlı mı?",
+        "context": "Arkadaşının yeni bisikletinin bir özelliğini merak ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is your room big or small?",
+        "tr": "Odan büyük mü, küçük mü?",
+        "context": "Arkadaşına odasının boyutunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Really? Is it comfortable?",
+        "tr": "Gerçekten mi? Rahat mı?",
+        "context": "Arkadaşının kullandığı bir eşyanın nasıl olduğunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is the bag heavy or light?",
+        "tr": "Çanta ağır mı, hafif mi?",
+        "context": "Bir çantanın ağırlığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Really? Is it for you?",
+        "tr": "Gerçekten mi? Senin için mi?",
+        "context": "Arkadaşının aldığı eşyanın kime olduğunu şaşırarak soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is the car big or small?",
+        "tr": "Araba büyük mü, küçük mü?",
+        "context": "Bir arabanın boyutunu soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Really? Is it expensive?",
+        "tr": "Gerçekten mi? Pahalı mı?",
+        "context": "Arkadaşının aldığı eşyanın fiyatını merak ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is it safe or dangerous?",
+        "tr": "Güvenli mi, tehlikeli mi?",
+        "context": "Bir eşyanın ya da yerin ne kadar güvenli olduğunu soruyorsun."
+      }
+    ]
+  }
+}

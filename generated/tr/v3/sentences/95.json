@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 95,
+  "sentence": {
+    "en": "Please take me to this address.",
+    "tr": "Lütfen beni bu adrese götürün.",
+    "context": "Taksi şoförüne elindeki kâğıtta yazan adresi göster."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please take me to this address.",
+        "tr": "Lütfen beni bu adrese götürün.",
+        "context": "Taksiye bindiğinde şoföre gideceğin yeri göstererek söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please ile başlayan kibar bir istektir; özne söylenmez. İngilizcede sıra 'fiil (take) + kişi (me) + to + yer' şeklindedir; Türkçede fiil sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "take",
+            "description": "götürmek; birini bir yere ulaştırmak."
+          },
+          {
+            "term": "me",
+            "description": "beni; götürülen kişi konuşanın kendisi."
+          },
+          {
+            "term": "to",
+            "description": "-e, -a; gidilecek yeri gösterir."
+          },
+          {
+            "term": "this",
+            "description": "bu; elinde gösterdiğin şey."
+          },
+          {
+            "term": "address",
+            "description": "adres; gidilecek yerin yazılı bilgisi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please take me to the airport.",
+        "tr": "Lütfen beni havalimanına götürün.",
+        "context": "Taksi şoförüne nereye gideceğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please take me to the hotel.",
+        "tr": "Lütfen beni otele götürün.",
+        "context": "Taksiye binip kaldığın yere gitmek istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please take us to the station.",
+        "tr": "Lütfen bizi istasyona götürün.",
+        "context": "Arkadaşlarınla birlikte taksiye bindiniz."
+      },
+      {
+        "id": 4,
+        "en": "Please drive me to this street.",
+        "tr": "Lütfen beni bu sokağa götürün.",
+        "context": "Şoföre haritada bir sokağı gösteriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please take me home.",
+        "tr": "Lütfen beni eve götürün.",
+        "context": "Şoförden seni evine bırakmasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please take me to the bus stop.",
+        "tr": "Lütfen beni otobüs durağına götürün.",
+        "context": "Otobüs durağına gitmen gerekiyor."
+      },
+      {
+        "id": 7,
+        "en": "Please take her to the doctor.",
+        "tr": "Lütfen onu doktora götürün.",
+        "context": "Bir kadının doktora gitmesi gerekiyor; birinden yardım istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please take me to this building.",
+        "tr": "Lütfen beni bu binaya götürün.",
+        "context": "Şoföre fotoğraftaki binayı gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please take the children to school.",
+        "tr": "Lütfen çocukları okula götürün.",
+        "context": "Birinden çocukları okula bırakmasını rica ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please take me there quickly.",
+        "tr": "Lütfen beni hızlıca oraya götürün.",
+        "context": "Acelen var; şoförden hızlı gitmesini istiyorsun."
+      }
+    ]
+  }
+}

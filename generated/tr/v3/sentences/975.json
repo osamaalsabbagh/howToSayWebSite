@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 975,
+  "sentence": {
+    "en": "I would like a coffee, please.",
+    "tr": "Bir kahve isterim, lütfen.",
+    "context": "Bir kafede kibarca sipariş ver."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like a coffee",
+        "tr": "Bir kahve isterim",
+        "context": "Kafede kibarca kahve sipariş etmek için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like bir isteği kibarca söyler; want (istemek) kelimesinden daha naziktir. İngilizcede I mutlaka söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşer ama İngilizcede söylenir."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapar; like ile birlikte -mek isterim demektir."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile birlikte kibar bir istek bildirir."
+          },
+          {
+            "term": "a",
+            "description": "bir; istenen şeyden bir tane."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "tr": "lütfen",
+        "context": "İsteği daha nazik yapmak için eklenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "please kalıplaşmış bir nezaket sözüdür; zaman bildirmez ve isteğin sonuna ya da başına eklenebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "lütfen; isteği yumuşatır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like a tea, please.",
+        "tr": "Bir çay isterim, lütfen.",
+        "context": "Bir kafede kibarca sipariş veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like a sandwich, please.",
+        "tr": "Bir sandviç isterim, lütfen.",
+        "context": "Hafif bir şey yemek için sipariş veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I would like some water, please.",
+        "tr": "Biraz su isterim, lütfen.",
+        "context": "Bir lokantada masaya oturdun; garsondan kibarca bir miktar su istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I would like the menu, please.",
+        "tr": "Menüyü isterim, lütfen.",
+        "context": "Restoranda sipariş vermeden önce garsona sesleniyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I would like a room, please.",
+        "tr": "Bir oda isterim, lütfen.",
+        "context": "Otel resepsiyonunda kibarca konuşuyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I would like a ticket, please.",
+        "tr": "Bir bilet isterim, lütfen.",
+        "context": "Gişede kibarca konuşuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I would like a receipt, please.",
+        "tr": "Bir fiş isterim, lütfen.",
+        "context": "Ödemeyi yaptıktan sonra kasiyere kibarca sesleniyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I would like a small coffee, please.",
+        "tr": "Küçük bir kahve isterim, lütfen.",
+        "context": "Kafede siparişinin boyunu belirtiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I would like a table, please.",
+        "tr": "Bir masa isterim, lütfen.",
+        "context": "Bir restorana yeni girdin; kibarca yer istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I would like this one, please.",
+        "tr": "Bunu isterim, lütfen.",
+        "context": "Mağazada birkaç ürün arasından birini gösterip seçiyorsun."
+      }
+    ]
+  }
+}

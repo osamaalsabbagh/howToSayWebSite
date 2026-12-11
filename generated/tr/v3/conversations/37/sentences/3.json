@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Why? What happened?",
+    "tr": "Neden? Ne oldu?",
+    "context": "Eşinin neden bu kadar ısrar ettiğini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Why",
+        "tr": "Neden?",
+        "context": "Kısaca sebebini soruyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu tek başına bir soru kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Why",
+            "description": "neden, niçin"
+          }
+        ]
+      },
+      {
+        "sentence": "What happened",
+        "tr": "Ne oldu?",
+        "context": "Olan olayı ya da sorunu soruyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "happened, soru anından önce olmuş bir şeyi öğrenmek ister (geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne"
+          },
+          {
+            "term": "happened",
+            "description": "oldu, meydana geldi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Why did you call",
+        "tr": "Neden aradın?",
+        "context": "Arkadaşına arama sebebini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What happened at home",
+        "tr": "Evde ne oldu?",
+        "context": "Evdeki bir sorunu soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Why are you upset",
+        "tr": "Neden üzgünsün?",
+        "context": "Arkadaşının canının sıkkın olduğunu fark ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What happened to the car",
+        "tr": "Arabaya ne oldu?",
+        "context": "Arabada bir sorun var ve soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Why is he late",
+        "tr": "O neden geç kaldı?",
+        "context": "Bir erkeğin gecikme sebebini soruyorsun; adam henüz gelmedi."
+      },
+      {
+        "id": 6,
+        "en": "What happened after the meeting",
+        "tr": "Toplantıdan sonra ne oldu?",
+        "context": "Sonradan olan gelişmeleri soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Why do you need help",
+        "tr": "Neden yardıma ihtiyacın var?",
+        "context": "Arkadaşının neden yardım istediğini anlamaya çalışıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What happened this morning",
+        "tr": "Bu sabah ne oldu?",
+        "context": "Yakın zamanda olan bir olayı soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Why cannot you wait",
+        "tr": "Neden bekleyemiyorsun?",
+        "context": "Arkadaşının aceleciliğine şaşırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What happened with Alex",
+        "tr": "Alex'le ne oldu?",
+        "context": "Alex adlı kişinin durumunu soruyorsun."
+      }
+    ]
+  }
+}

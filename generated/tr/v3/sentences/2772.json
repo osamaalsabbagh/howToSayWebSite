@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2772,
+  "sentence": {
+    "en": "Math is my favorite subject.",
+    "tr": "Matematik en sevdiğim ders.",
+    "context": "Okulda en çok sevdiğin dersi söyle.",
+    "sourceWord": "subject",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Math is my favorite subject.",
+        "tr": "Matematik en sevdiğim ders.",
+        "context": "Okulda en çok sevdiğin dersi söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kalıcı bir sevgi anlatıldığı için is kullanılır. İngilizcede favorite, nitelediği isimden önce gelir: my favorite subject."
+        },
+        "wordMeanings": [
+          {
+            "term": "Math",
+            "description": "matematik."
+          },
+          {
+            "term": "is",
+            "description": "matematiği 'en sevdiğim ders' sözüne bağlar; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "my",
+            "description": "benim."
+          },
+          {
+            "term": "favorite",
+            "description": "en sevilen, en çok sevdiğim."
+          },
+          {
+            "term": "subject",
+            "description": "ders; okulda okunan bir alan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Science is my favorite subject.",
+        "tr": "Fen bilgisi en sevdiğim ders.",
+        "context": "Okuldaki derslerinden söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "English is her favorite subject.",
+        "tr": "İngilizce onun en sevdiği ders.",
+        "context": "Bir kız öğrenciden söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "History is an interesting subject.",
+        "tr": "Tarih ilginç bir ders.",
+        "context": "Bir ders hakkında görüşünü söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Math is difficult but useful.",
+        "tr": "Matematik zor ama faydalı.",
+        "context": "Bir ders hakkında görüşünü söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My favorite subject is art.",
+        "tr": "En sevdiğim ders resim.",
+        "context": "Okuldaki derslerinden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He likes every subject except math.",
+        "tr": "Matematik dışında her dersi seviyor.",
+        "context": "Bir erkek öğrenciden söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The teacher makes math easy.",
+        "tr": "Öğretmen matematiği kolaylaştırıyor.",
+        "context": "Bir öğretmenin derslerini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This subject takes a lot of practice.",
+        "tr": "Bu ders çok pratik gerektiriyor.",
+        "context": "Bir dersin zorluğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She studies her favorite subject every day.",
+        "tr": "En sevdiği derse her gün çalışıyor.",
+        "context": "Bir kız öğrenciden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Math was my favorite subject in school.",
+        "tr": "Okulda en sevdiğim ders matematikti.",
+        "context": "Okul yıllarını hatırlıyorsun."
+      }
+    ]
+  }
+}

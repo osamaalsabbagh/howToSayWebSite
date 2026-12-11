@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 462,
+  "sentence": {
+    "en": "How many people?",
+    "tr": "Kaç kişi?",
+    "context": "Restoran görevlisisin; içeri giren müşterilere kaç kişi olduklarını tam cümle kurmadan kısaca sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How many people?",
+        "tr": "Kaç kişi?",
+        "context": "Restoranda görevli, gelen müşterilere kaç kişi olduklarını sorarken kullanır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa soruda fiil yoktur; durumdan anlaşıldığı için atlanır. How many sayılabilen şeyleri sorar ve ardından çoğul isim gelir; Türkçede ise 'kaç'tan sonra isim tekil kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "nasıl, ne kadar; many ile birlikte sayı sorar."
+          },
+          {
+            "term": "many",
+            "description": "How ile birlikte 'kaç' anlamı verir; sayılabilen şeyler için kullanılır."
+          },
+          {
+            "term": "people",
+            "description": "kişiler, insanlar; person kelimesinin çoğulu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How many seats?",
+        "tr": "Kaç koltuk?",
+        "context": "Görevlisin; müşteriye kaç yer istediğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How many people are coming?",
+        "tr": "Kaç kişi geliyor?",
+        "context": "Bir davet için gelecek konuk sayısını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Two people, please.",
+        "tr": "İki kişi, lütfen.",
+        "context": "Restoranda görevliye kaç kişi olduğunuzu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How many rooms do you need?",
+        "tr": "Kaç odaya ihtiyacınız var?",
+        "context": "Resepsiyondasın; müşteriye kibarca soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How many tickets?",
+        "tr": "Kaç bilet?",
+        "context": "Gişede müşteriye kısaca soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We are four people.",
+        "tr": "Dört kişiyiz.",
+        "context": "Restoranda görevliye grubunuzu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How many bags do you have?",
+        "tr": "Kaç çantanız var?",
+        "context": "Havalimanında yolcuya kibarca soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Only one person.",
+        "tr": "Sadece bir kişi.",
+        "context": "Görevliye yalnız olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How many cups are on the table?",
+        "tr": "Masada kaç bardak var?",
+        "context": "Masayı hazırlarken bardakları soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There are three people here.",
+        "tr": "Burada üç kişi var.",
+        "context": "Odada bulunanların sayısını söylüyorsun."
+      }
+    ]
+  }
+}

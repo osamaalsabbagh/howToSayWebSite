@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hello! Yes, we do. Are you looking for a specific breed or just browsing?",
+    "tr": "Merhaba! Evet, satıyoruz. Belirli bir cins mi arıyorsunuz, yoksa sadece bakınıyor musunuz?",
+    "context": "Müşteriye cevap verip belli bir cins mi istediğini, yoksa almaya karar vermeden sadece göz mü attığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "tr": "Merhaba.",
+        "context": "Müşteriyi selamlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıplaşmış bir selamdır, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "merhaba"
+          }
+        ]
+      },
+      {
+        "sentence": "Yes we do",
+        "tr": "Evet, satıyoruz.",
+        "context": "Sorulan şeyi sattığınızı kısaca onaylıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do, tekrarı önlemek için önceki sorudaki sell'in yerini alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          },
+          {
+            "term": "we",
+            "description": "biz"
+          },
+          {
+            "term": "do",
+            "description": "yaparız; burada \"satarız\""
+          }
+        ]
+      },
+      {
+        "sentence": "Are you looking for a specific breed or just browsing",
+        "tr": "Belirli bir cins mi arıyorsunuz, yoksa sadece bakınıyor musunuz?",
+        "context": "Müşterinin belli bir tür mü istediğini, yoksa sadece göz mü attığını soruyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Are you looking, müşterinin şu anda ne yaptığını ya da ne istediğini sormak için kullanılır (şimdiki zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "soru yapan yardımcı kelime"
+          },
+          {
+            "term": "you",
+            "description": "siz, sen"
+          },
+          {
+            "term": "looking",
+            "description": "aramak, bakmak"
+          },
+          {
+            "term": "for",
+            "description": "\"aramak\" anlamını tamamlar"
+          },
+          {
+            "term": "a",
+            "description": "belirsiz tekil isimden önce gelir"
+          },
+          {
+            "term": "specific",
+            "description": "belirli, özel"
+          },
+          {
+            "term": "breed",
+            "description": "cins, ırk"
+          },
+          {
+            "term": "or",
+            "description": "ya da, yoksa"
+          },
+          {
+            "term": "just",
+            "description": "sadece"
+          },
+          {
+            "term": "browsing",
+            "description": "bakınmak, almaya karar vermeden göz atmak"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello, are you looking for a gift",
+        "tr": "Merhaba, bir hediye mi arıyorsunuz?",
+        "context": "Dükkândaki bir müşteriye soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Yes, we do",
+        "tr": "Evet, öyle.",
+        "context": "Bir soruya ekibin adına kısaca onay veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Are you looking for a specific color",
+        "tr": "Belirli bir renk mi arıyorsunuz?",
+        "context": "Bir müşteriye yardım ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you just browsing today",
+        "tr": "Bugün sadece bakınıyor musunuz?",
+        "context": "Müşterinin niyetini anlamak istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hello, we have many breeds",
+        "tr": "Merhaba, birçok cinsimiz var.",
+        "context": "Hayvan dükkânında müşteriyi karşılıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am looking for a specific size",
+        "tr": "Belirli bir beden arıyorum.",
+        "context": "Belli bir ürün istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We do sell that here",
+        "tr": "Onu burada satıyoruz ya.",
+        "context": "Müşteri bu ürünün dükkânınızda olmadığını sanıyor; olduğunu vurgulayarak düzeltiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Are you looking for something special",
+        "tr": "Özel bir şey mi arıyorsunuz?",
+        "context": "Müşteriye yardım teklif ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am just browsing",
+        "tr": "Sadece bakınıyorum.",
+        "context": "Hemen bir şey almayı düşünmüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you want a specific breed",
+        "tr": "Belirli bir cins mi istiyorsunuz?",
+        "context": "Müşterinin net bir tercihi olup olmadığını soruyorsun."
+      }
+    ]
+  }
+}

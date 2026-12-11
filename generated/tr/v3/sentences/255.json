@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 255,
+  "sentence": {
+    "en": "They charge 26 dollars per day.",
+    "tr": "Günlüğü 26 dolar alıyorlar.",
+    "context": "Bir yerin günlük ücretini anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "They charge 26 dollars per day.",
+        "tr": "Günlüğü 26 dolar alıyorlar.",
+        "context": "Bir yerin bir günlük ücretini anlatmak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bir işletmenin genel ve düzenli fiyatını anlatır. They burada işletmeyi ya da oradaki çalışanları gösterir; Türkçede özne düşer ama İngilizcede söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "They",
+            "description": "onlar; burada parayı alan işletme. İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "charge",
+            "description": "ücret almak; bir hizmet için para istemek."
+          },
+          {
+            "term": "26",
+            "description": "yirmi altı."
+          },
+          {
+            "term": "dollars",
+            "description": "dolar; para birimi, birden fazlası için çoğul olur."
+          },
+          {
+            "term": "per",
+            "description": "başına, her ... için."
+          },
+          {
+            "term": "day",
+            "description": "gün; per day 'günlüğü, günde' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "They charge 26 dollars per day.",
+        "tr": "Günlüğü 26 dolar alıyorlar.",
+        "context": "Bir kiralama yerinin günlük ücretini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "They charge 10 dollars per hour.",
+        "tr": "Saati 10 dolar alıyorlar.",
+        "context": "Bir hizmetin saatlik ücretini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They charge 50 dollars per night.",
+        "tr": "Gecesi 50 dolar alıyorlar.",
+        "context": "Bir otelin gecelik ücretini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They charge 100 dollars per week.",
+        "tr": "Haftası 100 dolar alıyorlar.",
+        "context": "Bir yerin haftalık ücretini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The hotel charges 26 dollars per day.",
+        "tr": "Otel günlüğü 26 dolar alıyor.",
+        "context": "Kaldığın otelin günlük ücretini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The garage charges 26 dollars per day.",
+        "tr": "Otopark günlüğü 26 dolar alıyor.",
+        "context": "Arabanı bıraktığın kapalı otoparkın ücretini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do they charge per day?",
+        "tr": "Günlük mü ücret alıyorlar?",
+        "context": "Bir yerin fiyatı nasıl hesapladığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They do not charge per day.",
+        "tr": "Günlük ücret almıyorlar.",
+        "context": "Bir yerin fiyatı gün gün hesaplamadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They charge extra for parking.",
+        "tr": "Otopark için ayrıca ücret alıyorlar.",
+        "context": "Bir otelde park etmenin fiyata dahil olmadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They charge less if you stay longer.",
+        "tr": "Daha uzun kalırsan daha az ücret alıyorlar.",
+        "context": "Bir arkadaşına bir otelin uzun kalanlara yaptığı indirimi anlatıyorsun."
+      }
+    ]
+  }
+}

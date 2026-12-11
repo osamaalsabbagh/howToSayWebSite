@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1530,
+  "sentence": {
+    "en": "There are eight chairs around the table.",
+    "tr": "Masanın etrafında sekiz sandalye var.",
+    "context": "Masanın çevresinde kaç sandalye olduğunu söyle.",
+    "sourceWord": "eight",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There are eight chairs around the table.",
+        "tr": "Masanın etrafında sekiz sandalye var.",
+        "context": "Bir masanın çevresindeki sandalyelerin sayısını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bir şeyin bir yerde olduğunu söylemek için There is ya da There are kullanılır; chairs çoğul olduğu için are gelir. Türkçede var sona gelir, İngilizcede ise There are başa gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "are ile birlikte var anlamını kurar; burada orası demek değildir."
+          },
+          {
+            "term": "are",
+            "description": "var; çoğul şeylerle kullanılır."
+          },
+          {
+            "term": "eight",
+            "description": "sekiz."
+          },
+          {
+            "term": "chairs",
+            "description": "sandalyeler."
+          },
+          {
+            "term": "around",
+            "description": "etrafında, çevresinde."
+          },
+          {
+            "term": "the",
+            "description": "belli bir masayı gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "table",
+            "description": "masa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are four chairs around the table.",
+        "tr": "Masanın etrafında dört sandalye var.",
+        "context": "Masanın çevresindeki oturma yerlerini sayıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There is one chair near the door.",
+        "tr": "Kapının yanında tek bir sandalye var.",
+        "context": "Bir eşyanın yerini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Eight students are sitting at the table.",
+        "tr": "Masada sekiz öğrenci oturuyor.",
+        "context": "Şu anda masada kimlerin olduğunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The chairs are around the table.",
+        "tr": "Sandalyeler masanın etrafında.",
+        "context": "Eşyaların nasıl dizildiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We need eight chairs for dinner.",
+        "tr": "Akşam yemeği için sekiz sandalyeye ihtiyacımız var.",
+        "context": "Yemek için hazırlık yapıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There were six chairs in the room.",
+        "tr": "Odada altı sandalye vardı.",
+        "context": "Bir odanın geçmişteki halini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The table has chairs on each side.",
+        "tr": "Masanın her tarafında sandalye var.",
+        "context": "Sandalyelerin nasıl dağıldığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please put the chairs around the table.",
+        "tr": "Lütfen sandalyeleri masanın etrafına koy.",
+        "context": "Birinden bir odayı düzenlemesini rica ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "There are eight plates on the table.",
+        "tr": "Masada sekiz tabak var.",
+        "context": "Masanın üstündekileri sayıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The round table has eight chairs.",
+        "tr": "Yuvarlak masanın sekiz sandalyesi var.",
+        "context": "Bir masayı ve sandalyelerini anlatıyorsun."
+      }
+    ]
+  }
+}

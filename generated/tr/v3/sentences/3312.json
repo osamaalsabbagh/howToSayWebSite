@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 3312,
+  "sentence": {
+    "en": "I left as he arrived.",
+    "tr": "O gelirken ben gittim.",
+    "context": "İki olay tam aynı anda oldu: bir erkek geldi, sen de gittin. İngilizcede iki olayı tek bir kısa bağlaç bağlar.",
+    "sourceWord": "as",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I left",
+        "tr": "Ben gittim",
+        "context": "Geçmişte bir yerden ayrıldığını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "left, leave (ayrılmak, gitmek) fiilinin geçmiş hâlidir; olay bitmiştir. İngilizcede I her zaman söylenir; Türkçede 'ben' çoğu zaman düşer."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "left",
+            "description": "gittim, ayrıldım; leave fiilinin geçmiş hâli, düzensiz bir fiildir."
+          }
+        ]
+      },
+      {
+        "sentence": "as he arrived.",
+        "tr": "o gelirken",
+        "context": "Senin ayrılışının, bir erkeğin vardığı anla aynı anda olduğunu göstermek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "arrived, arrive (varmak) fiilinin geçmiş hâlidir. as burada '-ken, tam o sırada' demektir ve iki olayı aynı ana bağlar; İngilizcede bu kısım cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "as",
+            "description": "-ken; iki olayın aynı anda olduğunu gösterir."
+          },
+          {
+            "term": "he",
+            "description": "o (erkek); kadın için she denir."
+          },
+          {
+            "term": "arrived",
+            "description": "vardı, geldi; arrive fiilinin geçmiş hâli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I left as he arrived.",
+        "tr": "O gelirken ben gittim.",
+        "context": "Bir erkek tam geldiği anda sen oradan çıktın."
+      },
+      {
+        "id": 2,
+        "en": "She left as he arrived.",
+        "tr": "Adam varırken kadın gitti.",
+        "context": "Bir kadınla bir erkekten söz ediyorsun; biri gelirken öteki ayrıldı."
+      },
+      {
+        "id": 3,
+        "en": "I left as she arrived.",
+        "tr": "O varırken ben gittim.",
+        "context": "Bir kadın tam vardığı anda sen oradan ayrıldın."
+      },
+      {
+        "id": 4,
+        "en": "I did not leave as he arrived.",
+        "tr": "O varırken ben gitmedim.",
+        "context": "Bir erkek vardığı sırada sen hâlâ oradaydın."
+      },
+      {
+        "id": 5,
+        "en": "Did you leave as he arrived?",
+        "tr": "O varırken sen gittin mi?",
+        "context": "Bir arkadaşına, bir erkek vardığı anda ayrılıp ayrılmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I leave as he arrives every morning.",
+        "tr": "Her sabah o varırken ben giderim.",
+        "context": "Bir erkekten söz ediyorsun; sabah düzenini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I will leave as he arrives tomorrow.",
+        "tr": "Yarın o varırken ben gideceğim.",
+        "context": "Bir erkekten söz ediyorsun; yarınki planı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I left just as he arrived.",
+        "tr": "Tam o varırken ben gittim.",
+        "context": "Bir erkekten söz ediyorsun; iki olay tam aynı anda oldu."
+      },
+      {
+        "id": 9,
+        "en": "I left as he arrived because I had another meeting.",
+        "tr": "Başka bir toplantım olduğu için o varırken ben gittim.",
+        "context": "Bir erkekten söz ediyorsun; neden ayrıldığını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I left as he arrived, but we talked later.",
+        "tr": "O varırken ben gittim ama sonra konuştuk.",
+        "context": "Bir erkekten söz ediyorsun; o gün karşılaşamadınız."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Let us walk faster before my whole body freezes.",
+    "tr": "Bütün vücudum donmadan daha hızlı yürüyelim.",
+    "context": "Yürürken çok üşüyorsun ve arkadaşına daha da hızlanmayı öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Let us walk faster",
+        "tr": "Daha hızlı yürüyelim",
+        "context": "Soğuk yüzünden birlikte hızlanmayı öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us birlikte bir öneri kalıbıdır, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "birlikte bir şey önermek için"
+          },
+          {
+            "term": "us",
+            "description": "biz"
+          },
+          {
+            "term": "walk",
+            "description": "yürümek"
+          },
+          {
+            "term": "faster",
+            "description": "daha hızlı"
+          }
+        ]
+      },
+      {
+        "sentence": "before my whole body freezes.",
+        "tr": "bütün vücudum donmadan.",
+        "context": "Ne kadar üşüdüğünü abartarak anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "before'dan sonra gelecekte olabilecek bir olay için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "-meden önce"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "whole",
+            "description": "bütün, tamamı"
+          },
+          {
+            "term": "body",
+            "description": "vücut"
+          },
+          {
+            "term": "freezes",
+            "description": "donar, çok soğur"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Let us walk faster before we get wet.",
+        "tr": "Islanmadan daha hızlı yürüyelim.",
+        "context": "Yağmurda öneride bulunuyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My hands are freezing.",
+        "tr": "Ellerim donuyor.",
+        "context": "Şu anda çok üşüdüğünü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Let us hurry before the rain gets worse.",
+        "tr": "Yağmur artmadan acele edelim.",
+        "context": "Yolda acele ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My whole body feels cold.",
+        "tr": "Bütün vücudum üşüyor.",
+        "context": "Çok soğuk olduğunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Walk faster to stay warm.",
+        "tr": "Sıcak kalmak için daha hızlı yürü.",
+        "context": "Soğukta bir arkadaşına öğüt veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Let us enter before we freeze.",
+        "tr": "Donmadan içeri girelim.",
+        "context": "Sıcak bir yerin yakınındasınız."
+      },
+      {
+        "id": 7,
+        "en": "The cold makes my body shake.",
+        "tr": "Soğuk vücudumu titretiyor.",
+        "context": "Soğuğun etkisini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Let us reach the cafe quickly.",
+        "tr": "Kafeye çabucak varalım.",
+        "context": "Isınmak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Before my feet freeze, I need warm boots.",
+        "tr": "Ayaklarım donmadan sıcak botlara ihtiyacım var.",
+        "context": "Sıcak tutan giysiye ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Let us walk faster together.",
+        "tr": "Birlikte daha hızlı yürüyelim.",
+        "context": "Hızlanmak için anlaşıyorsunuz."
+      }
+    ]
+  }
+}

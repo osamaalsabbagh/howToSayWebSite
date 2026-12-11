@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 3143,
+  "sentence": {
+    "en": "She is writing a message now.",
+    "tr": "Şimdi bir mesaj yazıyor.",
+    "context": "Bir kadının ne yaptığını söyle.",
+    "sourceWord": "write",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is writing a message now.",
+        "tr": "Şimdi bir mesaj yazıyor.",
+        "context": "Bir kadının tam şu anda ne yaptığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "is writing ile now, tam şu anda süren bir işi anlatır; Türkçedeki -iyor eki gibi. İngilizcede now genelde sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız."
+          },
+          {
+            "term": "is",
+            "description": "writing ile birlikte işin şu an sürdüğünü gösterir."
+          },
+          {
+            "term": "writing",
+            "description": "yazıyor; write fiilinin -ing almış hâli."
+          },
+          {
+            "term": "a",
+            "description": "bir."
+          },
+          {
+            "term": "message",
+            "description": "mesaj."
+          },
+          {
+            "term": "now",
+            "description": "şu an, şimdi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is writing a message now.",
+        "tr": "Şimdi bir mesaj yazıyor.",
+        "context": "Bir kadının bu anda ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is writing a message now.",
+        "tr": "Şu an bir mesaj yazıyor.",
+        "context": "Bir erkeğin bu anda ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She is writing an email now.",
+        "tr": "Şu an bir e-posta yazıyor.",
+        "context": "Bir kadının bu anda ne yazdığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is she writing a message now?",
+        "tr": "Şu an bir mesaj yazıyor mu?",
+        "context": "Bir kadının bu anda ne yaptığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She is not writing a message now.",
+        "tr": "Şu an mesaj yazmıyor.",
+        "context": "Bir kadının bu anda mesaj yazmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She writes messages every morning.",
+        "tr": "Her sabah mesaj yazar.",
+        "context": "Bir kadının sabah alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She wrote a message yesterday.",
+        "tr": "Dün bir mesaj yazdı.",
+        "context": "Bir kadının geçmişte ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She will write a message later.",
+        "tr": "Daha sonra bir mesaj yazacak.",
+        "context": "Bir kadının ileride ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I can see that she is writing a message now.",
+        "tr": "Şu an mesaj yazdığını görebiliyorum.",
+        "context": "Bir kadının ne yaptığını kendi gözünle gördüğünü söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please wait because she is writing a message now.",
+        "tr": "Lütfen bekle, çünkü şu an bir mesaj yazıyor.",
+        "context": "Karşındakine, bir kadın mesaj yazdığı için beklemesini söylüyorsun."
+      }
+    ]
+  }
+}

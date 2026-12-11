@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 24,
+  "sentence": {
+    "en": "No way! This is my first year at college.",
+    "tr": "Olamaz! Bu benim üniversitedeki ilk yılım.",
+    "context": "Duyduklarına inanamıyorsun ve okulda yeni olduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No way!",
+        "tr": "Olamaz!",
+        "context": "Duyduğun şeye inanamayıp şaşkınlığını gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kalıplaşmış bir şaşkınlık ünlemidir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır (şaşkınlık kalıbında)"
+          },
+          {
+            "term": "way",
+            "description": "yol (kalıpta: olamaz)"
+          }
+        ]
+      },
+      {
+        "sentence": "This is my first year at college.",
+        "tr": "Bu benim üniversitedeki ilk yılım.",
+        "context": "Okulda henüz yeni olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, ilk yılında olmak gibi şu anki durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu"
+          },
+          {
+            "term": "is",
+            "description": "-dir (durum)"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "first",
+            "description": "ilk"
+          },
+          {
+            "term": "year",
+            "description": "yıl"
+          },
+          {
+            "term": "at",
+            "description": "-de, -da"
+          },
+          {
+            "term": "college",
+            "description": "üniversite, yüksekokul"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No way! This is my first month at college.",
+        "tr": "Olamaz! Bu benim üniversitedeki ilk ayım.",
+        "context": "Şaşırıp bir yerde yeni olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No way! This is my first day at work.",
+        "tr": "Olamaz! Bu benim işteki ilk günüm.",
+        "context": "Şirketle ilgili şaşırtıcı bir şey duyuyorsun ve işe bugün başladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No way! This is my first time in Istanbul.",
+        "tr": "Olamaz! Bu İstanbul'a ilk gelişim.",
+        "context": "Biri sana İstanbul'da yol soruyor; şaşırıyorsun ve şehre ilk kez geldiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "This is her first year at university.",
+        "tr": "Bu onun üniversitedeki ilk yılı.",
+        "context": "Kız kardeşinin üniversiteye bu yıl başladığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is this your first week at school?",
+        "tr": "Bu senin okuldaki ilk haftan mı?",
+        "context": "Okuldaki yeni bir çocuğa okula bu hafta mı başladığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "No way! You are joking.",
+        "tr": "Olamaz! Şaka yapıyorsun.",
+        "context": "Arkadaşın büyük bir ödül kazandığını söylüyor, inanamıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No way! The shop is closed already?",
+        "tr": "Olamaz! Dükkân şimdiden kapanmış mı?",
+        "context": "Dükkâna geliyorsun ve saatinden önce kapandığını görüp şaşırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This is my first trip by train.",
+        "tr": "Bu benim trenle ilk yolculuğum.",
+        "context": "Yanındaki yolcuya daha önce hiç trenle seyahat etmediğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "No way! This is my first goal this season.",
+        "tr": "Olamaz! Bu sezon attığım ilk gol bu.",
+        "context": "Az önce gol attın ve bunun sezondaki ilk golün olduğuna inanamıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "This is our first year in this house.",
+        "tr": "Bu evdeki ilk yılımız.",
+        "context": "Komşuna ailenle bu eve bu yıl taşındığınızı söylüyorsun."
+      }
+    ]
+  }
+}

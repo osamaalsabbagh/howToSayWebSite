@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Alex has a high fever and he needs to go to the hospital.",
+    "tr": "Alex'in ateşi çok yüksek ve hastaneye gitmesi gerekiyor.",
+    "context": "Eşine oğlunuzun acil sağlık sorununu anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alex has a high fever",
+        "tr": "Alex'in ateşi çok yüksek.",
+        "context": "Oğlunun şu anki sağlık sorununu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "has, şu anki bir sağlık durumunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alex",
+            "description": "hasta olan kişinin adı"
+          },
+          {
+            "term": "has",
+            "description": "-si var"
+          },
+          {
+            "term": "a",
+            "description": "belirsiz tekil isimden önce gelir"
+          },
+          {
+            "term": "high",
+            "description": "yüksek"
+          },
+          {
+            "term": "fever",
+            "description": "ateş (hastalıkta)"
+          }
+        ]
+      },
+      {
+        "sentence": "and he needs to go to the hospital",
+        "tr": "ve hastaneye gitmesi gerekiyor.",
+        "context": "Oğlun için ateş yüzünden ne yapılması gerektiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "needs şu anki, zorunlu bir ihtiyacı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "he",
+            "description": "o (erkek)"
+          },
+          {
+            "term": "needs",
+            "description": "ihtiyacı var, gerekiyor"
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "to",
+            "description": "-e, -a"
+          },
+          {
+            "term": "the",
+            "description": "bilinen şeyi belirtir"
+          },
+          {
+            "term": "hospital",
+            "description": "hastane"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She has a high fever",
+        "tr": "Onun ateşi çok yüksek.",
+        "context": "Bir kadının endişe verici sağlık durumunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He needs to see a doctor",
+        "tr": "Onun doktora görünmesi gerekiyor.",
+        "context": "Bir erkeğin tedaviye ihtiyacı olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Alex needs to rest now",
+        "tr": "Alex'in şimdi dinlenmesi gerekiyor.",
+        "context": "Hasta olan Alex'in dinlenmeye ihtiyacı olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The child has a bad cough",
+        "tr": "Çocuğun kötü bir öksürüğü var.",
+        "context": "Bildiğin çocuğun bir hastalık belirtisini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We need to go to the hospital",
+        "tr": "Hastaneye gitmemiz gerekiyor.",
+        "context": "Acil bir durumdasınız."
+      },
+      {
+        "id": 6,
+        "en": "He has a fever today",
+        "tr": "Bugün onun ateşi var.",
+        "context": "Bir erkeğin hastalandığını haber veriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She needs to take medicine",
+        "tr": "Onun ilaç alması gerekiyor.",
+        "context": "Bir kadının sağlık ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The baby needs to go home",
+        "tr": "Bebeğin eve gitmesi gerekiyor.",
+        "context": "Bildiğin bebeğin dinlenmeye ihtiyacı var."
+      },
+      {
+        "id": 9,
+        "en": "He has a serious problem",
+        "tr": "Onun ciddi bir sorunu var.",
+        "context": "Bir erkeğin önemli bir sorununu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They need to call the doctor",
+        "tr": "Doktoru aramaları gerekiyor.",
+        "context": "Birkaç kişinin tıbbi yardım istemesi gerektiğini söylüyorsun."
+      }
+    ]
+  }
+}

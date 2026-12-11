@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good morning. Can I see the apartment listed on the front of your office for 900 dollars per month?",
+    "tr": "Günaydın. Ofisinizin önünde ayda 900 dolara ilan edilen daireyi görebilir miyim?",
+    "context": "Bir emlak ofisine giren müşterisin; erkek görevliden, vitrinde ilanını gördüğün daireyi göstermesini sade bir dille istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good morning.",
+        "tr": "Günaydın.",
+        "context": "Sabah bir ofise girip görevliye kibarca selam veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir sabah selamıdır; kendi zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi; günün başındaki kibar selamın parçası"
+          },
+          {
+            "term": "morning",
+            "description": "sabah; selamı tamamlar"
+          }
+        ]
+      },
+      {
+        "sentence": "Can I see the apartment listed on the front of your office for 900 dollars per month?",
+        "tr": "Ofisinizin önünde ayda 900 dolara ilan edilen daireyi görebilir miyim?",
+        "context": "Emlak ofisinde görevliden, vitrindeki ilanda gördüğün belli daireyi görmek için izin istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can ile daireyi görmenin mümkün olup olmadığı doğrudan sorulur; ayrı bir zaman değil, istek kalıbı olarak açıklanır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir miyim; bir şeyi yapma imkânını sorar"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "see",
+            "description": "görmek; burada gezip bakmak"
+          },
+          {
+            "term": "the",
+            "description": "ilandan bilinen belli daireyi gösterir"
+          },
+          {
+            "term": "apartment",
+            "description": "daire"
+          },
+          {
+            "term": "listed",
+            "description": "ilan edilen, listelenen"
+          },
+          {
+            "term": "on",
+            "description": "ilanın görüldüğü yeri belirtir"
+          },
+          {
+            "term": "the",
+            "description": "ofisteki belli bir yeri gösterir"
+          },
+          {
+            "term": "front",
+            "description": "ön, ön cephe"
+          },
+          {
+            "term": "of",
+            "description": "önü ofise bağlar (-in)"
+          },
+          {
+            "term": "your",
+            "description": "sizin"
+          },
+          {
+            "term": "office",
+            "description": "ofis, büro"
+          },
+          {
+            "term": "for",
+            "description": "burada fiyatı belirtir (-a/-e)"
+          },
+          {
+            "term": "900",
+            "description": "dokuz yüz"
+          },
+          {
+            "term": "dollars",
+            "description": "dolar"
+          },
+          {
+            "term": "per",
+            "description": "başına, her; düzenli ödenen fiyatlarda"
+          },
+          {
+            "term": "month",
+            "description": "ay"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good morning. Can I see the apartment listed online?",
+        "tr": "Günaydın. İnternette ilan edilen daireyi görebilir miyim?",
+        "context": "Bir emlak ofisinde, çevrimiçi ilanda gördüğün daireyi görmek istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can I see the room listed on your website?",
+        "tr": "Web sitenizde ilan edilen odayı görebilir miyim?",
+        "context": "Bir ofiste görevliden, sitelerinde gördüğün kiralık odayı görmek istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can I see the apartment for 900 dollars per month?",
+        "tr": "Ayda 900 dolarlık daireyi görebilir miyim?",
+        "context": "Görmek istediğin daireyi fiyatıyla belirtiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Good morning. Can I ask about the apartment?",
+        "tr": "Günaydın. Daireyi sorabilir miyim?",
+        "context": "Bir emlak ofisinde konuşmaya kibarca başlıyor ve bir daire hakkında bilgi almak istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can I see the apartment on the front page?",
+        "tr": "İlk sayfadaki daireyi görebilir miyim?",
+        "context": "Gazetenin en başında öne çıkan ilandaki daireyi görmek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can I see the house listed for rent?",
+        "tr": "Kiralık ilan edilen evi görebilir miyim?",
+        "context": "Görevliden daire değil, kiraya verilen bir müstakil evi görmek istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Good morning. Can I see it today?",
+        "tr": "Günaydın. Onu bugün görebilir miyim?",
+        "context": "Görevliye, konuştuğunuz daireyi aynı gün görüp göremeyeceğini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can I see the office listed for 900 dollars?",
+        "tr": "900 dolara ilan edilen ofisi görebilir miyim?",
+        "context": "Görevliden, ilandaki bir iş yerini görmek istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can I see the apartment near the station?",
+        "tr": "İstasyonun yakınındaki daireyi görebilir miyim?",
+        "context": "Görmek istediğin daireyi yeriyle belirtiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Good morning. Can I see the listing?",
+        "tr": "Günaydın. İlanı görebilir miyim?",
+        "context": "Bir ofiste dairenin kendisini değil, ilan metnini görmek istiyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1504,
+  "sentence": {
+    "en": "Please close the door when you leave.",
+    "tr": "Lütfen kapıyı giderken kapat.",
+    "context": "Odadan çıkacak birinden rica et.",
+    "sourceWord": "door",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "cloze"
+      },
+      "en-GB": {
+        "1": "cloze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please close the door",
+        "tr": "Lütfen kapıyı kapat",
+        "context": "Birinden kibarca kapıyı kapatmasını isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bir rica olduğu için fiil yalın gelir: close. Please isteği kibar yapar; İngilizcede fiil, nesneden (the door) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "close",
+            "description": "kapat."
+          },
+          {
+            "term": "the",
+            "description": "belli bir kapıyı gösterir; Türkçede kapıyı sözündeki -ı eki bu işi görür."
+          },
+          {
+            "term": "door",
+            "description": "kapı."
+          }
+        ]
+      },
+      {
+        "sentence": "when you leave",
+        "tr": "giderken",
+        "context": "İsteğin ne zaman yapılacağını gösterir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "when ile başlayan zaman bölümünde, olay ileride olsa da fiil yalın gelir: leave, will leave değil. İngilizcede kişi (you) söylenir; Türkçe bunu -ken ekiyle anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "-ken, -diğinde; zamanı gösterir."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuşulan kişi. Türkçede söylenmez ama İngilizcede gerekir."
+          },
+          {
+            "term": "leave",
+            "description": "gitmek, çıkmak; bir yerden ayrılmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please turn off the light when you leave.",
+        "tr": "Giderken lütfen ışığı kapat.",
+        "context": "Birinden çıkmadan önce yapacağı bir şeyi rica ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Close the window when you leave.",
+        "tr": "Giderken pencereyi kapat.",
+        "context": "Birine çıkarken yapması gereken bir şeyi söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please close the door gently so the latch does not wake the baby.",
+        "tr": "Lütfen kapıyı yavaşça kapat ki mandalı bebeği uyandırmasın.",
+        "context": "Bebek uyurken birinden kapıyı sessizce kapatmasını rica ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Lock the door when you leave.",
+        "tr": "Giderken kapıyı kilitle.",
+        "context": "Birine güvenlik için çıkarken ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please call me when you leave.",
+        "tr": "Çıktığında lütfen beni ara.",
+        "context": "Birinden yola çıktığını haber vermesini istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He closed the door before leaving.",
+        "tr": "Çıkmadan önce kapıyı kapattı.",
+        "context": "Bir erkekten söz ediyorsun; giderken ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please leave the door open.",
+        "tr": "Lütfen kapıyı açık bırak.",
+        "context": "Birinden kapıyı kapatmamasını rica ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The door closes slowly.",
+        "tr": "Kapı yavaş kapanıyor.",
+        "context": "Bir kapının nasıl çalıştığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please check the room when you leave.",
+        "tr": "Çıkarken lütfen odayı kontrol et.",
+        "context": "Birinden bir şey unutmaması için odaya göz atmasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do not forget to close the door.",
+        "tr": "Kapıyı kapatmayı unutma.",
+        "context": "Birine kısaca bir hatırlatma yapıyorsun."
+      }
+    ]
+  }
+}

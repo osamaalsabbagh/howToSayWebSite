@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Dad, what does capital city mean?",
+    "tr": "Baba, başkent şehir ne demek?",
+    "context": "Yolda babana duyduğun bu ifadenin anlamını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Dad",
+        "tr": "Baba.",
+        "context": "Soru sormadan önce babana sesleniyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir sesleniş kelimesidir, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Dad",
+            "description": "baba, babacığım"
+          }
+        ]
+      },
+      {
+        "sentence": "what does capital city mean",
+        "tr": "Başkent şehir ne demek?",
+        "context": "Duyduğun bir ifadenin anlamını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "does mean, sabit bir anlamı ya da genel bir tanımı sormak için kullanılır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "ne"
+          },
+          {
+            "term": "does",
+            "description": "tekil özneyle soru yapan yardımcı kelime"
+          },
+          {
+            "term": "capital",
+            "description": "başkent; burada ana, merkez"
+          },
+          {
+            "term": "city",
+            "description": "şehir"
+          },
+          {
+            "term": "mean",
+            "description": "anlamına gelmek, demek"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What does this word mean",
+        "tr": "Bu kelime ne demek?",
+        "context": "Önündeki bir kelimenin anlamını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Dad, what does this sign mean",
+        "tr": "Baba, bu tabela ne demek?",
+        "context": "Çocuk olarak babana bir levhayı soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What does capital mean",
+        "tr": "Başkent ne demek?",
+        "context": "Tek bir kelimenin tanımını istiyorsun; şehir sözü geçmiyor."
+      },
+      {
+        "id": 4,
+        "en": "What does main city mean",
+        "tr": "Ana şehir ne demek?",
+        "context": "Coğrafyayla ilgili bir ifadeyi soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Mom, what does government mean",
+        "tr": "Anne, hükümet ne demek?",
+        "context": "Çocuk olarak annene bir kavramı soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What does this sentence mean",
+        "tr": "Bu cümle ne demek?",
+        "context": "Dil öğrenirken bir cümlenin anlamını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What does country mean",
+        "tr": "Ülke ne demek?",
+        "context": "Bir kelimenin açıklamasını istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Dad, what does downtown mean",
+        "tr": "Baba, şehir merkezi ne demek?",
+        "context": "Babana bir yer adını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What does old school mean",
+        "tr": "Eski okul ne demek?",
+        "context": "Bir ifadenin anlamını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What does this name mean",
+        "tr": "Bu isim ne demek?",
+        "context": "Bir ismin anlamını soruyorsun."
+      }
+    ]
+  }
+}

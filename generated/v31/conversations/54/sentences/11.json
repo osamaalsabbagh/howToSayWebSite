@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "Near that lot, there is a juice place that just opened. Let us try it.",
+    "ar": "بالقرب من تلك الساحة يوجد مكان عصائر افتتح حديثًا. دعنا نجربه.",
+    "context": "يقترح مكانًا قريبًا للشرب."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Near that lot, there is a juice place",
+        "ar": "بالقرب من تلك الساحة يوجد مكان عصائر.",
+        "context": "يحدد مكانًا قريبًا للشرب.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم there is للتعبير عن وجود مكان حاليًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Near",
+            "description": "بالقرب"
+          },
+          {
+            "term": "that",
+            "description": "ذلك"
+          },
+          {
+            "term": "lot",
+            "description": "ساحة"
+          },
+          {
+            "term": "there",
+            "description": "هناك"
+          },
+          {
+            "term": "is",
+            "description": "صيغة حالة حالية"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "juice",
+            "description": "عصير"
+          },
+          {
+            "term": "place",
+            "description": "مكان"
+          }
+        ]
+      },
+      {
+        "sentence": "that just opened.",
+        "ar": "افتتح للتو.",
+        "context": "يصف المكان بأنه جديد.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم opened لأن الافتتاح حدث مؤخرًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "ذلك"
+          },
+          {
+            "term": "just",
+            "description": "للتو"
+          },
+          {
+            "term": "opened",
+            "description": "افتتح"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us try it.",
+        "ar": "دعنا نجربه.",
+        "context": "يقترح تجربة المكان. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us صيغة اقتراح ولا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "دع"
+          },
+          {
+            "term": "us",
+            "description": "نحن أو إيانا"
+          },
+          {
+            "term": "try",
+            "description": "نجرب"
+          },
+          {
+            "term": "it",
+            "description": "يشير إلى الشيء المذكور"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Near that lot, there is a juice place that just opened. Let us try it.",
+        "ar": "بالقرب من تلك الساحة يوجد مكان عصائر افتتح للتو. دعنا نجربه.",
+        "context": "تقال لاقتراح مكان قريب جديد."
+      },
+      {
+        "id": 2,
+        "en": "There is a new bakery near our house. Let us try it.",
+        "ar": "يوجد مخبز جديد قرب بيتنا. دعنا نجربه.",
+        "context": "تقترح على زوجتك أن تشتريا الخبز من مكان جديد."
+      },
+      {
+        "id": 3,
+        "en": "A small restaurant just opened on our street.",
+        "ar": "مطعم صغير افتتح للتو في شارعنا.",
+        "context": "تخبر أمك بخبر جديد عن الحي."
+      },
+      {
+        "id": 4,
+        "en": "Near the station, there is a good bookshop.",
+        "ar": "بالقرب من المحطة، يوجد محل كتب جيد.",
+        "context": "صديقك يبحث عن كتاب، فتدله على مكان."
+      },
+      {
+        "id": 5,
+        "en": "Let us try the new soup today.",
+        "ar": "دعنا نجرب الحساء الجديد اليوم.",
+        "context": "تجلس مع صديقك في مطعم تعرفه وترى طبقًا جديدًا في القائمة."
+      },
+      {
+        "id": 6,
+        "en": "Is there a pharmacy near the hospital?",
+        "ar": "هل توجد صيدلية بالقرب من المستشفى؟",
+        "context": "تسأل موظف الاستقبال في المستشفى عن مكان لشراء الدواء."
+      },
+      {
+        "id": 7,
+        "en": "The shop that just opened sells cheap shoes.",
+        "ar": "المحل الذي افتتح للتو يبيع أحذية رخيصة.",
+        "context": "تخبر أختك عن محل جديد في السوق."
+      },
+      {
+        "id": 8,
+        "en": "There is an ice cream place near the school. Let us go there.",
+        "ar": "يوجد محل مثلجات قرب المدرسة. دعنا نذهب إلى هناك.",
+        "context": "أب يأخذ أولاده من المدرسة في يوم حار."
+      },
+      {
+        "id": 9,
+        "en": "Let us not try that place again.",
+        "ar": "دعنا لا نجرب ذلك المكان مرة أخرى.",
+        "context": "تخرج مع صديقك من مطعم كان طعامه سيئًا."
+      },
+      {
+        "id": 10,
+        "en": "Did you see the new gym that just opened?",
+        "ar": "هل رأيت النادي الرياضي الجديد الذي افتتح للتو؟",
+        "context": "تسأل جارك عن مكان جديد للرياضة في الحي."
+      }
+    ]
+  }
+}

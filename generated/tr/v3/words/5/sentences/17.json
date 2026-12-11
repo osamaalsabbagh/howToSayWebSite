@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 17,
+  "sentence": {
+    "en": "How about Sam? Have you talked to him?",
+    "tr": "Peki ya Sam? Onunla konuştun mu?",
+    "context": "Sam'i soruyorsun; arkadaşının onunla artık konuşmuş olup olmadığını öğrenmek istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How about Sam?",
+        "tr": "Peki ya Sam?",
+        "context": "Konuyu Sam'e çevirip onun durumunu sormak için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "How about bir konuyu ya da kişiyi gündeme getiren kalıp bir sözdür; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Burada “peki ya …?” anlamındaki kalıbın parçası."
+          },
+          {
+            "term": "about",
+            "description": "Hakkında; bir konu ya da kişi hakkında soran kalıbı tamamlar."
+          },
+          {
+            "term": "Sam",
+            "description": "Hakkında soru sorulan kişinin adı."
+          }
+        ]
+      },
+      {
+        "sentence": "Have you talked to him?",
+        "tr": "Onunla konuştun mu?",
+        "context": "Şimdiye kadar Sam'le iletişim kurulup kurulmadığını öğrenmek için sorulur.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "Have you talked, şimdiden önce olmuş ve şu anla bağı olan bir eylemi sorar (yakın geçmiş zaman); örneğin son iletişimi öğrenmek için."
+        },
+        "wordMeanings": [
+          {
+            "term": "Have",
+            "description": "Yakın geçmiş zamanda soruyu başlatan yardımcı fiil."
+          },
+          {
+            "term": "you",
+            "description": "Sen; iletişim kurması beklenen kişi."
+          },
+          {
+            "term": "talked",
+            "description": "Konuştun."
+          },
+          {
+            "term": "to",
+            "description": "…e/…a; konuşmanın kime yöneldiğini gösterir."
+          },
+          {
+            "term": "him",
+            "description": "Onu, ona; Sam'i ya da daha önce anılan bir erkeği gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How about Ali? Have you called him?",
+        "tr": "Peki ya Ali? Onu aradın mı?",
+        "context": "Belli bir erkekle şimdiye kadar iletişim kurulup kurulmadığını sorarken söylenir."
+      },
+      {
+        "id": 2,
+        "en": "How about Nora? Have you seen her?",
+        "tr": "Peki ya Nora? Onu gördün mü?",
+        "context": "Bir kadınla şimdiye kadar görüşülüp görüşülmediğini sorarken söylenir."
+      },
+      {
+        "id": 3,
+        "en": "Have you talked to the teacher?",
+        "tr": "Öğretmenle konuştun mu?",
+        "context": "Önemli bir görüşmenin şimdiye kadar yapılıp yapılmadığını sorarken söylenir."
+      },
+      {
+        "id": 4,
+        "en": "Have you sent him a message?",
+        "tr": "Ona bir mesaj gönderdin mi?",
+        "context": "Bir erkek hâlâ cevap bekliyor; ona yazılıp yazılmadığını öğrenmek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How about your brother?",
+        "tr": "Peki ya erkek kardeşin?",
+        "context": "Soruyu başka bir kişiye çevirmek için kullanılır."
+      },
+      {
+        "id": 6,
+        "en": "Have they talked to Sam?",
+        "tr": "Onlar Sam'le konuştu mu?",
+        "context": "Bir grubun şimdiye kadar Sam'le konuşup konuşmadığını sorarken söylenir."
+      },
+      {
+        "id": 7,
+        "en": "How about the manager? Have you informed him?",
+        "tr": "Peki ya müdür? Onu bilgilendirdin mi?",
+        "context": "İş yerinde bir işin takibini yapıyorsun; müdürün haberdar edilip edilmediğini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Have you talked to her today?",
+        "tr": "Bugün onunla konuştun mu?",
+        "context": "Bir kadınla, günün henüz bitmediği bir anda konuşulup konuşulmadığını soruyorsun; sonuç hâlâ önemli."
+      },
+      {
+        "id": 9,
+        "en": "How about your friend? Have you checked on him?",
+        "tr": "Peki ya arkadaşın? Ona bir baktın mı?",
+        "context": "Erkek arkadaşın bir süredir ortalıkta yok; bakıp bakmadığın şimdi önem taşıyor, bunu soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Have you asked him about the meeting?",
+        "tr": "Ona toplantı hakkında soru sordun mu?",
+        "context": "Toplantı yaklaşıyor ve bir erkek hâlâ bilgi bekliyor; ona sorulup sorulmadığını öğrenmek istiyorsun."
+      }
+    ]
+  }
+}

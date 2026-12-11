@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 1106,
+  "sentence": {
+    "en": "I am afraid I do not understand. Could you explain this?",
+    "tr": "Korkarım anlamıyorum. Bunu açıklayabilir misiniz?",
+    "context": "Kibarca anlamadığını belirt ve açıklama iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am afraid I do not understand",
+        "tr": "Korkarım anlamıyorum",
+        "context": "Anlamadığını kibar ve yumuşak bir dille söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "I am afraid burada korkmak değil; olumsuz bir şeyi yumuşatarak söylemek için kullanılır, Türkçedeki 'korkarım' gibi. do not şu anki bir durumu olumsuz yapar; ondan sonra fiil yalın gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "-im; I ile kullanılan 'olmak' fiili."
+          },
+          {
+            "term": "afraid",
+            "description": "korkmuş; burada korku değil, söylenecek olumsuz şeyi yumuşatır."
+          },
+          {
+            "term": "I",
+            "description": "ben; ikinci kısmın öznesi."
+          },
+          {
+            "term": "do",
+            "description": "olumsuz cümle kurmaya yardım eder; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk."
+          },
+          {
+            "term": "understand",
+            "description": "anlamak."
+          }
+        ]
+      },
+      {
+        "sentence": "Could you explain this",
+        "tr": "Bunu açıklayabilir misiniz",
+        "context": "Birinden kibarca açıklama istemek için söylenir; karşındakine siz diye hitap edilir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Could you, Can you'dan daha kibar bir istektir; Türkçede siz ile söylenir. Soruda Could, özneden (you) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Could",
+            "description": "-ebilir misiniz; kibar bir istek."
+          },
+          {
+            "term": "you",
+            "description": "siz; burada kibarca konuşulan kişi."
+          },
+          {
+            "term": "explain",
+            "description": "açıklamak."
+          },
+          {
+            "term": "this",
+            "description": "bu; şu anda konuşulan konu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am afraid I do not follow.",
+        "tr": "Korkarım takip edemiyorum.",
+        "context": "Bir anlatımı izlemekte zorlanıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Could you explain that again?",
+        "tr": "Onu tekrar açıklayabilir misiniz?",
+        "context": "Anlatan kişiden kibarca, siz diyerek yeniden anlatmasını istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I do not understand this part.",
+        "tr": "Bu kısmı anlamıyorum.",
+        "context": "Bir anlatımın bir yeri sana açık gelmedi."
+      },
+      {
+        "id": 4,
+        "en": "Could you make this clearer?",
+        "tr": "Bunu daha açık hâle getirebilir misiniz?",
+        "context": "Anlatan kişiden kibarca, siz diyerek daha açık konuşmasını istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I am afraid I need more details.",
+        "tr": "Korkarım daha fazla ayrıntıya ihtiyacım var.",
+        "context": "Verilen bilgi sana yetmiyor."
+      },
+      {
+        "id": 6,
+        "en": "Could you explain the next step?",
+        "tr": "Sonraki adımı açıklayabilir misiniz?",
+        "context": "Bir işi öğreniyorsun; gösteren kişiye siz diyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am not sure I understand.",
+        "tr": "Anladığımdan emin değilim.",
+        "context": "Anlatılanı anlayıp anlamadığından şüphelisin."
+      },
+      {
+        "id": 8,
+        "en": "Could you give me an example?",
+        "tr": "Bana bir örnek verebilir misiniz?",
+        "context": "Anlatan kişiden kibarca, siz diyerek örnek istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am afraid this is not clear to me.",
+        "tr": "Korkarım bu benim için açık değil.",
+        "context": "Bir bilgi sana açık gelmedi; bunu kibarca söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Could you explain this in simple words?",
+        "tr": "Bunu basit kelimelerle açıklayabilir misiniz?",
+        "context": "Anlatan kişiden kibarca, siz diyerek daha sade anlatmasını istiyorsun."
+      }
+    ]
+  }
+}

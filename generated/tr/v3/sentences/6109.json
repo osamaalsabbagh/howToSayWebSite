@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 6109,
+  "sentence": {
+    "en": "My brother is learning to program.",
+    "tr": "Erkek kardeşim programlamayı öğreniyor.",
+    "context": "Şu sıralar bilgisayara komut yazmayı öğreniyor; büyük mü küçük mü olduğu önemli değil.",
+    "sourceWord": "program",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My brother is learning to program.",
+        "tr": "Erkek kardeşim programlamayı öğreniyor.",
+        "context": "Şu sıralar bilgisayara komut yazmayı öğreniyor; büyük mü küçük mü olduğu önemli değil.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Şu sıralar süren bir işi anlatmak için is ve -ing kullanılır: is learning. learn'den sonra öğrenilen iş to ile gelir: to program."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; Türkçede “kardeşim”deki ek bu işi görür."
+          },
+          {
+            "term": "brother",
+            "description": "erkek kardeş."
+          },
+          {
+            "term": "is",
+            "description": "is learning kalıbının parçası; şu sıralar süren işi gösterir."
+          },
+          {
+            "term": "learning",
+            "description": "öğreniyor; -ing şu sıralar süren işi gösterir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; burada “-meyi”."
+          },
+          {
+            "term": "program",
+            "description": "programlamak; bilgisayara komut yazmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My brother is learning to program.",
+        "tr": "Erkek kardeşim programlamayı öğreniyor.",
+        "context": "Şu sıralar bilgisayara komut yazmayı öğreniyor; büyük mü küçük mü olduğu önemli değil."
+      },
+      {
+        "id": 2,
+        "en": "The technician programs the display to show a different message each morning.",
+        "tr": "Teknisyen ekranı her sabah farklı bir mesaj gösterecek şekilde programlar.",
+        "context": "Düzenli yapılan bir ayarı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The researcher programmed a model that compares different routes through the city.",
+        "tr": "Araştırmacı şehirdeki farklı güzergâhları karşılaştıran bir model programladı.",
+        "context": "Bir araştırmacının yaptığı çalışmayı anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have programmed the heating to come on before the first class.",
+        "tr": "Kaloriferi ilk dersten önce açılacak şekilde programladık.",
+        "context": "Yanındakilerle birlikte bitirdiğin bir ayarı haber veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The students are programming a game in which a boat collects floating objects.",
+        "tr": "Öğrenciler, bir teknenin suda yüzen eşyaları topladığı bir oyun programlıyor.",
+        "context": "Bir sınıfın şu anda yaptığı işi anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The engineer will program the controller to stop the belt when the box reaches the sensor.",
+        "tr": "Mühendis, kontrol ünitesini kutu sensöre ulaşınca bandı durduracak şekilde programlayacak.",
+        "context": "Bir mühendisin yapacağı ayarı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The lights can be programmed to dim gradually during the performance.",
+        "tr": "Işıklar gösteri sırasında yavaş yavaş kısılacak şekilde programlanabilir.",
+        "context": "Bir sahnedeki ışıkların ayarlanabileceğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The designer programmed the sign to change when the shop closed.",
+        "tr": "Tasarımcı tabelayı dükkân kapanınca değişecek şekilde programladı.",
+        "context": "Bir tasarımcının yaptığı ayarı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The course teaches beginners to program small tools for organizing their files.",
+        "tr": "Kurs, yeni başlayanlara dosyalarını düzenlemek için küçük araçlar programlamayı öğretiyor.",
+        "context": "Bir kursun neyi öğrettiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The alarm was programmed for six in the morning.",
+        "tr": "Alarm sabah altıya programlanmıştı.",
+        "context": "Bir alarmın ayarını anlatıyorsun."
+      }
+    ]
+  }
+}

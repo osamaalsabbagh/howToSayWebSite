@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2857,
+  "sentence": {
+    "en": "That book is mine.",
+    "tr": "O kitap benim.",
+    "context": "Uzakta duran bir kitabı gösterip sahibinin sen olduğunu söyle.",
+    "sourceWord": "that",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That book is mine.",
+        "tr": "O kitap benim.",
+        "context": "Uzakta duran bir kitabın senin olduğunu gösterirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, kitabı sahibine bağlar. mine 'benim, benimki' demektir ve tek başına kullanılır; arkasından isim gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "o; uzaktaki ya da gösterilen şey."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          },
+          {
+            "term": "is",
+            "description": "olmak fiili; kitabı sahibine bağlar."
+          },
+          {
+            "term": "mine",
+            "description": "benim, benimki; arkasından isim gelmez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That book is mine.",
+        "tr": "O kitap benim.",
+        "context": "Uzaktaki bir kitabın sahibinin sen olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This pen is mine.",
+        "tr": "Bu kalem benim.",
+        "context": "Elindeki kalemin sahibinin sen olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "That bag is hers.",
+        "tr": "O çanta onun.",
+        "context": "Uzaktaki çantanın bir kadına ait olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is that book mine?",
+        "tr": "O kitap benim mi?",
+        "context": "Uzaktaki kitabın sana ait olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That book is not mine.",
+        "tr": "O kitap benim değil.",
+        "context": "Uzaktaki kitabın sana ait olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The red book is mine.",
+        "tr": "Kırmızı kitap benim.",
+        "context": "Hangi kitabın sana ait olduğunu rengiyle belirtiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That book on the table is mine.",
+        "tr": "Masadaki o kitap benim.",
+        "context": "Masada duran kitabın sahibini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This is mine.",
+        "tr": "Bu benim.",
+        "context": "Yanındaki bir eşyanın sana ait olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "That book belongs to me.",
+        "tr": "O kitap bana ait.",
+        "context": "Uzaktaki kitabın sahibini başka bir sözle söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I think that book is mine.",
+        "tr": "Sanırım o kitap benim.",
+        "context": "Uzaktaki kitabın senin olduğunu tahmin ediyorsun."
+      }
+    ]
+  }
+}

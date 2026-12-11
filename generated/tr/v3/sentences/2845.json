@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2845,
+  "sentence": {
+    "en": "The nurse tested my blood sugar.",
+    "tr": "Hemşire kan şekerimi test etti.",
+    "context": "Bir hemşirenin cihazla kanından küçük bir örnek alıp şekerine baktığını anlat.",
+    "sourceWord": "test",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The nurse tested my blood sugar.",
+        "tr": "Hemşire kan şekerimi test etti.",
+        "context": "Bir hemşirenin cihazla kanından küçük bir örnek alıp şekerine baktığını anlat.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "tested, bitmiş bir işi anlatır; test fiiline -ed eklenmiştir. blood sugar 'kan şekeri' demektir; İngilizcede de önce blood, sonra sugar gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir hemşireyi gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "nurse",
+            "description": "hemşire."
+          },
+          {
+            "term": "tested",
+            "description": "ölçtü, test etti; test fiilinin geçmiş hâli."
+          },
+          {
+            "term": "my",
+            "description": "benim; 'şekerimi'deki -im ekinin anlamı."
+          },
+          {
+            "term": "blood",
+            "description": "kan."
+          },
+          {
+            "term": "sugar",
+            "description": "şeker; blood ile birlikte 'kan şekeri'."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The nurse tested my blood sugar.",
+        "tr": "Hemşire kan şekerimi test etti.",
+        "context": "Bir hemşirenin cihazla kanından küçük bir örnek alıp şekerine baktığını anlat."
+      },
+      {
+        "id": 2,
+        "en": "He tested the new app.",
+        "tr": "Yeni uygulamayı test etti.",
+        "context": "Bir erkeğin yeni bir programı denediğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We tested the feature yesterday.",
+        "tr": "Özelliği dün test ettik.",
+        "context": "Yanındakilerle dün yaptığınız bir denemeyi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The team tested the new feature carefully.",
+        "tr": "Ekip yeni özelliği dikkatle test etti.",
+        "context": "Bir ekibin denemeyi nasıl yaptığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She tested the feature on her phone.",
+        "tr": "Özelliği telefonunda test etti.",
+        "context": "Bir kadının denemeyi hangi cihazda yaptığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She did not test the old feature.",
+        "tr": "Eski özelliği test etmedi.",
+        "context": "Bir kadının neyi denemediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Did she test the new feature?",
+        "tr": "Yeni özelliği test etti mi?",
+        "context": "Bir kadının denemeyi yapıp yapmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She tested the new feature before release.",
+        "tr": "Yeni özelliği yayınlanmadan önce test etti.",
+        "context": "Bir kadının denemeyi ne zaman yaptığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The developer tested the new feature twice.",
+        "tr": "Yazılımcı yeni özelliği iki kez test etti.",
+        "context": "Bir yazılımcının denemeyi kaç kez yaptığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She tested the new feature and found a bug.",
+        "tr": "Yeni özelliği test etti ve bir hata buldu.",
+        "context": "Bir kadının denemenin sonucunu anlatıyorsun."
+      }
+    ]
+  }
+}

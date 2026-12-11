@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2468,
+  "sentence": {
+    "en": "The function returns a number.",
+    "tr": "Fonksiyon bir sayı döndürür.",
+    "context": "Programlamada bir işlemin sonunda ne verdiğini açıkla.",
+    "sourceWord": "return",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The function returns a number.",
+        "tr": "Fonksiyon bir sayı döndürür.",
+        "context": "Programlamada bir fonksiyonun çalıştıktan sonra nasıl bir değer verdiğini anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Cümle bir fonksiyonun her seferinde nasıl çalıştığını anlatıyor; bu yüzden returns kullanılır ve tek bir şeyden söz edildiği için fiile -s gelir. İngilizcede fiil nesneden önce gelir: returns a number."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; burada sözü edilen fonksiyonu belirtir. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "function",
+            "description": "fonksiyon; programda bir işi yapan kod parçası."
+          },
+          {
+            "term": "returns",
+            "description": "döndürür; işlemin sonunda bir değer verir."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyden önce gelir."
+          },
+          {
+            "term": "number",
+            "description": "sayı; sayısal bir değer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The function returns a number.",
+        "tr": "Fonksiyon bir sayı döndürür.",
+        "context": "Bir fonksiyonun sonunda ne verdiğini açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The function returns a string.",
+        "tr": "Fonksiyon bir metin döndürür.",
+        "context": "Fonksiyonun sonuç olarak yazı türünde bir değer verdiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Does the function return a number?",
+        "tr": "Fonksiyon bir sayı döndürür mü?",
+        "context": "Fonksiyonun ne tür bir değer verdiğini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The function does not return a number.",
+        "tr": "Fonksiyon bir sayı döndürmez.",
+        "context": "Fonksiyonun sonucunun başka türde olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This function returns the total price.",
+        "tr": "Bu fonksiyon toplam fiyatı döndürür.",
+        "context": "Bir toplamı hesaplayan fonksiyonu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The function returned zero.",
+        "tr": "Fonksiyon sıfır döndürdü.",
+        "context": "Fonksiyonun önceki çalışmasında verdiği sonucu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "A good function returns a clear value.",
+        "tr": "İyi bir fonksiyon net bir değer döndürür.",
+        "context": "Programlamada genel bir ilkeyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The function returns a number after the calculation.",
+        "tr": "Fonksiyon hesaplamadan sonra bir sayı döndürür.",
+        "context": "Fonksiyonun sonucunu bir hesaplamaya bağlayarak anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The method returns a number.",
+        "tr": "Metot bir sayı döndürür.",
+        "context": "Programlamada bir metodun sonunda ne verdiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The output of the function is a number.",
+        "tr": "Fonksiyonun çıktısı bir sayı.",
+        "context": "Fonksiyonun sonucunun türünü başka sözlerle anlatıyorsun."
+      }
+    ]
+  }
+}

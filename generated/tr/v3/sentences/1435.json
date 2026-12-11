@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 1435,
+  "sentence": {
+    "en": "He is wearing a warm coat because it is snowing.",
+    "tr": "Sıcak bir palto giyiyor, çünkü kar yağıyor.",
+    "context": "Bir erkekten söz ediyorsun; şu anda dışarıda kar yağıyor ve üzerinde sıcak tutan bir palto var.",
+    "sourceWord": "coat",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He is wearing a warm coat",
+        "tr": "Sıcak bir palto giyiyor",
+        "context": "Bir erkeğin şu anda üzerinde ne olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "is wearing şu anki bir durumu anlatır: is ile fiilin -ing hâli birlikte gelir. İngilizcede He öznesi söylenmelidir; Türkçede fiil eki yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek ya da oğlan."
+          },
+          {
+            "term": "is",
+            "description": "wearing ile birlikte işin şu anda sürdüğünü gösterir."
+          },
+          {
+            "term": "wearing",
+            "description": "giyiyor; üzerinde taşıyor."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir palto."
+          },
+          {
+            "term": "warm",
+            "description": "sıcak; insanı sıcak tutan."
+          },
+          {
+            "term": "coat",
+            "description": "palto; kalın dış giysi."
+          }
+        ]
+      },
+      {
+        "sentence": "because it is snowing",
+        "tr": "çünkü kar yağıyor",
+        "context": "Paltonun nedenini, yani şu anda yağan karı söyler.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "because bir neden bildirir ve İngilizcede cümlenin ikinci yarısının başına gelir. Hava için özne olarak it kullanılır: it is snowing."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü; sebebi bildirir."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "is",
+            "description": "snowing ile birlikte şu anda süren işi gösterir."
+          },
+          {
+            "term": "snowing",
+            "description": "kar yağıyor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is wearing a coat because it is cold.",
+        "tr": "Hava soğuk olduğu için palto giyiyor.",
+        "context": "Bir kadından söz ediyorsun; şu anki kıyafetinin nedenini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is wearing boots because it is raining.",
+        "tr": "Yağmur yağdığı için çizme giyiyor.",
+        "context": "Bir erkekten söz ediyorsun; şu anki kıyafetinin nedenini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They are wearing warm clothes today.",
+        "tr": "Bugün sıcak kıyafetler giyiyorlar.",
+        "context": "Bir grubun şu anki kıyafetlerini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "It is snowing outside now.",
+        "tr": "Şu anda dışarıda kar yağıyor.",
+        "context": "Havanın şu anki durumunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He wore a warm coat yesterday.",
+        "tr": "Dün sıcak bir palto giydi.",
+        "context": "Bir erkekten söz ediyorsun; daha önceki kıyafetini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She is carrying an umbrella because it is raining.",
+        "tr": "Yağmur yağdığı için şemsiye taşıyor.",
+        "context": "Bir kadından söz ediyorsun; şu anda elindekinin nedenini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He is wearing a hat because it is sunny.",
+        "tr": "Hava güneşli olduğu için şapka takıyor.",
+        "context": "Bir erkekten söz ediyorsun; şu anki kıyafetinin nedenini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The child is wearing gloves.",
+        "tr": "Çocuk eldiven takıyor.",
+        "context": "Bir çocuğun şu anda ne giydiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am wearing a jacket because it is windy.",
+        "tr": "Hava rüzgârlı olduğu için ceket giyiyorum.",
+        "context": "Şu anki kıyafetinin nedenini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He is staying inside because it is snowing.",
+        "tr": "Kar yağdığı için içeride kalıyor.",
+        "context": "Bir erkekten söz ediyorsun; şu anda neden dışarı çıkmadığını söylüyorsun."
+      }
+    ]
+  }
+}

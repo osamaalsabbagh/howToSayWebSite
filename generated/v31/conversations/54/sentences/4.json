@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Really? This street has changed so much that I barely recognize it.",
+    "ar": "حقًا؟ هذا الشارع تغير كثيرًا لدرجة أنني بالكاد أتعرف عليه.",
+    "context": "يعبر عن دهشته من التغييرات الكبيرة في المكان."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "ar": "حقًا؟",
+        "context": "يعبر عن دهشة من المعلومة. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة استفهامية مختصرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "حقًا"
+          }
+        ]
+      },
+      {
+        "sentence": "This street has changed so much",
+        "ar": "هذا الشارع تغير كثيرًا.",
+        "context": "يصف التغير الكبير في المكان.",
+        "grammar": {
+          "tense": "المضارع التام",
+          "tenseEn": "Present Perfect",
+          "reason": "تستخدم has changed لأن التغير حدث عبر الزمن وأثره ظاهر الآن."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "هذا"
+          },
+          {
+            "term": "street",
+            "description": "شارع"
+          },
+          {
+            "term": "has",
+            "description": "لديه أو قد"
+          },
+          {
+            "term": "changed",
+            "description": "تغير"
+          },
+          {
+            "term": "so",
+            "description": "كثيرًا أو لذلك"
+          },
+          {
+            "term": "much",
+            "description": "كثيرًا"
+          }
+        ]
+      },
+      {
+        "sentence": "that I barely recognize it.",
+        "ar": "لدرجة أنني بالكاد أتعرف عليه.",
+        "context": "يوضح نتيجة التغير.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم recognize لوصف قدرته الحالية على التعرف."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "ذلك"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "barely",
+            "description": "بالكاد"
+          },
+          {
+            "term": "recognize",
+            "description": "أتعرف"
+          },
+          {
+            "term": "it",
+            "description": "يشير إلى الشيء المذكور"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? This street has changed so much that I barely recognize it.",
+        "ar": "حقًا؟ هذا الشارع تغير كثيرًا لدرجة أنني بالكاد أتعرف عليه.",
+        "context": "تقال عند الدهشة من تغير مكان."
+      },
+      {
+        "id": 2,
+        "en": "You have changed so much that I barely recognize you.",
+        "ar": "أنت قد تغيرت كثيرًا لدرجة أنني بالكاد أتعرف عليك.",
+        "context": "تقابل ابن عمك بعد عشر سنوات لم تره فيها."
+      },
+      {
+        "id": 3,
+        "en": "My old school has changed a lot.",
+        "ar": "مدرستي القديمة قد تغيرت كثيرًا.",
+        "context": "تزور مدرستك القديمة فتجد مباني جديدة وألوانًا مختلفة."
+      },
+      {
+        "id": 4,
+        "en": "Really? Has the price changed again?",
+        "ar": "حقًا؟ هل تغير السعر مرة أخرى؟",
+        "context": "البائع يخبرك أن سعر الخبز لم يعد كما كان قبل أسبوع."
+      },
+      {
+        "id": 5,
+        "en": "I barely recognize this kitchen after the repairs.",
+        "ar": "أنا بالكاد أتعرف على هذا المطبخ بعد الإصلاحات.",
+        "context": "تدخل مطبخ أهلك بعد أن أصلحوه وجددوه بالكامل."
+      },
+      {
+        "id": 6,
+        "en": "The city has changed so much since I was a child.",
+        "ar": "المدينة قد تغيرت كثيرًا منذ أن كنت طفلًا.",
+        "context": "رجل يعود إلى مدينته بعد غياب طويل ويقارنها بأيام طفولته."
+      },
+      {
+        "id": 7,
+        "en": "She has changed so much that her friends did not recognize her.",
+        "ar": "هي قد تغيرت كثيرًا لدرجة أن صديقاتها لم يتعرفن عليها.",
+        "context": "تتحدث عن امرأة عادت من سفر طويل."
+      },
+      {
+        "id": 8,
+        "en": "Your handwriting has not changed at all.",
+        "ar": "خطك لم يتغير أبدًا.",
+        "context": "تقرأ رسالة من صديق قديم وتعرف خطه فورًا."
+      },
+      {
+        "id": 9,
+        "en": "Really? This village has not changed in twenty years.",
+        "ar": "حقًا؟ هذه القرية لم تتغير منذ عشرين سنة.",
+        "context": "صديقك يقول إن القرية صارت مختلفة، لكنك تراها كما هي."
+      },
+      {
+        "id": 10,
+        "en": "The old market has changed so much that it looks new.",
+        "ar": "السوق القديم قد تغير كثيرًا لدرجة أنه يبدو جديدًا.",
+        "context": "تمر بسوق قديم في مدينتك بعد أن جددوه."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2656,
+  "sentence": {
+    "en": "She bought some apples.",
+    "tr": "Biraz elma aldı.",
+    "context": "Bir kadının kaç tane olduğunu belirtmeden meyve aldığını söyle.",
+    "sourceWord": "some",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She bought some apples.",
+        "tr": "Biraz elma aldı.",
+        "context": "Bir kadının sayısını belirtmeden elma aldığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Satın alma geçmişte olup bitti; buy fiilinin geçmiş hâli bought olur ve -ed almaz. some elmaların sayısını belirsiz bırakır; apples çoğul olduğu için birden fazla elma kastedilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın); bir kadından söz ederken kullanılır."
+          },
+          {
+            "term": "bought",
+            "description": "aldı, satın aldı; buy fiilinin geçmiş hâli."
+          },
+          {
+            "term": "some",
+            "description": "biraz, birkaç; sayıyı belirtmez."
+          },
+          {
+            "term": "apples",
+            "description": "elmalar; apple kelimesinin çoğulu. Türkçede 'biraz elma' diye tekil söylenir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She bought some apples.",
+        "tr": "Biraz elma aldı.",
+        "context": "Bir kadının aldığı meyveden söz ediyorsun; tam sayı önemli değil."
+      },
+      {
+        "id": 2,
+        "en": "He bought some oranges.",
+        "tr": "Biraz portakal aldı.",
+        "context": "Bir erkeğin sayısını söylemeden meyve aldığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She bought some apples and bananas.",
+        "tr": "Biraz elma ve muz aldı.",
+        "context": "Bir kadının aldığı meyveleri sayı vermeden anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She did not buy any apples.",
+        "tr": "Hiç elma almadı.",
+        "context": "Bir kadının alışverişi hakkındaki bir düşünceyi düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did she buy some apples?",
+        "tr": "Biraz elma aldı mı?",
+        "context": "Bir kadının elma alıp almadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We need some apples for dessert.",
+        "tr": "Tatlı için biraz elmaya ihtiyacımız var.",
+        "context": "Yanındakilerle tatlı için eksikleri konuşuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Some apples were fresh.",
+        "tr": "Elmaların bazıları tazeydi.",
+        "context": "Bir grup elmanın bir kısmından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She put some apples in the basket.",
+        "tr": "Sepete biraz elma koydu.",
+        "context": "Bir kadının elmaları nereye koyduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The store sold some apples this morning.",
+        "tr": "Market bu sabah biraz elma sattı.",
+        "context": "Bir dükkânın sabahki satışını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She bought six apples, not just some apples.",
+        "tr": "Biraz elma değil, altı elma aldı.",
+        "context": "Bir kadının aldığı elmaların sayısını açıkça belirtiyorsun."
+      }
+    ]
+  }
+}

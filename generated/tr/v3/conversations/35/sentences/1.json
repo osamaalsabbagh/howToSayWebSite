@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Oh no, the bus just left!",
+    "tr": "Olamaz, otobüs az önce gitti!",
+    "context": "Arkadaşınla durağa vardığınızda otobüsün kalktığını görüp şaşırıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh no",
+        "tr": "Olamaz",
+        "context": "Kötü bir sürprize şaşırıp üzüldüğünü kısaca gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bir ünlemdir, zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "of, şaşkınlık ünlemi"
+          },
+          {
+            "term": "no",
+            "description": "hayır; burada üzüntü"
+          }
+        ]
+      },
+      {
+        "sentence": "the bus just left",
+        "tr": "otobüs az önce gitti!",
+        "context": "Şaşırmanın sebebini, birkaç saniye önce olan bir şeyi söylüyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "left geçmiş zamandır, just ise ayrılmanın kısa bir an önce olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir"
+          },
+          {
+            "term": "bus",
+            "description": "otobüs"
+          },
+          {
+            "term": "just",
+            "description": "az önce, demin"
+          },
+          {
+            "term": "left",
+            "description": "gitti, kalktı"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Oh no, the train just left",
+        "tr": "Olamaz, tren az önce gitti!",
+        "context": "Treni kıl payı kaçırdın."
+      },
+      {
+        "id": 2,
+        "en": "The meeting just started",
+        "tr": "Toplantı az önce başladı.",
+        "context": "Bir şeyin birkaç dakika önce başladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She just called me",
+        "tr": "Az önce beni aradı.",
+        "context": "Bir kadının çok kısa süre önce seni aradığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Oh no, I forgot my keys",
+        "tr": "Olamaz, anahtarlarımı unuttum!",
+        "context": "Birden bir sorun fark ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The shop just closed",
+        "tr": "Dükkân az önce kapandı.",
+        "context": "Kapanıştan hemen sonra vardın."
+      },
+      {
+        "id": 6,
+        "en": "He just arrived",
+        "tr": "Az önce geldi.",
+        "context": "Bir erkeğin çok kısa süre önce vardığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Oh no, the coffee spilled",
+        "tr": "Olamaz, kahve döküldü!",
+        "context": "Birden bir kaza oluyor."
+      },
+      {
+        "id": 8,
+        "en": "The class just ended",
+        "tr": "Ders az önce bitti.",
+        "context": "Bir şeyin birkaç dakika önce sona erdiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They just left the office",
+        "tr": "Az önce ofisten çıktılar.",
+        "context": "Birkaç kişinin çok kısa süre önce ayrıldığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Oh no, we missed the bus",
+        "tr": "Olamaz, otobüsü kaçırdık!",
+        "context": "Arkadaşınla otobüse yetişemediniz."
+      }
+    ]
+  }
+}

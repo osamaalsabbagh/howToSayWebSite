@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2801,
+  "sentence": {
+    "en": "They have taken the keys.",
+    "tr": "Anahtarları aldılar.",
+    "context": "Anahtarlar yerinde yok; onları bir grubun aldığını söylüyorsun. İngilizcede bu, ne zaman olduğu söylenmeden, bugünkü durumu anlatan bir söyleyişle kurulur.",
+    "sourceWord": "take",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "They have taken the keys.",
+        "tr": "Anahtarları aldılar.",
+        "context": "Anahtarların alındığını ve bu yüzden şu an yerinde olmadığını anlatmak için kullanılır.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "have taken, geçmişte olan bir işin sonucunun şimdi önemli olduğunu gösterir: anahtarlar şu an yok. taken, take fiilinin have ile kullanılan hâlidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "They",
+            "description": "onlar; bir grup insan."
+          },
+          {
+            "term": "have",
+            "description": "yardımcı kelime; burada 'sahip olmak' anlamında değildir, taken ile birlikte sonucu şimdiye bağlar."
+          },
+          {
+            "term": "taken",
+            "description": "almışlar; take fiilinin have ile kullanılan hâli."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli anahtarları gösterir."
+          },
+          {
+            "term": "keys",
+            "description": "anahtarlar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "They have taken the keys.",
+        "tr": "Anahtarları aldılar.",
+        "context": "Anahtarların neden yerinde olmadığını açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She has taken my notebook.",
+        "tr": "Defterimi aldı.",
+        "context": "Defterin artık sende değil; bir kadının aldığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He has taken the car today.",
+        "tr": "Bugün arabayı aldı.",
+        "context": "Bir erkeğin arabayı götürdüğünü, arabanın yerinde olmadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have taken the wrong road.",
+        "tr": "Yanlış yola girdik.",
+        "context": "Yanındakilerle yolda bir hata yaptığınızı fark ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The children have taken the ball outside.",
+        "tr": "Çocuklar topu dışarı çıkardı.",
+        "context": "Topun neden içeride olmadığını açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Someone has taken my seat.",
+        "tr": "Biri yerimi aldı.",
+        "context": "Yerinin dolu olduğunu fark ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They have taken all the chairs.",
+        "tr": "Bütün sandalyeleri aldılar.",
+        "context": "Bir grup yüzünden ortada sandalye kalmadığını görüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have taken the medicine.",
+        "tr": "İlacı aldım.",
+        "context": "Biri ilacını sorduğunda cevap veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Have they taken the keys?",
+        "tr": "Anahtarları aldılar mı?",
+        "context": "Anahtarların bir grup tarafından götürülüp götürülmediğini merak ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They have not taken the bags yet.",
+        "tr": "Çantaları henüz almadılar.",
+        "context": "Çantaların hâlâ yerinde durduğunu söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Days later, the lion was caught in a hunter’s net.",
+    "tr": "Günler sonra aslan bir avcının ağına yakalandı.",
+    "context": "Bir süre sonra olan, ilk sahneyle doğrudan bağlantısı olmayan bir olay."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Days later",
+        "tr": "Günler sonra",
+        "context": "Hikâyeyi daha sonraki bir zamana taşır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Ayrı bir fiili olmayan bir zaman ifadesidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Days",
+            "description": "Günler."
+          },
+          {
+            "term": "later",
+            "description": "Sonra, daha sonra."
+          }
+        ]
+      },
+      {
+        "sentence": "the lion was caught in a hunter’s net.",
+        "tr": "aslan bir avcının ağına yakalandı.",
+        "context": "Aslanın yeni bir belaya düşmesini anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman (edilgen yapı)",
+          "tenseEn": "Past Simple",
+          "reason": "was caught, eylemi aslanın yapmadığını, eylemin geçmişte ona yapıldığını gösterir (edilgen yapı)."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "Bilinen aslanı gösteren kelime."
+          },
+          {
+            "term": "lion",
+            "description": "Aslan."
+          },
+          {
+            "term": "was",
+            "description": "İdi; edilgen yapıda geçmişi gösterir."
+          },
+          {
+            "term": "caught",
+            "description": "Yakalandı."
+          },
+          {
+            "term": "in",
+            "description": "-de, içinde."
+          },
+          {
+            "term": "a",
+            "description": "Belirsiz bir şeyi gösteren kelime; “bir”."
+          },
+          {
+            "term": "hunter",
+            "description": "Avcı."
+          },
+          {
+            "term": "s",
+            "description": "İyelik eki (’s): ağın avcıya ait olduğunu gösterir; “-nın”."
+          },
+          {
+            "term": "net",
+            "description": "Ağ."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He begged for another chance.",
+        "tr": "Başka bir şans için yalvardı.",
+        "context": "Biri merhamet ya da izin isterken söylenir; yalvaran erkek."
+      },
+      {
+        "id": 2,
+        "en": "Please let me explain the problem.",
+        "tr": "Lütfen sorunu açıklamama izin ver.",
+        "context": "Açıklama yapmadan önce kibar bir rica."
+      },
+      {
+        "id": 3,
+        "en": "Maybe I can help you tomorrow.",
+        "tr": "Belki yarın sana yardım edebilirim.",
+        "context": "Gelecekte yardım için olası bir söz."
+      },
+      {
+        "id": 4,
+        "en": "She laughed at the strange idea.",
+        "tr": "Tuhaf fikre güldü.",
+        "context": "Bir fikri ciddiye almamayı anlatır; gülen kadın."
+      },
+      {
+        "id": 5,
+        "en": "He decided to leave early.",
+        "tr": "Erken ayrılmaya karar verdi.",
+        "context": "Düşündükten sonra verilen bir kararı anlatır; karar veren erkek."
+      },
+      {
+        "id": 6,
+        "en": "The door became harder to open.",
+        "tr": "Kapı daha zor açılır oldu.",
+        "context": "Durumun daha zora dönüştüğünü anlatır; kapı açılmakta zorlanıyor."
+      },
+      {
+        "id": 7,
+        "en": "They heard cries for help.",
+        "tr": "Yardım çığlıkları duydular.",
+        "context": "Birinin imdat çağrısını duymayı anlatır."
+      },
+      {
+        "id": 8,
+        "en": "She hurried to answer the call.",
+        "tr": "Aramaya cevap vermek için acele etti.",
+        "context": "Gecikmeden yapılan hızlı bir eylemi anlatır; acele eden kadın."
+      },
+      {
+        "id": 9,
+        "en": "He kept working until the job was done.",
+        "tr": "İş bitene kadar çalışmaya devam etti.",
+        "context": "Sonuç alınana kadar devam etmeyi anlatır; çalışan erkek."
+      },
+      {
+        "id": 10,
+        "en": "Even a small act can change everything.",
+        "tr": "Küçük bir davranış bile her şeyi değiştirebilir.",
+        "context": "Bir olaydan ders çıkarırken söylenir."
+      }
+    ]
+  }
+}

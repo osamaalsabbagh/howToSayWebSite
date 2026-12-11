@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3030,
+  "sentence": {
+    "en": "She woke up late.",
+    "tr": "Geç uyandı.",
+    "context": "Bir kadının geç vakitte gözünü açtığını anlat.",
+    "sourceWord": "wake",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She woke up late.",
+        "tr": "Geç uyandı.",
+        "context": "Bir kadının olması gerekenden geç uyandığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "woke, wake fiilinin düzensiz geçmiş halidir ve uyanmanın geçmişte olduğunu gösterir. İngilizcede she yalnızca kadın için kullanılır; Türkçede o herkes içindir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız için."
+          },
+          {
+            "term": "woke",
+            "description": "uyandı; wake fiilinin geçmiş hali, up ile birlikte."
+          },
+          {
+            "term": "up",
+            "description": "woke ile birlikte 'uyanmak' anlamını tamamlar."
+          },
+          {
+            "term": "late",
+            "description": "geç."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She woke up late.",
+        "tr": "Geç uyandı.",
+        "context": "Bir kadının geç uyandığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He woke up late.",
+        "tr": "Geç uyandı.",
+        "context": "Bir erkekten söz ediyorsun; uyanması gecikti."
+      },
+      {
+        "id": 3,
+        "en": "She woke up early.",
+        "tr": "Erken uyandı.",
+        "context": "Bir kadının uyanma saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She did not wake up late.",
+        "tr": "Geç uyanmadı.",
+        "context": "Bir kadının geç uyandığı düşüncesini düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did she wake up late?",
+        "tr": "Geç uyandı mı?",
+        "context": "Bir kadının uyanma saatini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She wakes up late on Sundays.",
+        "tr": "Pazarları geç uyanır.",
+        "context": "Bir kadının haftalık alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She will wake up late tomorrow.",
+        "tr": "Yarın geç uyanacak.",
+        "context": "Bir kadının ileride ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She woke up late for work.",
+        "tr": "İş için geç uyandı.",
+        "context": "Bir kadının neye göre geç uyandığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She woke up late because her alarm did not ring.",
+        "tr": "Alarmı çalmadığı için geç uyandı.",
+        "context": "Bir kadının geç uyanmasının sebebini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "When she woke up late, she missed the bus.",
+        "tr": "Geç uyanınca otobüsü kaçırdı.",
+        "context": "Bir kadının geç uyanmasının sonucunu anlatıyorsun."
+      }
+    ]
+  }
+}

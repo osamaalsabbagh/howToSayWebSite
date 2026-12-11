@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1251,
+  "sentence": {
+    "en": "Is anyone in here?",
+    "tr": "İçeride kimse var mı?",
+    "context": "Karanlık bir odaya girdin; zaten içindesin ve bu odada başka biri olup olmadığını seslen."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is anyone in here",
+        "tr": "İçeride kimse var mı",
+        "context": "İçinde bulunduğun yerde başka biri olup olmadığını anlamak için seslenirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru Is ile başlar, sonra kişi (anyone) gelir. Anyone, soru cümlelerinde 'kimse, biri' anlamında kullanılır; in here ise 'burada, bu içeride' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "be fiilinin biçimi; burada soruyu kurar."
+          },
+          {
+            "term": "anyone",
+            "description": "kimse, herhangi biri; soru ve olumsuz cümlelerde kullanılır."
+          },
+          {
+            "term": "in",
+            "description": "içinde."
+          },
+          {
+            "term": "here",
+            "description": "burada; in here birlikte 'bu kapalı yerin içinde' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is anyone home?",
+        "tr": "Evde kimse var mı?",
+        "context": "Bir eve girerken ya da kapıyı çalarken sesleniyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is anyone in the room?",
+        "tr": "Odada kimse var mı?",
+        "context": "Bir odada birinin olup olmadığını kontrol ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is anybody here?",
+        "tr": "Burada kimse var mı?",
+        "context": "Bir yere girip başka biri olup olmadığını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I think someone is in here.",
+        "tr": "Sanırım burada biri var.",
+        "context": "Bir ses duydun ya da bir hareket fark ettin."
+      },
+      {
+        "id": 5,
+        "en": "There is no one in here.",
+        "tr": "Burada kimse yok.",
+        "context": "İçeride başka birinin olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you in here?",
+        "tr": "Burada mısın?",
+        "context": "Aradığın belli bir kişiye içeriye doğru sesleniyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is anyone using this room?",
+        "tr": "Bu odayı kimse kullanıyor mu?",
+        "context": "Bir odaya girmeden önce boş olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Someone is in the office.",
+        "tr": "Ofiste biri var.",
+        "context": "Ofiste birinin bulunduğunu haber veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Is anyone available right now?",
+        "tr": "Şu anda müsait olan biri var mı?",
+        "context": "Yardım isteyecek birini arıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please answer if you are in here.",
+        "tr": "Buradaysan lütfen cevap ver.",
+        "context": "Bulamadığın birine içeriye doğru sesleniyorsun."
+      }
+    ]
+  }
+}

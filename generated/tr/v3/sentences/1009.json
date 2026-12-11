@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1009,
+  "sentence": {
+    "en": "Do you have a recommendation?",
+    "tr": "Bir tavsiyeniz var mı?",
+    "context": "Restoranda menüden ne seçeceğine karar veremiyorsun; garsona kibarca bir önerisi olup olmadığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you have a recommendation",
+        "tr": "Bir tavsiyeniz var mı",
+        "context": "Ne seçeceğine karar veremediğinde birinden öneri istemek için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Do, have ile soru kurar; Türkçede karşılığı yoktur. have burada sahip olmak demektir; Türkçede var mı diye sorulur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "yardımcı kelime; soruyu kurar, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen ya da siz; karşındaki kişi."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada Türkçedeki var gibi."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir öneri."
+          },
+          {
+            "term": "recommendation",
+            "description": "tavsiye, öneri."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you have a restaurant recommendation?",
+        "tr": "Bir restoran tavsiyen var mı?",
+        "context": "Yemek yiyecek bir yer arıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you have a hotel recommendation?",
+        "tr": "Bir otel tavsiyen var mı?",
+        "context": "Kalacak bir yer arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can you recommend a good place?",
+        "tr": "İyi bir yer tavsiye edebilir misin?",
+        "context": "Bir arkadaşından gidilecek bir yer için fikir istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you know a good cafe?",
+        "tr": "İyi bir kafe biliyor musun?",
+        "context": "Oturup bir şeyler içecek bir yer arıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I need a recommendation.",
+        "tr": "Bir tavsiyeye ihtiyacım var.",
+        "context": "Karar vermekte zorlanıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have a book recommendation?",
+        "tr": "Bir kitap tavsiyen var mı?",
+        "context": "Okuyacak yeni bir şey arıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you have any advice?",
+        "tr": "Bir öğüdün var mı?",
+        "context": "Zor bir durumdasın ve birinin fikrini almak istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you have a recommendation for a quiet place to read?",
+        "tr": "Okumak için sessiz bir yer tavsiyen var mı?",
+        "context": "Rahatça kitap okuyabileceğin bir yer arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you recommend this place?",
+        "tr": "Burayı tavsiye eder misin?",
+        "context": "Bir mekâna gitmeden önce oraya gitmiş bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can you suggest something good?",
+        "tr": "İyi bir şey önerebilir misin?",
+        "context": "Seçenekler arasında kararsız kaldın."
+      }
+    ]
+  }
+}

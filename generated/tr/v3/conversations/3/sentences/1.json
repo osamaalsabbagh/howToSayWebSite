@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi! I saw a sign about a new fitness activity. Is this the right place?",
+    "tr": "Selam! Yeni bir spor etkinliğiyle ilgili bir tabela gördüm. Doğru yer burası mı?",
+    "context": "Bir spor merkezine girip görevli kadına samimi bir selamla, gördüğün ilanın yerini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi!",
+        "tr": "Selam!",
+        "context": "Konuşmayı kısa ve samimi bir selamla başlatıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir selamdır, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam; kısa ve samimi"
+          }
+        ]
+      },
+      {
+        "sentence": "I saw a sign about a new fitness activity.",
+        "tr": "Yeni bir spor etkinliğiyle ilgili bir tabela gördüm.",
+        "context": "Buraya gelmeden önce dışarıda asılı bir yazı fark ettin ve bunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Tabelayı görmek sorudan önce olup bittiği için geçmiş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "saw",
+            "description": "gördüm"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "sign",
+            "description": "tabela, levha"
+          },
+          {
+            "term": "about",
+            "description": "hakkında, ile ilgili"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "new",
+            "description": "yeni"
+          },
+          {
+            "term": "fitness",
+            "description": "spor, formda olma"
+          },
+          {
+            "term": "activity",
+            "description": "etkinlik"
+          }
+        ]
+      },
+      {
+        "sentence": "Is this the right place?",
+        "tr": "Doğru yer burası mı?",
+        "context": "Bulunduğun yerin aradığın yer olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bulunulan yerin şu anki durumunu sorduğu için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "-mi; olmak, soruyu başlatır"
+          },
+          {
+            "term": "this",
+            "description": "bu, burası"
+          },
+          {
+            "term": "the",
+            "description": "belli olan yeri gösterir"
+          },
+          {
+            "term": "right",
+            "description": "doğru"
+          },
+          {
+            "term": "place",
+            "description": "yer"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi! I saw a notice about a yoga class. Is this the right room?",
+        "tr": "Selam! Yoga dersiyle ilgili bir duyuru gördüm. Doğru salon burası mı?",
+        "context": "Yeni bir etkinliğin yapıldığı yere varınca soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I saw a sign about a music lesson.",
+        "tr": "Müzik dersiyle ilgili bir tabela gördüm.",
+        "context": "Oraya neden geldiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is this the right place for the meeting?",
+        "tr": "Toplantı için doğru yer burası mı?",
+        "context": "Bir toplantının yerini kontrol ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hi! I saw a poster about a cooking class.",
+        "tr": "Selam! Yemek kursuyla ilgili bir afiş gördüm.",
+        "context": "Resepsiyondaki görevliyle samimi bir şekilde konuşmaya başlıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I saw a sign outside the building.",
+        "tr": "Binanın dışında bir tabela gördüm.",
+        "context": "İçeri girmene sebep olan bilgiyi nerede gördüğünü söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is this the right place to register?",
+        "tr": "Kayıt için doğru yer burası mı?",
+        "context": "Nerede kaydolunacağını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I saw a new fitness activity online.",
+        "tr": "İnternette yeni bir spor etkinliği gördüm.",
+        "context": "Etkinliği internetteki bir ilandan öğrendiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Hi! Is this the right place for beginners?",
+        "tr": "Selam! Yeni başlayanlar için doğru yer burası mı?",
+        "context": "Buranın senin seviyene uygun olup olmadığını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I saw an ad about a dance class.",
+        "tr": "Dans dersiyle ilgili bir reklam gördüm.",
+        "context": "Etkinliğe neden ilgi duyduğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is this the right place to ask about the class?",
+        "tr": "Dersi sormak için doğru yer burası mı?",
+        "context": "Doğru kişiyle konuşup konuşmadığından emin olmak istiyorsun."
+      }
+    ]
+  }
+}

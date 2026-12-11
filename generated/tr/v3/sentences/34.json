@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 34,
+  "sentence": {
+    "en": "If you need my help, please let me know.",
+    "tr": "Yardımıma ihtiyacın olursa, lütfen bana haber ver.",
+    "context": "Kibarca yardım teklif et."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "If you need my help",
+        "tr": "Yardımıma ihtiyacın olursa",
+        "context": "Teklifin hangi durumda geçerli olduğunu, yani bir koşulu belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "If bir koşul açar. Olay ileride olabilir ama İngilizcede burada will kullanılmaz, fiil yalın gelir: you need."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "eğer, -sa/-se; bir koşul başlatır."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuştuğun kişi. Türkçede düşer ama İngilizcede söylenmek zorundadır."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyaç duymak, -e ihtiyacı olmak."
+          },
+          {
+            "term": "my",
+            "description": "benim; bir şeyin konuşana ait olduğunu gösterir."
+          },
+          {
+            "term": "help",
+            "description": "yardım."
+          }
+        ]
+      },
+      {
+        "sentence": "please let me know",
+        "tr": "lütfen bana haber ver",
+        "context": "Koşul gerçekleşirse karşındakinden ne yapmasını istediğini söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir ricadır: fiil öznesiz ve yalın gelir, please onu kibar yapar. let me know kalıbı 'bana haber ver' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "lütfen; ricayı kibar yapar."
+          },
+          {
+            "term": "let",
+            "description": "izin vermek; burada me know ile birlikte 'haber ver' kalıbını kurar."
+          },
+          {
+            "term": "me",
+            "description": "bana, beni; konuşan kişinin kendisi."
+          },
+          {
+            "term": "know",
+            "description": "bilmek; burada 'haberdar olmak'."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "If you need more time, please tell me.",
+        "tr": "Daha fazla zamana ihtiyacın olursa, lütfen bana söyle.",
+        "context": "Bir arkadaşına işi bitirmesi için süre tanıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "If you need a ride, please call me.",
+        "tr": "Bir yere gitmek için araca ihtiyacın olursa, lütfen beni ara.",
+        "context": "Arabası olmayan bir arkadaşına ulaşım konusunda yardım teklif ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "If you have a question, please ask me.",
+        "tr": "Sormak istediğin bir şey olursa, lütfen bana sor.",
+        "context": "Yeni gelen bir arkadaşına bir konuyu anlattın."
+      },
+      {
+        "id": 4,
+        "en": "If you feel sick, please stay home.",
+        "tr": "Kendini hasta hissedersen, lütfen evde kal.",
+        "context": "Bir iş arkadaşına sağlığıyla ilgili öğüt veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "If you need the address, please message me.",
+        "tr": "Adrese ihtiyacın olursa, lütfen bana mesaj at.",
+        "context": "Bir arkadaşını evine davet ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "If you want coffee, please say so.",
+        "tr": "Kahve istersen, lütfen söyle.",
+        "context": "Evine gelen arkadaşına içecek teklif ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "If you need help with the form, please ask.",
+        "tr": "Formla ilgili yardıma ihtiyacın olursa, lütfen sor.",
+        "context": "Bir arkadaşın başvuru kâğıdını dolduruyor."
+      },
+      {
+        "id": 8,
+        "en": "If you arrive early, please wait inside.",
+        "tr": "Erken gelirsen, lütfen içeride bekle.",
+        "context": "Buluşacağın arkadaşına önceden bilgi veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If you need anything, please let me know.",
+        "tr": "Bir şeye ihtiyacın olursa, lütfen bana haber ver.",
+        "context": "Yeni taşınan bir arkadaşına genel bir destek teklif ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If you are busy, please send a short message.",
+        "tr": "Meşgul olursan, lütfen kısa bir mesaj gönder.",
+        "context": "Bir arkadaşından bir konuda dönüş bekliyorsun."
+      }
+    ]
+  }
+}

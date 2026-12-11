@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 1815,
+  "sentence": {
+    "en": "I am very hungry. Let us eat something.",
+    "tr": "Çok açım. Hadi bir şey yiyelim.",
+    "context": "Çok aç olduğunu söyle ve yanındakilere birlikte bir şey yemeyi sade, ders kitabındaki gibi bir dille öner.",
+    "sourceWord": "hungry",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am very hungry.",
+        "tr": "Çok açım.",
+        "context": "Çok aç olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki durum anlatıldığı için am kullanılır; I ile is yerine am gelir. Türkçede de 'açım' denir; İngilizcede I am hungry diye üç kelimeyle söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "am",
+            "description": "-im; I ile birlikte durum bildirir."
+          },
+          {
+            "term": "very",
+            "description": "çok."
+          },
+          {
+            "term": "hungry",
+            "description": "aç; yemeğe ihtiyacı olan."
+          }
+        ]
+      },
+      {
+        "sentence": "Let us eat something.",
+        "tr": "Hadi bir şey yiyelim.",
+        "context": "Yanındakilere birlikte bir şey yemeyi önerir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us birlikte bir şey yapmayı önermek için kullanılır ve 'hadi ... -elim' demektir; ardından fiil yalın hâliyle (eat) gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "bırak; us ile birlikte 'hadi' anlamında öneri yapar."
+          },
+          {
+            "term": "us",
+            "description": "bizi; konuşanı ve yanındakileri gösterir."
+          },
+          {
+            "term": "eat",
+            "description": "yemek."
+          },
+          {
+            "term": "something",
+            "description": "bir şey; ne olduğu belli olmayan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am hungry. Let us make dinner.",
+        "tr": "Acıktım. Hadi akşam yemeği yapalım.",
+        "context": "Aç olduğunu söylüyor ve yanındakilere yemek hazırlamayı öneriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "We are hungry. Let us order food.",
+        "tr": "Acıktık. Hadi yemek sipariş edelim.",
+        "context": "Arkadaşlarınla aç olduğunuzu söylüyor ve dışarıdan yemek istemeyi öneriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am thirsty. Let us drink water.",
+        "tr": "Susadım. Hadi su içelim.",
+        "context": "Susadığını söylüyor ve birlikte su içmeyi öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is hungry after the long walk and wants something warm to eat.",
+        "tr": "Uzun yürüyüşten sonra acıktı ve sıcak bir şey yemek istiyor.",
+        "context": "Bir kadından söz ediyorsun; yürüyüşten sonraki hâlini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Let us eat before the meeting.",
+        "tr": "Hadi toplantıdan önce yemek yiyelim.",
+        "context": "Yanındakilere toplantı öncesi için bir öneride bulunuyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am very tired. Let us rest.",
+        "tr": "Çok yoruldum. Hadi dinlenelim.",
+        "context": "Çok yorgun olduğunu söylüyor ve mola vermeyi öneriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Let us find a restaurant.",
+        "tr": "Hadi bir restoran bulalım.",
+        "context": "Yanındakilere yemek yiyecek bir yer aramayı öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need food because I am hungry.",
+        "tr": "Acıktığım için yemeğe ihtiyacım var.",
+        "context": "Neden yemek istediğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Let us eat something light.",
+        "tr": "Hadi hafif bir şey yiyelim.",
+        "context": "Yanındakilere ağır olmayan bir yemek öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am very hungry after work.",
+        "tr": "İşten sonra çok açım.",
+        "context": "İş bitince ne kadar aç olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

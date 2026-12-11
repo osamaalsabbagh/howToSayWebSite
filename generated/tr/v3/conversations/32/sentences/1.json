@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "I feel bored in this place. I stay at home all day.",
+    "tr": "Burada sıkılıyorum. Bütün gün evde kalıyorum.",
+    "context": "Michael'a, her gün evden çıkmadığın için bu yerde canının sıkıldığını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I feel bored in this place.",
+        "tr": "Burada sıkılıyorum.",
+        "context": "Yaşadığın bu yerde şu sıralar canının sıkıldığını söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "feel, konuşanın şu anki duygusunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben, konuşan kişi"
+          },
+          {
+            "term": "feel",
+            "description": "hissetmek"
+          },
+          {
+            "term": "bored",
+            "description": "sıkılmış, canı sıkkın"
+          },
+          {
+            "term": "in",
+            "description": "-de, içinde"
+          },
+          {
+            "term": "this",
+            "description": "bu, yakındaki ya da şu anki"
+          },
+          {
+            "term": "place",
+            "description": "yer"
+          }
+        ]
+      },
+      {
+        "sentence": "I stay at home all day.",
+        "tr": "Bütün gün evde kalıyorum.",
+        "context": "Sıkılmanın sebebini, her gün sabahtan akşama evden çıkmamanı açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "stay, tekrar eden bir alışkanlığı ya da durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben, konuşan kişi"
+          },
+          {
+            "term": "stay",
+            "description": "kalmak"
+          },
+          {
+            "term": "at",
+            "description": "-de"
+          },
+          {
+            "term": "home",
+            "description": "ev"
+          },
+          {
+            "term": "all",
+            "description": "bütün"
+          },
+          {
+            "term": "day",
+            "description": "gün"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I feel bored at home.",
+        "tr": "Evde sıkılıyorum.",
+        "context": "Evde kalmaktan canının sıkıldığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I stay inside all day.",
+        "tr": "Bütün gün içeride kalıyorum.",
+        "context": "Hiç dışarı çıkmadığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This place feels boring.",
+        "tr": "Burası sıkıcı geliyor.",
+        "context": "Bir yerden keyif almadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She feels bored in the village.",
+        "tr": "Köyde sıkılıyor.",
+        "context": "Bir kadının bulunduğu yerden sıkıldığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I stay at home when it rains.",
+        "tr": "Yağmur yağınca evde kalırım.",
+        "context": "Kötü havadaki alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "All day at home makes me tired.",
+        "tr": "Bütün gün evde olmak beni yoruyor.",
+        "context": "Tekdüze günlerden bıktığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I feel bored without friends.",
+        "tr": "Arkadaşsız sıkılıyorum.",
+        "context": "İnsanlarla görüşmeye ihtiyacın var."
+      },
+      {
+        "id": 8,
+        "en": "We stay at home on Sundays.",
+        "tr": "Pazar günleri evde kalırız.",
+        "context": "Haftalık bir alışkanlığınızı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This place is too quiet for me.",
+        "tr": "Burası benim için fazla sessiz.",
+        "context": "Bir yerin sana uymadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I need to go out because I feel bored.",
+        "tr": "Sıkıldığım için dışarı çıkmam lazım.",
+        "context": "Ortam değiştirmeye ihtiyacın var."
+      }
+    ]
+  }
+}

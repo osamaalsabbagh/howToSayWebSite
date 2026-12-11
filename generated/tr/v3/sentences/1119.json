@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 1119,
+  "sentence": {
+    "en": "We had a quiz in class today, and the final exam is next week.",
+    "tr": "Derste bugün bir yoklama sınavımız vardı, final sınavı da gelecek hafta.",
+    "context": "Bir arkadaşına okuldaki sınav takvimini anlat: bugünkü, öğretmenin derste yaptığı birkaç soruluk yoklamaydı."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We had a quiz in class today",
+        "tr": "Derste bugün bir yoklama sınavımız vardı",
+        "context": "Bugün derste yapılan kısa bir sınavı anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Sınav bugün yapıldı ve bitti; bu yüzden have fiilinin geçmiş hâli had kullanılır. today genelde cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz; sen ve sınıf arkadaşların."
+          },
+          {
+            "term": "had",
+            "description": "vardı; have fiilinin geçmiş hâli, burada 'sınavımız vardı'."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir sınav olduğunu gösterir."
+          },
+          {
+            "term": "quiz",
+            "description": "kısa sınav, küçük yoklama."
+          },
+          {
+            "term": "in",
+            "description": "-de; yeri gösterir."
+          },
+          {
+            "term": "class",
+            "description": "sınıf, ders."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      },
+      {
+        "sentence": "and the final exam is next week",
+        "tr": "final sınavı da gelecek hafta",
+        "context": "Yaklaşan final sınavının ne zaman olduğunu ekler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Sınavın tarihi şimdiden belli olduğu için is kullanılır; Türkçede 'gelecek hafta' demek yeter. and iki bilgiyi birbirine bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; burada Türkçedeki 'da' gibi iki bilgiyi bağlar."
+          },
+          {
+            "term": "the",
+            "description": "belli, bilinen sınavı gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "final",
+            "description": "son, final."
+          },
+          {
+            "term": "exam",
+            "description": "sınav."
+          },
+          {
+            "term": "is",
+            "description": "sınavı zamanına bağlar; Türkçede söylenmez."
+          },
+          {
+            "term": "next",
+            "description": "gelecek, önümüzdeki."
+          },
+          {
+            "term": "week",
+            "description": "hafta."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "We had a test today.",
+        "tr": "Bugün sınavımız vardı.",
+        "context": "Bir arkadaşına okulda bugün olanı anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The exam is next Monday.",
+        "tr": "Sınav gelecek pazartesi.",
+        "context": "Bir arkadaşına sınavın gününü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We had a quiz in math class.",
+        "tr": "Matematik dersinde kısa bir sınavımız vardı.",
+        "context": "Bir arkadaşına bir derste olanı anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The final test is next week.",
+        "tr": "Son sınav gelecek hafta.",
+        "context": "Bir arkadaşına sınav tarihini hatırlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We had a short quiz after the lesson.",
+        "tr": "Dersten sonra kısa bir sınavımız vardı.",
+        "context": "Sınıfta olanları anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The science exam is tomorrow.",
+        "tr": "Fen sınavı yarın.",
+        "context": "Bir arkadaşına yaklaşan sınavı söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We had homework today, and the test is Friday.",
+        "tr": "Bugün ödevimiz vardı, sınav da cuma günü.",
+        "context": "Bir arkadaşına okuldaki işleri anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Our final exam is in June.",
+        "tr": "Final sınavımız haziranda.",
+        "context": "Bir arkadaşına sınavın ayını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We had a reading quiz in class.",
+        "tr": "Sınıfta kısa bir okuma sınavımız vardı.",
+        "context": "Bir arkadaşına sınavın türünü anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The next quiz is on Wednesday.",
+        "tr": "Sonraki kısa sınav çarşamba günü.",
+        "context": "Öğrencilere bir sonraki sınavın gününü duyuruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is a great question. The answer depends on context.",
+    "tr": "Bu harika bir soru. Cevap bağlama göre değişir.",
+    "context": "Öğretmensin; erkek öğrencinin az önce sorduğu soruyu çok beğendiğini söylüyor ve cevabın duruma bağlı olduğunu açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is a great question.",
+        "tr": "Bu harika bir soru.",
+        "context": "Öğrencinin sorduğu soruyu çok beğendiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, soruyu konuşma anında harika olarak niteler."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "bu; öğrencinin sorusunu gösterir"
+          },
+          {
+            "term": "is",
+            "description": "gösterilen şeyi niteliğe bağlar"
+          },
+          {
+            "term": "a",
+            "description": "tekil isimden önce bir"
+          },
+          {
+            "term": "great",
+            "description": "harika, mükemmel"
+          },
+          {
+            "term": "question",
+            "description": "soru"
+          }
+        ]
+      },
+      {
+        "sentence": "The answer depends on context.",
+        "tr": "Cevap bağlama göre değişir.",
+        "context": "Cevabın, kullanıldığı ortama bağlı olduğunu genel bir gerçek olarak söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, genel bir gerçeği anlatır: cevap bağlama göre değişir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "sorunun belli cevabını gösterir"
+          },
+          {
+            "term": "answer",
+            "description": "cevap"
+          },
+          {
+            "term": "depends",
+            "description": "bağlıdır, -e göre değişir"
+          },
+          {
+            "term": "on",
+            "description": "depends ile neye bağlı olduğunu gösterir"
+          },
+          {
+            "term": "context",
+            "description": "bağlam, anlamı belirleyen ortam"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is a good question. The answer depends on the situation.",
+        "tr": "Bu iyi bir soru. Cevap duruma göre değişir.",
+        "context": "Tek bir sabit cevap olmadığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That is an important question. The answer depends on the rules.",
+        "tr": "Bu önemli bir soru. Cevap kurallara göre değişir.",
+        "context": "Cevabı kuralların belirlediğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "That is a useful question. The answer depends on your goal.",
+        "tr": "Bu faydalı bir soru. Cevap amacına göre değişir.",
+        "context": "Karşındakinin az önce sorduğu soruya karşılık veriyor, cevabı onun ne istediğine bağlıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "That is a great question. The price depends on the size.",
+        "tr": "Bu harika bir soru. Fiyat boyuta göre değişir.",
+        "context": "Fiyatın neden farklı olduğunu açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is a fair question. The time depends on traffic.",
+        "tr": "Bu yerinde bir soru. Süre trafiğe göre değişir.",
+        "context": "Karşındakinin az önce sorduğu sorunun sorulmakta çok haklı olduğunu söylüyor, yola göre değişen bir süreyi tahmin ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "That is a smart question. The meaning depends on context.",
+        "tr": "Bu akıllıca bir soru. Anlam bağlama göre değişir.",
+        "context": "Karşındakinin az önce sorduğu soruya karşılık veriyor, bir kelimenin kullanımına göre farklı anlaşılabileceğini açıklıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That is a hard question. The answer depends on the details.",
+        "tr": "Bu zor bir soru. Cevap ayrıntılara göre değişir.",
+        "context": "Karşındakinin az önce sorduğu soruya karşılık veriyor, cevap için daha fazla bilgi gerektiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "That is a clear question. The answer depends on the example.",
+        "tr": "Bu açık bir soru. Cevap örneğe göre değişir.",
+        "context": "Karşındakinin az önce sorduğu soruya karşılık veriyor, belli bir örnek gerektiren bir açıklama yapıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "That is a great question. The choice depends on your needs.",
+        "tr": "Bu harika bir soru. Seçim ihtiyaçlarına göre değişir.",
+        "context": "Birine uygun seçimi yapmasında yardım ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "That is a good question. The result depends on practice.",
+        "tr": "Bu iyi bir soru. Sonuç pratiğe göre değişir.",
+        "context": "Çalıştıkça ilerlemekten söz ediyorsun."
+      }
+    ]
+  }
+}

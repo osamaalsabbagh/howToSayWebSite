@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 529,
+  "sentence": {
+    "en": "Excuse me.",
+    "tr": "Affedersiniz.",
+    "context": "Kalabalıkta birinin önünden geçerken ya da dikkatini çekerken kibarca söyle.",
+    "enSpeech": {
+      "en-US": {
+        "0": "excuze"
+      },
+      "en-GB": {
+        "0": "excuze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Excuse me.",
+        "tr": "Affedersiniz.",
+        "context": "Birinin dikkatini çekmek ya da önünden geçmek için kibarca söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu bir rica kalıbıdır; fiil (Excuse) başa gelir ve özne söylenmez. Kelime kelime 'beni mazur gör' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Excuse",
+            "description": "mazur görmek, affetmek; burada kibar bir rica."
+          },
+          {
+            "term": "me",
+            "description": "beni."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Excuse me, where is the bank?",
+        "tr": "Affedersiniz, banka nerede?",
+        "context": "Sokakta tanımadığın birine yol soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Excuse me, can I pass?",
+        "tr": "Affedersiniz, geçebilir miyim?",
+        "context": "Kalabalık bir otobüste inmek istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Excuse me for a moment.",
+        "tr": "Bir dakikalığına izninizle.",
+        "context": "Bir toplantıda telefonun çalıyor; kısa bir süre dışarı çıkıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Excuse me, is this seat free?",
+        "tr": "Affedersiniz, bu yer boş mu?",
+        "context": "Trende tanımadığın birine kibarca soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please excuse me.",
+        "tr": "Lütfen beni mazur görün.",
+        "context": "Bir toplantıdan erken ayrılmak zorundasın; kibarca izin istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, waiter, is this dish vegetarian?",
+        "tr": "Affedersiniz garson bey, bu yemek vejetaryen mi?",
+        "context": "Restoranda erkek garsona kibarca soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Excuse me, I need help.",
+        "tr": "Affedersiniz, yardıma ihtiyacım var.",
+        "context": "Mağazada bir çalışanın dikkatini çekiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Excuse me, what time is it?",
+        "tr": "Affedersiniz, saat kaç?",
+        "context": "Durakta tanımadığın birine soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Excuse me, I am sorry.",
+        "tr": "Affedersiniz, özür dilerim.",
+        "context": "Kalabalıkta yanlışlıkla tanımadığın birine çarptın."
+      },
+      {
+        "id": 10,
+        "en": "Excuse me, can you repeat that?",
+        "tr": "Affedersiniz, bunu tekrar edebilir misiniz?",
+        "context": "Tanımadığın birinin söylediğini duyamadın."
+      }
+    ]
+  }
+}

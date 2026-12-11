@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 1136,
+  "sentence": {
+    "en": "I have a long commute to work, but the traffic is not bad.",
+    "tr": "İşe uzun bir gidiş gelişim var ama trafik kötü değil.",
+    "context": "Her gün işe gidiş gelişinin nasıl olduğunu anlat; sahip olduğun şeyi söylüyorsun, uzun bir yolun var."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a long commute to work",
+        "tr": "İşe uzun bir gidiş gelişim var",
+        "context": "Her gün işe gidip gelirken yaptığın uzun yolu anlatır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have burada 'var' demektir: 'uzun bir gidiş gelişim var'. commute her gün ev ile iş arasında gidip gelmektir; Türkçede tek kelimelik karşılığı yok."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamında."
+          },
+          {
+            "term": "a",
+            "description": "bir; belirsiz tek bir şey."
+          },
+          {
+            "term": "long",
+            "description": "uzun."
+          },
+          {
+            "term": "commute",
+            "description": "ev ile iş arasında her gün gidip gelme."
+          },
+          {
+            "term": "to",
+            "description": "-e; gidilen yeri gösterir."
+          },
+          {
+            "term": "work",
+            "description": "iş, iş yeri."
+          }
+        ]
+      },
+      {
+        "sentence": "but the traffic is not bad",
+        "tr": "ama trafik kötü değil",
+        "context": "Uzun yola rağmen trafiğin sorun olmadığını belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz cümlede is'ten sonra not gelir. Türkçede 'değil' en sonda durur, İngilizcede not sıfattan (bad) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada o yoldaki trafik. Türkçede karşılığı yok."
+          },
+          {
+            "term": "traffic",
+            "description": "trafik."
+          },
+          {
+            "term": "is",
+            "description": "olmak."
+          },
+          {
+            "term": "not",
+            "description": "değil."
+          },
+          {
+            "term": "bad",
+            "description": "kötü."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a short commute to work.",
+        "tr": "İşe gidip gelmek için kısa bir yolum var.",
+        "context": "Her gün işe gidişinin kısa olduğunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The traffic is bad today.",
+        "tr": "Bugün trafik kötü.",
+        "context": "Bugünkü trafiği anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I drive to work, but the road is clear.",
+        "tr": "İşe arabayla gidiyorum ama yol açık.",
+        "context": "Kolay bir yolculuğu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My commute takes one hour.",
+        "tr": "İşe gidiş gelişim bir saat sürüyor.",
+        "context": "Yolun ne kadar sürdüğünü söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have a long drive, but it is quiet.",
+        "tr": "Uzun bir araba yolum var ama sakin.",
+        "context": "Uzun ama rahat bir yolu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The bus ride is long, but comfortable.",
+        "tr": "Otobüs yolculuğu uzun ama rahat.",
+        "context": "Otobüsle gidip gelmeyi anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I take the train to work, but I walk home.",
+        "tr": "İşe trenle gidiyorum ama eve yürüyerek dönüyorum.",
+        "context": "Gidiş ve dönüş yolunun farklı olduğunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Traffic is not heavy in the morning.",
+        "tr": "Sabahları trafik yoğun değil.",
+        "context": "Yolun daha rahat olduğu saati anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I leave early to avoid traffic.",
+        "tr": "Trafikten kaçmak için erken çıkıyorum.",
+        "context": "Yolla ilgili bir alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My commute is long, but I enjoy the music.",
+        "tr": "İşe yolum uzun ama müziğin tadını çıkarıyorum.",
+        "context": "Yolun güzel bir yanından söz ediyorsun."
+      }
+    ]
+  }
+}

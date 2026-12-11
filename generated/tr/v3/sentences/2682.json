@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 2682,
+  "sentence": {
+    "en": "Sorry, I did not hear you.",
+    "tr": "Pardon, seni duymadım.",
+    "context": "Karşındakinin söylediğini kaçırdın; kısaca özür dileyip söyle.",
+    "sourceWord": "sorry",
+    "sourcePos": "exclam."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Pardon",
+        "context": "Kısaca özür dilemek ya da söyleneni kibarca yeniden istemek için kullanılan kelime.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorry tek başına kısa bir özür sözü; ayrı bir cümle gibi kullanılır ve bir zaman bildirmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "pardon, özür dilerim."
+          }
+        ]
+      },
+      {
+        "sentence": "I did not hear you.",
+        "tr": "seni duymadım.",
+        "context": "Neden özür dilediğini açıklıyorsun: karşındakinin söylediğini duymadın.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Duymama geçmişte oldu; geçmişte olumsuz cümle did not ile kurulur ve fiil yalın hâliyle gelir (hear). İngilizcede özne (I) söylenmek zorunda."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "did",
+            "description": "geçmişte olumsuz cümle kurmaya yarar; tek başına Türkçe karşılığı yok."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk verir."
+          },
+          {
+            "term": "hear",
+            "description": "duymak."
+          },
+          {
+            "term": "you",
+            "description": "seni; karşındaki kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I did not hear you.",
+        "tr": "Pardon, seni duymadım.",
+        "context": "Karşındakinin söylediğini kaçırdın; tekrar etmesini istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, I was looking at the wrong timetable.",
+        "tr": "Pardon, yanlış tarifeye bakıyordum.",
+        "context": "Saatler konusunda karışıklık yaptığın için özür diliyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, can you repeat that?",
+        "tr": "Pardon, tekrar edebilir misin?",
+        "context": "Bir arkadaşından söylediğini yeniden söylemesini istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, could you face me when you speak?",
+        "tr": "Pardon, konuşurken bana dönebilir misiniz?",
+        "context": "Sana arkası dönük konuşan tanımadığın birinden kibarca rica ediyorsun; örnek siz diye hitap ediyor."
+      },
+      {
+        "id": 5,
+        "en": "Did you hear me?",
+        "tr": "Beni duydun mu?",
+        "context": "Söylediğinin karşındakine ulaşıp ulaşmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I could not hear you clearly.",
+        "tr": "Seni net duyamadım.",
+        "context": "Sesin sana anlaşılır gelmediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, the room was noisy.",
+        "tr": "Pardon, oda gürültülüydü.",
+        "context": "Söyleneni neden kaçırdığını açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, the connection broke before you finished.",
+        "tr": "Pardon, sen bitirmeden bağlantı koptu.",
+        "context": "Telefon görüşmesinde sözün sonunu neden duymadığını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I heard you this time.",
+        "tr": "Bu sefer seni duydum.",
+        "context": "Tekrar edilen sözü sonunda duyduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, I missed the last part.",
+        "tr": "Pardon, son kısmı kaçırdım.",
+        "context": "Söylenenin sadece bir bölümünü duyduğunu belirtiyorsun."
+      }
+    ]
+  }
+}

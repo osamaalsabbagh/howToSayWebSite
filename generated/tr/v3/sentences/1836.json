@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1836,
+  "sentence": {
+    "en": "She lives in London.",
+    "tr": "O, Londra'da yaşıyor.",
+    "context": "Bir kadından söz ediyorsun; hangi şehirde oturduğunu söyle.",
+    "sourceWord": "in",
+    "sourcePos": "prep.",
+    "enSpeech": {
+      "en-US": {
+        "1": "livz"
+      },
+      "en-GB": {
+        "1": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She lives in London.",
+        "tr": "O, Londra'da yaşıyor.",
+        "context": "Bir kadının hangi şehirde yaşadığını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "lives, onun sürekli nerede oturduğunu anlatır; She ile kullanıldığı için fiilin sonuna -s gelir. Türkçede \"yaşıyor\" denir ama İngilizcede kalıcı bir durum için -ing kullanılmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; yalnızca kadın için kullanılır."
+          },
+          {
+            "term": "lives",
+            "description": "yaşıyor, oturuyor; She ile kullanıldığı için -s alır."
+          },
+          {
+            "term": "in",
+            "description": "-de/-da; şehir ve ülke adlarından önce gelir."
+          },
+          {
+            "term": "London",
+            "description": "Londra; İngiltere'nin başkenti."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He lives in Paris.",
+        "tr": "Paris'te yaşıyor.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I live in Istanbul, but most of my family lives near the coast.",
+        "tr": "İstanbul'da yaşıyorum ama ailemin çoğu sahile yakın yaşıyor.",
+        "context": "Kendinin ve ailenin nerede yaşadığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They live in a small town.",
+        "tr": "Küçük bir kasabada yaşıyorlar.",
+        "context": "Bir grup insandan söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She works in London.",
+        "tr": "Londra'da çalışıyor.",
+        "context": "Bir kadının nerede çalıştığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My sister lives near London.",
+        "tr": "Kız kardeşim Londra'nın yakınında yaşıyor.",
+        "context": "Ailenden birinden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We live in a big city.",
+        "tr": "Büyük bir şehirde yaşıyoruz.",
+        "context": "Yaşadığınız yeri anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He lived in London last year.",
+        "tr": "Geçen yıl Londra'da yaşadı.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She lives with her family.",
+        "tr": "Ailesiyle birlikte yaşıyor.",
+        "context": "Bir kadının kiminle yaşadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The family lives in London now.",
+        "tr": "Aile şimdi Londra'da yaşıyor.",
+        "context": "Bir aileden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My friend lives in the city center.",
+        "tr": "Arkadaşım şehir merkezinde yaşıyor.",
+        "context": "Bir arkadaşının oturduğu yeri söylüyorsun."
+      }
+    ]
+  }
+}

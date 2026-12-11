@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Yes, my favorite band will play there.",
+    "tr": "Evet, en sevdiğim grup orada çalacak.",
+    "context": "Konsere gideceğini söylüyor ve sevdiğin müzik grubunun sahne alacağını anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes",
+        "tr": "Evet",
+        "context": "Soruyu kısaca onaylıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir cevap ve onay sözcüğüdür, fiil ya da zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet, önceki sözü onaylar"
+          }
+        ]
+      },
+      {
+        "sentence": "my favorite band will play there.",
+        "tr": "en sevdiğim grup orada çalacak.",
+        "context": "Konsere neden gideceğini anlatıyorsun: sevdiğin müzik grubu sahne alacak.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will + play, gelecekte beklenen bir olayı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "favorite",
+            "description": "en sevilen, favori"
+          },
+          {
+            "term": "band",
+            "description": "müzik grubu"
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir, fiilden önce gelir"
+          },
+          {
+            "term": "play",
+            "description": "çalmak, müzik yapmak"
+          },
+          {
+            "term": "there",
+            "description": "orada, konserin yeri"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, my friend will come there.",
+        "tr": "Evet, arkadaşım oraya gelecek.",
+        "context": "Etkinliğe gideceğini onaylıyor ve bir erkek arkadaşının da geleceğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Yes, the team will play tonight.",
+        "tr": "Evet, takım bu akşam oynayacak.",
+        "context": "Yakında olacak bir maçtan söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Yes, my teacher will speak there.",
+        "tr": "Evet, öğretmenim orada konuşacak.",
+        "context": "Bir etkinlikte erkek öğretmeninin konuşma yapacağını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Yes, the singer will perform there.",
+        "tr": "Evet, şarkıcı orada sahne alacak.",
+        "context": "Bir erkek şarkıcının o mekânda gösteri yapacağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yes, my brother will join us.",
+        "tr": "Evet, erkek kardeşim bize katılacak.",
+        "context": "Kardeşinin de sizinle geleceğini onaylıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Yes, the shop will open tonight.",
+        "tr": "Evet, dükkân bu akşam açılacak.",
+        "context": "Bir dükkânın yakında açılacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes, the bus will stop there.",
+        "tr": "Evet, otobüs orada duracak.",
+        "context": "Otobüsün güzergâhında o noktada duracağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Yes, our class will start there.",
+        "tr": "Evet, dersimiz orada başlayacak.",
+        "context": "Sınıfça yapacağınız etkinliğin nerede başlayacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Yes, the movie will start soon.",
+        "tr": "Evet, film birazdan başlayacak.",
+        "context": "Filmin kısa süre sonra başlayacağını haber veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Yes, my favorite group will sing.",
+        "tr": "Evet, en sevdiğim grup şarkı söyleyecek.",
+        "context": "Konsere neden ilgi duyduğunu anlatıyorsun."
+      }
+    ]
+  }
+}

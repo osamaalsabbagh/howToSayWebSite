@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Sure. There is a nice coffee shop near my house.",
+    "tr": "Tabii. Evimin yakınında güzel bir kafe var.",
+    "context": "Arkadaşına buluşmak için uygun bir alternatif öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sure.",
+        "tr": "Tabii.",
+        "context": "Arkadaşının tercihine onay veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Onay bildiren kısa bir cevap sözcüğüdür, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "tabii, elbette"
+          }
+        ]
+      },
+      {
+        "sentence": "There is a nice coffee shop near my house.",
+        "tr": "Evimin yakınında güzel bir kafe var.",
+        "context": "Buluşmak için uygun bir yer öneriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There is, bir yerde tek bir şeyin bulunduğunu söylemek için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "bir şeyin varlığını bildiren cümleyi başlatır"
+          },
+          {
+            "term": "is",
+            "description": "tekil bir şeyin varlığını gösterir"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "nice",
+            "description": "güzel, hoş"
+          },
+          {
+            "term": "coffee",
+            "description": "kahve; burada kafe adının parçası"
+          },
+          {
+            "term": "shop",
+            "description": "dükkân; \"coffee\" ile kafe"
+          },
+          {
+            "term": "near",
+            "description": "yakınında"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "house",
+            "description": "ev"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sure. There is a small park near my house.",
+        "tr": "Tabii. Evimin yakınında küçük bir park var.",
+        "context": "Gidilebilecek yakın bir yer öneriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There is a nice restaurant near the station.",
+        "tr": "İstasyonun yakınında güzel bir restoran var.",
+        "context": "Yemek için uygun bir yer anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sure. There is a bus stop near here.",
+        "tr": "Tabii. Buraya yakın bir otobüs durağı var.",
+        "context": "Birine yakındaki ulaşımı tarif ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There is a quiet room near the office.",
+        "tr": "Ofisin yakınında sessiz bir oda var.",
+        "context": "Odaklanmak ya da toplantı için bir yer öneriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sure. There is a table near the window.",
+        "tr": "Tabii. Pencerenin yanında bir masa var.",
+        "context": "Oturmak için uygun bir yer gösteriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is a good school near my street.",
+        "tr": "Sokağımın yakınında iyi bir okul var.",
+        "context": "Oturduğun yere yakın bir yeri anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sure. There is a shop near the hotel.",
+        "tr": "Tabii. Otelin yakınında bir dükkân var.",
+        "context": "Birine yakında alışveriş yapabileceği yeri söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "There is a clean bathroom near the hall.",
+        "tr": "Koridorun yakınında temiz bir banyo var.",
+        "context": "Evine gelen bir misafire yolu tarif ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Sure. There is a cafe near the gym.",
+        "tr": "Tabii. Spor salonunun yakınında bir kafe var.",
+        "context": "Antrenmandan sonra gidilecek bir yer öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There is a nice view near the bridge.",
+        "tr": "Köprünün yakınında güzel bir manzara var.",
+        "context": "Görülmeye değer bir yeri anlatıyorsun."
+      }
+    ]
+  }
+}

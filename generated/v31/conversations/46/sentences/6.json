@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "I did not. I bought a new espresso machine last week, and it basically does everything for you.",
+    "ar": "لم أفعل. اشتريت آلة إسبرسو جديدة الأسبوع الماضي، وهي ببساطة تقوم بكل شيء عنك.",
+    "context": "ينفي أنه تعلم فعلًا، موضحًا أن الآلة تقوم بكل شيء بسهولة تامة دون جهد منه."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I did not.",
+        "ar": "لم أفعل.",
+        "context": "ينفي أنه تعلم صنعها بنفسه.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "did not هنا جواب مختصر ينفي الفعل الماضي المفهوم من السؤال."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "did",
+            "description": "أداة سؤال أو نفي في الماضي"
+          },
+          {
+            "term": "not",
+            "description": "للنفي"
+          }
+        ]
+      },
+      {
+        "sentence": "I bought a new espresso machine last week,",
+        "ar": "اشتريت آلة إسبرسو جديدة الأسبوع الماضي.",
+        "context": "يوضح السبب الحقيقي وراء القهوة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "يستخدم bought لشراء حدث في وقت ماض محدد."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "bought",
+            "description": "اشتريت في الماضي"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "new",
+            "description": "جديد"
+          },
+          {
+            "term": "espresso",
+            "description": "إسبرسو"
+          },
+          {
+            "term": "machine",
+            "description": "آلة"
+          },
+          {
+            "term": "last",
+            "description": "الماضي"
+          },
+          {
+            "term": "week",
+            "description": "أسبوع"
+          }
+        ]
+      },
+      {
+        "sentence": "and it basically does everything for you.",
+        "ar": "وهي ببساطة تفعل كل شيء عنك.",
+        "context": "يشرح سهولة استخدام الآلة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم does لوصف وظيفة عامة للآلة."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "it",
+            "description": "يشير إلى الشيء المذكور"
+          },
+          {
+            "term": "basically",
+            "description": "ببساطة أو تقريبًا"
+          },
+          {
+            "term": "does",
+            "description": "يفعل أو أداة مع المفرد"
+          },
+          {
+            "term": "everything",
+            "description": "كل شيء"
+          },
+          {
+            "term": "for",
+            "description": "لأجل أو نيابة عن"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I did not. I bought a new bread maker last month, and it basically does everything for you.",
+        "ar": "لم أفعل. اشتريت آلة خبز جديدة الشهر الماضي، وهي ببساطة تفعل كل شيء عنك.",
+        "context": "تقال لتوضيح أن الجهاز لا المهارة هو السبب."
+      },
+      {
+        "id": 2,
+        "en": "I did not. My mother made it for me.",
+        "ar": "لم أفعل. أمي صنعتها لي.",
+        "context": "صديقك يسألك إن كنت أنت من صنع الكعكة، فتنفي وتخبره من صنعها."
+      },
+      {
+        "id": 3,
+        "en": "I bought a new phone last week.",
+        "ar": "أنا اشتريت هاتفًا جديدًا الأسبوع الماضي.",
+        "context": "تخبر زميلك لماذا تغير رقمك وصار هاتفك مختلفًا."
+      },
+      {
+        "id": 4,
+        "en": "This app basically does everything for you.",
+        "ar": "هذا التطبيق ببساطة يقوم بكل شيء عنك.",
+        "context": "تشرح لصديقك أن تطبيق الحسابات يغنيه عن أي جهد."
+      },
+      {
+        "id": 5,
+        "en": "She did not. Her brother painted it.",
+        "ar": "هي لم تفعل. أخوها رسمها.",
+        "context": "يسألك أحدهم إن كانت جارتك هي من رسمت اللوحة المعلقة في بيتها، فتنفي."
+      },
+      {
+        "id": 6,
+        "en": "We bought a new washing machine, and it is very quiet.",
+        "ar": "نحن اشترينا غسالة جديدة، وهي هادئة جدًا.",
+        "context": "تخبر جارك عن الغسالة التي اشتريتموها لبيتكم."
+      },
+      {
+        "id": 7,
+        "en": "The robot vacuum basically cleans the whole house.",
+        "ar": "المكنسة الآلية ببساطة تنظف البيت كله.",
+        "context": "تشرح لضيفك أن المكنسة الذكية تقوم بالتنظيف وحدها تقريبًا."
+      },
+      {
+        "id": 8,
+        "en": "Did you buy a new car last month?",
+        "ar": "هل اشتريت سيارة جديدة الشهر الماضي؟",
+        "context": "ترى صديقك بسيارة لم تشاهدها معه من قبل فتسأله."
+      },
+      {
+        "id": 9,
+        "en": "My new oven does everything for me.",
+        "ar": "فرني الجديد يقوم بكل شيء عني.",
+        "context": "تمدح الفرن الذي اشتريته لأنه يطبخ دون أن تتعب."
+      },
+      {
+        "id": 10,
+        "en": "I did not. I just followed a video online.",
+        "ar": "لم أفعل. أنا فقط اتبعت فيديو على الإنترنت.",
+        "context": "صديقك يسأل هل استعنت بسبّاك لإصلاح الحنفية، فتنفي وتشرح كيف أصلحتها."
+      }
+    ]
+  }
+}

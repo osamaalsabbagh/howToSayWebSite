@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Really? This street has changed so much that I barely recognize it.",
+    "tr": "Gerçekten mi? Bu sokak o kadar çok değişmiş ki zar zor tanıyorum.",
+    "context": "İçinde yürüdüğünüz sokağın yıllar içinde ne kadar farklılaştığına şaşırıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "tr": "Gerçekten mi?",
+        "context": "Arkadaşının söylediğine şaşırdığını gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir şaşkınlık sorusu; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "gerçekten"
+          }
+        ]
+      },
+      {
+        "sentence": "This street has changed so much",
+        "tr": "Bu sokak o kadar çok değişmiş",
+        "context": "İçinde bulunduğun sokakta yıllar içinde olan ve sonucu şimdi görülen büyük farkı anlatıyorsun.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "has changed kullanılır, çünkü değişim zamanla oldu ve etkisi şimdi görülüyor."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu"
+          },
+          {
+            "term": "street",
+            "description": "sokak"
+          },
+          {
+            "term": "has",
+            "description": "-miş (yardımcı fiil)"
+          },
+          {
+            "term": "changed",
+            "description": "değişti"
+          },
+          {
+            "term": "so",
+            "description": "o kadar"
+          },
+          {
+            "term": "much",
+            "description": "çok"
+          }
+        ]
+      },
+      {
+        "sentence": "that I barely recognize it.",
+        "tr": "ki zar zor tanıyorum.",
+        "context": "Değişimin sonucunda sokağı tanımakta zorlandığını söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "recognize, şu anki tanıyabilme durumunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "ki"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "barely",
+            "description": "zar zor, ancak"
+          },
+          {
+            "term": "recognize",
+            "description": "tanımak"
+          },
+          {
+            "term": "it",
+            "description": "bahsedilen şeyi gösterir"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? This street has changed so much that I barely recognize it.",
+        "tr": "Gerçekten mi? Bu sokak o kadar çok değişmiş ki zar zor tanıyorum.",
+        "context": "Bir sokağın çok farklılaşmasına şaşırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "You have changed so much that I barely recognize you.",
+        "tr": "O kadar değişmişsin ki seni zar zor tanıyorum.",
+        "context": "On yıl sonra erkek kuzeninle karşılaşıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My old school has changed a lot.",
+        "tr": "Eski okulum çok değişmiş.",
+        "context": "Eski okulunu ziyaret ediyorsun ve her yer farklı görünüyor."
+      },
+      {
+        "id": 4,
+        "en": "Really? Has the price changed again?",
+        "tr": "Gerçekten mi? Fiyat yine mi değişti?",
+        "context": "Satıcı sana ekmeğin fiyatının geçen haftakiyle aynı olmadığını söylüyor."
+      },
+      {
+        "id": 5,
+        "en": "I barely recognize this kitchen after the repairs.",
+        "tr": "Tamirattan sonra bu mutfağı zar zor tanıyorum.",
+        "context": "Ailenin baştan sona yenilediği mutfağa giriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The city has changed so much since I was a child.",
+        "tr": "Çocukluğumdan beri şehir çok değişti.",
+        "context": "Uzun yıllar sonra doğduğun şehre dönüp onu çocukluğunla karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She has changed so much that her friends did not recognize her.",
+        "tr": "O kadar değişmiş ki arkadaşları onu tanımadı.",
+        "context": "Uzun bir yolculuktan dönen bir kadından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Your handwriting has not changed at all.",
+        "tr": "El yazın hiç değişmemiş.",
+        "context": "Eski bir arkadaşından gelen mektubu okuyup yazısını hemen tanıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Really? This village has not changed in twenty years.",
+        "tr": "Gerçekten mi? Bu köy yirmi yıldır değişmemiş.",
+        "context": "Arkadaşın köyün farklılaştığını söylüyor ama sen onu aynı görüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The old market has changed so much that it looks new.",
+        "tr": "Eski çarşı o kadar değişmiş ki yeni gibi görünüyor.",
+        "context": "Şehrindeki eski çarşı yenilenmiş; önünden geçiyorsun."
+      }
+    ]
+  }
+}

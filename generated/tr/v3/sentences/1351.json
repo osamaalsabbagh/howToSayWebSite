@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 1351,
+  "sentence": {
+    "en": "This restaurant is better than the one we visited last week.",
+    "tr": "Bu restoran, geçen hafta ziyaret ettiğimizden daha iyi.",
+    "context": "Şu an oturduğun restoranı daha önce gittiğiniz başka bir restoranla karşılaştır.",
+    "sourceWord": "better",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This restaurant is better than the one",
+        "tr": "Bu restoran, ötekinden daha iyi",
+        "context": "Şu anki restoranı başka bir restoranla karşılaştırır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İki şeyi karşılaştırmak için better than (-den daha iyi) kullanılır. the one, restaurant kelimesini tekrar etmemek için onun yerine geçer."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; şu an bulunulan restoranı gösterir."
+          },
+          {
+            "term": "restaurant",
+            "description": "restoran."
+          },
+          {
+            "term": "is",
+            "description": "-dır; restoranı söylenen özelliğe bağlar. Türkçede çoğu zaman söylenmez ama İngilizcede gerekir."
+          },
+          {
+            "term": "better",
+            "description": "daha iyi; good kelimesinin karşılaştırma hali."
+          },
+          {
+            "term": "than",
+            "description": "-den; karşılaştırılan şeyi gösterir, better'dan sonra gelir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada sözü edilen öteki restoran. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "one",
+            "description": "o, olan; restaurant kelimesini tekrar etmemek için kullanılır."
+          }
+        ]
+      },
+      {
+        "sentence": "we visited last week.",
+        "tr": "geçen hafta ziyaret ettiğimiz restoran",
+        "context": "Karşılaştırılan restoranın hangisi olduğunu söyler.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Ziyaret geçen hafta olup bittiği için visit fiilinin geçmiş hali visited kullanılır. Bu parça the one'dan sonra gelip hangi restoranın kastedildiğini anlatır; Türkçede bu bilgi önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; Türkçede fiil ekinden anlaşılır ama İngilizcede söylenir."
+          },
+          {
+            "term": "visited",
+            "description": "ziyaret ettik, gittik; visit fiilinin geçmiş hali."
+          },
+          {
+            "term": "last",
+            "description": "geçen, önceki."
+          },
+          {
+            "term": "week",
+            "description": "hafta."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This cafe is better than the one downtown.",
+        "tr": "Bu kafe, şehir merkezindekinden daha iyi.",
+        "context": "İki kafeyi karşılaştırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This hotel is better than the one we stayed in.",
+        "tr": "Bu otel, kaldığımızdan daha iyi.",
+        "context": "İki oteli karşılaştırıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This meal is better than yesterday's meal.",
+        "tr": "Bu yemek, dünkü yemekten daha iyi.",
+        "context": "İki yemeği karşılaştırıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The new restaurant is better than the old one.",
+        "tr": "Yeni restoran eskisinden daha iyi.",
+        "context": "Yeni ve eski iki restoranı karşılaştırıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We visited that restaurant last week.",
+        "tr": "O restoranı geçen hafta ziyaret ettik.",
+        "context": "Daha önce gittiğiniz bir restorandan söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This book is better than the one I read before.",
+        "tr": "Bu kitap, daha önce okuduğumdan daha iyi.",
+        "context": "İki kitabı karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This restaurant is cheaper than the other one.",
+        "tr": "Bu restoran diğerinden daha ucuz.",
+        "context": "İki restoranın fiyatlarını karşılaştırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She is better than last week.",
+        "tr": "Geçen haftaya göre daha iyi.",
+        "context": "Bir kadının sağlığından söz ediyorsun; durumu düzeliyor."
+      },
+      {
+        "id": 9,
+        "en": "This road is better than the old road.",
+        "tr": "Bu yol, eski yoldan daha iyi.",
+        "context": "İki yolu karşılaştırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The place we visited last week was nice.",
+        "tr": "Geçen hafta ziyaret ettiğimiz yer güzeldi.",
+        "context": "Daha önce gittiğiniz bir yeri anlatıyorsun."
+      }
+    ]
+  }
+}

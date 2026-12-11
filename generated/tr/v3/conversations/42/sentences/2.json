@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hey, how are you feeling, John? Any better from that cold?",
+    "tr": "Selam, nasıl hissediyorsun, John? O soğuk algınlığından biraz daha iyi misin?",
+    "context": "Hasta olan erkek arkadaşına şu anki durumunu ve iyileşip iyileşmediğini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hey, how are you feeling, John?",
+        "tr": "Selam, nasıl hissediyorsun, John?",
+        "context": "Arkadaşına şu an kendini nasıl hissettiğini soruyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "are feeling, şu anki hissi ya da geçici durumu sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hey",
+            "description": "selam (gündelik)"
+          },
+          {
+            "term": "how",
+            "description": "nasıl"
+          },
+          {
+            "term": "are",
+            "description": "durum sorusunda yardımcı kelime"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "feeling",
+            "description": "hissediyorsun"
+          },
+          {
+            "term": "John",
+            "description": "John (kişi adı)"
+          }
+        ]
+      },
+      {
+        "sentence": "Any better from that cold?",
+        "tr": "O soğuk algınlığından biraz daha iyi misin?",
+        "context": "Hastalığından ne kadar iyileştiğini kısaca soruyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bağlamdan anlaşılan eksik bir cümledir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Any",
+            "description": "biraz, herhangi"
+          },
+          {
+            "term": "better",
+            "description": "daha iyi"
+          },
+          {
+            "term": "from",
+            "description": "-den"
+          },
+          {
+            "term": "that",
+            "description": "o"
+          },
+          {
+            "term": "cold",
+            "description": "soğuk algınlığı"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How are you feeling, Omar? Any better from that cold?",
+        "tr": "Nasıl hissediyorsun, Omar? O soğuk algınlığından biraz daha iyi misin?",
+        "context": "Hasta bir arkadaşının sağlığını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How are you feeling after the surgery?",
+        "tr": "Ameliyattan sonra nasıl hissediyorsun?",
+        "context": "Hastanede ameliyat olan arkadaşını ziyaret edip ona şu anki durumunu soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How is your mother feeling today?",
+        "tr": "Annen bugün nasıl hissediyor?",
+        "context": "Komşuna hasta olan annesinin bugünkü durumunu soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you feeling any better this morning?",
+        "tr": "Bu sabah biraz daha iyi hissediyor musun?",
+        "context": "Dün hasta olan erkek kardeşine bu sabah biraz iyileşip iyileşmediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How are you feeling about the exam?",
+        "tr": "Sınav konusunda nasıl hissediyorsun?",
+        "context": "Arkadaşına sınavdan önce kendini nasıl hissettiğini, endişeli olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Any better from that headache?",
+        "tr": "O baş ağrısından biraz daha iyi misin?",
+        "context": "Bir saat önce başının ağrıdığını söyleyen iş arkadaşına kısaca iyileşip iyileşmediğini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is your son any better from that fever?",
+        "tr": "Oğlun o ateşten biraz daha iyi mi?",
+        "context": "Arkadaşına ateşi çıkan oğlunun iyileşip iyileşmediğini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "How are you feeling, Grandma? Did you sleep well?",
+        "tr": "Nasıl hissediyorsun babaanne? İyi uyudun mu?",
+        "context": "Sabah, hasta olan büyükannene nasıl olduğunu ve iyi uyuyup uyumadığını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She is not feeling any better from that cough.",
+        "tr": "O öksürükten hiç iyileşmiyor.",
+        "context": "Doktora kız kardeşinin öksürüğünün hiç geçmediğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How are you all feeling after the long trip?",
+        "tr": "Uzun yolculuktan sonra hepiniz nasıl hissediyorsunuz?",
+        "context": "Az önce gelen misafirlerine uzun yolculuktan sonra kendilerini nasıl hissettiklerini soruyorsun."
+      }
+    ]
+  }
+}

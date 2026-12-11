@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 2106,
+  "sentence": {
+    "en": "There are no tickets left for the concert.",
+    "tr": "Konser için hiç bilet kalmadı.",
+    "context": "Gişede bekleyenlere konserle ilgili durumu açıkla.",
+    "sourceWord": "no",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There are no tickets left for the concert.",
+        "tr": "Konser için hiç bilet kalmadı.",
+        "context": "Bir konserin biletlerinin tükendiğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There are no, birden çok şeyin hiç olmadığını söyler. left burada 'geriye kalan' demektir ve tickets'tan sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "are ile birlikte 'var' kalıbını kurar; tek başına çevrilmez."
+          },
+          {
+            "term": "are",
+            "description": "There ile birlikte; birden çok şey için."
+          },
+          {
+            "term": "no",
+            "description": "hiç; burada 'hiç bilet yok'."
+          },
+          {
+            "term": "tickets",
+            "description": "biletler."
+          },
+          {
+            "term": "left",
+            "description": "kalan, geriye kalmış."
+          },
+          {
+            "term": "for",
+            "description": "için."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli konseri gösterir."
+          },
+          {
+            "term": "concert",
+            "description": "konser."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are no seats left.",
+        "tr": "Hiç yer kalmadı.",
+        "context": "Bir salonun dolduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There are no rooms left at the hotel.",
+        "tr": "Otelde hiç oda kalmadı.",
+        "context": "Bir otelin durumunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The tickets are sold out.",
+        "tr": "Biletler tükendi.",
+        "context": "Bir etkinliğin bilet durumunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There are tickets left for tomorrow.",
+        "tr": "Yarın için bilet kaldı.",
+        "context": "Başka bir günün bilet durumunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We bought tickets for the concert.",
+        "tr": "Konser için bilet aldık.",
+        "context": "Başkalarıyla birlikte yaptığın bir alışverişi anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is no coffee left.",
+        "tr": "Hiç kahve kalmadı.",
+        "context": "Bitmiş bir şeyden söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The concert starts at eight.",
+        "tr": "Konser sekizde başlıyor.",
+        "context": "Konserin saatini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "No tickets were available online.",
+        "tr": "İnternette hiç bilet yoktu.",
+        "context": "Bilet bulamadığın bir durumu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They looked for concert tickets.",
+        "tr": "Konser bileti aradılar.",
+        "context": "Bir grup insandan söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There are no more tickets.",
+        "tr": "Başka bilet yok.",
+        "context": "Biletlerin bittiğini kesin olarak söylüyorsun."
+      }
+    ]
+  }
+}

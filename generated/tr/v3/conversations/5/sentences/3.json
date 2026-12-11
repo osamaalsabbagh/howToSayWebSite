@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Great. What are the main features of the apartment?",
+    "tr": "Harika. Dairenin başlıca özellikleri neler?",
+    "context": "Emlakçıya, daireyi gezmeden önce en önemli özelliklerini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great.",
+        "tr": "Harika.",
+        "context": "Duyduğun şeyden memnun olduğunu kısaca gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Memnuniyet bildiren kısa bir cevaptır, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "harika"
+          }
+        ]
+      },
+      {
+        "sentence": "What are the main features of the apartment?",
+        "tr": "Dairenin başlıca özellikleri neler?",
+        "context": "Emlakçıdan dairenin en önemli özelliklerini anlatmasını istiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Dairenin şu anki, kalıcı özelliklerini sorduğu için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne, neler"
+          },
+          {
+            "term": "are",
+            "description": "-dir, olmak; çoğul"
+          },
+          {
+            "term": "the",
+            "description": "belli olan özellikleri gösterir"
+          },
+          {
+            "term": "main",
+            "description": "başlıca, ana"
+          },
+          {
+            "term": "features",
+            "description": "özellikler"
+          },
+          {
+            "term": "of",
+            "description": "-in; neye ait olduğunu gösterir"
+          },
+          {
+            "term": "the",
+            "description": "belli olan daireyi gösterir"
+          },
+          {
+            "term": "apartment",
+            "description": "daire"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What are the main features of the house?",
+        "tr": "Evin başlıca özellikleri neler?",
+        "context": "Bir evin özelliklerini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What are the best features of this room?",
+        "tr": "Bu odanın en iyi özellikleri neler?",
+        "context": "Bir odanın güçlü yanlarını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Great. What is included in the rent?",
+        "tr": "Harika. Kiraya neler dahil?",
+        "context": "Para ile ilgili ayrıntıları soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What are the main problems with the apartment?",
+        "tr": "Dairenin başlıca sorunları neler?",
+        "context": "Olası kusurları soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What are the main features of the kitchen?",
+        "tr": "Mutfağın başlıca özellikleri neler?",
+        "context": "Dairenin belli bir bölümünü soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Great. What can I see first?",
+        "tr": "Harika. Önce neyi görebilirim?",
+        "context": "Gezmeye başlarken ilk adımı soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What are the main features of this area?",
+        "tr": "Bu bölgenin başlıca özellikleri neler?",
+        "context": "Çevredeki mahalleyi soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What are the main costs?",
+        "tr": "Başlıca masraflar neler?",
+        "context": "Temel giderleri soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Great. What makes this apartment special?",
+        "tr": "Harika. Bu daireyi özel yapan ne?",
+        "context": "Dairenin avantajlarını açıklamasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What are the main rules for tenants?",
+        "tr": "Kiracılar için başlıca kurallar neler?",
+        "context": "Oturma şartlarını soruyorsun."
+      }
+    ]
+  }
+}

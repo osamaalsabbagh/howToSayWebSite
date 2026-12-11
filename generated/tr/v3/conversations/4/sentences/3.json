@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Thank you. You look familiar. Are you an actor by any chance?",
+    "tr": "Teşekkür ederim. Yüzünüz tanıdık geliyor. Acaba oyuncu musunuz?",
+    "context": "Yanına oturduğun adamı bir yerden tanıdığını düşünüyor ve mesleğini çekinerek, dolaylı bir şekilde soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Thank you.",
+        "tr": "Teşekkür ederim.",
+        "context": "Oturmana izin veren kişiye teşekkür ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kalıp bir teşekkür ifadesidir, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Thank",
+            "description": "teşekkür etmek"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          }
+        ]
+      },
+      {
+        "sentence": "You look familiar.",
+        "tr": "Yüzünüz tanıdık geliyor.",
+        "context": "Karşındaki adamı daha önce bir yerde görmüş gibi hissettiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kişinin görünüşü hakkındaki şu anki izlenimi anlattığı için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen/siz"
+          },
+          {
+            "term": "look",
+            "description": "görünmek"
+          },
+          {
+            "term": "familiar",
+            "description": "tanıdık"
+          }
+        ]
+      },
+      {
+        "sentence": "Are you an actor by any chance?",
+        "tr": "Acaba oyuncu musunuz?",
+        "context": "Tanımadığın bir adama mesleğini, ihtimal dâhilinde diye yumuşatarak soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kişinin bugünkü mesleğini sorduğu için geniş zaman kullanılır; by any chance soruyu yumuşatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "-mi; olmak, soruyu başlatır"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          },
+          {
+            "term": "an",
+            "description": "bir"
+          },
+          {
+            "term": "actor",
+            "description": "oyuncu, aktör"
+          },
+          {
+            "term": "by",
+            "description": "by any chance kalıbının parçası: acaba"
+          },
+          {
+            "term": "any",
+            "description": "by any chance kalıbının parçası: herhangi"
+          },
+          {
+            "term": "chance",
+            "description": "şans, ihtimal; kalıpta acaba anlamı verir"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You look familiar. Did we meet before?",
+        "tr": "Yüzünüz tanıdık geliyor. Daha önce tanıştık mı?",
+        "context": "Daha önce gördüğünü düşündüğün birine soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Are you a teacher by any chance?",
+        "tr": "Acaba öğretmen misiniz?",
+        "context": "Birinin mesleğini kibarca soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Thank you. You look very familiar.",
+        "tr": "Teşekkür ederim. Yüzünüz çok tanıdık geliyor.",
+        "context": "Teşekkürden sonra kişisel bir gözleme geçiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you from Boston by any chance?",
+        "tr": "Acaba Bostonlu musunuz?",
+        "context": "Birinin nereli olduğunu dolaylı bir şekilde soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "You look familiar from the airport.",
+        "tr": "Sizi havalimanından tanıyor gibiyim.",
+        "context": "Tanıdık gelme hissini belli bir yere bağlıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you an artist by any chance?",
+        "tr": "Acaba sanatçı mısınız?",
+        "context": "Birinin çalıştığı alanı kibarca soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Thank you for letting me sit here.",
+        "tr": "Buraya oturmama izin verdiğiniz için teşekkür ederim.",
+        "context": "Sana yer açan birine teşekkür ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You look familiar, but I cannot remember where we met.",
+        "tr": "Yüzünüz tanıdık geliyor ama nerede tanıştığımızı hatırlayamıyorum.",
+        "context": "Onu nereden tanıdığından emin olmadığını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Are you the speaker by any chance?",
+        "tr": "Acaba konuşmacı siz misiniz?",
+        "context": "Bir etkinlikte birine oradaki görevini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "You look familiar from that movie.",
+        "tr": "Sizi o filmden tanıyor gibiyim.",
+        "context": "Bu kişiyi bir filmde gördüğünü düşünüyorsun."
+      }
+    ]
+  }
+}

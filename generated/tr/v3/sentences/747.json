@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 747,
+  "sentence": {
+    "en": "Do you know where my glasses are?",
+    "tr": "Gözlüğümün nerede olduğunu biliyor musun?",
+    "context": "Gözlüğünü bulamıyorsun; ev arkadaşına nerede olduğunu bilip bilmediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "tr": "biliyor musun",
+        "context": "Kayıp bir şeyi ararken karşındakinin bir bilgisi olup olmadığını sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru olduğu için başa Do gelir ve know değişmez. İngilizcede önce 'biliyor musun' söylenir, sorulan bilgi arkasından gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soruyu kuran yardımcı kelime; Türkçe karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "where my glasses are",
+        "tr": "Gözlüğümün nerede olduğunu",
+        "context": "Aranan şeyin, yani gözlüğün nerede durduğunun sorulduğunu gösterir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "glasses İngilizcede hep çoğuldur, bu yüzden is değil are kullanılır. Bu bölüm kendi başına soru olmadığı için are en sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "where",
+            "description": "nerede."
+          },
+          {
+            "term": "my",
+            "description": "benim."
+          },
+          {
+            "term": "glasses",
+            "description": "gözlük; İngilizcede hep çoğul kullanılır."
+          },
+          {
+            "term": "are",
+            "description": "bulunmak, olmak; çoğul glasses ile are kullanılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know where my keys are?",
+        "tr": "Anahtarlarımın nerede olduğunu biliyor musun?",
+        "context": "Evden çıkmak üzeresin ama bir şeyini bulamıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you know where the spare pair of glasses is?",
+        "tr": "Yedek gözlüğün nerede olduğunu biliyor musun?",
+        "context": "Gözlüğün kırıldı; evdeki diğer gözlüğü arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you know where the tickets are?",
+        "tr": "Biletlerin nerede olduğunu biliyor musun?",
+        "context": "Arkadaşınla dışarı çıkmadan önce bir şey arıyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "Do you know where my bag is?",
+        "tr": "Çantamın nerede olduğunu biliyor musun?",
+        "context": "Bir eşyanı kaybettin; arkadaşına soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you know where the children are?",
+        "tr": "Çocukların nerede olduğunu biliyor musun?",
+        "context": "Evde çocukları göremiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you know where my shoes are?",
+        "tr": "Ayakkabılarımın nerede olduğunu biliyor musun?",
+        "context": "Dışarı çıkmak üzeresin ama hazır değilsin."
+      },
+      {
+        "id": 7,
+        "en": "Do you know where the bathroom is?",
+        "tr": "Tuvaletin nerede olduğunu biliyor musun?",
+        "context": "Bir binada arkadaşına soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you know where my notes are?",
+        "tr": "Notlarımın nerede olduğunu biliyor musun?",
+        "context": "Dersten önce kâğıtlarını arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you know where the cups are?",
+        "tr": "Bardakların nerede olduğunu biliyor musun?",
+        "context": "Bir arkadaşının mutfağında çay hazırlıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you know where my wallet is?",
+        "tr": "Cüzdanımın nerede olduğunu biliyor musun?",
+        "context": "Önemli bir eşyanı bulamıyorsun."
+      }
+    ]
+  }
+}

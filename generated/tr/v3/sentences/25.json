@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 25,
+  "sentence": {
+    "en": "I do not know how to use it.",
+    "tr": "Nasıl kullanacağımı bilmiyorum.",
+    "context": "Elindeki bir eşyayı kullanmayı bilmediğini itiraf et.",
+    "enSpeech": {
+      "en-US": {
+        "6": "yooz"
+      },
+      "en-GB": {
+        "6": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I do not know",
+        "tr": "Bilmiyorum",
+        "context": "Neyi bilmediğini açıklamadan önce, bilmediğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz cümlede fiilden önce do not gelir: I do not know. Türkçede olumsuzluk fiilin ekindedir, İngilizcede ayrı kelimelerle söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "do",
+            "description": "yardımcı kelime; burada olumsuz cümle kurmaya yarar, kendi başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; fiili olumsuz yapar, Türkçedeki '-me/-ma' eki gibi."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "how to use it",
+        "tr": "nasıl kullanacağımı",
+        "context": "Bilmediğin şeyi, yani bir eşyayı kullanma yolunu açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "how ile to use birleşince 'nasıl kullanılacağı' anlamı çıkar; burada fiil hiç ek almaz. it, bilinen eşyayı gösterir ve fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl; bir işin yolunu ya da yöntemini gösterir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; how ile birlikte 'nasıl yapılacağı' anlamı verir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "it",
+            "description": "onu; sözü edilen eşya. Türkçede çoğu zaman söylenmez ama İngilizcede gerekir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I do not know how to open it.",
+        "tr": "Nasıl açacağımı bilmiyorum.",
+        "context": "Elinde kapağı sıkışmış bir kavanoz var."
+      },
+      {
+        "id": 2,
+        "en": "I do not know how to fix it.",
+        "tr": "Nasıl tamir edeceğimi bilmiyorum.",
+        "context": "Bozulan bir eşyaya çaresizce bakıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She does not know how to drive.",
+        "tr": "O araba kullanmayı bilmiyor.",
+        "context": "Bir kadının henüz öğrenmediği bir beceriyi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We do not know how to start.",
+        "tr": "Nasıl başlayacağımızı bilmiyoruz.",
+        "context": "Arkadaşlarınla yeni bir işin başında kararsızsınız."
+      },
+      {
+        "id": 5,
+        "en": "He does not know how to cook rice.",
+        "tr": "O pilav yapmayı bilmiyor.",
+        "context": "Bir erkekten söz ediyorsun; mutfakta pek becerikli değil."
+      },
+      {
+        "id": 6,
+        "en": "I do not know how to adjust this chair.",
+        "tr": "Bu sandalyeyi nasıl ayarlayacağımı bilmiyorum.",
+        "context": "Ofiste yanındaki yeni sandalyenin yüksekliğini değiştiremiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They do not know how to get there.",
+        "tr": "Oraya nasıl gideceklerini bilmiyorlar.",
+        "context": "Şehre yeni gelen bir grup misafirden söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I do not know how to change the password.",
+        "tr": "Şifreyi nasıl değiştireceğimi bilmiyorum.",
+        "context": "Telefonunun ayarları arasında kayboldun."
+      },
+      {
+        "id": 9,
+        "en": "My father does not know how to use this phone.",
+        "tr": "Babam bu telefonu nasıl kullanacağını bilmiyor.",
+        "context": "Babana yeni bir telefon aldınız."
+      },
+      {
+        "id": 10,
+        "en": "I do not know how to explain it.",
+        "tr": "Nasıl açıklayacağımı bilmiyorum.",
+        "context": "Karışık bir durumu birine anlatmaya çalışıyorsun."
+      }
+    ]
+  }
+}

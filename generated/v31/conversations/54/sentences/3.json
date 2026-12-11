@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Did you know that store was right down this street?",
+    "ar": "هل كنتَ تعلم أن ذلك المحل كان تمامًا في أسفل هذا الشارع؟",
+    "context": "يتحدث عن المكان الذي كان يقع فيه المحل في الماضي ضمن استرجاع ذكريات قديمة، وليس عن موقعه الحالي."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Did you know",
+        "ar": "هل كنت تعلم؟",
+        "context": "يسأل عن معلومة قديمة بطريقة مفاجئة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم Did you know كصيغة سؤال عن معرفة سابقة."
+        },
+        "wordMeanings": [
+          {
+            "term": "Did",
+            "description": "أداة سؤال للماضي"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "know",
+            "description": "تعلم"
+          }
+        ]
+      },
+      {
+        "sentence": "that store was right down this street?",
+        "ar": "أن ذلك المحل كان في أسفل هذا الشارع تمامًا؟",
+        "context": "يحدد موقع المحل في الماضي.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم was لأن مكان المحل كان في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "ذلك"
+          },
+          {
+            "term": "store",
+            "description": "محل"
+          },
+          {
+            "term": "was",
+            "description": "كان في الماضي"
+          },
+          {
+            "term": "right",
+            "description": "تمامًا أو صحيح"
+          },
+          {
+            "term": "down",
+            "description": "أسفل"
+          },
+          {
+            "term": "this",
+            "description": "هذه أو هذا"
+          },
+          {
+            "term": "street",
+            "description": "شارع"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Did you know that cafe was right down this street?",
+        "ar": "هل كنت تعلم أن ذلك المقهى كان في أسفل هذا الشارع تمامًا؟",
+        "context": "تقال للإشارة إلى موقع قديم."
+      },
+      {
+        "id": 2,
+        "en": "Did you know my school was right down this street?",
+        "ar": "هل كنت تعلم أن مدرستي كانت في أسفل هذا الشارع تمامًا؟",
+        "context": "تمشي مع صديقك في حي طفولتك وتريه مكان مدرستك القديمة."
+      },
+      {
+        "id": 3,
+        "en": "Did you know the bank is right down this street?",
+        "ar": "هل كنت تعلم أن البنك موجود في أسفل هذا الشارع تمامًا؟",
+        "context": "صديقك ذهب إلى بنك بعيد، فتخبره أن البنك قريب جدًا منكما."
+      },
+      {
+        "id": 4,
+        "en": "Did you know that he grew up in this town?",
+        "ar": "هل كنت تعلم أنه نشأ في هذه البلدة؟",
+        "context": "تخبر صديقك أن رجلًا يعرفانه قضى طفولته في هذه البلدة."
+      },
+      {
+        "id": 5,
+        "en": "Did you know there was a river right behind these houses?",
+        "ar": "هل كنت تعلم أنه كان هناك نهر خلف هذه البيوت تمامًا؟",
+        "context": "تخبر صديقك بشيء كان في هذا المكان قبل سنوات كثيرة."
+      },
+      {
+        "id": 6,
+        "en": "I did not know that shop was so close.",
+        "ar": "أنا لم أكن أعلم أن ذلك المحل كان قريبًا إلى هذا الحد.",
+        "context": "تكتشف أن محلًا كنت تذهب إليه بالسيارة يبعد دقيقتين عن بيتك."
+      },
+      {
+        "id": 7,
+        "en": "Did you know this park used to be a farm?",
+        "ar": "هل كنت تعلم أن هذه الحديقة كانت مزرعة في الماضي؟",
+        "context": "تتنزه مع ابنك في حديقة عامة وتحكي له عن تاريخها."
+      },
+      {
+        "id": 8,
+        "en": "Did your sister know the store was closed?",
+        "ar": "هل كانت أختك تعلم أن المحل كان مغلقًا؟",
+        "context": "أخت صديقك ذهبت إلى المحل ورجعت دون أن تشتري شيئًا."
+      },
+      {
+        "id": 9,
+        "en": "The pharmacy is right down this street, on the left.",
+        "ar": "الصيدلية موجودة في أسفل هذا الشارع مباشرة، على اليسار.",
+        "context": "رجل غريب يسألك في الطريق عن أقرب صيدلية."
+      },
+      {
+        "id": 10,
+        "en": "Did you know that we lived right down this street?",
+        "ar": "هل كنت تعلم أننا كنا نعيش في أسفل هذا الشارع تمامًا؟",
+        "context": "أم تمر مع ابنها في الحي القديم وتخبره أين كانت العائلة تسكن."
+      }
+    ]
+  }
+}

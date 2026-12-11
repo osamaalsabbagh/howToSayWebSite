@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good afternoon. Is this seat taken?",
+    "tr": "İyi günler. Bu koltuk dolu mu?",
+    "context": "Öğleden sonra havalimanının bekleme salonunda tanımadığın bir adamın yanındaki boş koltuğu kibarca soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good afternoon.",
+        "tr": "İyi günler.",
+        "context": "Öğleden sonra tanımadığın birini selamlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Günün saatine bağlı bir selamdır, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi"
+          },
+          {
+            "term": "afternoon",
+            "description": "öğleden sonra"
+          }
+        ]
+      },
+      {
+        "sentence": "Is this seat taken?",
+        "tr": "Bu koltuk dolu mu?",
+        "context": "Yanındaki koltuğa birinin oturup oturmadığını, yani şu anda ayrılmış olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Koltuğun şu anki durumunu sorduğu için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "-mi; olmak, soruyu başlatır"
+          },
+          {
+            "term": "this",
+            "description": "bu"
+          },
+          {
+            "term": "seat",
+            "description": "koltuk, oturacak yer"
+          },
+          {
+            "term": "taken",
+            "description": "alınmış, dolu"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good afternoon. Is this table taken?",
+        "tr": "İyi günler. Bu masa dolu mu?",
+        "context": "Bir kafede ya da restoranda kibarca soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is this seat free?",
+        "tr": "Bu koltuk boş mu?",
+        "context": "Koltuğu doğrudan soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good afternoon. May I sit here?",
+        "tr": "İyi günler. Buraya oturabilir miyim?",
+        "context": "Oturmak için kibarca izin istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is this chair taken?",
+        "tr": "Bu sandalye dolu mu?",
+        "context": "Belli bir sandalyeyi soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Good afternoon. Is anyone sitting here?",
+        "tr": "İyi günler. Burada oturan var mı?",
+        "context": "Yeri kimsenin kullanmadığından emin olmak istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is this place taken?",
+        "tr": "Bu yer dolu mu?",
+        "context": "Koltuk demeden genel bir yerle soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Good afternoon. Is this line for boarding?",
+        "tr": "İyi günler. Bu sıra biniş için mi?",
+        "context": "Havalimanında doğru kuyrukta olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is this seat near the window?",
+        "tr": "Bu koltuk pencerenin yanında mı?",
+        "context": "Koltuğun nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Good afternoon. Is this waiting area open?",
+        "tr": "İyi günler. Bu bekleme alanı açık mı?",
+        "context": "Havalimanında bir yerin kullanılabilir olup olmadığını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is this seat available?",
+        "tr": "Bu koltuk müsait mi?",
+        "context": "Daha resmî bir şekilde koltuğun kullanılabilir olup olmadığını soruyorsun."
+      }
+    ]
+  }
+}

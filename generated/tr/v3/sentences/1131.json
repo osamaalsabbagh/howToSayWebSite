@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1131,
+  "sentence": {
+    "en": "Do we have any assignments?",
+    "tr": "Herhangi bir ödevimiz var mı?",
+    "context": "Öğretmenin verdiği, teslim edilecek yazılı görevleri soruyorsun; İngilizcede bu, ev ödevinin genel adıyla değil, tek tek görevleri sayan bir isimle söylenir."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do we have any assignments",
+        "tr": "Herhangi bir ödevimiz var mı",
+        "context": "Verilmiş bir ödev ya da görev olup olmadığını sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru Do ile kurulur, sonra özne we gelir. any sorularda 'herhangi bir' anlamında kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soru kurmak için başa gelir; kendi anlamı yok."
+          },
+          {
+            "term": "we",
+            "description": "biz; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamında."
+          },
+          {
+            "term": "any",
+            "description": "herhangi bir; sorularda bir şeyin olup olmadığını sorarken."
+          },
+          {
+            "term": "assignments",
+            "description": "ödevler, görevler."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do we have homework?",
+        "tr": "Ev ödevimiz var mı?",
+        "context": "Ev ödevi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do we have any work today?",
+        "tr": "Bugün herhangi bir işimiz var mı?",
+        "context": "Günün görevlerini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do we have a project?",
+        "tr": "Bir projemiz var mı?",
+        "context": "Bir ders projesi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are there any assignments due?",
+        "tr": "Teslim edilecek herhangi bir ödev var mı?",
+        "context": "Yaklaşan teslim günlerini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do we need to finish anything?",
+        "tr": "Herhangi bir şeyi bitirmemiz lazım mı?",
+        "context": "Yapılması gerekenleri netleştiriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do we have any reading?",
+        "tr": "Herhangi bir okuma ödevimiz var mı?",
+        "context": "Okuma görevi olup olmadığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do we have any tasks for tomorrow?",
+        "tr": "Yarın için herhangi bir görevimiz var mı?",
+        "context": "Ertesi günün ödevlerini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The teacher gave us an assignment.",
+        "tr": "Öğretmen bize bir ödev verdi.",
+        "context": "Verilen bir ödevi haber veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We have no assignments today.",
+        "tr": "Bugün hiç ödevimiz yok.",
+        "context": "Ödev olmadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do we have any exercises to do?",
+        "tr": "Yapacak herhangi bir alıştırmamız var mı?",
+        "context": "Yapılması gereken alıştırmaları soruyorsun."
+      }
+    ]
+  }
+}

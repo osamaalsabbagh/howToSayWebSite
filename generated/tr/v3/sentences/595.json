@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 595,
+  "sentence": {
+    "en": "Who sent this message?",
+    "tr": "Bu mesajı kim gönderdi?",
+    "context": "Telefonuna gelen bir yazıya bakarak gönderenin kim olduğunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Who sent this message?",
+        "tr": "Bu mesajı kim gönderdi?",
+        "context": "Telefonuna gelen bir mesajı kimin gönderdiğini öğrenmek için sorulur.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Soruda who, işi yapan kişiyi sorduğunda did kullanılmaz; fiil doğrudan geçmiş hâliyle gelir: sent. İngilizcede fiil, this message'dan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Who",
+            "description": "kim."
+          },
+          {
+            "term": "sent",
+            "description": "gönderdi; send (göndermek) fiilinin geçmiş hâli."
+          },
+          {
+            "term": "this",
+            "description": "bu; elindeki ya da önündeki şeyi gösterir."
+          },
+          {
+            "term": "message",
+            "description": "mesaj."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Who sent this email?",
+        "tr": "Bu e-postayı kim gönderdi?",
+        "context": "Bilgisayarına gelen bir e-postanın göndericisini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Who sent this text?",
+        "tr": "Bu kısa mesajı kim gönderdi?",
+        "context": "Telefonuna gelen yazılı bir mesajın kimden geldiğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My brother sent this message.",
+        "tr": "Bu mesajı erkek kardeşim gönderdi.",
+        "context": "Telefonundaki mesajın kimden geldiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Who wrote this message?",
+        "tr": "Bu mesajı kim yazdı?",
+        "context": "Okuduğun bir mesajın yazarını merak ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She sent a message this morning.",
+        "tr": "O bu sabah bir mesaj gönderdi.",
+        "context": "Bir kadından söz ediyorsun; sabah bir mesaj yolladı."
+      },
+      {
+        "id": 6,
+        "en": "Who received this message?",
+        "tr": "Bu mesajı kim aldı?",
+        "context": "Gönderilen bir mesajın kime ulaştığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He sent me a message.",
+        "tr": "O bana bir mesaj gönderdi.",
+        "context": "Bir erkekten söz ediyorsun; sana yazdı."
+      },
+      {
+        "id": 8,
+        "en": "Who sent this message to you?",
+        "tr": "Bu mesajı sana kim gönderdi?",
+        "context": "Arkadaşının telefonundaki mesajın kimden geldiğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They sent a message to the teacher.",
+        "tr": "Öğretmene bir mesaj gönderdiler.",
+        "context": "Bir grup öğrencinin öğretmene yazdığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Who deleted this message?",
+        "tr": "Bu mesajı kim sildi?",
+        "context": "Telefonundaki bir mesajın kaybolduğunu fark ettin."
+      }
+    ]
+  }
+}

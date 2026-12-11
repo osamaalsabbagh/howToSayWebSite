@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 744,
+  "sentence": {
+    "en": "Do you know how to get to the Marriott Hotel?",
+    "tr": "Marriott Oteline nasıl gidileceğini biliyor musun?",
+    "context": "Birine otele giden yolu bilip bilmediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "tr": "biliyor musun",
+        "context": "Birinden bilgi istemeden önce, o bilgiyi bilip bilmediğini sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru olduğu için başa Do gelir ve know değişmez. İngilizcede önce 'biliyor musun' söylenir, sorulan bilgi arkasından gelir; Türkçede sıra tersidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soruyu kuran yardımcı kelime; Türkçe karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "how to get to the Marriott Hotel",
+        "tr": "Marriott Oteline nasıl gidileceğini",
+        "context": "Sorulan bilginin otele giden yol, yani oraya nasıl varılacağı olduğunu gösterir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "how to ile bir fiil, bir şeyin nasıl yapılacağını anlatır. Bu bölüm kendi başına soru olmadığı için kelimelerin sırası değişmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl."
+          },
+          {
+            "term": "to",
+            "description": "how'ı fiile bağlar; 'nasıl yapılacağı' anlamını kurar."
+          },
+          {
+            "term": "get",
+            "description": "varmak, ulaşmak; burada bir yere gitmek."
+          },
+          {
+            "term": "to",
+            "description": "-e, -a; gidilen yönü gösterir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir oteli gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "Marriott",
+            "description": "otelin adı; özel isim."
+          },
+          {
+            "term": "Hotel",
+            "description": "otel."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know how to get to the airport?",
+        "tr": "Havalimanına nasıl gidileceğini biliyor musun?",
+        "context": "Bir arkadaşına havalimanı yolunu soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you know how to get home?",
+        "tr": "Eve nasıl döneceğini biliyor musun?",
+        "context": "Arkadaşın şehrin hiç bilmediği bir yerinde."
+      },
+      {
+        "id": 3,
+        "en": "Do you know where the station is?",
+        "tr": "İstasyonun nerede olduğunu biliyor musun?",
+        "context": "Arkadaşına istasyonun yerini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you know how to call a taxi?",
+        "tr": "Nasıl taksi çağıracağını biliyor musun?",
+        "context": "Yabancı bir şehirde arkadaşınla taksiye ihtiyacınız var."
+      },
+      {
+        "id": 5,
+        "en": "Do you know the way to the hotel?",
+        "tr": "Otelin yolunu biliyor musun?",
+        "context": "Arkadaşınla kaldığınız otele dönüyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "Do you know how to use this map?",
+        "tr": "Bu haritayı nasıl kullanacağını biliyor musun?",
+        "context": "Arkadaşına elindeki haritayı gösteriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you know how to reach the office?",
+        "tr": "Ofise nasıl ulaşılacağını biliyor musun?",
+        "context": "Arkadaşına iş yerine giden yolu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you know which bus goes there?",
+        "tr": "Oraya hangi otobüsün gittiğini biliyor musun?",
+        "context": "Arkadaşınla gideceğiniz yer için otobüs arıyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "Do you know how to find this street?",
+        "tr": "Bu sokağın nasıl bulunacağını biliyor musun?",
+        "context": "Arkadaşına elindeki kâğıtta yazan sokağı gösteriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you know where I should turn?",
+        "tr": "Nereden dönmem gerektiğini biliyor musun?",
+        "context": "Araba kullanırken yanındaki arkadaşına yolu soruyorsun."
+      }
+    ]
+  }
+}

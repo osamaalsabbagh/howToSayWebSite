@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 50,
+  "sentence": {
+    "en": "I am coming to pick you up.",
+    "tr": "Seni almaya geliyorum.",
+    "context": "Birine, onu arabayla almak için ona doğru geldiğini söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am coming",
+        "tr": "geliyorum",
+        "context": "Şu anda yolda olduğunu söyleyerek asıl haberi verir.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am ile fiilin -ing'li hâli, şu anda süren ya da hemen olacak bir işi gösterir: yola çıktın, geliyorsun."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; -ing'li fiille birlikte işin şu anda sürdüğünü gösterir."
+          },
+          {
+            "term": "coming",
+            "description": "geliyor; come (gelmek) fiilinin şu anda süren hâli."
+          }
+        ]
+      },
+      {
+        "sentence": "to pick you up",
+        "tr": "Seni almaya",
+        "context": "Neden geldiğini, yani gelişinin amacını açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "to ile fiil gelişin amacını gösterir, Türkçedeki '-maya' eki gibi. pick up birlikte 'birini bir yerden almak' demektir ve you ikisinin arasına girer."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "-mek için, -maya; amacı gösterir."
+          },
+          {
+            "term": "pick",
+            "description": "up ile birlikte 'birini bir yerden alıp götürmek' kalıbını kurar."
+          },
+          {
+            "term": "you",
+            "description": "seni; konuştuğun kişi. pick ile up arasına girer."
+          },
+          {
+            "term": "up",
+            "description": "pick ile birlikte 'almak' anlamını tamamlar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am coming to help you.",
+        "tr": "Sana yardım etmeye geliyorum.",
+        "context": "Arkadaşın zor durumda; yola çıktın."
+      },
+      {
+        "id": 2,
+        "en": "She is coming to pick me up.",
+        "tr": "Beni almaya geliyor.",
+        "context": "Bir kadın arkadaşın seni arabayla almak için yolda."
+      },
+      {
+        "id": 3,
+        "en": "We are coming to visit you.",
+        "tr": "Seni ziyarete geliyoruz.",
+        "context": "Ailenle bir akrabanıza doğru yola çıktınız."
+      },
+      {
+        "id": 4,
+        "en": "He is coming to take us home.",
+        "tr": "Bizi eve götürmeye geliyor.",
+        "context": "Bir erkekten söz ediyorsun; arabayla yolda."
+      },
+      {
+        "id": 5,
+        "en": "I am coming to the station now.",
+        "tr": "Şimdi istasyona geliyorum.",
+        "context": "Seni bekleyen arkadaşına telefonda nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They are coming to meet us.",
+        "tr": "Bizimle buluşmaya geliyorlar.",
+        "context": "Bir grup arkadaşın yolda."
+      },
+      {
+        "id": 7,
+        "en": "My brother is coming to pick up the children.",
+        "tr": "Erkek kardeşim çocukları almaya geliyor.",
+        "context": "Bakıcıya kimin geleceğini haber veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I am coming to get you after work.",
+        "tr": "İşten sonra seni almaya geliyorum.",
+        "context": "Arkadaşına akşam planını haber veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The driver is coming to pick you up.",
+        "tr": "Şoför sizi almaya geliyor.",
+        "context": "Otelde bir misafire kibarca bilgi veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am coming to take you to school.",
+        "tr": "Seni okula götürmeye geliyorum.",
+        "context": "Çocuğuna telefonda yolda olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

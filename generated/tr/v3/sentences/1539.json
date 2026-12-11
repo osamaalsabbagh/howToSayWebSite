@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1539,
+  "sentence": {
+    "en": "The meeting ended at 5 p.m.",
+    "tr": "Toplantı saat 17'de sona erdi.",
+    "context": "Toplantının bitiş saatini söyle.",
+    "sourceWord": "end",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The meeting ended at 5 p.m.",
+        "tr": "Toplantı saat 17'de sona erdi.",
+        "context": "Geçmişteki bir toplantının bitiş saatini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Toplantı geçmişte bittiği için ended kullanılır; end fiiline -ed eklenir. Saatten önce at gelir: at 5. p.m. öğleden sonra ve akşam saatlerini gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir toplantıyı gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          },
+          {
+            "term": "ended",
+            "description": "sona erdi, bitti."
+          },
+          {
+            "term": "at",
+            "description": "-de; saatten önce gelir."
+          },
+          {
+            "term": "5",
+            "description": "beş; saati gösterir. p.m. ile birlikte Türkçede 17 olur."
+          },
+          {
+            "term": "p",
+            "description": "p.m. kısaltmasının ilk harfi; öğleden sonrayı gösterir."
+          },
+          {
+            "term": "m",
+            "description": "p.m. kısaltmasının ikinci harfi; ikisi birlikte öğleden sonra demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The class ended at noon.",
+        "tr": "Ders öğlen bitti.",
+        "context": "Bir dersin ne zaman bittiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The meeting started at 3 p.m.",
+        "tr": "Toplantı öğleden sonra saat 3'te başladı.",
+        "context": "Toplantının başlama saatini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The movie ended late.",
+        "tr": "Film geç bitti.",
+        "context": "Bir filmin bitişini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Our work ended at five.",
+        "tr": "İşimiz beşte bitti.",
+        "context": "Başkalarıyla birlikte günün işini ne zaman bitirdiğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The party ended at midnight.",
+        "tr": "Parti gece yarısı bitti.",
+        "context": "Bir eğlencenin ne zaman bittiğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The meeting was long.",
+        "tr": "Toplantı uzundu.",
+        "context": "Bir toplantıyı anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They left after the meeting ended.",
+        "tr": "Toplantı bittikten sonra gittiler.",
+        "context": "Birkaç kişinin toplantının ardından ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The event ended on time.",
+        "tr": "Etkinlik zamanında bitti.",
+        "context": "Bir etkinliğin saatine uyulduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The meeting ends at 5 p.m. every Friday.",
+        "tr": "Toplantı her cuma öğleden sonra saat 5'te biter.",
+        "context": "Haftalık bir toplantının bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please call me when the meeting ends.",
+        "tr": "Toplantı bitince lütfen beni ara.",
+        "context": "Birinden toplantıdan sonra seni aramasını istiyorsun."
+      }
+    ]
+  }
+}

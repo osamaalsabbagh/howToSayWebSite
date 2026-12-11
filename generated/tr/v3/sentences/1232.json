@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 1232,
+  "sentence": {
+    "en": "I would like to book an appointment on July 10th.",
+    "tr": "10 Temmuz'da bir randevu ayırtmak isterim.",
+    "context": "Telefonda kibarca 10 Temmuz'a yer ayırtmak istediğini söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to book an appointment on July 10th",
+        "tr": "10 Temmuz'da bir randevu ayırtmak isterim",
+        "context": "Belli bir tarih için kibarca randevu istemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "I would like to kibarca istek bildirir: '…mek isterim'. İngilizcede önce kişi ve istek gelir, sonra yapılacak iş (book) ve tarih (on July 10th)."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar yapar; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would like birlikte kibarca 'isterim' demektir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; '-mak' eki gibi."
+          },
+          {
+            "term": "book",
+            "description": "ayırtmak, rezervasyon yapmak."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli harfle başlayan kelimeden önce a yerine kullanılır."
+          },
+          {
+            "term": "appointment",
+            "description": "randevu."
+          },
+          {
+            "term": "on",
+            "description": "tarihlerden önce gelir; Türkçede '-de' ile karşılanır."
+          },
+          {
+            "term": "July",
+            "description": "temmuz."
+          },
+          {
+            "term": "10th",
+            "description": "ayın 10'u; sondaki th, sıra sayısı olduğunu gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to book an appointment on August 3rd.",
+        "tr": "3 Ağustos için bir randevu ayırtmak isterim.",
+        "context": "Telefonda kibarca başka bir tarihe yer istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can I book July 10th?",
+        "tr": "10 Temmuz'u ayırtabilir miyim?",
+        "context": "Kısaca o tarihe yer alıp alamayacağını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "July 10th is available.",
+        "tr": "10 Temmuz müsait.",
+        "context": "Randevu isteyen birine o tarihin boş olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The appointment is on July 10th.",
+        "tr": "Randevu 10 Temmuz'da.",
+        "context": "Randevunun tarihini doğruluyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I need a booking for July 10th.",
+        "tr": "10 Temmuz için bir rezervasyona ihtiyacım var.",
+        "context": "O tarih için yer ayırtman gerektiğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have July 10th open?",
+        "tr": "10 Temmuz'da boş yeriniz var mı?",
+        "context": "Görevliye o tarihte yer olup olmadığını soruyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please confirm the July 10th appointment.",
+        "tr": "Lütfen 10 Temmuz randevusunu onaylayın.",
+        "context": "Görevliden randevuyu kesinleştirmesini istiyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I cannot come on July 10th.",
+        "tr": "10 Temmuz'da gelemem.",
+        "context": "O tarihte gelemeyeceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can we book a morning appointment?",
+        "tr": "Sabah için bir randevu ayırtabilir miyiz?",
+        "context": "Randevunun sabah saatlerinde olmasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "July 10th works well for me.",
+        "tr": "10 Temmuz benim için gayet uygun.",
+        "context": "Önerilen tarihi kabul ediyorsun."
+      }
+    ]
+  }
+}

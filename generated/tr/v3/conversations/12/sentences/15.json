@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "No, that is all. Thank you.",
+    "tr": "Hayır, hepsi bu. Teşekkür ederim.",
+    "context": "Başka sorun olmadığını söyleyip temsilciye teşekkür ediyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No, that is all.",
+        "tr": "Hayır, hepsi bu.",
+        "context": "Başka bir isteğin ya da sorun olmadığını söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, is şu anki durumu anlatır: konuşanın ihtiyacı olan her şey bitti."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır"
+          },
+          {
+            "term": "that",
+            "description": "bu, söylenen şey"
+          },
+          {
+            "term": "is",
+            "description": "olmak, şu anki durum"
+          },
+          {
+            "term": "all",
+            "description": "hepsi, başka bir şey yok"
+          }
+        ]
+      },
+      {
+        "sentence": "Thank you.",
+        "tr": "Teşekkür ederim.",
+        "context": "Konuşmayı genel bir teşekkürle bitiriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kalıp bir teşekkür ifadesidir, belirgin bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Thank",
+            "description": "teşekkür etmek"
+          },
+          {
+            "term": "you",
+            "description": "siz, sen"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, that is everything.",
+        "tr": "Hayır, her şey bu kadar.",
+        "context": "Başka isteğin yok; 'hepsi' değil 'her şey' diyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No, that is all for today.",
+        "tr": "Hayır, bugünlük bu kadar.",
+        "context": "Bir toplantıyı ya da hizmeti bugün için bitiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Thank you for your help.",
+        "tr": "Yardımınız için teşekkür ederim.",
+        "context": "Destek aldıktan sonra teşekkür ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "No, I do not need anything else.",
+        "tr": "Hayır, başka bir şeye ihtiyacım yok.",
+        "context": "Yardım teklifine cevap veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is all I need.",
+        "tr": "İhtiyacım olan bu kadar.",
+        "context": "İsteğinin tamamlandığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Thank you, that is clear.",
+        "tr": "Teşekkür ederim, bu anlaşıldı.",
+        "context": "Bir açıklamadan sonra her şeyin açık olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No, that is all for now.",
+        "tr": "Hayır, şimdilik bu kadar.",
+        "context": "Diğer istekleri sonraya bırakıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Thank you for the information.",
+        "tr": "Bilgi için teşekkür ederim.",
+        "context": "Faydalı ayrıntılar aldın."
+      },
+      {
+        "id": 9,
+        "en": "No, I am finished.",
+        "tr": "Hayır, işim bitti.",
+        "context": "Bir görevi ya da isteği tamamladığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "That is all, thank you.",
+        "tr": "Hepsi bu, teşekkür ederim.",
+        "context": "Kısaca bitiriyorsun."
+      }
+    ]
+  }
+}

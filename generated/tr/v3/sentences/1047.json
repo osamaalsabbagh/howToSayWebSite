@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 1047,
+  "sentence": {
+    "en": "Hi! My name is Adam, how about yours?",
+    "tr": "Selam! Benim adım Adam, peki ya seninki?",
+    "context": "Kendini samimi bir dille tanıt, sonra aynısını karşındakine sor; İngilizcede bu soru, 'nasıl' anlamındaki sözcükle başlayan kısa bir kalıpla sorulur."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi",
+        "tr": "Selam",
+        "context": "Birini samimi ve kısa bir şekilde selamlamak için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kalıplaşmış bir selamdır ve zaman bildirmez. Hi, Hello'dan daha kısa ve samimidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam; samimi, kısa selamlaşma."
+          }
+        ]
+      },
+      {
+        "sentence": "My name is Adam",
+        "tr": "Benim adım Adam",
+        "context": "Kendini tanıtırken adını söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, adı sabit bir bilgi olarak kişiye bağlar. Türkçede adım demek yeter; İngilizcede is söylenmek zorundadır."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; adın konuşana ait olduğunu gösterir."
+          },
+          {
+            "term": "name",
+            "description": "ad, isim."
+          },
+          {
+            "term": "is",
+            "description": "adı bilgiye bağlar; Türkçede söylenmez."
+          },
+          {
+            "term": "Adam",
+            "description": "bir erkek adı."
+          }
+        ]
+      },
+      {
+        "sentence": "how about yours",
+        "tr": "peki ya seninki",
+        "context": "Aynı soruyu karşındakine çevirip onun adını sormak için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir soru kalıbıdır ve fiil içermez. How about, ya sen? gibi soruyu karşı tarafa çevirir."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl; about ile birlikte ya ... ? anlamında soru kurar."
+          },
+          {
+            "term": "about",
+            "description": "hakkında; how ile birlikte kullanılır."
+          },
+          {
+            "term": "yours",
+            "description": "seninki; burada karşındakinin adı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi, my name is Sara.",
+        "tr": "Selam, benim adım Sara.",
+        "context": "Kendini samimi bir dille tanıtıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My name is Omar. What is yours?",
+        "tr": "Benim adım Omar. Seninki ne?",
+        "context": "Tanışırken karşındakinin adını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I am Adam.",
+        "tr": "Merhaba, ben Adam.",
+        "context": "Kendini kısaca tanıtıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What name would you like us to use?",
+        "tr": "Hangi adı kullanmamızı istersin?",
+        "context": "Yeni tanıştığın birine, sen ve yanındakilerin ona hangi adla seslenmesini istediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Nice to meet you, Adam.",
+        "tr": "Tanıştığımıza memnun oldum, Adam.",
+        "context": "Bir erkeğin adını duyduktan sonra cevap veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hi, how about you?",
+        "tr": "Selam, ya sen?",
+        "context": "Sana sorulan soruyu karşındakine geri soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My name is Ali.",
+        "tr": "Benim adım Ali.",
+        "context": "Kendini tanıtıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you tell me your name?",
+        "tr": "Bana adını söyleyebilir misin?",
+        "context": "Karşındakinin adını nazikçe soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi, I am new here.",
+        "tr": "Selam, ben burada yeniyim.",
+        "context": "Yeni geldiğin bir yerde kendini tanıtıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Your name is nice.",
+        "tr": "Adın hoş.",
+        "context": "Karşındakinin adı hakkında nazik bir yorum yapıyorsun."
+      }
+    ]
+  }
+}

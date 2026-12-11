@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "No, you cannot.",
+    "tr": "Hayır, arayamazsın.",
+    "context": "Eşin seni sonra aramak istiyor; buna izin vermiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No",
+        "tr": "Hayır.",
+        "context": "Doğrudan reddediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir olumsuz cevap kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır"
+          }
+        ]
+      },
+      {
+        "sentence": "you cannot",
+        "tr": "Yapamazsın.",
+        "context": "Eşinin isteğini açıkça reddediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "cannot olumsuz bir yapabilme ya da izin kalıbıdır, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "cannot",
+            "description": "-amazsın, yapamazsın"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, you cannot leave now",
+        "tr": "Hayır, şimdi gidemezsin.",
+        "context": "Arkadaşının ayrılmasına izin vermiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No, you cannot wait",
+        "tr": "Hayır, bekleyemezsin.",
+        "context": "İş acil; arkadaşına beklemenin olmayacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No, I cannot help today",
+        "tr": "Hayır, bugün yardım edemem.",
+        "context": "Bir yardım isteğini reddediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You cannot park here",
+        "tr": "Buraya park edemezsin.",
+        "context": "Arkadaşına arabayı burada bırakmanın yasak olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "No, she cannot come",
+        "tr": "Hayır, o gelemez.",
+        "context": "Bir kadının gelemeyeceğini açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You cannot miss this meeting",
+        "tr": "Bu toplantıyı kaçıramazsın.",
+        "context": "Arkadaşına toplantıya katılmanın önemini vurguluyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No, we cannot delay it",
+        "tr": "Hayır, onu erteleyemeyiz.",
+        "context": "Bir işin ertelenmesine karşı çıkıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You cannot call later",
+        "tr": "Sonra arayamazsın.",
+        "context": "Arkadaşının hemen araması gerekiyor."
+      },
+      {
+        "id": 9,
+        "en": "No, they cannot wait outside",
+        "tr": "Hayır, dışarıda bekleyemezler.",
+        "context": "Birkaç kişinin dışarıda beklemesine izin vermiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "You cannot ignore this problem",
+        "tr": "Bu sorunu görmezden gelemezsin.",
+        "context": "Arkadaşına bir şey yapması gerektiğini vurguluyorsun."
+      }
+    ]
+  }
+}

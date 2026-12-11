@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Yes, they are trying to help before the next train arrives.",
+    "tr": "Evet, sonraki tren gelmeden önce yardım etmeye çalışıyorlar.",
+    "context": "Kalabalığın neden orada olduğunu açıklıyorsun: şu anda yardım ediyorlar ve zaman kısıtlı."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, they are trying to help",
+        "tr": "Evet, yardım etmeye çalışıyorlar",
+        "context": "Çevredeki insanların şu anda o adama yardım etmeye uğraştığını doğruluyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Present Continuous, are trying tam şu anda süren bir eylemi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          },
+          {
+            "term": "they",
+            "description": "onlar"
+          },
+          {
+            "term": "are",
+            "description": "şu an süren eylemi kurar"
+          },
+          {
+            "term": "trying",
+            "description": "çalışıyorlar, uğraşıyorlar"
+          },
+          {
+            "term": "to",
+            "description": "-meye (fiile bağlar)"
+          },
+          {
+            "term": "help",
+            "description": "yardım etmek"
+          }
+        ]
+      },
+      {
+        "sentence": "before the next train arrives.",
+        "tr": "sonraki tren gelmeden önce",
+        "context": "Neden acele ettiklerini, yani zaman sınırını söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, before'dan sonra gelecekteki bir olay için arrives kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce"
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir"
+          },
+          {
+            "term": "next",
+            "description": "sonraki, bir sonraki"
+          },
+          {
+            "term": "train",
+            "description": "tren"
+          },
+          {
+            "term": "arrives",
+            "description": "gelir, varır"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Look over there! The door is closing.",
+        "tr": "Şuraya bak! Kapı kapanıyor.",
+        "context": "Arkadaşının dikkatini biraz uzakta olan bir şeye çekiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I hope he can move quickly.",
+        "tr": "Umarım hızlıca hareket edebilir.",
+        "context": "Bir erkek için endişeleniyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There are many people near the door.",
+        "tr": "Kapının yakınında çok insan var.",
+        "context": "Bir yerde kalabalık olduğunu fark ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They are trying to help the man.",
+        "tr": "Adama yardım etmeye çalışıyorlar.",
+        "context": "İnsanların şu anda bir adama yardım etmeye çalıştığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What time will the bus arrive?",
+        "tr": "Otobüs saat kaçta gelecek?",
+        "context": "Arkadaşına otobüsün varış saatini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "It should arrive around seven.",
+        "tr": "Yedi civarında gelmesi lazım.",
+        "context": "Bir şeyin tahmini varış saatini söylüyorsun; kesin değil."
+      },
+      {
+        "id": 7,
+        "en": "Let us wait here.",
+        "tr": "Burada bekleyelim.",
+        "context": "Arkadaşına bulunduğunuz yerde beklemeyi öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This place is perfect.",
+        "tr": "Bu yer mükemmel.",
+        "context": "Durduğunuz yeri çok uygun buluyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The next train arrives soon.",
+        "tr": "Sonraki tren birazdan geliyor.",
+        "context": "Tarifeye göre bir sonraki trenin yakında geleceğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We can get on quickly from here.",
+        "tr": "Buradan hızlıca binebiliriz.",
+        "context": "Durduğunuz yerin avantajını anlatıyorsun."
+      }
+    ]
+  }
+}

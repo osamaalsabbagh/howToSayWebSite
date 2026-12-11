@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2532,
+  "sentence": {
+    "en": "She studies science at school.",
+    "tr": "Okulda fen bilgisi okuyor.",
+    "context": "Bir kızın okulda hangi dersi gördüğünü anlat.",
+    "sourceWord": "science",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She studies science at school.",
+        "tr": "Okulda fen bilgisi okuyor.",
+        "context": "Bir kızın okulda düzenli olarak gördüğü dersi anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Düzenli olarak yapılan bir şey anlatıldığı için study yalın hâliyle kullanılır. She tek kişi olduğu için fiile -s gelir; y ile biten study, -s alınca studies olur."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız için kullanılır."
+          },
+          {
+            "term": "studies",
+            "description": "okuyor, ders olarak görüyor; study + -s."
+          },
+          {
+            "term": "science",
+            "description": "fen bilgisi; okuldaki ders."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; at school: okulda."
+          },
+          {
+            "term": "school",
+            "description": "okul."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She studies science at school.",
+        "tr": "Okulda fen bilgisi okuyor.",
+        "context": "Bir kızın okulda gördüğü bir dersten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He studies science at school.",
+        "tr": "Okulda fen bilgisi okuyor.",
+        "context": "Bir erkek çocuğun okulda gördüğü dersi anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She studies math at school.",
+        "tr": "Okulda matematik okuyor.",
+        "context": "Bir kızın okulda gördüğü başka bir dersi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Does she study science at school?",
+        "tr": "Okulda fen bilgisi okuyor mu?",
+        "context": "Bir kızın okuldaki derslerini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She does not study science this year.",
+        "tr": "Bu yıl fen bilgisi okumuyor.",
+        "context": "Bir kızın derslerinden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They study science every week.",
+        "tr": "Her hafta fen bilgisi çalışıyorlar.",
+        "context": "Birkaç öğrencinin düzenli dersini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She likes studying science at school.",
+        "tr": "Okulda fen bilgisi okumayı seviyor.",
+        "context": "Bir kızın sevdiği bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Science is her favorite subject.",
+        "tr": "Fen bilgisi en sevdiği ders.",
+        "context": "Bir kızın dersler arasındaki tercihini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She studies science in the laboratory.",
+        "tr": "Laboratuvarda fen bilgisi çalışıyor.",
+        "context": "Bir kızın fen dersini nerede çalıştığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "At school, she studies science and history.",
+        "tr": "Okulda fen bilgisi ve tarih okuyor.",
+        "context": "Bir kızın okuldaki derslerini sayıyorsun."
+      }
+    ]
+  }
+}

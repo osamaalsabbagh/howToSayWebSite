@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 40,
+  "sentence": {
+    "en": "I will call you when I leave.",
+    "tr": "Seni çıktığımda arayacağım.",
+    "context": "Bulunduğun yerden ayrılınca arayacağına söz ver."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I will call you",
+        "tr": "Seni arayacağım",
+        "context": "Asıl sözü, yani arama sözünü verirken kullanılır.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will ile fiil, ileride yapacağın bir işi ya da verdiğin sözü gösterir. Türkçede zaman fiilin ekindedir, İngilizcede will ayrı bir kelimedir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "will",
+            "description": "-ecek/-acak; ileride olacak bir işi ya da verilen sözü gösterir."
+          },
+          {
+            "term": "call",
+            "description": "aramak; telefonla aramak."
+          },
+          {
+            "term": "you",
+            "description": "seni; konuştuğun kişi."
+          }
+        ]
+      },
+      {
+        "sentence": "when I leave",
+        "tr": "çıktığımda",
+        "context": "Aramanın ne zaman olacağını, yani bulunduğun yerden ayrılınca olacağını ekler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "when'den sonra ileride olacak bir iş için will kullanılmaz, fiil yalın gelir: when I leave. Türkçedeki '-dığımda' ekinin işini when yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "-dığında, -ınca; bir işin zamanını başka bir işe bağlar."
+          },
+          {
+            "term": "I",
+            "description": "ben; when'den sonra da özne söylenir."
+          },
+          {
+            "term": "leave",
+            "description": "çıkmak, ayrılmak; bir yerden gitmek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will text you when I arrive.",
+        "tr": "Vardığımda sana mesaj atacağım.",
+        "context": "Yola çıkarken annene söz veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She will call me when she gets home.",
+        "tr": "Eve varınca beni arayacak.",
+        "context": "Bir kadın arkadaşın yola çıktı; haber bekliyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We will start when the teacher comes.",
+        "tr": "Öğretmen gelince başlayacağız.",
+        "context": "Sınıfta arkadaşlarınla dersi bekliyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "I will tell you when I know.",
+        "tr": "Öğrenince sana söyleyeceğim.",
+        "context": "Arkadaşın bir şey soruyor; cevabı henüz bilmiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He will pay when the food arrives.",
+        "tr": "Yemek gelince ödeyecek.",
+        "context": "Bir erkek arkadaşın sipariş ettiği yemeği bekliyor."
+      },
+      {
+        "id": 6,
+        "en": "I will visit you when I have time.",
+        "tr": "Vaktim olunca seni ziyaret edeceğim.",
+        "context": "Uzakta yaşayan bir arkadaşına söz veriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They will leave when the rain stops.",
+        "tr": "Yağmur durunca gidecekler.",
+        "context": "Misafirlerin pencereden dışarıya bakıyor."
+      },
+      {
+        "id": 8,
+        "en": "I will send the file when I finish.",
+        "tr": "Bitirince dosyayı göndereceğim.",
+        "context": "Bir iş arkadaşın dosyayı soruyor."
+      },
+      {
+        "id": 9,
+        "en": "My father will come when work ends.",
+        "tr": "Babam iş bitince gelecek.",
+        "context": "Biri babanın ne zaman geleceğini soruyor."
+      },
+      {
+        "id": 10,
+        "en": "I will answer when I am ready.",
+        "tr": "Hazır olduğumda cevap vereceğim.",
+        "context": "Biri seni hemen cevap vermeye zorluyor."
+      }
+    ]
+  }
+}

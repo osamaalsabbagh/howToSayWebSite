@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "I am doing well too. Thanks for asking.",
+    "ar": "أنا أموري بخير أيضًا، شكرًا لسؤالك.",
+    "context": "يجيب أولًا ثم ينتقل للموضوع."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am doing well too.",
+        "ar": "أنا بخير أيضًا.",
+        "context": "يجيب بأنه حاله جيد كذلك.",
+        "grammar": {
+          "tense": "المضارع المستمر",
+          "tenseEn": "Present Continuous",
+          "reason": "am doing well تعبير عن الحال الحالي في سياق التحية."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "am",
+            "description": "صيغة تأتي مع المتكلم وتدل على الحالة الحالية"
+          },
+          {
+            "term": "doing",
+            "description": "تفعل أو تسير أمورك"
+          },
+          {
+            "term": "well",
+            "description": "بخير"
+          },
+          {
+            "term": "too",
+            "description": "أيضًا"
+          }
+        ]
+      },
+      {
+        "sentence": "Thanks for asking.",
+        "ar": "شكرًا لسؤالك.",
+        "context": "يشكر الطرف الآخر على الاهتمام.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة شكر ثابتة ولا تحمل زمنًا مستقلاً."
+        },
+        "wordMeanings": [
+          {
+            "term": "Thanks",
+            "description": "شكرًا"
+          },
+          {
+            "term": "for",
+            "description": "لأجل أو نيابة عن"
+          },
+          {
+            "term": "asking",
+            "description": "السؤال"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am doing well too. Thanks for asking.",
+        "ar": "أنا بخير أيضًا. شكرًا لسؤالك.",
+        "context": "تقال بعد أن يسأل شخص عن حالك."
+      },
+      {
+        "id": 2,
+        "en": "My mother is doing well, thanks for asking.",
+        "ar": "أمي أمورها بخير، شكرًا لسؤالك.",
+        "context": "يسألك جارك عن صحة أمك بعد مرضها."
+      },
+      {
+        "id": 3,
+        "en": "Thanks for asking about my dog.",
+        "ar": "شكرًا لسؤالك عن كلبي.",
+        "context": "صديقك يسأل عن كلبك الذي أخذته إلى الطبيب البيطري."
+      },
+      {
+        "id": 4,
+        "en": "The kids are doing well at school.",
+        "ar": "الأولاد أمورهم جيدة في المدرسة.",
+        "context": "تخبر أخاك أن درجات أولادك ممتازة هذا العام."
+      },
+      {
+        "id": 5,
+        "en": "I am doing much better now, thanks.",
+        "ar": "أنا أموري أفضل بكثير الآن، شكرًا.",
+        "context": "كنت مريضًا قبل أيام، وصديقك يسأل عن صحتك."
+      },
+      {
+        "id": 6,
+        "en": "Is your father doing well?",
+        "ar": "هل أمور والدك بخير؟",
+        "context": "تسأل صديقك عن أبيه الذي لم تره منذ مدة."
+      },
+      {
+        "id": 7,
+        "en": "Thanks for asking, but I am still a little sick.",
+        "ar": "شكرًا لسؤالك، لكنني ما زلت مريضًا قليلًا.",
+        "context": "زميلك يسأل إن كنت تعافيت من الزكام، ولم تتعافَ تمامًا بعد."
+      },
+      {
+        "id": 8,
+        "en": "My grandfather is doing well in the hospital.",
+        "ar": "جدي أموره بخير في المستشفى.",
+        "context": "تطمئن أقاربك على جدك الذي دخل المستشفى للعلاج."
+      },
+      {
+        "id": 9,
+        "en": "We are all doing well here.",
+        "ar": "نحن جميعًا أمورنا بخير هنا.",
+        "context": "تتصل بقريبك المسافر وتطمئنه على العائلة كلها."
+      },
+      {
+        "id": 10,
+        "en": "That is kind of you. Thanks for asking.",
+        "ar": "هذا لطف منك. شكرًا لسؤالك.",
+        "context": "جارتك تسأل إن كنت تحتاج شيئًا بعد انتقالك، فتشكرها على اهتمامها."
+      }
+    ]
+  }
+}

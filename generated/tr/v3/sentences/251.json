@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 251,
+  "sentence": {
+    "en": "Sorry, we only accept cash.",
+    "tr": "Üzgünüm, sadece nakit kabul ediyoruz.",
+    "context": "Kasiyer olarak müşteriye yalnızca nakit ödeme alındığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Üzgünüm",
+        "context": "Müşteriye hoş olmayan bir haberi yumuşak bir dille vermeden önce söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu tek kelimelik bir özürdür ve içinde fiil yoktur. Kötü bir haberi yumuşatmak için cümlenin başına gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "üzgünüm, kusura bakmayın; hoş olmayan bir şeyi söylemeden önce kibarlık katar."
+          }
+        ]
+      },
+      {
+        "sentence": "we only accept cash",
+        "tr": "sadece nakit kabul ediyoruz",
+        "context": "Dükkânın yalnızca nakit ödeme aldığını söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Dükkânın genel kuralını anlatır. only fiilden önce gelir ve tek seçeneği gösterir; Türkçedeki 'sadece' gibidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; burada dükkân adına konuşanlar. İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "only",
+            "description": "sadece, yalnızca; tek seçeneği gösterir."
+          },
+          {
+            "term": "accept",
+            "description": "kabul etmek."
+          },
+          {
+            "term": "cash",
+            "description": "nakit; kâğıt ve bozuk para."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we only accept cash.",
+        "tr": "Üzgünüm, sadece nakit kabul ediyoruz.",
+        "context": "Kasiyersin; kartla ödemek isteyen müşteriye durumu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "We only accept cash.",
+        "tr": "Sadece nakit kabul ediyoruz.",
+        "context": "Dükkânın ödeme kuralını müşteriye bildiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, cash only at this ticket window.",
+        "tr": "Üzgünüm, bu bilet gişesinde sadece nakit.",
+        "context": "Gişe görevlisisin; müşteriye kısaca ödeme şeklini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we only accept cash today.",
+        "tr": "Üzgünüm, bugün sadece nakit kabul ediyoruz.",
+        "context": "Kasiyersin; kart sisteminde geçici bir sorun var."
+      },
+      {
+        "id": 5,
+        "en": "This place only accepts cash.",
+        "tr": "Burası sadece nakit kabul ediyor.",
+        "context": "Arkadaşına bir dükkânın ödeme kuralını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you only accept cash?",
+        "tr": "Sadece nakit mi kabul ediyorsunuz?",
+        "context": "Kasada görevliye ödeme seçeneklerini kibarca soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They only accept cash here.",
+        "tr": "Burada sadece nakit kabul ediyorlar.",
+        "context": "Ödemeden önce arkadaşını uyarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, we do not accept cards.",
+        "tr": "Üzgünüm, kart kabul etmiyoruz.",
+        "context": "Kasiyersin; müşteriye kartla ödeme alınmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please pay in cash.",
+        "tr": "Lütfen nakit ödeyin.",
+        "context": "Kasiyersin; müşteriye kibarca ödeme şeklini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We accept cash and checks only.",
+        "tr": "Sadece nakit ve çek kabul ediyoruz.",
+        "context": "Müşteriye geçerli iki ödeme şeklini söylüyorsun."
+      }
+    ]
+  }
+}

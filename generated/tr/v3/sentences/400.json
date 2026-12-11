@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 400,
+  "sentence": {
+    "en": "She wants to know when you are coming.",
+    "tr": "O, senin ne zaman geleceğini bilmek istiyor.",
+    "context": "Bir kadından söz ediyorsun; karşındaki kişinin gelişi planlanmış, kadın onun geliş zamanını merak ediyor; bunu ona aktar."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She wants to know",
+        "tr": "O bilmek istiyor",
+        "context": "Bir kadının neyi öğrenmek istediğini başkasına aktarırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "She ile want fiilinin sonuna -s eklenir: wants. Ardından to know gelir ve ne istediğini söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın için kullanılır, erkek için he denir."
+          },
+          {
+            "term": "wants",
+            "description": "istiyor; She ile kullanıldığı için sonuna -s eklenir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir ve istenen işi bağlar, Türkçedeki '-mek' gibi."
+          },
+          {
+            "term": "know",
+            "description": "bilmek, öğrenmek."
+          }
+        ]
+      },
+      {
+        "sentence": "when you are coming",
+        "tr": "senin ne zaman geleceğini",
+        "context": "Kadının merak ettiği şeyi, yani karşındakinin buraya ne zaman geleceğini söyleyen kısımdır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "are coming burada planlanmış, yakında olacak bir gelişi anlatır. Bu kısım bir soru değil, cümlenin parçası olduğu için you, are'dan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "ne zaman."
+          },
+          {
+            "term": "you",
+            "description": "sen; karşındaki kişi. İngilizcede 'sen' ve 'siz' için aynı kelimedir."
+          },
+          {
+            "term": "are",
+            "description": "you ile kullanılan 'olmak' fiili; coming ile birlikte planlanmış gelişi anlatır."
+          },
+          {
+            "term": "coming",
+            "description": "gelmek; burada yakında olacak geliş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He wants to know when you are leaving.",
+        "tr": "Senin ne zaman gideceğini bilmek istiyor.",
+        "context": "Bir erkekten söz ediyorsun; arkadaşının ne zaman ayrılacağını merak ediyor."
+      },
+      {
+        "id": 2,
+        "en": "She wants to know where you are staying.",
+        "tr": "Senin nerede kaldığını bilmek istiyor.",
+        "context": "Bir kadından söz ediyorsun; arkadaşının hangi otelde kaldığını merak ediyor."
+      },
+      {
+        "id": 3,
+        "en": "They want to know when we are arriving.",
+        "tr": "Ne zaman varacağımızı bilmek istiyorlar.",
+        "context": "Yoldasınız; ev sahipleri sizi merak ediyor."
+      },
+      {
+        "id": 4,
+        "en": "My mother wants to know when you are calling.",
+        "tr": "Annem senin ne zaman arayacağını bilmek istiyor.",
+        "context": "Annen bir arkadaşının telefonunu bekliyor; bunu arkadaşına aktarıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The teacher wants to know why you are late.",
+        "tr": "Öğretmen neden geç kaldığını bilmek istiyor.",
+        "context": "Sınıf arkadaşın derse geç geldi; öğretmenin sorusunu ona aktarıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She wants to know what you are doing.",
+        "tr": "Senin ne yaptığını bilmek istiyor.",
+        "context": "Bir kadından söz ediyorsun; arkadaşının şu an neyle uğraştığını merak ediyor."
+      },
+      {
+        "id": 7,
+        "en": "He wants to know if you are ready.",
+        "tr": "Hazır olup olmadığını bilmek istiyor.",
+        "context": "Bir erkekten söz ediyorsun; çıkmadan önce arkadaşını bekliyor."
+      },
+      {
+        "id": 8,
+        "en": "We want to know when the bus is coming.",
+        "tr": "Otobüsün ne zaman geleceğini bilmek istiyoruz.",
+        "context": "Arkadaşlarınla durakta bekliyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "She wants to know when dinner is starting.",
+        "tr": "Akşam yemeğinin ne zaman başlayacağını bilmek istiyor.",
+        "context": "Bir kadından söz ediyorsun; davette yemeği bekliyor."
+      },
+      {
+        "id": 10,
+        "en": "They want to know how you are coming.",
+        "tr": "Nasıl geleceğini bilmek istiyorlar.",
+        "context": "Ev sahipleri arkadaşının otobüsle mi arabayla mı geleceğini merak ediyor."
+      }
+    ]
+  }
+}

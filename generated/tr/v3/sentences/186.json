@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 186,
+  "sentence": {
+    "en": "I have a question I want to ask you.",
+    "tr": "Sana sormak istediğim bir soru var.",
+    "context": "Bir arkadaşına, ona sormak istediğin bir şey olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a question",
+        "tr": "bir soru var",
+        "context": "Bir şey sormadan önce konuyu açmak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Türkçede 'bir sorum var' derken İngilizcede I have (sahibim) kullanılır. Özne I her zaman söylenir ve fiil (have) nesneden (a question) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede ayrı söylenmez ama İngilizcede gerekir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamındadır."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir soruyu gösterir."
+          },
+          {
+            "term": "question",
+            "description": "soru."
+          }
+        ]
+      },
+      {
+        "sentence": "I want to ask you",
+        "tr": "Sana sormak istediğim",
+        "context": "Sorunun karşındaki kişiye sorulacağını açıklar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu bölüm question kelimesini açıklar ve İngilizcede araya başka bir kelime konmadan eklenebilir. want'tan sonra to ile istenen iş gelir; sorulan kişi (you) ask'tan sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; yine konuşan kişi."
+          },
+          {
+            "term": "want",
+            "description": "istemek."
+          },
+          {
+            "term": "to",
+            "description": "fiilin önüne gelir; Türkçedeki '-mak/-mek' gibi."
+          },
+          {
+            "term": "ask",
+            "description": "sormak."
+          },
+          {
+            "term": "you",
+            "description": "sana; sorunun sorulacağı kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a question I want to ask you.",
+        "tr": "Sana sormak istediğim bir soru var.",
+        "context": "Bir arkadaşına rahatça bir şey soracaksın."
+      },
+      {
+        "id": 2,
+        "en": "I have a question for you.",
+        "tr": "Sana bir sorum var.",
+        "context": "Bir arkadaşına soru sormadan önce söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I have something I want to ask you.",
+        "tr": "Sana sormak istediğim bir şey var.",
+        "context": "Bir arkadaşına özel bir şey soracaksın."
+      },
+      {
+        "id": 4,
+        "en": "I have a problem I want to discuss.",
+        "tr": "Konuşmak istediğim bir sorun var.",
+        "context": "Bir arkadaşınla konuşulması gereken bir konuyu açıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have a question about the ticket.",
+        "tr": "Bilet hakkında bir sorum var.",
+        "context": "Gişede biletinle ilgili bilgi almak istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I want to ask you a question.",
+        "tr": "Sana bir soru sormak istiyorum.",
+        "context": "Bir arkadaşına doğrudan soru soracağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I have a question about the hotel.",
+        "tr": "Otel hakkında bir sorum var.",
+        "context": "Kalacağın otelle ilgili bilgi almak istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have a quick question.",
+        "tr": "Kısa bir sorum var.",
+        "context": "Çok sürmeyecek bir şey soracaksın."
+      },
+      {
+        "id": 9,
+        "en": "I have a question before we leave.",
+        "tr": "Gitmeden önce bir sorum var.",
+        "context": "Arkadaşlarınla çıkmak üzeresiniz; bir şeyi netleştirmek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I have a question about this form.",
+        "tr": "Bu form hakkında bir sorum var.",
+        "context": "Bir formu doldururken takıldığın bir yer var."
+      }
+    ]
+  }
+}

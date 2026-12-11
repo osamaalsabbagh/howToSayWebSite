@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hey Lucas, I am good. How are you?",
+    "ar": "أهلاً لوكاس، أنا جيد. كيف حالك؟",
+    "context": "رد مهذب مع إعادة السؤال بشكل طبيعي."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hey Lucas,",
+        "ar": "مرحبًا لوكاس.",
+        "context": "تحية مباشرة في بداية الرد. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "تحية ونداء بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hey",
+            "description": "مرحبًا"
+          },
+          {
+            "term": "Lucas",
+            "description": "لوكاس اسم شخص"
+          }
+        ]
+      },
+      {
+        "sentence": "I am good.",
+        "ar": "أنا بخير.",
+        "context": "يجيب عن حاله.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم am لوصف الحالة الحالية."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "am",
+            "description": "صيغة مع المتكلم"
+          },
+          {
+            "term": "good",
+            "description": "جيد"
+          }
+        ]
+      },
+      {
+        "sentence": "How are you?",
+        "ar": "كيف حالك؟",
+        "context": "يعيد السؤال للطرف الآخر.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم are للسؤال عن الحالة الحالية."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "كيف"
+          },
+          {
+            "term": "are",
+            "description": "صيغة سؤال أو حالة"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hey Lucas, I am good. How are you?",
+        "ar": "مرحبًا لوكاس، أنا بخير. كيف حالك؟",
+        "context": "رد مهذب مع إعادة السؤال."
+      },
+      {
+        "id": 2,
+        "en": "I am fine, thank you. And you?",
+        "ar": "أنا بخير، شكرًا لك. وأنت؟",
+        "context": "تقال ردًّا مهذبًا على من يسألك عن حالك."
+      },
+      {
+        "id": 3,
+        "en": "Hi Sam, I am great today.",
+        "ar": "مرحبًا سام، أنا بحال ممتازة اليوم.",
+        "context": "تقال عندما يكون مزاجك ممتازًا في ذلك اليوم."
+      },
+      {
+        "id": 4,
+        "en": "I am a little tired. How about you?",
+        "ar": "أنا متعب قليلًا. ماذا عنك؟",
+        "context": "تقال بعد يوم طويل عندما يسألك صديق عن حالك."
+      },
+      {
+        "id": 5,
+        "en": "We are good. How are your kids?",
+        "ar": "نحن بخير. كيف حال أطفالك؟",
+        "context": "تقال عند الرد باسم عائلتك ثم السؤال عن أطفال صديقك."
+      },
+      {
+        "id": 6,
+        "en": "Hey Tom, I am good. What about you?",
+        "ar": "مرحبًا توم، أنا بخير. ماذا عنك؟",
+        "context": "تقال لصديق بعد أن يسألك عن حالك."
+      },
+      {
+        "id": 7,
+        "en": "I am not bad. How is work?",
+        "ar": "أنا لست سيئًا. كيف العمل؟",
+        "context": "تقال عندما يكون حالك عاديًا ثم تسأل صديقك عن عمله."
+      },
+      {
+        "id": 8,
+        "en": "He is good. How is your brother?",
+        "ar": "هو بخير. كيف حال أخيك؟",
+        "context": "يسألك صديق عن أبيك، فتطمئنه ثم تسأله عن أخيه."
+      },
+      {
+        "id": 9,
+        "en": "I am good, thanks. How was your trip?",
+        "ar": "أنا بخير، شكرًا. كيف كانت رحلتك؟",
+        "context": "تقال لصديق عاد للتو من السفر."
+      },
+      {
+        "id": 10,
+        "en": "Good morning. I am well. How are you, sir?",
+        "ar": "صباح الخير. أنا بخير. كيف حالك يا سيدي؟",
+        "context": "تقال ردًّا مهذبًا على رجل أكبر منك أو على مديرك."
+      }
+    ]
+  }
+}

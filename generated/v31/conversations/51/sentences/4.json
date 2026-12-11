@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Oh please. If you are that hungry, why are you not eating?",
+    "ar": "آوه أرجوك. إذا كنت جائعًا إلى هذا الحد، فلماذا لا تأكل؟",
+    "context": "الزوجة تتعجب من امتناعه عن الأكل مع أنه يشكو من الجوع الشديد."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh please.",
+        "ar": "أوه أرجوك.",
+        "context": "تعبير عدم اقتناع بالمبالغة.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "تعبير ثابت للتذمر أو الاعتراض ولا يحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "أوه"
+          },
+          {
+            "term": "please",
+            "description": "أرجوك"
+          }
+        ]
+      },
+      {
+        "sentence": "If you are that hungry,",
+        "ar": "إذا كنت جائعًا إلى هذا الحد.",
+        "context": "تضع شرطًا بناءً على شكواه.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم are لوصف حالته الحالية في الشرط."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "إذا"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "are",
+            "description": "صيغة تدل على حالة حالية"
+          },
+          {
+            "term": "that",
+            "description": "ذلك أو إلى هذا الحد"
+          },
+          {
+            "term": "hungry",
+            "description": "جائع"
+          }
+        ]
+      },
+      {
+        "sentence": "why are you not eating?",
+        "ar": "فلماذا لا تأكل؟",
+        "context": "تسأل عن سبب عدم حل المشكلة.",
+        "grammar": {
+          "tense": "المضارع المستمر",
+          "tenseEn": "Present Continuous",
+          "reason": "تستخدم are not eating للسؤال عن فعل لا يحدث الآن."
+        },
+        "wordMeanings": [
+          {
+            "term": "why",
+            "description": "لماذا"
+          },
+          {
+            "term": "are",
+            "description": "صيغة تدل على حالة حالية"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "not",
+            "description": "للنفي"
+          },
+          {
+            "term": "eating",
+            "description": "تأكل"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "If you are that tired, why are you not resting?",
+        "ar": "إذا كنت متعبًا إلى هذا الحد، فلماذا لا ترتاح؟",
+        "context": "تقال للتعجب من عدم فعل الحل الواضح."
+      },
+      {
+        "id": 2,
+        "en": "If you are that cold, why are you not wearing a jacket?",
+        "ar": "إذا كنت تشعر بالبرد إلى هذا الحد، فلماذا لا ترتدي سترة؟",
+        "context": "صديقك يرتجف في الخارج وسترته في يده."
+      },
+      {
+        "id": 3,
+        "en": "Oh please. If he is that busy, why is he watching TV?",
+        "ar": "آوه أرجوك. إذا كان هو مشغولًا إلى هذا الحد، فلماذا يشاهد التلفاز؟",
+        "context": "أمك تقول إن أخاك مشغول جدًا ولا يستطيع المساعدة، بينما هو جالس أمام التلفاز."
+      },
+      {
+        "id": 4,
+        "en": "If you are that thirsty, why are you not drinking water?",
+        "ar": "إذا كنت عطشانًا إلى هذا الحد، فلماذا لا تشرب الماء؟",
+        "context": "ابنك يشتكي من العطش وزجاجة الماء أمامه على الطاولة."
+      },
+      {
+        "id": 5,
+        "en": "If you are that worried, why are you not calling him?",
+        "ar": "إذا كنت قلقًا إلى هذا الحد، فلماذا لا تتصل به؟",
+        "context": "صديقك قلق على أخيه المسافر لكنه لا يتصل به."
+      },
+      {
+        "id": 6,
+        "en": "If they are that sleepy, why are they not in bed?",
+        "ar": "إذا كانوا نعسانين إلى هذا الحد، فلماذا ليسوا في الفراش؟",
+        "context": "أب يرى أطفاله يتثاءبون أمام الشاشة في وقت متأخر من الليل."
+      },
+      {
+        "id": 7,
+        "en": "Oh please. If it is that easy, why are you not doing it?",
+        "ar": "آوه أرجوك. إذا كان ذلك سهلًا إلى هذا الحد، فلماذا لا تفعله أنت؟",
+        "context": "صديقك ينتقد عملك ويقول إنه سهل جدًا، لكنه لا يفعل شيئًا."
+      },
+      {
+        "id": 8,
+        "en": "If you are that sick, why are you not seeing a doctor?",
+        "ar": "إذا كنت مريضًا إلى هذا الحد، فلماذا لا تراجع طبيبًا؟",
+        "context": "زميلك يسعل منذ أيام ويرفض الذهاب إلى العيادة."
+      },
+      {
+        "id": 9,
+        "en": "If the food is that bad, why are you still eating it?",
+        "ar": "إذا كان الطعام سيئًا إلى هذا الحد، فلماذا ما زلت تأكله؟",
+        "context": "صديقك في المطعم يشتكي من طعم الطعام وهو يكمل صحنه."
+      },
+      {
+        "id": 10,
+        "en": "If you are that hot, why are you not opening the window?",
+        "ar": "إذا كنت تشعر بالحر إلى هذا الحد، فلماذا لا تفتح النافذة؟",
+        "context": "أخوك يشتكي من الحر في غرفته والنافذة مغلقة."
+      }
+    ]
+  }
+}

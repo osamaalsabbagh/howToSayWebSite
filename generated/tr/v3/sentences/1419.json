@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1419,
+  "sentence": {
+    "en": "Please check the email before you reply.",
+    "tr": "Lütfen yanıt vermeden önce e-postayı kontrol et.",
+    "context": "Bir iş arkadaşından, sözü geçen e-postayı cevaplamadan önce dikkatle incelemesini iste.",
+    "sourceWord": "check",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please check the email",
+        "tr": "Lütfen e-postayı kontrol et",
+        "context": "Birinden bir mesajı dikkatle gözden geçirmesini rica ederken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir rica olduğu için Please ve ardından fiil (check) gelir; özne söylenmez. İngilizcede fiil nesneden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; ricayı kibar yapar."
+          },
+          {
+            "term": "check",
+            "description": "kontrol et, gözden geçir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada sözü geçen e-posta."
+          },
+          {
+            "term": "email",
+            "description": "e-posta."
+          }
+        ]
+      },
+      {
+        "sentence": "before you reply",
+        "tr": "yanıt vermeden önce",
+        "context": "Kontrolün yanıttan önce yapılması gerektiğini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "before'dan sonra, iş henüz yapılmamış olsa bile reply yalın haliyle gelir. Türkçede bu iş '-meden önce' ile yapılır; İngilizcede you yine söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "-meden önce."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede burada da söylenir."
+          },
+          {
+            "term": "reply",
+            "description": "yanıt vermek, cevaplamak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please read the message before you answer.",
+        "tr": "Lütfen cevap vermeden önce mesajı oku.",
+        "context": "Bir iş arkadaşından cevaplamadan önce dikkat etmesini istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please check the file before you send it.",
+        "tr": "Lütfen göndermeden önce dosyayı kontrol et.",
+        "context": "Bir iş arkadaşından bir dosyayı gözden geçirmesini istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Check the address before you leave.",
+        "tr": "Çıkmadan önce adresi kontrol et.",
+        "context": "Bir arkadaşının yanlış yere gitmesini istemiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please call me before you reply.",
+        "tr": "Lütfen yanıt vermeden önce beni ara.",
+        "context": "Bir iş arkadaşınla yanıttan önce konuşmak istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please check the time before the meeting.",
+        "tr": "Lütfen toplantıdan önce saati kontrol et.",
+        "context": "Birine önemli bir randevuyu hatırlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Read the email before you call him.",
+        "tr": "Onu aramadan önce e-postayı oku.",
+        "context": "Bir arkadaşına, bir erkeği aramadan önce ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please check your answer before you submit it.",
+        "tr": "Lütfen teslim etmeden önce cevabını kontrol et.",
+        "context": "Bir öğrenciye sınavda ya da ödevde yol gösteriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please wait before you reply.",
+        "tr": "Lütfen yanıt vermeden önce bekle.",
+        "context": "Birinden yanıtı biraz geciktirmesini istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Check the email before lunch.",
+        "tr": "E-postayı öğle yemeğinden önce kontrol et.",
+        "context": "Birine e-postaya ne zaman bakacağını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please think before you answer.",
+        "tr": "Lütfen cevap vermeden önce düşün.",
+        "context": "Birinden acele etmeden cevap vermesini istiyorsun."
+      }
+    ]
+  }
+}
