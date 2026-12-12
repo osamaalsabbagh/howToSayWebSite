@@ -1,0 +1,26 @@
+/* Language links at the top of every page that exists in more than one language.
+   Each page lists all its languages in the same order; the current one has aria-current="page".
+   Colors follow the page's own text color, so it works on dark and light pages. */
+.lang-switch {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 16px 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+.lang-switch a {
+    color: inherit;
+    text-decoration: none;
+    padding: 2px 14px;
+    border: 1px solid currentColor;
+    border-radius: 16px;
+    font-size: 0.95rem;
+    opacity: 0.75;
+}
+.lang-switch a[aria-current="page"] {
+    opacity: 1;
+    font-weight: bold;
+    background-color: rgba(128, 128, 128, 0.25);
+}
