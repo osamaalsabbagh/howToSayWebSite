@@ -41,7 +41,7 @@ Only the Arabic entry pages, `index.html` and `download.html`, detect the langua
 
 1. A language the visitor picked in the language links (`localStorage` `howtosay-lang`) always wins.
 2. Otherwise, a visitor who came from another page of this site (same-origin referrer) stays, so a language link still works when `localStorage` is blocked.
-3. Otherwise the browser languages (`navigator.languages`, or `navigator.language`) are read in order: the first `ar*` keeps the Arabic page, the first `tr*` goes to the `-tr` page, and if neither is listed the visitor goes to the `-en` page.
+3. Otherwise only the first browser language counts (`navigator.languages[0]`, or `navigator.language`): `ar*` keeps the Arabic page, `tr*` goes to the `-tr` page, and anything else goes to the `-en` page. Owner, 2026-12-13: someone whose phone is set to English can read English and should get English.
 4. Crawlers and link-preview bots (user agent matching bot, crawl, spider and similar) are never redirected; `hreflang` tells search engines about each language page.
 
 The redirect uses `location.replace` and keeps the query string (UTM parameters) and the hash. The `-tr` and `-en` pages never redirect.

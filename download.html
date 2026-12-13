@@ -16,13 +16,9 @@
                 if (!pages[lang]) {
                     // Without a picked language, a visitor coming from another page of this site has already chosen where to go.
                     if (document.referrer.indexOf(location.origin + '/') === 0) return;
-                    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
-                    lang = 'en';
-                    for (var i = 0; i < langs.length; i++) {
-                        var l = String(langs[i]).toLowerCase();
-                        if (l.indexOf('ar') === 0) { lang = 'ar'; break; }
-                        if (l.indexOf('tr') === 0) { lang = 'tr'; break; }
-                    }
+                    // Only the first browser language counts: a phone set to English gets English.
+                    var l = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+                    lang = l.indexOf('ar') === 0 ? 'ar' : l.indexOf('tr') === 0 ? 'tr' : 'en';
                 }
                 if (lang !== 'ar') location.replace(pages[lang] + location.search + location.hash);
             } catch (e) {}
