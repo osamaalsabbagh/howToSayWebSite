@@ -3,7 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Language detection (entry pages only; see README.md, "Languages"): a language picked in the
+         language links wins; otherwise Arabic browsers stay here, Turkish ones go to the -tr page and
+         all others to the -en page. Crawlers are never redirected; hreflang tells them about each page. -->
+    <script>
+        (function () {
+            var pages = {ar: '/', tr: '/index-tr.html', en: '/index-en.html'};
+            try {
+                if (/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview|lighthouse|inspectiontool|mediapartners/i.test(navigator.userAgent || '')) return;
+                var lang = null;
+                try { lang = localStorage.getItem('howtosay-lang'); } catch (e) {}
+                if (!pages[lang]) {
+                    // Without a picked language, a visitor coming from another page of this site has already chosen where to go.
+                    if (document.referrer.indexOf(location.origin + '/') === 0) return;
+                    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+                    lang = 'en';
+                    for (var i = 0; i < langs.length; i++) {
+                        var l = String(langs[i]).toLowerCase();
+                        if (l.indexOf('ar') === 0) { lang = 'ar'; break; }
+                        if (l.indexOf('tr') === 0) { lang = 'tr'; break; }
+                    }
+                }
+                if (lang !== 'ar') location.replace(pages[lang] + location.search + location.hash);
+            } catch (e) {}
+        })();
+    </script>
     <title>تطبيق HOW TO SAY - تعلم الإنجليزية بمساعدة الذكاء الإصطناعي</title>
+    <link rel="canonical" href="https://howtosay.app/">
     <meta name="description" content="تعلّم اللغة الإنجليزية بطريقة طبيعية وسهلة! استمع، تدرّب، وتحدث بثقة مع تطبيق HOW TO SAY المدعوم بالذكاء الاصطناعي. جرّبه الآن وابدأ رحلتك نحو الطلاقة." />
     <link rel="icon" type="image/png" href="images/favicon.png">
     <!-- Open Graph Meta Tags -->
@@ -13,8 +39,8 @@
     <meta property="og:url" content="https://howtosay.app/">
     <meta property="og:type" content="website">
     <meta property="og:image:alt" content="شعار تطبيق HOW TO SAY">
-    <meta property="og:image:width" content="1536">
-    <meta property="og:image:height" content="1024">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
@@ -209,12 +235,14 @@
     <link rel="stylesheet" href="lang-switch.css">
     <link rel="alternate" hreflang="ar" href="https://howtosay.app/">
     <link rel="alternate" hreflang="tr" href="https://howtosay.app/index-tr.html">
+    <link rel="alternate" hreflang="en" href="https://howtosay.app/index-en.html">
     <link rel="alternate" hreflang="x-default" href="https://howtosay.app/">
 </head>
 <body>
 <nav class="lang-switch" aria-label="Language / اللغة / Dil">
-    <a href="/" hreflang="ar" lang="ar" aria-current="page">العربية</a>
-    <a href="/index-tr.html" hreflang="tr" lang="tr">Türkçe</a>
+    <a href="/" hreflang="ar" lang="ar" data-lang="ar" aria-current="page">العربية</a>
+    <a href="/index-tr.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/index-en.html" hreflang="en" lang="en" data-lang="en">English</a>
 </nav>
 <div class="firstRow">
     <div class="video-wrapper">
@@ -424,5 +452,6 @@
     })();
 </script>
 
+<script src="lang-switch.js"></script>
 </body>
 </html>

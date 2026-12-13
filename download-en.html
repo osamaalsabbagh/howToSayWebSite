@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Download the HOW TO SAY app – Smart download page</title>
+    <meta name="description" content="Download HOW TO SAY, the English-learning app for Arabic and Turkish speakers. This page detects your device and takes you directly to the right app store.">
+    <link rel="canonical" href="https://howtosay.app/download-en.html">
+    <link rel="alternate" hreflang="ar" href="https://howtosay.app/download.html">
+    <link rel="alternate" hreflang="tr" href="https://howtosay.app/download-tr.html">
+    <link rel="alternate" hreflang="en" href="https://howtosay.app/download-en.html">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Download HOW TO SAY – Go straight to your app store">
+    <meta property="og:description" content="HOW TO SAY teaches English to Arabic and Turkish speakers. Our smart download page detects your device and takes you directly to the right app store.">
+    <meta property="og:image" content="https://howtosay.app/images/ogImage2-en.png">
+    <meta property="og:url" content="https://howtosay.app/download-en.html">
+    <meta property="og:type" content="website">
+    <meta property="og:image:alt" content="HOW TO SAY app logo">
+    <meta property="og:site_name" content="HOW TO SAY">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Download HOW TO SAY – Go straight to your app store">
+    <meta name="twitter:description" content="HOW TO SAY teaches English to Arabic and Turkish speakers. Our smart download page detects your device and takes you directly to the right app store.">
+    <meta name="twitter:image" content="https://howtosay.app/images/ogImage2-en.png">
+    <meta name="twitter:site" content="@HowToSayApp">
+
+    <!-- App Links -->
+    <meta name="apple-itunes-app" content="app-id=6745604243">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXKQT2T87V"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-HXKQT2T87V');
+    </script>
+
+    <style>
+        :root { --brand:#4b004f; --text:#ffffff; --shadow:rgba(0,0,0,.7); }
+        *{box-sizing:border-box}
+        body {
+            margin:0; padding:0; font-family: Arial, sans-serif;
+            line-height:1.8; color: var(--text); background-color: var(--brand);
+            text-shadow:1px 1px 3px var(--shadow);
+        }
+        a { color:#fff; text-decoration:none; }
+        h1,h2 { margin:8px 0 12px; text-align:center; }
+        h1 { font-size:2.2rem; }
+        p { max-width:720px; margin:0 auto 16px; text-align:center; }
+        .wrap { min-height:100dvh; display:flex; align-items:center; justify-content:center; padding:24px; }
+        .card {
+            width:100%; max-width:900px; padding:24px; border-radius:18px;
+            background:rgba(255,255,255,.06); border:1px solid rgba(255,255,255,.12);
+            box-shadow:0 10px 30px rgba(0,0,0,.25);
+        }
+        .row { display:flex; gap:15px; flex-wrap:wrap; justify-content:center; align-items:center; }
+        .row a{
+            line-height: 0;
+        }
+        .stack { display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+        /* The official English badges, unchanged: the same height as the Arabic page's, each at its own width. */
+        .download-buttons img { height:60px; width:auto; }
+        .qr { width:140px; height:140px; overflow:hidden; border-radius:12px; background:#fff; box-shadow:0 6px 16px rgba(0,0,0,.25); }
+        .badge {
+            display:inline-flex; align-items:center; justify-content:center; gap:6px;
+            padding:8px 12px; line-height:1.5; text-align:center;
+            white-space:normal; word-break:break-word;
+            background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18);
+            border-radius:999px; font-size:.9rem; margin:6px 6px 0;
+        }
+        .badge--link {
+            cursor:pointer; background:rgba(255,255,255,.18); border-color:rgba(255,255,255,.3);
+            transition:transform .08s ease, background .12s ease;
+        }
+        .badge--link:active { transform:translateY(0); }
+        .controls { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; }
+        .hint { opacity:.9; font-size:.95rem; }
+        /*.muted { opacity:.8; }*/
+        .hr { height:1px; max-width:720px; margin:18px auto; background:rgba(255,255,255,.15); }
+        .footer { margin-top:16px; text-align:center; font-size:.9rem; opacity:.85; }
+        @media (max-width:480px){
+            .controls { display:grid; grid-template-columns:1fr; width:100%; }
+            .controls .badge,.controls a.badge,.badge { width:100%; }
+            .card { padding:18px; }
+        }
+        .downloadButtonsSeparator{
+            display: none;
+        }
+        /* Below 800px the QR code goes to its own row. */
+        @media (max-width: 800px) {
+            .downloadButtonsSeparator{
+                display: flex;
+                flex: 100% 0 0;
+            }
+        }
+        .audience { font-size:.95rem; opacity:.95; }
+    </style>
+    <link rel="stylesheet" href="lang-switch.css">
+    <link rel="alternate" hreflang="x-default" href="https://howtosay.app/download.html">
+</head>
+<body>
+<nav class="lang-switch" aria-label="Language / اللغة / Dil">
+    <a href="/download.html" hreflang="ar" lang="ar" data-lang="ar">العربية</a>
+    <a href="/download-tr.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/download-en.html" hreflang="en" lang="en" data-lang="en" aria-current="page">English</a>
+</nav>
+<div class="wrap">
+    <div class="card">
+        <h1>HOW TO SAY</h1>
+        <h2>Automatically redirects you to the right app store for your device</h2>
+        <p class="audience">
+            HOW TO SAY teaches English to Arabic and Turkish speakers. The app itself is available in Arabic and Turkish.
+        </p>
+        <p class="hint" id="hint">
+            If you're not redirected automatically, tap the app store badge for your device or scan the QR code.
+        </p>
+
+        <div class="hr"></div>
+
+        <div class="row">
+            <div class="download-buttons stack">
+                <a id="btn-android" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=en"
+                   target="_blank" rel="noopener"><img src="images/google-play-download-en.png" alt="Get it on Google Play"></a>
+            </div>
+            <div class="download-buttons stack">
+                <a id="btn-ios" href="https://apps.apple.com/app/apple-store/id6745604243"
+                   target="_blank" rel="noopener"><img src="images/app-store-download-en.svg" alt="Download on the App Store"></a>
+            </div>
+            <div class="downloadButtonsSeparator"></div>
+            <div class="qr">
+                <img src="https://howtosay.app/images/qr-code-en.png" id="qr" alt="QR code for the smart download page" width="140" height="140" />
+            </div>
+        </div>
+
+        <div class="controls" style="margin-top:12px">
+            <span class="badge" id="detected">📱 Device: -</span>
+            <span class="badge" id="countdown">⏳ Preparing to redirect…</span>
+            <a class="badge badge--link" href="#" id="open-newtab" style="display:none">🚀 Open your app store</a>
+            <a class="badge badge--link" href="#" id="stop">✋ Cancel redirect</a>
+            <a class="badge badge--link" href="/index-en.html" id="home">🏠 Home</a>
+        </div>
+
+        <div class="hr"></div>
+<!--        <p class="muted">Tip: ?force=android or ?force=ios picks the store by hand. ?noRedirect=1 turns off the automatic redirect.</p>-->
+        <div class="footer">&copy; 2025 HOW TO SAY. All rights reserved.</div>
+    </div>
+</div>
+
+<script src="links-2026-12-11.js"></script>
+<script src="lang-switch.js"></script>
+<script>
+    (function(){
+        function detectOS(){
+            const ua = navigator.userAgent || "";
+            if(/Android/i.test(ua)) return "android";
+            if(/iPhone|iPad|iPod/i.test(ua) || (ua.includes("Mac") && "ontouchend" in document)) return "ios";
+            return "desktop";
+        }
+        const androidBtn = document.getElementById("btn-android");
+        const iosBtn = document.getElementById("btn-ios");
+        const hintEl = document.getElementById("hint");
+        const detectedEl = document.getElementById("detected");
+        const countdownEl = document.getElementById("countdown");
+        const stopEl = document.getElementById("stop");
+        const ctaEl = document.getElementById("open-newtab");
+        const qrImg = document.getElementById("qr");
+
+        const utm = linkUtils.getUtmParams();
+        const params = new URLSearchParams(window.location.search);
+
+        // The Play store page in English.
+        const playURL = linkUtils.buildPlayUrl(utm) + '&hl=en';
+        const appleURL = linkUtils.buildAppleUrl(utm);
+
+
+        linkUtils.updateStoreButtonLink(androidBtn, playURL, 'click_play_direct', utm);
+        linkUtils.updateStoreButtonLink(iosBtn, appleURL, 'click_appstore_direct', utm);
+
+
+        const force = (params.get("force")||"").toLowerCase();
+        const noRedirect = params.get("noRedirect")==="1";
+        const os = ["android","ios","desktop"].includes(force) ? force : detectOS();
+
+
+
+        detectedEl.textContent = `📱 Device: ${os.toUpperCase()}`;
+
+        linkUtils.updateQrImageSrc(qrImg, linkUtils.buildDownloadUrl('/download-en.html'), 'images/qr-code-en.png');
+
+        if(os === "desktop"){
+            hintEl.textContent = "Automatic redirection isn't available on this device. To download the app, tap the right app store badge or scan the QR code with your phone.";
+            countdownEl.style.display = "none";
+            stopEl.style.display = "none";
+            ctaEl.style.display = "none";
+            return;
+        }
+
+        const storeURL = os === "android" ? playURL : appleURL;
+
+        ctaEl.style.display = "inline-flex";
+        ctaEl.addEventListener("click", function(e){
+            e.preventDefault();
+            const w = window.open(storeURL, "_blank", "noopener");
+            if (!w) {
+                countdownEl.textContent = "⚠️ We couldn't open the app store automatically. Please tap the right store badge above.";
+            } else {
+                window.gtag && gtag('event','redirect_to_store', Object.assign({store: os, link_url: storeURL}, utm));
+            }
+        });
+
+        let stopped = false;
+        stopEl.addEventListener("click", function(e){
+            e.preventDefault();
+            stopped = true;
+            countdownEl.style.display = "none";
+            stopEl.style.display = "none";
+        });
+
+        if (!noRedirect) {
+            let sec = 3;
+            countdownEl.textContent = `⏳ Redirecting in ${sec} ${sec === 1 ? 'second' : 'seconds'} (in this tab)`;
+            const t = setInterval(function(){
+                if (stopped) { clearInterval(t); return; }
+                sec--;
+                if (sec <= 0) {
+                    clearInterval(t);
+                    countdownEl.textContent = "🚀 Redirecting…";
+                    window.gtag && gtag('event','redirect_to_store', Object.assign({store: os, auto: true, link_url: storeURL}, utm));
+                    window.location.href = storeURL;
+                    countdownEl.style.display = "none";
+                    stopEl.style.display = "none";
+                } else {
+                    countdownEl.textContent = `⏳ Redirecting in ${sec} ${sec === 1 ? 'second' : 'seconds'} (in this tab)`;
+                }
+            }, 1000);
+        }
+    })();
+</script>
+</body>
+</html>
