@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "The teacher said he would give twenty extra points to anyone who films a full day in the life of a cow.",
+    "ar": "قال المعلم إنه سيمنح عشرين درجة إضافية لأي واحد يصوّر يومًا كاملًا من حياة بقرة.",
+    "context": "يوضح أن الدرجات الإضافية تُمنح لأي طالب يقوم بتصوير يوم كامل من حياة بقرة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The teacher said",
+        "ar": "قال المعلم.",
+        "context": "ينقل كلام المعلم السابق.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "يستخدم said لأن الكلام حدث في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "teacher",
+            "description": "المعلم"
+          },
+          {
+            "term": "said",
+            "description": "قال في الماضي"
+          }
+        ]
+      },
+      {
+        "sentence": "he would give twenty extra points to anyone",
+        "ar": "إنه سيعطي عشرين درجة إضافية لأي شخص.",
+        "context": "ينقل الوعد أو القاعدة التي ذكرها المعلم.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would give هنا مستقبل من منظور الماضي في الكلام المنقول."
+        },
+        "wordMeanings": [
+          {
+            "term": "he",
+            "description": "هو"
+          },
+          {
+            "term": "would",
+            "description": "سوف أو كان سي"
+          },
+          {
+            "term": "give",
+            "description": "يعطي"
+          },
+          {
+            "term": "twenty",
+            "description": "عشرون"
+          },
+          {
+            "term": "extra",
+            "description": "إضافية"
+          },
+          {
+            "term": "points",
+            "description": "درجات"
+          },
+          {
+            "term": "to",
+            "description": "تربط الفعل بالهدف"
+          },
+          {
+            "term": "anyone",
+            "description": "أي شخص"
+          }
+        ]
+      },
+      {
+        "sentence": "who films a full day in the life of a cow.",
+        "ar": "الذي يصور يومًا كاملًا من حياة بقرة.",
+        "context": "يحدد شرط الحصول على الدرجات.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "يستخدم films لوصف شرط عام لأي طالب يفعل ذلك."
+        },
+        "wordMeanings": [
+          {
+            "term": "who",
+            "description": "الذي"
+          },
+          {
+            "term": "films",
+            "description": "يصوّر"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل كمية غير محددة"
+          },
+          {
+            "term": "full",
+            "description": "كامل"
+          },
+          {
+            "term": "day",
+            "description": "يوم"
+          },
+          {
+            "term": "in",
+            "description": "داخل أو ضمن المجموعة"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "life",
+            "description": "حياة"
+          },
+          {
+            "term": "of",
+            "description": "من أو يدل على الصلة"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل كمية غير محددة"
+          },
+          {
+            "term": "cow",
+            "description": "بقرة"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The coach said he would give ten extra points to anyone who records a full game.",
+        "ar": "قال المدرب إنه سيعطي عشر درجات إضافية لأي شخص يسجل مباراة كاملة.",
+        "context": "تقال لنقل تعليمات شخص آخر عن مكافأة."
+      },
+      {
+        "id": 2,
+        "en": "My mother said she would make pizza tonight.",
+        "ar": "أمي قالت إنها ستعد البيتزا الليلة.",
+        "context": "تنقل لإخوتك ما وعدت به أمكم صباحًا."
+      },
+      {
+        "id": 3,
+        "en": "The manager said he would give a prize to anyone who comes early.",
+        "ar": "المدير قال إنه سيعطي جائزة لأي شخص يأتي مبكرًا.",
+        "context": "تنقل لزملائك وعد المدير في اجتماع الأمس."
+      },
+      {
+        "id": 4,
+        "en": "She said she would call me after work.",
+        "ar": "هي قالت إنها ستتصل بي بعد العمل.",
+        "context": "تخبر أخاك بما وعدتك به صديقتك."
+      },
+      {
+        "id": 5,
+        "en": "Anyone who finishes early can go home.",
+        "ar": "أي شخص ينهي مبكرًا يمكنه أن يذهب إلى البيت.",
+        "context": "المعلم يخبر الطلاب بقاعدة اليوم أثناء الامتحان."
+      },
+      {
+        "id": 6,
+        "en": "The teacher said he would not give extra points.",
+        "ar": "المعلم قال إنه لن يعطي درجات إضافية.",
+        "context": "تنقل لصديقك ما قاله معلمكما عندما سأله الطلاب."
+      },
+      {
+        "id": 7,
+        "en": "My uncle said he would pay for anyone who wants to come.",
+        "ar": "عمي قال إنه سيدفع عن أي شخص يريد أن يأتي.",
+        "context": "تخبر أصدقاءك بعرض عمك الكريم للرحلة."
+      },
+      {
+        "id": 8,
+        "en": "Did the coach say he would let us play?",
+        "ar": "هل المدرب قال إنه سيسمح لنا باللعب؟",
+        "context": "تسأل زميلك في الفريق عما قاله المدرب بعد التدريب."
+      },
+      {
+        "id": 9,
+        "en": "He filmed his son's first day at school.",
+        "ar": "هو صوّر اليوم الأول لابنه في المدرسة.",
+        "context": "تحكي عن جارك الذي سجل بالفيديو أول يوم دراسي لابنه."
+      },
+      {
+        "id": 10,
+        "en": "They said they would help anyone who gets lost.",
+        "ar": "هم قالوا إنهم سيساعدون أي شخص يضيع.",
+        "context": "تنقل لأصدقائك ما قاله منظمو الرحلة الجبلية."
+      }
+    ]
+  }
+}

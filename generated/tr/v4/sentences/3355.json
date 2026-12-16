@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3355,
+  "sentence": {
+    "en": "The meat is beef.",
+    "tr": "Et, sığır eti.",
+    "context": "Yemekteki etin hangi hayvandan olduğunu, eti adıyla anarak söyle.",
+    "sourceWord": "beef",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The meat is beef.",
+        "tr": "Et, sığır eti.",
+        "context": "Yemekteki belirli etin sığır eti olduğunu açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "`is`, belirli eti onun türüyle bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "meat",
+            "description": "et; hayvandan elde edilen yiyecek."
+          },
+          {
+            "term": "is",
+            "description": "özneyi türüyle bağlar."
+          },
+          {
+            "term": "beef",
+            "description": "sığır eti; sığırdan elde edilen et."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The meat is beef.",
+        "tr": "Et, sığır eti.",
+        "context": "Yemekteki etin hangi hayvandan olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The meat is chicken.",
+        "tr": "Et, tavuk eti.",
+        "context": "Yemekteki etin tavuk olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This meat is beef.",
+        "tr": "Bu et, sığır eti.",
+        "context": "Yakındaki belirli et parçasının türünü söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The meat is not beef.",
+        "tr": "Et, sığır eti değil.",
+        "context": "Yemekteki etin sığırdan olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the meat beef?",
+        "tr": "Et, sığır eti mi?",
+        "context": "Yemekteki etin türünü soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The meat was beef.",
+        "tr": "Et, sığır etiydi.",
+        "context": "Geçmişte yediğin etin türünü anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The meat is beef, so I cannot eat it.",
+        "tr": "Et, sığır eti, bu yüzden onu yiyemem.",
+        "context": "Et türü nedeniyle onu yiyemediğini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The meat in this dish is beef.",
+        "tr": "Bu yemekteki et, sığır eti.",
+        "context": "Belirli bir yemeğin içindeki et türünü söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The waiter said the meat is beef.",
+        "tr": "Garson etin sığır eti olduğunu söyledi.",
+        "context": "Etin türüyle ilgili bilgiyi garsondan aktarıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The meat is beef, but the sauce is vegetarian.",
+        "tr": "Et, sığır eti, ama sos vejetaryen.",
+        "context": "Yemeğin iki bileşenini karşılaştırıyorsun."
+      }
+    ]
+  }
+}

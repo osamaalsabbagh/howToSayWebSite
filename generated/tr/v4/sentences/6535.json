@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 6535,
+  "sentence": {
+    "en": "I never drink coffee unless I am very tired.",
+    "tr": "Çok yorgun olmadıkça asla kahve içmem.",
+    "context": "Kahve içme alışkanlığını anlatıyorsun.",
+    "sourceWord": "unless",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I never drink coffee",
+        "tr": "Asla kahve içmem",
+        "context": "Kahveyi normalde hiç içmediğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Never, 'asla' demektir ve fiilin önüne gelir. Türkçede 'içmem' olumsuz bir fiildir; İngilizcede fiil olumlu kalır, olumsuzluğu never verir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne söylenir, Türkçede 'içmem'deki -m ekinden anlaşılır."
+          },
+          {
+            "term": "never",
+            "description": "asla; hiçbir zaman."
+          },
+          {
+            "term": "drink",
+            "description": "içmek; alışkanlık için fiil yalın durur."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          }
+        ]
+      },
+      {
+        "sentence": "unless I am very tired.",
+        "tr": "çok yorgun olmadıkça.",
+        "context": "Tek istisnayı söylüyorsun: çok yorgun olduğun zaman.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Unless, 'olmadıkça' demektir: 'eğer … değilse'. Olumsuzluk unless'in içindedir; arkasındaki fiil olumlu kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "unless",
+            "description": "-madıkça; eğer ... değilse. Kendi içinde 'değil' anlamı taşır."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne söylenir."
+          },
+          {
+            "term": "am",
+            "description": "Türkçede ayrı söylenmez; I ile very tired'ı bağlar, İngilizcede şarttır."
+          },
+          {
+            "term": "very",
+            "description": "çok."
+          },
+          {
+            "term": "tired",
+            "description": "yorgun."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I never drink coffee unless I am very tired.",
+        "tr": "Çok yorgun olmadıkça asla kahve içmem.",
+        "context": "Kahve içme alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The shop closes at six on weekdays unless there is a special event.",
+        "tr": "Dükkân, özel bir etkinlik olmadıkça hafta içi saat 6'da kapanıyor.",
+        "context": "Bir dükkânın çalışma düzenini anlatıyorsun; özel bir gün olursa değişebilir."
+      },
+      {
+        "id": 3,
+        "en": "She refused to leave the party unless her friend came too.",
+        "tr": "O, arkadaşı da gelmedikçe partiden gitmeyi reddetti.",
+        "context": "Bir kadından söz ediyorsun; arkadaşı onunla gelmezse partiden gitmeyecekti."
+      },
+      {
+        "id": 4,
+        "en": "We have kept the files unchanged since March unless a correction was necessary.",
+        "tr": "Dosyaları mart ayından beri, gerekli bir düzeltme olmadıkça değiştirmeden tuttuk.",
+        "context": "Dosyalar mart ayından beri aynı kaldı; yalnızca gerekirse düzelttiniz."
+      },
+      {
+        "id": 5,
+        "en": "The team is waiting in the lobby unless the manager says otherwise.",
+        "tr": "Ekip, müdür aksini söylemedikçe lobide bekliyor.",
+        "context": "Bir ekibin şu anda lobide beklediğini söylüyorsun; yönetici başka bir şey derse değişir."
+      },
+      {
+        "id": 6,
+        "en": "The trip to the mountains will go ahead unless the weather gets worse.",
+        "tr": "Dağ gezisi, hava kötüleşmedikçe planlandığı gibi yapılacak.",
+        "context": "Bir dağ gezisinin planının yürüdüğünü söylüyorsun; yalnızca hava çok bozulursa iptal."
+      },
+      {
+        "id": 7,
+        "en": "Please do not open the package until Friday unless you need it.",
+        "tr": "Lütfen ihtiyacın olmadıkça paketi cumaya kadar açma.",
+        "context": "Bir arkadaşına, bir paketi cumaya kadar kapalı tutmasını söylüyorsun; çok gerekirse açabilir."
+      },
+      {
+        "id": 8,
+        "en": "The online offer is unavailable unless you register first.",
+        "tr": "Çevrimiçi teklif, önce kayıt olmadıkça kullanılamıyor.",
+        "context": "Bir arkadaşına, internetteki bir fırsatı kullanmak için önce kayıt olması gerektiğini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He could not finish the report unless someone helped him.",
+        "tr": "O, biri ona yardım etmedikçe raporu bitiremiyordu.",
+        "context": "Bir erkekten söz ediyorsun; raporu tek başına bitiremiyordu."
+      },
+      {
+        "id": 10,
+        "en": "The rule applies unless an exception is stated.",
+        "tr": "Kural, bir istisna belirtilmedikçe geçerlidir.",
+        "context": "Bir kuralın genel olarak geçerli olduğunu söylüyorsun; yalnızca açıkça yazılmış istisnalar dışında."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 170,
+  "sentence": {
+    "en": "Do you know what this says?",
+    "tr": "Bunda ne yazdığını biliyor musun?",
+    "context": "Elindeki kâğıttaki yazıyı okuyamıyorsun; birine anlamını bilip bilmediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "tr": "biliyor musun",
+        "context": "Asıl soruyu başlatır; karşındakinin bir şeyi bilip bilmediğini sorar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu, sorunun ana kısmıdır. Do başa gelerek soruyu kurar, know ise yalın hâliyle kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soru kelimesi; soruyu başlatır, Türkçedeki 'mu' gibi çalışır ama başa gelir."
+          },
+          {
+            "term": "you",
+            "description": "sen; karşındaki kişi."
+          },
+          {
+            "term": "know",
+            "description": "bilmek."
+          }
+        ]
+      },
+      {
+        "sentence": "what this says",
+        "tr": "bunda ne yazdığını",
+        "context": "Bilinmeyen şeyi, yani yazıda ne söylendiğini anlatır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu parça sorunun içinde yer aldığı için soru gibi değil, düz cümle gibi dizilir: önce this, sonra says. İngilizcede yazının bir şey 'söylediği' düşünülür; Türkçede ise 'ne yazıyor' denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "ne; bilinmeyen şey."
+          },
+          {
+            "term": "this",
+            "description": "bu; elindeki kâğıt ya da yazı."
+          },
+          {
+            "term": "says",
+            "description": "yazıyor, diyor; tek bir şeyden söz edildiği için say fiiline -s eklenmiştir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know what this says?",
+        "tr": "Bunda ne yazdığını biliyor musun?",
+        "context": "Elindeki kâğıtta yabancı dilde bir yazı var; arkadaşına soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you know what the label on this jar says?",
+        "tr": "Bu kavanozun etiketinde ne yazdığını biliyor musun?",
+        "context": "Mutfakta yabancı bir kavanozu inceliyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you know what this word says?",
+        "tr": "Bu kelimede ne yazdığını biliyor musun?",
+        "context": "Okuyamadığın el yazısı bir kelimeyi gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you know what the sign says?",
+        "tr": "Tabelada ne yazdığını biliyor musun?",
+        "context": "Yolda okuyamadığın bir levha var."
+      },
+      {
+        "id": 5,
+        "en": "Do you know what the letter says?",
+        "tr": "Mektupta ne yazdığını biliyor musun?",
+        "context": "Arkadaşın gelen mektubu okudu; sen merak ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you know what this message says?",
+        "tr": "Bu mesajda ne yazdığını biliyor musun?",
+        "context": "Telefonuna yabancı dilde bir mesaj geldi."
+      },
+      {
+        "id": 7,
+        "en": "Do you know what this note says?",
+        "tr": "Bu notta ne yazdığını biliyor musun?",
+        "context": "Masada kısa bir not buldun."
+      },
+      {
+        "id": 8,
+        "en": "Do you know what this button does?",
+        "tr": "Bu düğmenin ne işe yaradığını biliyor musun?",
+        "context": "Yeni bir cihazdaki bir düğmeyi gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you know what this paper says?",
+        "tr": "Bu kâğıtta ne yazdığını biliyor musun?",
+        "context": "Resmî bir belgeyi anlamaya çalışıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you know what this sentence means?",
+        "tr": "Bu cümlenin ne anlama geldiğini biliyor musun?",
+        "context": "Kitapta anlamadığın bir cümleyi arkadaşına gösteriyorsun."
+      }
+    ]
+  }
+}

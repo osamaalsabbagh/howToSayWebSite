@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 14754,
+  "sentence": {
+    "en": "Please feed the cat while we are away.",
+    "tr": "Lütfen kediyi biz uzaktayken besle.",
+    "context": "Sen ve ailen bir süre evde olmayacaksınız; bir arkadaşından rica ediyorsun.",
+    "sourceWord": "feed",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please feed the cat",
+        "tr": "Lütfen kediyi besle",
+        "context": "Bir arkadaşından belirli kediye yiyecek vermesini istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please isteği nazikleştirir. Doğrudan istek olduğu için feed değişmeden gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği nazikleştirir."
+          },
+          {
+            "term": "feed",
+            "description": "besle; yiyecek ver."
+          },
+          {
+            "term": "the",
+            "description": "Belirli kediyi gösterir."
+          },
+          {
+            "term": "cat",
+            "description": "kedi; evcil bir hayvan."
+          }
+        ]
+      },
+      {
+        "sentence": "while we are away.",
+        "tr": "biz uzaktayken.",
+        "context": "Kedi, sen ve ailen evde yokken beslenecek.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "While iki durumun aynı dönemde olduğunu gösterir. Are away sizin evde bulunmadığınızı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "while",
+            "description": "-yken; aynı zaman aralığını gösterir."
+          },
+          {
+            "term": "we",
+            "description": "biz; konuşan kişi ve yanındakiler."
+          },
+          {
+            "term": "are",
+            "description": "özne ile durumunu bağlar."
+          },
+          {
+            "term": "away",
+            "description": "uzakta; bulunduğunuz yerde olmayan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please feed the cat while we are away.",
+        "tr": "Lütfen kediyi biz uzaktayken besle.",
+        "context": "Sen ve ailen bir süre evde olmayacaksınız; bir arkadaşından rica ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How do you feed a family of six?",
+        "tr": "Altı kişilik bir aileyi nasıl doyuruyorsun?",
+        "context": "Altı kişiye nasıl yiyecek sağlandığını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do not feed the animals.",
+        "tr": "Hayvanları beslemeyin.",
+        "context": "Bir gruptan hayvanlara yiyecek vermemesini istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She feeds the baby every three hours.",
+        "tr": "Bebeği her üç saatte bir besliyor.",
+        "context": "Bir kadının bebeğe düzenli aralıklarla yiyecek verdiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Cows feed on grass.",
+        "tr": "İnekler otla beslenir.",
+        "context": "İneklerin temel yiyeceğini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The river feeds the lake.",
+        "tr": "Nehir gölü besliyor.",
+        "context": "Nehrin göle su sağladığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Feed the paper into the printer.",
+        "tr": "Kâğıdı yazıcıya ver.",
+        "context": "Kâğıdı yazıcının içine yerleştirmesini istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The farmer feeds his chickens at dawn.",
+        "tr": "Çiftçi tavuklarını şafakta besliyor.",
+        "context": "Çiftçinin güne başlarken yaptığı işi anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This meal can feed four people.",
+        "tr": "Bu yemek dört kişiyi doyurabilir.",
+        "context": "Yemeğin dört kişiye yetecek miktarda olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The charity feeds the homeless.",
+        "tr": "Hayır kurumu evsizleri doyuruyor.",
+        "context": "Kurumun evi olmayan insanlara yemek verdiğini anlatıyorsun."
+      }
+    ]
+  }
+}

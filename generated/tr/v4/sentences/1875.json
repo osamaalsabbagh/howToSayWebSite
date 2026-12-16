@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 1875,
+  "sentence": {
+    "en": "School ends in June.",
+    "tr": "Okul haziranda sona eriyor.",
+    "context": "Okulun yılın altıncı ayında kapandığını söyle.",
+    "sourceWord": "June",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "School ends in June.",
+        "tr": "Okul haziranda sona eriyor.",
+        "context": "Okulun hangi ayda bittiğini, yani takvimde belli olan bitiş zamanını bildirir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Okulun bitişi her yıl takvimde belli olan bir şey; bu yüzden ends kullanılır. School tek bir şey sayıldığı için fiilin sonuna -s gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "School",
+            "description": "okul; burada ders yılı anlamında."
+          },
+          {
+            "term": "ends",
+            "description": "biter; özne tek bir şey olduğu için sonunda -s var."
+          },
+          {
+            "term": "in",
+            "description": "-de/-da; aylarla kullanılır (in June: haziranda)."
+          },
+          {
+            "term": "June",
+            "description": "haziran; yılın altıncı ayı. İngilizcede ay adları büyük harfle başlar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "School starts in January.",
+        "tr": "Okul ocakta başlıyor.",
+        "context": "Ders yılının başladığı aydan söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The course ends in June.",
+        "tr": "Kurs haziranda bitiyor.",
+        "context": "Bir kursun bitiş zamanını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Work ends at five.",
+        "tr": "İş beşte bitiyor.",
+        "context": "Günlük mesainin bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The year ends in December.",
+        "tr": "Yıl aralıkta biter.",
+        "context": "Yılın hangi ayla sona erdiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Class ends after lunch.",
+        "tr": "Ders öğle yemeğinden sonra bitiyor.",
+        "context": "Bir dersin bitiş zamanını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The school year ends soon.",
+        "tr": "Ders yılı yakında bitiyor.",
+        "context": "Ders yılının sonu yaklaşıyor."
+      },
+      {
+        "id": 7,
+        "en": "The meeting ends at noon.",
+        "tr": "Toplantı öğlen bitiyor.",
+        "context": "Bir toplantının bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Summer starts in June.",
+        "tr": "Yaz haziranda başlar.",
+        "context": "Mevsimlerin başlangıcından söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The program ends next week.",
+        "tr": "Program gelecek hafta bitiyor.",
+        "context": "Bir programın bitişinin yakın olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "School ends before summer.",
+        "tr": "Okul yazdan önce bitiyor.",
+        "context": "Okulun bitişini yaz mevsimiyle karşılaştırıyorsun."
+      }
+    ]
+  }
+}

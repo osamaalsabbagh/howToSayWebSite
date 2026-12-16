@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 5879,
+  "sentence": {
+    "en": "The actor murders every joke in the scene.",
+    "tr": "Aktör sahnedeki her şakayı katlediyor.",
+    "context": "Bir filmin tek bir sahnesinden söz ediyorsun; mecazi bir anlatım: aktör kötü oyunculuğuyla her şakanın etkisini yok ediyor.",
+    "sourceWord": "murder",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The actor murders every joke in the scene.",
+        "tr": "Aktör sahnedeki her şakayı katlediyor.",
+        "context": "Bir filmin tek bir sahnesinden söz ediyorsun; mecazi bir anlatım: aktör kötü oyunculuğuyla her şakanın etkisini yok ediyor.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Murders burada gerçek bir cinayet değil, mecazdır: kötü oyunculukla şakanın etkisini yok etmek. The actor tek kişidir, bu yüzden fiil -s alır. Every, tekil bir isimle kullanılır: every joke."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Belirli bir aktörü gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "actor",
+            "description": "aktör; sahnede ya da filmde rol yapan kişi."
+          },
+          {
+            "term": "murders",
+            "description": "katlediyor; burada mecazdır: kötü oyunculukla etkisini yok etmek. Tekil özne olduğu için -s alır."
+          },
+          {
+            "term": "every",
+            "description": "her; hepsini kapsar, ardından tekil isim gelir."
+          },
+          {
+            "term": "joke",
+            "description": "şaka; güldürmek için söylenen söz."
+          },
+          {
+            "term": "in",
+            "description": "-deki; yeri gösterir (in the scene: sahnedeki)."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir sahneyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "scene",
+            "description": "sahne; bir oyunun ya da filmin bir bölümü."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The actor murders every joke in the scene.",
+        "tr": "Aktör sahnedeki her şakayı katlediyor.",
+        "context": "Bir filmin tek bir sahnesinden söz ediyorsun; mecazi bir anlatım: aktör kötü oyunculuğuyla her şakanın etkisini yok ediyor."
+      },
+      {
+        "id": 2,
+        "en": "The newspaper reports that someone has murdered the mayor but has not yet named a suspect.",
+        "tr": "Gazete, birinin belediye başkanını öldürdüğünü yazıyor ama henüz bir şüpheli açıklamadı.",
+        "context": "Bir gazetenin haberini aktarıyorsun; belediye başkanı öldürülmüş, fail henüz belli değil."
+      },
+      {
+        "id": 3,
+        "en": "The detective suspects the brother of murdering the heir because of a recently discovered letter.",
+        "tr": "Dedektif, yakın zamanda bulunan bir mektup nedeniyle erkek kardeşin mirasçıyı öldürdüğünden şüpheleniyor.",
+        "context": "Bir dedektifin, mektup yüzünden birinin cinayet işlediğini düşündüğünü anlatıyorsun; henüz kanıtlanmadı."
+      },
+      {
+        "id": 4,
+        "en": "The plot will expose the plan to murder the prince.",
+        "tr": "Olay örgüsü, prensi öldürme planını ortaya çıkaracak.",
+        "context": "Bir hikâyenin, prensi öldürme niyetini ortaya çıkaracağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The witness saw the stranger attempt to murder the guard.",
+        "tr": "Tanık, yabancının muhafızı öldürmeye çalıştığını gördü.",
+        "context": "Geçmişte bir tanığın, bir yabancının muhafıza ölümcül saldırı girişimini gördüğünü anlatıyorsun; muhafızın ölüp ölmediği belli değil."
+      },
+      {
+        "id": 6,
+        "en": "I could murder a sandwich with some cheese and fresh tomatoes.",
+        "tr": "Peynirli, taze domatesli bir sandviç için ölürüm.",
+        "context": "Gündelik ve abartılı bir dille, bir sandviç yemeyi çok istediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My brother will murder me if I lose his camera while I am borrowing it for the trip.",
+        "tr": "Erkek kardeşim, gezi için ödünç aldığım kamerasını kaybedersem beni öldürür.",
+        "context": "Abartılı bir dille, erkek kardeşinin kızacağını söylüyorsun; gerçek bir tehdit yok."
+      },
+      {
+        "id": 8,
+        "en": "The translator murdered the poem's rhythm although the meaning remained clear.",
+        "tr": "Çevirmen, anlam açık kalsa da şiirin ritmini katletti.",
+        "context": "Bir çevirinin şiirin ahengini bozduğunu, mecazi olarak eleştiriyorsun; anlam anlaşılıyor."
+      },
+      {
+        "en": "The band murdered a classic song with its rushed arrangement.",
+        "tr": "Grup, aceleyle yapılmış düzenlemesiyle klasik bir şarkıyı katletti.",
+        "context": "Bir müzik grubunun şarkıyı kötü çaldığını, mecazi olarak söylüyorsun.",
+        "id": 9
+      },
+      {
+        "en": "The plot centers on a witness who survives an attempt to murder her.",
+        "tr": "Olay örgüsü, kendisini öldürme girişiminden sağ kurtulan bir tanığın etrafında şekilleniyor.",
+        "context": "Bir hikâyenin, ölümden dönen bir kadın tanık üzerine kurulduğunu söylüyorsun.",
+        "id": 10
+      }
+    ]
+  }
+}

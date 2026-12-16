@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good morning! Do you have fresh apples today?",
+    "tr": "Günaydın! Bugün taze elmanız var mı?",
+    "context": "Pazarda bir erkek satıcıya kibarca selam verip elma sorduğun bir müşterisin."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good morning!",
+        "tr": "Günaydın!",
+        "context": "Sabah pazarda bir satıcıya kibarca selam veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir sabah selamıdır; kendi zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi; günün başındaki kibar selamın parçası"
+          },
+          {
+            "term": "morning",
+            "description": "sabah; selamı tamamlar"
+          }
+        ]
+      },
+      {
+        "sentence": "Do you have fresh apples today?",
+        "tr": "Bugün taze elmanız var mı?",
+        "context": "Pazarda satıcıya satışta taze elma olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, satıcıda bugün taze elma olup olmadığını sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "Present Simple'da soruyu başlatan yardımcı fiil"
+          },
+          {
+            "term": "you",
+            "description": "siz; satıcıyı gösterir"
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada satışta var anlamında"
+          },
+          {
+            "term": "fresh",
+            "description": "taze"
+          },
+          {
+            "term": "apples",
+            "description": "elmalar"
+          },
+          {
+            "term": "today",
+            "description": "bugün"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you have fresh oranges today?",
+        "tr": "Bugün taze portakalınız var mı?",
+        "context": "Bir satıcıya satışta olan bir meyveyi soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Good morning! Do you have fresh bread?",
+        "tr": "Günaydın! Taze ekmeğiniz var mı?",
+        "context": "Sabah bir fırında satıcıya kibarca soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you have red apples today?",
+        "tr": "Bugün kırmızı elmanız var mı?",
+        "context": "Bir satıcıya belli bir renk elma soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you have fresh fruit this morning?",
+        "tr": "Bu sabah taze meyveniz var mı?",
+        "context": "Bir satıcıya genel olarak meyve soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Good morning! Are these apples fresh?",
+        "tr": "Günaydın! Bu elmalar taze mi?",
+        "context": "Satıcıya önündeki elmaların tazeliğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have fresh apples for sale?",
+        "tr": "Satılık taze elmanız var mı?",
+        "context": "Bir satıcıya taze elma satıp satmadığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you have any green apples today?",
+        "tr": "Bugün hiç yeşil elmanız var mı?",
+        "context": "Bir satıcıya belli bir renk elmadan biraz bile olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Good morning! I need fresh apples.",
+        "tr": "Günaydın! Taze elmaya ihtiyacım var.",
+        "context": "Pazarda isteğini doğrudan söyleyerek başlıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you have fresh vegetables today?",
+        "tr": "Bugün taze sebzeniz var mı?",
+        "context": "Bir satıcıya sebze soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you have apples from the local farm?",
+        "tr": "Yerel çiftlikten elmanız var mı?",
+        "context": "Satıcıya elmaların yakındaki bilinen çiftlikten gelip gelmediğini soruyorsun."
+      }
+    ]
+  }
+}

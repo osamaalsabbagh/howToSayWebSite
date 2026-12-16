@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2555,
+  "sentence": {
+    "en": "School starts in September.",
+    "tr": "Okul eylülde başlıyor.",
+    "context": "Derslerin yılın hangi ayında başladığını söyle.",
+    "sourceWord": "September",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "School starts in September.",
+        "tr": "Okul eylülde başlıyor.",
+        "context": "Okulların yılın hangi ayında açıldığını anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Okulun başlaması her yıl tekrarlanan bir takvim bilgisi; bu yüzden start, özne tek bir şey olduğu için -s alarak starts olur. Ay adlarından önce in kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "School",
+            "description": "okul; burada ders yılı anlamında, önüne the gelmez."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor; özne tek olduğu için sonunda -s var."
+          },
+          {
+            "term": "in",
+            "description": "-de; ay adlarıyla kullanılır (in September: eylülde)."
+          },
+          {
+            "term": "September",
+            "description": "eylül; İngilizcede ay adları büyük harfle yazılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "School starts in September.",
+        "tr": "Okul eylülde başlıyor.",
+        "context": "Ders yılının ne zaman başladığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "School starts in August here.",
+        "tr": "Burada okul ağustosta başlıyor.",
+        "context": "Yaşadığın yerde derslerin hangi ayda başladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The course starts in September.",
+        "tr": "Kurs eylülde başlıyor.",
+        "context": "Bir kursun başlama zamanını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Does school start in September?",
+        "tr": "Okul eylülde başlıyor mu?",
+        "context": "Derslerin başlama ayını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "School does not start in September this year.",
+        "tr": "Okul bu yıl eylülde başlamıyor.",
+        "context": "Bu yıl derslerin eylülde başlamadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "School starts after the summer holiday.",
+        "tr": "Okul yaz tatilinden sonra başlıyor.",
+        "context": "Derslerin ne zaman başladığını genel olarak söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "September is a busy month for students.",
+        "tr": "Eylül öğrenciler için yoğun bir ay.",
+        "context": "Öğrencilerin bu aydaki temposunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The new school year starts soon.",
+        "tr": "Yeni ders yılı yakında başlıyor.",
+        "context": "Okullar açılmadan önce konuşuyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Classes start in September.",
+        "tr": "Dersler eylülde başlıyor.",
+        "context": "Derslerin başlama ayını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "School started in September last year.",
+        "tr": "Geçen yıl okul eylülde başladı.",
+        "context": "Önceki ders yılını hatırlıyorsun."
+      }
+    ]
+  }
+}

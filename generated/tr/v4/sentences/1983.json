@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1983,
+  "sentence": {
+    "en": "Our school holiday starts in May.",
+    "tr": "Okul tatilimiz mayısta başlıyor.",
+    "context": "Okul takvimindeki tatilden söz ediyorsun; gezmek ya da dinlenmek için alınan kişisel izinden değil.",
+    "sourceWord": "May",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Our school holiday starts in May.",
+        "tr": "Okul tatilimiz mayısta başlıyor.",
+        "context": "Okul takvimine göre tatilin hangi ayda başladığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Takvimde belli olan bir tarih için starts gibi yalın hâl kullanılır. Ay adlarından önce in gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Our",
+            "description": "bizim."
+          },
+          {
+            "term": "school",
+            "description": "okul; tatilin türünü söyler."
+          },
+          {
+            "term": "holiday",
+            "description": "tatil."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor; özne tek olduğu için sonuna -s gelir."
+          },
+          {
+            "term": "in",
+            "description": "-de; aylardan önce gelir."
+          },
+          {
+            "term": "May",
+            "description": "mayıs."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The course starts in June.",
+        "tr": "Kurs haziranda başlıyor.",
+        "context": "Bir kursun ne zaman başladığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Our holiday starts next week.",
+        "tr": "Tatilimiz gelecek hafta başlıyor.",
+        "context": "Kendinin ve yakınlarının tatilini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The school year starts in September.",
+        "tr": "Okul yılı eylülde başlıyor.",
+        "context": "Okul takvimini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Their school holiday ends in August.",
+        "tr": "Okul tatilleri ağustosta bitiyor.",
+        "context": "Başka insanların okul takvimini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Our exam starts in May.",
+        "tr": "Sınavımız mayısta başlıyor.",
+        "context": "Kendinin ve sınıf arkadaşlarının sınavını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The meeting starts at noon.",
+        "tr": "Toplantı öğlen başlıyor.",
+        "context": "Programda belli olan bir saati söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "School holidays are short this year.",
+        "tr": "Bu yıl okul tatilleri kısa.",
+        "context": "Okul takvimini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Our school closes in May.",
+        "tr": "Okulumuz mayısta kapanıyor.",
+        "context": "Kendi okulunun takvimini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The summer holiday starts soon.",
+        "tr": "Yaz tatili yakında başlıyor.",
+        "context": "Yaklaşan bir tatili anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The holiday starts after the exams.",
+        "tr": "Tatil sınavlardan sonra başlıyor.",
+        "context": "Okul takvimini anlatıyorsun."
+      }
+    ]
+  }
+}

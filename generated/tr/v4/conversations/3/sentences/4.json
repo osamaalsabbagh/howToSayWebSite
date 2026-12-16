@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Sure. Can you give me your full address and age?",
+    "tr": "Tabii. Bana tam adresinizi ve yaşınızı verebilir misiniz?",
+    "context": "Görevli kadın olarak kaydı tamamlamak için müşteriden temel bilgilerini istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sure.",
+        "tr": "Tabii.",
+        "context": "Müşterinin isteğini kısaca kabul ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa bir onay sözcüğüdür, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "tabii, elbette"
+          }
+        ]
+      },
+      {
+        "sentence": "Can you give me your full address and age?",
+        "tr": "Bana tam adresinizi ve yaşınızı verebilir misiniz?",
+        "context": "Kayıt için müşteriden açık adresini ve kaç yaşında olduğunu istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can ile bilgi istenen bir rica kalıbıdır; ayrı bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir mi; ricayı başlatır"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz; burada müşteri"
+          },
+          {
+            "term": "give",
+            "description": "vermek"
+          },
+          {
+            "term": "me",
+            "description": "bana"
+          },
+          {
+            "term": "your",
+            "description": "senin/sizin"
+          },
+          {
+            "term": "full",
+            "description": "tam, eksiksiz"
+          },
+          {
+            "term": "address",
+            "description": "adres"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "age",
+            "description": "yaş"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you give me your phone number?",
+        "tr": "Bana telefon numaranızı verebilir misiniz?",
+        "context": "İletişim için bir bilgi istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can you give me your email address?",
+        "tr": "Bana e-posta adresinizi verebilir misiniz?",
+        "context": "Ayrıntıları göndermek için bir adres istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sure. Can you write your full name here?",
+        "tr": "Tabii. Tam adınızı buraya yazabilir misiniz?",
+        "context": "Formu doldurmasını istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you give me your address, please?",
+        "tr": "Bana adresinizi verebilir misiniz, lütfen?",
+        "context": "İsteğini daha kibar hale getiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you give me your age for the form?",
+        "tr": "Form için bana yaşınızı verebilir misiniz?",
+        "context": "Yaşı neden istediğini açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sure. Can you confirm your address?",
+        "tr": "Tabii. Adresinizi doğrulayabilir misiniz?",
+        "context": "Kayıtlı bir bilgiyi kontrol ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you give me the class name?",
+        "tr": "Bana dersin adını verebilir misiniz?",
+        "context": "Belli bir etkinlikle ilgili bilgi istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you give me your full address before we continue?",
+        "tr": "Devam etmeden önce bana tam adresinizi verebilir misiniz?",
+        "context": "Kayda devam etmek için temel bir bilgiye ihtiyacın var."
+      },
+      {
+        "id": 9,
+        "en": "Can you tell me your age?",
+        "tr": "Bana yaşınızı söyleyebilir misiniz?",
+        "context": "Yaşı başka bir şekilde soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sure. Can you give me one more detail?",
+        "tr": "Tabii. Bana bir ayrıntı daha verebilir misiniz?",
+        "context": "Kibarca ek bir bilgi istiyorsun."
+      }
+    ]
+  }
+}

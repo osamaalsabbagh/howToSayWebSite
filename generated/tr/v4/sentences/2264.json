@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2264,
+  "sentence": {
+    "en": "Please close the door.",
+    "tr": "Lütfen kapıyı kapat.",
+    "context": "Birinden kibarca bir şey yapmasını iste.",
+    "sourceWord": "please",
+    "sourcePos": "exclam.",
+    "enSpeech": {
+      "en-US": {
+        "1": "cloze"
+      },
+      "en-GB": {
+        "1": "cloze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please close the door.",
+        "tr": "Lütfen kapıyı kapat.",
+        "context": "Birinden kibarca bir şey yapmasını iste.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir rica; İngilizcede rica ve emir fiille başlar, özne söylenmez. Please cümleyi kibar yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen."
+          },
+          {
+            "term": "close",
+            "description": "kapat; kapamak."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada açık olan kapı. Türkçede \"kapıyı\"daki ek bu işi görür."
+          },
+          {
+            "term": "door",
+            "description": "kapı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please close the door.",
+        "tr": "Lütfen kapıyı kapat.",
+        "context": "Yanındaki birinden kibarca bir şey rica ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please close the window.",
+        "tr": "Lütfen pencereyi kapat.",
+        "context": "Bir arkadaşından kibarca bir şey istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Could you close the door, please?",
+        "tr": "Kapıyı kapatabilir misiniz, lütfen?",
+        "context": "Tanımadığın birinden çok kibarca rica ediyorsun; ona siz diye sesleniyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The door is open.",
+        "tr": "Kapı açık.",
+        "context": "Kapının durumunu haber veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please close the door gently because the latch is loose.",
+        "tr": "Lütfen kapıyı yavaşça kapat, çünkü mandalı gevşek.",
+        "context": "Birine kapının bir sorununu söyleyip ricada bulunuyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do not close the door yet.",
+        "tr": "Kapıyı henüz kapatma.",
+        "context": "Birine bir şeyi şimdilik yapmamasını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He closed the door after the meeting.",
+        "tr": "Toplantıdan sonra kapıyı kapattı.",
+        "context": "Bir erkeğin geçmişte yaptığı bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please leave the side door open until the last delivery arrives.",
+        "tr": "Lütfen son teslimat gelene kadar yan kapıyı açık bırak.",
+        "context": "Bir teslimat beklerken birinden kibarca rica ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The room is cold, so close the door.",
+        "tr": "Oda soğuk, o yüzden kapıyı kapat.",
+        "context": "Birine bir şeyi neden yapması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please close the gate.",
+        "tr": "Lütfen kapıyı kapat.",
+        "context": "Birinden evin dışındaki kapıyı kapatmasını kibarca istiyorsun."
+      }
+    ]
+  }
+}

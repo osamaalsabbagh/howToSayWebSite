@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good afternoon! Are you waiting for the flight to New York too?",
+    "tr": "İyi günler! Siz de New York uçağını mı bekliyorsunuz?",
+    "context": "Öğleden sonra havalimanında bekleme salonundasın; yanındaki tanımadığın adama aynı uçağı bekleyip beklemediğini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good afternoon!",
+        "tr": "İyi günler!",
+        "context": "Öğleden sonra tanımadığın birini selamlayarak konuşmayı başlatıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım kısa bir selamlama kalıbıdır, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi, güzel"
+          },
+          {
+            "term": "afternoon",
+            "description": "öğleden sonra; bu saate uygun selamın parçası"
+          }
+        ]
+      },
+      {
+        "sentence": "Are you waiting for the flight to New York too?",
+        "tr": "Siz de New York uçağını mı bekliyorsunuz?",
+        "context": "Havalimanında tanımadığın bir adamın şu anda seninle aynı uçağı bekleyip beklemediğini soruyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Şu anda devam eden bir bekleyişi sorduğu için şimdiki zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "şu an olan bir durumu soran soruyu başlatır"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          },
+          {
+            "term": "waiting",
+            "description": "bekliyor; şu an beklemek"
+          },
+          {
+            "term": "for",
+            "description": "-i; beklenen şeye bağlar"
+          },
+          {
+            "term": "the",
+            "description": "belli, bilinen şeyi gösterir"
+          },
+          {
+            "term": "flight",
+            "description": "uçuş, uçak seferi"
+          },
+          {
+            "term": "to",
+            "description": "-e; seferin gideceği yeri gösterir"
+          },
+          {
+            "term": "New",
+            "description": "New York adının parçası, burada yeni anlamında değil"
+          },
+          {
+            "term": "York",
+            "description": "New York adının parçası"
+          },
+          {
+            "term": "too",
+            "description": "de, da; ayrıca"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good afternoon! Are you waiting for the flight to London too?",
+        "tr": "İyi günler! Siz de Londra uçağını mı bekliyorsunuz?",
+        "context": "Öğleden sonra havalimanında, seninle aynı uçağı bekliyor gibi görünen birine soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Are you waiting for the flight to New York too?",
+        "tr": "Siz de New York uçağını mı bekliyorsunuz?",
+        "context": "Sohbet zaten başladı; selam vermeden doğrudan soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good evening! Are you waiting for the flight to Paris too?",
+        "tr": "İyi akşamlar! Siz de Paris uçağını mı bekliyorsunuz?",
+        "context": "Akşam havalimanında başka bir şehre giden uçağı bekleyen birine soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Good afternoon! Are you waiting for this gate too?",
+        "tr": "İyi günler! Siz de bu kapıda mı bekliyorsunuz?",
+        "context": "Uçağı değil, aynı biniş kapısını bekleyip beklemediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Good afternoon! Are you waiting for the delayed flight too?",
+        "tr": "İyi günler! Siz de rötar yapan uçağı mı bekliyorsunuz?",
+        "context": "Bir uçağın geciktiğini biliyorsun ve karşındakinin de onu bekleyip beklemediğini öğrenmek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, are you waiting for the flight to New York too?",
+        "tr": "Afedersiniz, siz de New York uçağını mı bekliyorsunuz?",
+        "context": "Tanımadığın birinin sözünü kibarca keserek soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Good afternoon! Are you waiting for the same flight too?",
+        "tr": "İyi günler! Siz de aynı uçağı mı bekliyorsunuz?",
+        "context": "Nereye gidildiği ekrandan anlaşılıyor; sadece aynı sefer olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Are you waiting for the bus to New York too?",
+        "tr": "Siz de New York otobüsünü mü bekliyorsunuz?",
+        "context": "Otogarda yanındaki adama aynı otobüsü bekleyip beklemediğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Good afternoon! Are you waiting for your flight too?",
+        "tr": "İyi günler! Siz de uçağınızı mı bekliyorsunuz?",
+        "context": "Karşındakinin nereye gittiğini bilmiyorsun ve genel olarak soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Good afternoon! Are you waiting for the flight to New York with me?",
+        "tr": "İyi günler! Siz de benimle New York uçağını mı bekliyorsunuz?",
+        "context": "Karşındakinin seninle aynı uçakta olup olmayacağını öğrenmek istiyorsun."
+      }
+    ]
+  }
+}

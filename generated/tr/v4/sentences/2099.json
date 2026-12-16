@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 2099,
+  "sentence": {
+    "en": "He has nine books on his desk.",
+    "tr": "Onun masasının üstünde dokuz kitabı var.",
+    "context": "Bir erkeğin neye sahip olduğunu anlatıyorsun: masasının üstündeki kendi kitaplarını say.",
+    "sourceWord": "nine",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He has nine books on his desk.",
+        "tr": "Onun masasının üstünde dokuz kitabı var.",
+        "context": "Bir erkeğin masasının üstündeki kitap sayısını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "has, have fiilinin he ile kullanılan hâlidir ve sahip olmayı anlatır. Türkçede 'onun ... var' denir; İngilizcede He has ... diye kurulur."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o (erkek); İngilizce erkek için he kullanır."
+          },
+          {
+            "term": "has",
+            "description": "sahip; Türkçede 'var'."
+          },
+          {
+            "term": "nine",
+            "description": "dokuz."
+          },
+          {
+            "term": "books",
+            "description": "kitaplar; Türkçede sayıdan sonra çoğul eki gelmez, İngilizcede -s gelir."
+          },
+          {
+            "term": "on",
+            "description": "üstünde."
+          },
+          {
+            "term": "his",
+            "description": "onun (erkeğin)."
+          },
+          {
+            "term": "desk",
+            "description": "masa; çalışma masası."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She has three books on her desk.",
+        "tr": "Çalışma masasının üstünde üç kitabı var.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He has nine pencils in his bag.",
+        "tr": "Çantasında dokuz kurşun kalemi var.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There are books on the desk.",
+        "tr": "Çalışma masasının üstünde kitaplar var.",
+        "context": "Masanın üstünde ne olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My desk is full of papers.",
+        "tr": "Çalışma masam kâğıtlarla dolu.",
+        "context": "Dağınık masanı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He reads nine books every month.",
+        "tr": "Her ay dokuz kitap okur.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The book is on his desk.",
+        "tr": "Kitap onun çalışma masasının üstünde.",
+        "context": "Bir erkeğin masasındaki kitabın yerini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They have nine chairs in the room.",
+        "tr": "Odada dokuz sandalyeleri var.",
+        "context": "Bir grup insandan söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He put the books on his desk.",
+        "tr": "Kitapları çalışma masasının üstüne koydu.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "His desk has two drawers.",
+        "tr": "Çalışma masasının iki çekmecesi var.",
+        "context": "Bir erkeğin masasını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Nine students brought books.",
+        "tr": "Dokuz öğrenci kitap getirdi.",
+        "context": "Kaç kişinin kitap getirdiğini söylüyorsun."
+      }
+    ]
+  }
+}

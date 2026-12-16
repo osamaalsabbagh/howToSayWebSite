@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 3428,
+  "sentence": {
+    "en": "Sign your name at the bottom of the page.",
+    "tr": "Adını sayfanın altına imzala.",
+    "context": "Bir belgede imza atacağın yer; sayfanın üst kısmı değil.",
+    "sourceWord": "bottom",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sign your name",
+        "tr": "Adını imzala",
+        "context": "Belgeye kendi imzanı atmanı ister.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emirdir; okuyucuya doğrudan ne yapacağı söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sign",
+            "description": "imzala; el yazısıyla adını yaz."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "name",
+            "description": "ad."
+          }
+        ]
+      },
+      {
+        "sentence": "at the bottom of the page",
+        "tr": "sayfanın altına",
+        "context": "İmzanın konacağı yeri belirtir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "`At`, konumu; `of`, alt kısmın sayfaya ait olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "at",
+            "description": "-de, -e; burada konumu gösterir."
+          },
+          {
+            "term": "the",
+            "description": "Belirli yeri gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "bottom",
+            "description": "alt kısım."
+          },
+          {
+            "term": "of",
+            "description": "-ın; bağlılığı gösterir."
+          },
+          {
+            "term": "the",
+            "description": "Belirli şeyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "page",
+            "description": "sayfa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sign your name at the bottom of the page.",
+        "tr": "Adını sayfanın altına imzala.",
+        "context": "Belgede imzanın atılacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Write the date at the bottom of the page.",
+        "tr": "Tarihi sayfanın altına yaz.",
+        "context": "Belgeye tarihin nereye yazılacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The number is at the bottom of the page.",
+        "tr": "Numara sayfanın altında.",
+        "context": "Sayfadaki numaranın yerini tarif ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not sign at the bottom yet.",
+        "tr": "Henüz alta imza atma.",
+        "context": "Birine imzalamak için beklemesini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did you sign at the bottom?",
+        "tr": "Alta imza attın mı?",
+        "context": "Bir arkadaşına imzayı atıp atmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She signed her name at the bottom.",
+        "tr": "Adını alta yazıp imzaladı.",
+        "context": "Bir kadının belgeyi nasıl imzaladığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He will sign at the bottom tomorrow.",
+        "tr": "Yarın alta imza atacak.",
+        "context": "Bir erkeğin belgeyi ertesi gün imzalayacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The address appears at the bottom of the letter.",
+        "tr": "Adres mektubun altında yer alıyor.",
+        "context": "Mektuptaki adresin konumunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "There is a note at the bottom.",
+        "tr": "Altta bir not var.",
+        "context": "Bir belgenin alt kısmındaki notu gösteriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please read the line at the bottom.",
+        "tr": "Lütfen alttaki satırı oku.",
+        "context": "Birinden sayfanın en altındaki satırı okumasını istiyorsun."
+      }
+    ]
+  }
+}

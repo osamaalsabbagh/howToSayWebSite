@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3316,
+  "sentence": {
+    "en": "The assistant helped the manager.",
+    "tr": "Asistan müdüre yardım etti.",
+    "context": "Bir iş yerindeki belirli kişilerden söz ediyorsun.",
+    "sourceWord": "assistant",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The assistant helped the manager.",
+        "tr": "Asistan müdüre yardım etti.",
+        "context": "Belirli asistanın belirli müdüre işte yardım ettiğini anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Helped, yardımın geçmişte yapıldığını gösterir. İki kez kullanılan the, belirli asistanı ve belirli müdürü anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "söz edilen belirli kişiyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "assistant",
+            "description": "asistan, yardımcı."
+          },
+          {
+            "term": "helped",
+            "description": "yardım etti."
+          },
+          {
+            "term": "the",
+            "description": "söz edilen belirli müdürü gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "manager",
+            "description": "müdür, yönetici."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The assistant helped the manager.",
+        "tr": "Asistan müdüre yardım etti.",
+        "context": "Belirli asistanın müdüre yaptığı yardımı anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The assistant helped the teacher.",
+        "tr": "Asistan öğretmene yardım etti.",
+        "context": "Belirli asistanın öğretmene yardım ettiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The manager helped the assistant.",
+        "tr": "Müdür asistana yardım etti.",
+        "context": "Bu kez yöneticinin yardımcıya destek olduğunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The assistant did not help the manager.",
+        "tr": "Asistan müdüre yardım etmedi.",
+        "context": "Belirli asistanın yöneticiye destek olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the assistant help the manager?",
+        "tr": "Asistan müdüre yardım etti mi?",
+        "context": "Belirli asistanın yöneticiye destek olup olmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The assistant helps the manager every day.",
+        "tr": "Asistan müdüre her gün yardım eder.",
+        "context": "Belirli asistanın günlük iş alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The assistant will help the manager tomorrow.",
+        "tr": "Asistan yarın müdüre yardım edecek.",
+        "context": "Belirli asistanın ertesi günkü desteğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The new assistant helped the manager.",
+        "tr": "Yeni asistan müdüre yardım etti.",
+        "context": "Yöneticiye yardım eden asistanın yeni olduğunu belirtiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The assistant helped the manager because the meeting was busy.",
+        "tr": "Toplantı yoğun olduğu için asistan müdüre yardım etti.",
+        "context": "Yöneticinin neden desteğe ihtiyaç duyduğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The assistant helped the manager, but the work was still difficult.",
+        "tr": "Asistan müdüre yardım etti ama iş yine de zordu.",
+        "context": "Yardıma rağmen işin kolaylaşmadığını söylüyorsun."
+      }
+    ]
+  }
+}

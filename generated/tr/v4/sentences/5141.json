@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 5141,
+  "sentence": {
+    "en": "The woman whose car is red lives upstairs.",
+    "tr": "Arabası kırmızı olan kadın üst katta oturuyor.",
+    "context": "Binanızdaki bir komşudan söz ediyorsun.",
+    "sourceWord": "whose",
+    "sourcePos": "det./pron.",
+    "enSpeech": {
+      "en-US": {
+        "6": "livz"
+      },
+      "en-GB": {
+        "6": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The woman whose car is red lives upstairs.",
+        "tr": "Arabası kırmızı olan kadın üst katta oturuyor.",
+        "context": "Binanızdaki bir komşudan söz ediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Whose, kadının arabasını bağlar: 'arabası kırmızı olan kadın'. İngilizcede bu bilgi woman'dan sonra gelir; Türkçede 'olan' ile kadından önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Belirli bir kadını gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "woman",
+            "description": "kadın."
+          },
+          {
+            "term": "whose",
+            "description": "Türkçede 'arabası ... olan' kalıbıyla söylenir; kadının arabasını bağlar ('arabası' sözündeki -ı eki)."
+          },
+          {
+            "term": "car",
+            "description": "araba."
+          },
+          {
+            "term": "is",
+            "description": "'olan' sözünde görünür; arabanın rengini bildirir."
+          },
+          {
+            "term": "red",
+            "description": "kırmızı."
+          },
+          {
+            "term": "lives",
+            "description": "oturuyor; bir yerde yaşıyor, tekil özneyle -s alır."
+          },
+          {
+            "term": "upstairs",
+            "description": "üst katta; konuşanın bulunduğu katın üstünde."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The woman whose car is red lives upstairs.",
+        "tr": "Arabası kırmızı olan kadın üst katta oturuyor.",
+        "context": "Binanızdaki bir komşudan söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Whose is the blue notebook on the table by the door?",
+        "tr": "Kapının yanındaki masanın üzerindeki mavi defter kimin?",
+        "context": "Bir odadaki mavi defterin sahibini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please contact the person whose name appears on the receipt before requesting a replacement.",
+        "tr": "Lütfen değişim istemeden önce adı fişte yazan kişiyle iletişime geç.",
+        "context": "Birine, yeni ürün istemeden önce fişteki kişiye ulaşmasını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have met the author whose book inspired the exhibition and discussed his next project.",
+        "tr": "Kitabı sergiye ilham veren yazarla tanıştık ve onun bir sonraki projesini konuştuk.",
+        "context": "Kendin ve çevrendekilerin bir erkek yazarla buluştuğunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Whose responsibility is the final check before the goods leave the warehouse?",
+        "tr": "Malların depodan çıkmasından önceki son kontrol kimin sorumluluğunda?",
+        "context": "Son kontrolü kimin yapması gerektiğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The hotel whose rooms overlook the sea is fully booked despite raising its prices.",
+        "tr": "Odaları denize bakan otel, fiyatlarını artırmasına rağmen tamamen dolu.",
+        "context": "Denize bakan odaları olan bir otelin boş yeri kalmadığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The students are comparing maps whose scales differ before measuring any distances.",
+        "tr": "Öğrenciler, herhangi bir mesafeyi ölçmeden önce ölçekleri farklı olan haritaları karşılaştırıyor.",
+        "context": "Öğrencilerin şu anda farklı ölçekli haritaları incelediğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The guide will introduce the artist whose work is on display at the start of the visit.",
+        "tr": "Rehber, ziyaretin başında eseri sergilenen sanatçıyı tanıtacak.",
+        "context": "Gezinin başında sergilenen eserin sahibinin tanıtılacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Whose idea was the garden project and who suggested the location?",
+        "tr": "Bahçe projesi kimin fikriydi ve yeri kim önerdi?",
+        "context": "Geçmişte yapılan bir projenin sahibini ve yer önerisini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She repaired a chair whose leg was loose.",
+        "tr": "O, ayağı gevşek olan bir sandalyeyi onardı.",
+        "context": "Bir kadından söz ediyorsun; bir sandalyenin sallanan ayağını düzeltti."
+      }
+    ]
+  }
+}

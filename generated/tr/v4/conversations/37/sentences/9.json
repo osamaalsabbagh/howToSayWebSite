@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "Leila, please take Alex to the hospital yourself. I will come as soon as I finish my meetings.",
+    "tr": "Leila, lütfen Alex'i hastaneye kendin götür. Toplantılarımı bitirir bitirmez geleceğim.",
+    "context": "Eşinden oğlunuzu şimdilik kendisinin hastaneye götürmesini istiyor ve toplantılardan sonra geleceğine söz veriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Leila please take Alex to the hospital yourself",
+        "tr": "Leila, lütfen Alex'i hastaneye kendin götür.",
+        "context": "Eşinden hemen harekete geçmesini istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "please take kibar bir emirdir; yourself bu işi onun kendisinin yapacağını vurgular."
+        },
+        "wordMeanings": [
+          {
+            "term": "Leila",
+            "description": "seslenilen kişinin adı"
+          },
+          {
+            "term": "please",
+            "description": "lütfen"
+          },
+          {
+            "term": "take",
+            "description": "götür, al"
+          },
+          {
+            "term": "Alex",
+            "description": "sözü edilen kişinin adı"
+          },
+          {
+            "term": "to",
+            "description": "-e, -a"
+          },
+          {
+            "term": "the",
+            "description": "bilinen şeyi belirtir"
+          },
+          {
+            "term": "hospital",
+            "description": "hastane"
+          },
+          {
+            "term": "yourself",
+            "description": "kendin"
+          }
+        ]
+      },
+      {
+        "sentence": "I will come",
+        "tr": "Geleceğim.",
+        "context": "Sonra geleceğine söz veriyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will come gelecekle ilgili bir söz ya da planı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "-ecek, -acak"
+          },
+          {
+            "term": "come",
+            "description": "gelmek"
+          }
+        ]
+      },
+      {
+        "sentence": "as soon as I finish my meetings",
+        "tr": "toplantılarımı bitirir bitirmez.",
+        "context": "Toplantılar biter bitmez yola çıkacağını belirtiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "as soon as'ten sonra gelecek anlamında olsa bile geniş zaman (Present Simple) kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "as",
+            "description": "\"-er -mez\" ifadesinin parçası"
+          },
+          {
+            "term": "soon",
+            "description": "yakında; \"-er -mez\" anlamını tamamlar"
+          },
+          {
+            "term": "as",
+            "description": "\"-er -mez\" ifadesini tamamlar"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "finish",
+            "description": "bitirmek"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "meetings",
+            "description": "toplantılar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please take him to the doctor",
+        "tr": "Lütfen onu doktora götür.",
+        "context": "Arkadaşından hasta bir erkeği doktora götürmesini istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I will come as soon as I can",
+        "tr": "Fırsat bulur bulmaz geleceğim.",
+        "context": "Arkadaşına, imkânın olur olmaz geleceğine söz veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Take the child to the hospital yourself",
+        "tr": "Çocuğu hastaneye kendin götür.",
+        "context": "Arkadaşından işi bizzat yapmasını istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will call as soon as I arrive",
+        "tr": "Varır varmaz arayacağım.",
+        "context": "Aramayı varışına bağlıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please take your mother home",
+        "tr": "Lütfen anneni eve götür.",
+        "context": "Arkadaşından annesini eve götürmesini istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She will come after work",
+        "tr": "O işten sonra gelecek.",
+        "context": "Bir kadının sonradan geleceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I will leave as soon as the meeting ends",
+        "tr": "Toplantı biter bitmez çıkacağım.",
+        "context": "Bir olaydan sonra ayrılacağına söz veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please do it yourself",
+        "tr": "Lütfen onu kendin yap.",
+        "context": "Arkadaşından bir işi başkasına bırakmadan yapmasını istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We will help as soon as we finish",
+        "tr": "Bitirir bitirmez yardım edeceğiz.",
+        "context": "Yardımı biraz erteliyorsunuz."
+      },
+      {
+        "id": 10,
+        "en": "Take Alex home now",
+        "tr": "Alex'i hemen eve götür.",
+        "context": "Arkadaşından Alex'i hemen eve götürmesini istiyorsun."
+      }
+    ]
+  }
+}

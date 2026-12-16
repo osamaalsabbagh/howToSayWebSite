@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1619,
+  "sentence": {
+    "en": "There are fifteen chairs in the room.",
+    "tr": "Odada on beş sandalye var.",
+    "context": "Bir odadaki sandalyelerin sayısını söyle.",
+    "sourceWord": "fifteen",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There are fifteen chairs in the room.",
+        "tr": "Odada on beş sandalye var.",
+        "context": "Bir odada kaç sandalye bulunduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There are 'var' demektir ve birden fazla şey için kullanılır; tek bir şey için There is denir. Türkçede 'var' sona gelir, İngilizcede ise cümlenin başındadır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "Türkçede tek başına karşılığı yok; are ile birlikte 'var' demektir."
+          },
+          {
+            "term": "are",
+            "description": "var; There ile birlikte birden fazla şey için kullanılır."
+          },
+          {
+            "term": "fifteen",
+            "description": "on beş."
+          },
+          {
+            "term": "chairs",
+            "description": "sandalyeler; İngilizcede sayıdan sonra isim çoğul olur."
+          },
+          {
+            "term": "in",
+            "description": "-da/-de."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli bir odayı gösterir."
+          },
+          {
+            "term": "room",
+            "description": "oda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are ten tables in the room.",
+        "tr": "Odada on masa var.",
+        "context": "Bir odadaki eşyaları sayıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There are fifteen students in the class.",
+        "tr": "Sınıfta on beş öğrenci var.",
+        "context": "Öğrenci sayısını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The room has fifteen chairs.",
+        "tr": "Odanın on beş sandalyesi var.",
+        "context": "Oturacak yer sayısını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We placed fifteen chairs in a circle for the discussion.",
+        "tr": "Tartışma için on beş sandalyeyi daire şeklinde dizdik.",
+        "context": "Bir toplantı için yaptığınız hazırlığı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We need fifteen chairs for the meeting.",
+        "tr": "Toplantı için on beş sandalyeye ihtiyacımız var.",
+        "context": "Bir toplantı için yapılacak hazırlıktan söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There are chairs around the table.",
+        "tr": "Masanın etrafında sandalyeler var.",
+        "context": "Bir yerin düzenini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Fifteen chairs are enough.",
+        "tr": "On beş sandalye yeterli.",
+        "context": "Sayının yetip yetmediğini değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "There are many chairs outside.",
+        "tr": "Dışarıda çok sandalye var.",
+        "context": "Oturacak yer olup olmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The chairs are in the room.",
+        "tr": "Sandalyeler odada.",
+        "context": "Eşyaların nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There are no chairs here.",
+        "tr": "Burada hiç sandalye yok.",
+        "context": "Oturacak yer olmadığını söylüyorsun."
+      }
+    ]
+  }
+}

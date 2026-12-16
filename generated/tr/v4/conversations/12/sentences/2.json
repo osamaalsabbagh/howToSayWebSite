@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hello! Sure, I can answer your question now.",
+    "tr": "Merhaba! Tabii, sorunuzu şimdi cevaplayabilirim.",
+    "context": "Müşteri temsilcisisin; müşterinin selamına karşılık verip sorusunu hemen cevaplayabileceğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "tr": "Merhaba.",
+        "context": "Telefonda konuşmaya genel bir selamla başlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir selamdır, kendi başına zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "aramaya cevap verirken söylenen selam"
+          }
+        ]
+      },
+      {
+        "sentence": "Sure",
+        "tr": "Tabii.",
+        "context": "Bir isteği kabul ettiğini kısaca söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sabit bir onay kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "tabii, elbette"
+          }
+        ]
+      },
+      {
+        "sentence": "I can answer your question now",
+        "tr": "Sorunuzu şimdi cevaplayabilirim.",
+        "context": "Müşteriye, sorusunu hemen cevaplamaya hazır olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can, şu an cevap verebilme gücünü ve hazır olmayı anlatır; ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek, yapabilmek"
+          },
+          {
+            "term": "answer",
+            "description": "cevaplamak"
+          },
+          {
+            "term": "your",
+            "description": "sizin, senin"
+          },
+          {
+            "term": "question",
+            "description": "soru"
+          },
+          {
+            "term": "now",
+            "description": "şimdi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sure, I can help you now.",
+        "tr": "Tabii, şimdi size yardım edebilirim.",
+        "context": "Müşteri temsilcisisin ve hemen yardıma hazırsın."
+      },
+      {
+        "id": 2,
+        "en": "Sure, I can answer that now.",
+        "tr": "Tabii, onu şimdi cevaplayabilirim.",
+        "context": "Müşterinin az önce sorduğu şeyi hemen cevaplayabileceğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I can check your account now.",
+        "tr": "Merhaba, hesabınızı şimdi kontrol edebilirim.",
+        "context": "Müşteriyi selamlayıp dosyasını açmaya hazır olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sure, I can explain the details now.",
+        "tr": "Tabii, ayrıntıları şimdi açıklayabilirim.",
+        "context": "Müşteriye hemen ayrıntılı bilgi verebileceğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sure, I can call you now.",
+        "tr": "Tabii, sizi şimdi arayabilirim.",
+        "context": "Müşteriye hemen telefon etmeyi teklif ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hello, I can answer your message now.",
+        "tr": "Merhaba, mesajınıza şimdi cevap verebilirim.",
+        "context": "Yazılı destekte müşteriyi selamlayıp mesajına cevap vereceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sure, I can give you the number now.",
+        "tr": "Tabii, numarayı size şimdi verebilirim.",
+        "context": "Müşteriye istediği numarayı hemen verebileceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sure, I can show you the order now.",
+        "tr": "Tabii, siparişi size şimdi gösterebilirim.",
+        "context": "Müşteriye siparişinin ayrıntılarını hemen gösterebileceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hello, I can update your address now.",
+        "tr": "Merhaba, adresinizi şimdi güncelleyebilirim.",
+        "context": "Müşteriyi selamlayıp bilgilerini hemen değiştirebileceğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sure, I can send the answer now.",
+        "tr": "Tabii, cevabı şimdi gönderebilirim.",
+        "context": "Bir soruya cevabı hemen gönderebileceğini söylüyorsun."
+      }
+    ]
+  }
+}

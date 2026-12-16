@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "A signal that tells the algorithm: This is valuable. Let more people see it. And show me more like this.",
+    "tr": "Algoritmaya şunu söyleyen bir sinyal: Bu değerli. Daha fazla insanın onu görmesine izin ver. Ve bana bunun gibi daha fazlasını göster.",
+    "context": "Algoritmanın kullanıcı etkileşimini nasıl anladığını açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "A signal that tells the algorithm",
+        "tr": "Algoritmaya şunu söyleyen bir sinyal",
+        "context": "Etkileşimi algoritmaya giden bir mesaj olarak açıklar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "tells, sinyalin her etkileşimde tekrarlanan genel işlevini anlatır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "A",
+            "description": "Bir; belirsiz tek bir şey için."
+          },
+          {
+            "term": "signal",
+            "description": "Sinyal."
+          },
+          {
+            "term": "that",
+            "description": "Ki, -en (bağlayıcı)."
+          },
+          {
+            "term": "tells",
+            "description": "Söyler."
+          },
+          {
+            "term": "the",
+            "description": "Bilinen algoritmayı belirtir."
+          },
+          {
+            "term": "algorithm",
+            "description": "Algoritma."
+          }
+        ]
+      },
+      {
+        "sentence": "This is valuable.",
+        "tr": "Bu değerli.",
+        "context": "Sistemin etkileşimden anladığı ilk mesajı gösterir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, içerik hakkında doğrudan bir değerlendirme yapar (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "Bu."
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak."
+          },
+          {
+            "term": "valuable",
+            "description": "Değerli, önemli."
+          }
+        ]
+      },
+      {
+        "sentence": "Let more people see it.",
+        "tr": "Daha fazla insanın onu görmesine izin ver.",
+        "context": "İçeriğin daha çok yayılması için üstü kapalı bir isteği gösterir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let burada emir kipidir ve bir istek bildirir, bu yüzden ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "İzin vermek, bırakmak."
+          },
+          {
+            "term": "more",
+            "description": "Daha fazla."
+          },
+          {
+            "term": "people",
+            "description": "İnsanlar."
+          },
+          {
+            "term": "see",
+            "description": "Görmek."
+          },
+          {
+            "term": "it",
+            "description": "Onu; bu içeriği."
+          }
+        ]
+      },
+      {
+        "sentence": "And show me more like this.",
+        "tr": "Ve bana bunun gibi daha fazlasını göster.",
+        "context": "Sistemin kullanıcıya benzer içerik göstermesi için üstü kapalı bir isteği gösterir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "show, öncekine bağlı bir emir kipidir; And onu önceki isteğe bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "And",
+            "description": "Ve; önceki isteğe bağlar."
+          },
+          {
+            "term": "show",
+            "description": "Göstermek."
+          },
+          {
+            "term": "me",
+            "description": "Bana."
+          },
+          {
+            "term": "more",
+            "description": "Daha fazlası."
+          },
+          {
+            "term": "like",
+            "description": "Gibi, benzeri."
+          },
+          {
+            "term": "this",
+            "description": "Bu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Every choice online sends a message.",
+        "tr": "Çevrim içi her seçim bir mesaj gönderir.",
+        "context": "Dijital davranışın etkisini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The algorithm learns from what you watch.",
+        "tr": "Algoritma izlediklerinden öğrenir.",
+        "context": "Algoritmanın neyden öğrendiğini açıklar."
+      },
+      {
+        "id": 3,
+        "en": "This video is valuable, so more people should see it.",
+        "tr": "Bu video değerli, bu yüzden daha çok kişi görmeli.",
+        "context": "İyi bir içerik hakkındaki görüşü dile getirir."
+      },
+      {
+        "id": 4,
+        "en": "Please show me more videos like this.",
+        "tr": "Lütfen bana bunun gibi daha fazla video göster.",
+        "context": "Benzer içerik ister."
+      },
+      {
+        "id": 5,
+        "en": "The algorithm decides which posts you see first.",
+        "tr": "Algoritma hangi gönderileri önce göreceğine karar verir.",
+        "context": "Gönderilerin sıralanışını açıklar."
+      },
+      {
+        "id": 6,
+        "en": "Good content deserves to be seen by more people.",
+        "tr": "İyi içerik daha çok kişi tarafından görülmeyi hak eder.",
+        "context": "İyi içeriğin yayılmayı hak ettiğini vurgular."
+      },
+      {
+        "id": 7,
+        "en": "I want my feed to show me more useful things.",
+        "tr": "Akışımın bana daha faydalı şeyler göstermesini istiyorum.",
+        "context": "Faydalı bir akış isteğini dile getirir."
+      },
+      {
+        "id": 8,
+        "en": "Your choices tell the algorithm what is valuable to you.",
+        "tr": "Seçimlerin algoritmaya senin için neyin değerli olduğunu söyler.",
+        "context": "Seçimin ekrandakileri nasıl etkilediğini gösterir."
+      },
+      {
+        "id": 9,
+        "en": "Let more people see this beautiful photo.",
+        "tr": "Bu güzel fotoğrafı daha çok kişi görsün.",
+        "context": "Güzel bir fotoğrafın paylaşılmasını ister."
+      },
+      {
+        "id": 10,
+        "en": "The app shows me more cooking videos now.",
+        "tr": "Uygulama artık bana daha çok yemek videosu gösteriyor.",
+        "context": "Uygulamanın gösterdiklerindeki değişimi fark eder."
+      }
+    ]
+  }
+}

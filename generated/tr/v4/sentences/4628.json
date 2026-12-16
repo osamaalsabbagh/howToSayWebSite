@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 4628,
+  "sentence": {
+    "en": "I read a good review of her new book.",
+    "tr": "Onun yeni kitabıyla ilgili iyi bir inceleme okudum.",
+    "context": "Bir kadın yazardan söz ediyorsun; geçmişte bir dergide kitabı hakkında olumlu bir değerlendirme yazısı okudun.",
+    "sourceWord": "review",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read a good review of her new book.",
+        "tr": "Onun yeni kitabıyla ilgili iyi bir inceleme okudum.",
+        "context": "Bir kadın yazardan söz ediyorsun; geçmişte bir dergide kitabı hakkında olumlu bir değerlendirme yazısı okudun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Read, geçmişte yazılışı aynı kalır ama okunuşu değişir ('red' gibi). 'A review of her new book' = 'onun yeni kitabıyla ilgili bir inceleme'."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenir, Türkçede fiilin sonundaki ek yeter ('okudum')."
+          },
+          {
+            "term": "read",
+            "description": "okudum; read fiilinin geçmişi, yazılışı aynı ama okunuşu 'red'."
+          },
+          {
+            "term": "a",
+            "description": "bir; belirsiz tek bir yazıyı gösterir."
+          },
+          {
+            "term": "good",
+            "description": "iyi; yazarın görüşünün olumlu olduğunu söyler."
+          },
+          {
+            "term": "review",
+            "description": "inceleme; bir kitap ya da eser hakkında yayımlanan değerlendirme yazısı."
+          },
+          {
+            "term": "of",
+            "description": "-ile ilgili; yazının hangi kitaptan söz ettiğini gösterir."
+          },
+          {
+            "term": "her",
+            "description": "onun; bir kadın için; Türkçede 'onun' ya da sahiplik ekiyle söylenir."
+          },
+          {
+            "term": "new",
+            "description": "yeni."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read a good review of her new book.",
+        "tr": "Onun yeni kitabıyla ilgili iyi bir inceleme okudum.",
+        "context": "Bir kadın yazardan söz ediyorsun; geçmişte bir dergide kitabı hakkında olumlu bir değerlendirme yazısı okudun."
+      },
+      {
+        "id": 2,
+        "en": "The rules are under review because the current wording is unclear.",
+        "tr": "Kurallar, mevcut ifade belirsiz olduğu için inceleme aşamasında.",
+        "context": "Kuralların değiştirilip değiştirilmeyeceğine bakıldığını söylüyorsun; kitap ya da film değerlendirmesinden söz etmiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He writes book reviews for a magazine.",
+        "tr": "Bir dergi için kitap incelemeleri yazar.",
+        "context": "Bir erkekten söz ediyorsun; sürekli yaptığı bir iş: kitaplar hakkında yazı yazıyor."
+      },
+      {
+        "id": 4,
+        "en": "The review of the evidence took three days.",
+        "tr": "Kanıtları gözden geçirmek üç gün sürdü.",
+        "context": "Geçmişte bir kararı destekleyen bilgilere bakmanın üç gün aldığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please prepare a review of the year.",
+        "tr": "Lütfen yılın genel değerlendirmesini hazırla.",
+        "context": "Bir arkadaşından, geçen yılda olanları kısaca anlatan bir özet hazırlamasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The hotel has received several favorable reviews.",
+        "tr": "Otel birkaç olumlu değerlendirme aldı.",
+        "context": "Bildiriyorsun; bir konaklama yeri hakkında şimdiye kadar birkaç övgü yazısı geldi."
+      },
+      {
+        "id": 7,
+        "en": "The annual review includes staff achievements.",
+        "tr": "Yıllık değerlendirme çalışanların başarılarını içeriyor.",
+        "context": "Bir kurumun yıllık değerlendirmesinin kapsamını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The committee is conducting a safety review.",
+        "tr": "Komite bir güvenlik incelemesi yürütüyor.",
+        "context": "Şu anda bir yerdeki tehlikelere bakıldığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The journal publishes a review of recent research.",
+        "tr": "Dergi, güncel araştırmaların bir derlemesini yayımlıyor.",
+        "context": "Bir derginin birçok araştırmayı özetleyip karşılaştıran bir yazı yayımladığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Her performance review will take place next month.",
+        "tr": "Performans değerlendirmesi gelecek ay olacak.",
+        "context": "Bir kadından söz ediyorsun; işteki başarısına gelecek ay bakılacak."
+      }
+    ]
+  }
+}

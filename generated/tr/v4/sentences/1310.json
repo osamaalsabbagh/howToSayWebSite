@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1310,
+  "sentence": {
+    "en": "I read an interesting article about space travel.",
+    "tr": "Uzay yolculuğu hakkında ilginç bir makale okudum.",
+    "context": "Okuduğun bir yazıdan bahset.",
+    "sourceWord": "article",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read an interesting article about space travel.",
+        "tr": "Uzay yolculuğu hakkında ilginç bir makale okudum.",
+        "context": "Geçmişte okuduğun ilginç bir yazıdan söz etmek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "read burada geçmiş hâlidir; yazılışı aynı kalır ama red diye okunur. interesting sesli harfle başladığı için a yerine an gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "read",
+            "description": "okudum; read fiilinin geçmiş hâli aynı yazılır ama red gibi okunur."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli harfle başlayan kelimeden önce a yerine an gelir."
+          },
+          {
+            "term": "interesting",
+            "description": "ilginç."
+          },
+          {
+            "term": "article",
+            "description": "makale, yazı."
+          },
+          {
+            "term": "about",
+            "description": "hakkında."
+          },
+          {
+            "term": "space",
+            "description": "uzay."
+          },
+          {
+            "term": "travel",
+            "description": "yolculuk, seyahat."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read an interesting book about history.",
+        "tr": "Tarih hakkında ilginç bir kitap okudum.",
+        "context": "Keyifle okuduğun bir kitaptan söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She read an article about health.",
+        "tr": "Sağlık hakkında bir makale okudu.",
+        "context": "Bir kadından söz ediyorsun; okuduğu yazının konusunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He read a story about space.",
+        "tr": "Uzay hakkında bir hikâye okudu.",
+        "context": "Bir erkekten söz ediyorsun; okuduğu metnin konusunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I watched an interesting film about travel.",
+        "tr": "Seyahat hakkında ilginç bir film izledim.",
+        "context": "İzlediğin keyifli bir filmden söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They read an article about climate change.",
+        "tr": "İklim değişikliği hakkında bir makale okudular.",
+        "context": "Birkaç kişinin okuduğu yazının konusunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I read a short article this morning.",
+        "tr": "Bu sabah kısa bir makale okudum.",
+        "context": "Ne zaman ne okuduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She found an interesting article online.",
+        "tr": "İnternette ilginç bir makale buldu.",
+        "context": "Bir kadından söz ediyorsun; işe yarar bir yazıya rastladı."
+      },
+      {
+        "id": 8,
+        "en": "I read about space travel yesterday.",
+        "tr": "Dün uzay yolculuğu hakkında okudum.",
+        "context": "Okuduğun konuyu ve ne zaman okuduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The article was interesting.",
+        "tr": "Makale ilginçti.",
+        "context": "Okuduğun bir yazıyı değerlendiriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He wrote an article about space travel.",
+        "tr": "Uzay yolculuğu hakkında bir makale yazdı.",
+        "context": "Bir erkekten söz ediyorsun; yazdığı yazının konusunu söylüyorsun."
+      }
+    ]
+  }
+}

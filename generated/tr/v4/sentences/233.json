@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 233,
+  "sentence": {
+    "en": "How much is it to go to Miami?",
+    "tr": "Miami'ye gitmek ne kadar?",
+    "context": "Miami'ye yolculuğun ücretini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much is it",
+        "tr": "ne kadar",
+        "context": "Bir şeyin fiyatını sormaya bu kısımla başlanır; ne için olduğu arkadan söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Fiyat sorarken How much is it kalıbı kullanılır. it burada henüz söylenmemiş işi gösterir; ne olduğunu arkadan gelen kısım açıklar."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "ne kadar sorusunun ilk parçası."
+          },
+          {
+            "term": "much",
+            "description": "çok; how much 'ne kadar' demektir ve fiyat sorar."
+          },
+          {
+            "term": "is",
+            "description": "-dir, -dır; soruda it'ten önce gelir."
+          },
+          {
+            "term": "it",
+            "description": "o; burada fiyatı sorulan yolculuğu gösterir, ne olduğu arkadan söylenir."
+          }
+        ]
+      },
+      {
+        "sentence": "to go to Miami",
+        "tr": "Miami'ye gitmek",
+        "context": "Fiyatı sorulan şeyi, yani Miami'ye gitmeyi söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "to go 'gitmek' demektir ve fiyatın hangi iş için sorulduğunu söyler. Bu kısımda zaman yoktur; zamanı önceki is gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "fiilin önüne gelir; 'gitmek'teki -mek ekinin işini yapar."
+          },
+          {
+            "term": "go",
+            "description": "gitmek."
+          },
+          {
+            "term": "to",
+            "description": "-e, -a; gidilen yeri gösterir."
+          },
+          {
+            "term": "Miami",
+            "description": "Miami; bir şehir adı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much is it to go to Miami?",
+        "tr": "Miami'ye gitmek ne kadar?",
+        "context": "Miami'ye yapacağın yolculuğun ücretini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How much is it to go to Boston?",
+        "tr": "Boston'a gitmek ne kadar?",
+        "context": "Bir şehre yapacağın yolculuğun ücretini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How much is it to go to the airport?",
+        "tr": "Havaalanına gitmek ne kadar?",
+        "context": "Bir taksiciye havaalanına kadar ücreti soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How much is it to go downtown?",
+        "tr": "Şehir merkezine gitmek ne kadar?",
+        "context": "Şehir merkezine kadar yolculuğun ücretini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How much is it by taxi?",
+        "tr": "Taksiyle ne kadar?",
+        "context": "Bir yere taksiyle gitmenin ücretini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How much is it by bus?",
+        "tr": "Otobüsle ne kadar?",
+        "context": "Bir yere otobüsle gitmenin ücretini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How much is a ticket to Miami?",
+        "tr": "Miami'ye bilet ne kadar?",
+        "context": "Gişede Miami'ye giden tek bir biletin fiyatını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "How much does it cost to go to Miami?",
+        "tr": "Miami'ye gitmek ne kadar tutuyor?",
+        "context": "Miami yolculuğunun toplam ücretini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How much is it to go there today?",
+        "tr": "Bugün oraya gitmek ne kadar?",
+        "context": "Aynı gün yola çıkmak istiyorsun; ücreti soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How much is it to go there and back?",
+        "tr": "Oraya gidip dönmek ne kadar?",
+        "context": "Gidiş dönüş yolculuğun ücretini soruyorsun."
+      }
+    ]
+  }
+}

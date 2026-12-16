@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 5432,
+  "sentence": {
+    "en": "The farmer grows corn in this field.",
+    "tr": "Çiftçi bu tarlada mısır yetiştiriyor.",
+    "context": "Yanında durduğun tarlayı işleyen çiftçiden söz ediyorsun; her yıl aynı ürünü alıyor.",
+    "sourceWord": "corn",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The farmer grows corn in this field.",
+        "tr": "Çiftçi bu tarlada mısır yetiştiriyor.",
+        "context": "Yanında durduğun tarlayı işleyen çiftçiden söz ediyorsun; her yıl aynı ürünü alıyor.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Grows, çiftçinin düzenli yaptığı işi söyler; farmer tekil olduğu için fiile -s gelir. Corn sayılamayan bir isimdir: başına 'a' gelmez. This, yakındaki tarlayı gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Belirli bir çiftçiyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "farmer",
+            "description": "çiftçi; toprağı işleyen kişi."
+          },
+          {
+            "term": "grows",
+            "description": "yetiştiriyor; tohumdan ürün çıkarıyor."
+          },
+          {
+            "term": "corn",
+            "description": "mısır; sapında sıralı taneler taşıyan tahıl."
+          },
+          {
+            "term": "in",
+            "description": "-de, -da; bir alanın içini gösterir (in this field: bu tarlada)."
+          },
+          {
+            "term": "this",
+            "description": "bu; yakındaki şeyi gösterir."
+          },
+          {
+            "term": "field",
+            "description": "tarla; ekin ekilen arazi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The farmer grows corn in this field.",
+        "tr": "Çiftçi bu tarlada mısır yetiştiriyor.",
+        "context": "Yanında durduğun tarlayı işleyen çiftçiden söz ediyorsun; her yıl aynı ürünü alıyor."
+      },
+      {
+        "id": 2,
+        "en": "The stall sells roasted corn on the cob.",
+        "tr": "Tezgâh, közlenmiş koçan mısır satıyor.",
+        "context": "Bir tezgâhta taneleri koçanından ayrılmamış mısır satıldığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please add the corn to the salad.",
+        "tr": "Lütfen mısırı salataya ekle.",
+        "context": "Bir arkadaşından, yemeğe bir sebzenin tanelerini koymasını istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have harvested the last row of corn.",
+        "tr": "Mısırın son sırasını hasat ettik.",
+        "context": "Tarlada son sıranın da toplandığını bildiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The mill turns corn into flour.",
+        "tr": "Değirmen, mısırı una dönüştürüyor.",
+        "context": "Bir değirmenin taneyi öğüttüğünü anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The chickens ate the scattered corn.",
+        "tr": "Tavuklar, etrafa saçılmış mısırı yedi.",
+        "context": "Bir çiftlikte yere atılmış taneleri yiyen hayvanları anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The workers are loading sacks of corn.",
+        "tr": "İşçiler, mısır çuvallarını yüklüyor.",
+        "context": "Şu anda ürünü çuvallarla taşıyan işçileri anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The dry weather will affect the corn crop.",
+        "tr": "Kuru hava, mısır ürününü etkileyecek.",
+        "context": "Yağmursuz bir havanın ekinlere etkisini tahmin ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The recipe uses corn flour for a crisp coating.",
+        "tr": "Tarif, çıtır bir kaplama için mısır unu kullanıyor.",
+        "context": "Bir yemek tarifinde yemeği saran un türünü anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The tall corn hid the distant fence.",
+        "tr": "Uzun mısırlar, uzaktaki çiti gizledi.",
+        "context": "Boylu bitkilerin manzarayı örttüğünü anlatıyorsun."
+      }
+    ]
+  }
+}

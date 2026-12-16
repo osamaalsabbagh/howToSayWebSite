@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 586,
+  "sentence": {
+    "en": "What is your last name?",
+    "tr": "Soyadın ne?",
+    "context": "Tanıştığın birine soyadını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your last name?",
+        "tr": "Soyadın ne?",
+        "context": "Tanıştığın birinin soyadını öğrenmek için sorulur.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede soyadına last name denir, çünkü adın sonunda gelir. Soru What ile başlar ve is, your'dan önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne."
+          },
+          {
+            "term": "is",
+            "description": "tek bir şeyle kullanılır; soruda özneden önce gelir."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "last",
+            "description": "son; burada adın sonunda gelen."
+          },
+          {
+            "term": "name",
+            "description": "ad, isim; last name birlikte 'soyadı' demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your first name?",
+        "tr": "Adın ne?",
+        "context": "Soyadını bildiğin birine, soyadından önce gelen adını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My last name is printed incorrectly on the ticket.",
+        "tr": "Bilette soyadım yanlış yazılmış.",
+        "context": "Bileti kontrol ederken kendi bilgilerinde bir hata fark ettin."
+      },
+      {
+        "id": 3,
+        "en": "What is her last name?",
+        "tr": "Onun soyadı ne?",
+        "context": "Bir kadının soyadını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "His last name is Brown.",
+        "tr": "Onun soyadı Brown.",
+        "context": "Bir erkekten söz ediyorsun; soyadını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What is your full name?",
+        "tr": "Tam adın ne?",
+        "context": "Birine adını ve soyadını birlikte soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My first name comes before my family name on this form.",
+        "tr": "Bu formda adım soyadımdan önce geliyor.",
+        "context": "Doldurduğun bir kâğıttaki ad ve soyadı sırasını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please write your last name.",
+        "tr": "Lütfen soyadınızı yazın.",
+        "context": "Görevlisin; bir müşteriden kibarca soyadını yazmasını istiyorsun, siz diye hitap ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What is your family name?",
+        "tr": "Soyadın ne?",
+        "context": "Birine ailesinden gelen adını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Her last name is Lee.",
+        "tr": "Onun soyadı Lee.",
+        "context": "Bir kadından söz ediyorsun; soyadını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What is the last name on the card?",
+        "tr": "Karttaki soyadı ne?",
+        "context": "Elindeki bir kartta yazan soyadını soruyorsun."
+      }
+    ]
+  }
+}

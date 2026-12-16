@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 725,
+  "sentence": {
+    "en": "Are you married?",
+    "tr": "Evli misin?",
+    "context": "Birine medeni durumunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Are you married?",
+        "tr": "Evli misin?",
+        "context": "Birinin evli olup olmadığını doğrudan sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru olduğu için Are, you'dan önce gelir; Türkçedeki 'misin' ekinin işini bu sıra değişikliği görür. married bir durum bildirir ve be fiiliyle kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "soruyu kuran fiil (be); you ile Are biçimini alır."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "married",
+            "description": "evli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Are you single?",
+        "tr": "Bekâr mısın?",
+        "context": "Bir arkadaşına medeni durumunu soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is she married?",
+        "tr": "Evli mi?",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is he married?",
+        "tr": "Evli mi?",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are they married?",
+        "tr": "Evliler mi?",
+        "context": "Bir çiftten söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Are you engaged?",
+        "tr": "Nişanlı mısın?",
+        "context": "Arkadaşının parmağında yeni bir yüzük görüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you married now?",
+        "tr": "Artık evli misin?",
+        "context": "Uzun zamandır görmediğin bir arkadaşınla karşılaştın."
+      },
+      {
+        "id": 7,
+        "en": "My sister is married to a photographer.",
+        "tr": "Kız kardeşim bir fotoğrafçıyla evli.",
+        "context": "Kız kardeşinin eşinin mesleğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He is not married to the woman in that photograph.",
+        "tr": "O fotoğraftaki kadınla evli değil.",
+        "context": "Bir erkekten söz ediyorsun; uzaktaki bir fotoğrafı gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They are happily married.",
+        "tr": "Mutlu bir evlilikleri var.",
+        "context": "Bir çiftin evliliğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Are your parents married?",
+        "tr": "Annenle baban evli mi?",
+        "context": "Bir arkadaşına ailesini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3313,
+  "sentence": {
+    "en": "The baby is asleep.",
+    "tr": "Bebek uykuda.",
+    "context": "Belirli bir bebeğin şu anki halini söylüyorsun.",
+    "sourceWord": "asleep",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The baby is asleep.",
+        "tr": "Bebek uykuda.",
+        "context": "Belirli bebeğin şu anda uyuduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Is, bebeği şu anki uyku durumuna bağlar. Asleep bir eylem değil, içinde bulunulan durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "söz edilen belirli bebeği gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "baby",
+            "description": "bebek."
+          },
+          {
+            "term": "is",
+            "description": "olmak; burada özneyi durumuna bağlar."
+          },
+          {
+            "term": "asleep",
+            "description": "uykuda, uyuyor durumda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The baby is asleep.",
+        "tr": "Bebek uykuda.",
+        "context": "Belirli bebeğin şu anki uyku durumunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The child is asleep.",
+        "tr": "Çocuk uykuda.",
+        "context": "Belirli çocuğun şu anda uyuduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The baby is awake.",
+        "tr": "Bebek uyanık.",
+        "context": "Belirli bebeğin şu anda uyumadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The baby is not asleep.",
+        "tr": "Bebek uykuda değil.",
+        "context": "Belirli bebeğin uyuduğunu reddediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the baby asleep?",
+        "tr": "Bebek uykuda mı?",
+        "context": "Belirli bebeğin uyuyup uyumadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The baby was asleep yesterday afternoon.",
+        "tr": "Bebek dün öğleden sonra uykudaydı.",
+        "context": "Belirli bebeğin bir gün önceki durumunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The baby will be asleep soon.",
+        "tr": "Bebek yakında uykuda olacak.",
+        "context": "Belirli bebeğin kısa süre sonra uyuyacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The baby is already asleep.",
+        "tr": "Bebek çoktan uykuda.",
+        "context": "Belirli bebeğin beklenenden önce uyuduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The baby is asleep because the room is quiet.",
+        "tr": "Oda sessiz olduğu için bebek uykuda.",
+        "context": "Belirli bebeğin uyumasına yardım eden durumu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The baby is asleep, so please speak quietly.",
+        "tr": "Bebek uykuda, bu yüzden lütfen sessiz konuşun.",
+        "context": "Bir gruptan bebeği uyandırmamak için kibarca rica ediyorsun."
+      }
+    ]
+  }
+}

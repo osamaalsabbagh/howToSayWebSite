@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Alright, did you get the stuff I asked for?",
+    "tr": "Peki, istediğim şeyleri aldın mı?",
+    "context": "Kocana, ondan istediğin alışveriş eşyalarını alıp almadığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alright",
+        "tr": "Peki.",
+        "context": "Gecikme konusunu kapatıp başka bir soruya geçiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Konuyu değiştiren bir kelimedir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alright",
+            "description": "peki, tamam"
+          }
+        ]
+      },
+      {
+        "sentence": "did you get the stuff I asked for",
+        "tr": "İstediğim şeyleri aldın mı?",
+        "context": "Kocana alışverişte senin istediklerini alıp almadığını soruyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "did you get, eve dönmeden önce tamamlanmış bir işi sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "did",
+            "description": "geçmişte soru yapan yardımcı kelime"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "get",
+            "description": "almak, getirmek"
+          },
+          {
+            "term": "the",
+            "description": "belirli şeyi gösterir"
+          },
+          {
+            "term": "stuff",
+            "description": "şeyler, eşyalar"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "asked",
+            "description": "istedim"
+          },
+          {
+            "term": "for",
+            "description": "asked ile istemek anlamı verir"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Did you get the milk",
+        "tr": "Sütü aldın mı?",
+        "context": "Alışverişi kontrol ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Did you get what I asked for",
+        "tr": "İstediğimi aldın mı?",
+        "context": "Biri marketten dönünce soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Alright, did you call him",
+        "tr": "Peki, onu aradın mı?",
+        "context": "Bir erkekten söz ederek başka bir soruya geçiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I asked for cheese",
+        "tr": "Peynir istedim.",
+        "context": "Birine isteğini hatırlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The stuff is in the bag",
+        "tr": "Eşyalar poşette.",
+        "context": "Alışverişten sonra söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Did they get everything",
+        "tr": "Her şeyi aldılar mı?",
+        "context": "Birkaç kişinin listeyi tamamlayıp tamamlamadığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You got the wrong stuff",
+        "tr": "Yanlış şeyleri almışsın.",
+        "context": "Alınan eşyalarda bir hata görüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I asked for bananas",
+        "tr": "Muz istedim.",
+        "context": "İstediğin şeyi hatırlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Did you get it from the market",
+        "tr": "Onu pazardan mı aldın?",
+        "context": "Bir eşyanın nereden alındığını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Alright, show me the bag",
+        "tr": "Peki, poşeti göster.",
+        "context": "Alışverişten sonra söylüyorsun."
+      }
+    ]
+  }
+}

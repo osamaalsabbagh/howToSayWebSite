@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "Good to know. Please bring a water bottle and wear light clothes. There is not much air inside.",
+    "tr": "Bunu bilmek güzel. Lütfen bir su şişesi getirin ve ince kıyafetler giyin. İçeride pek hava yok.",
+    "context": "Görevli kadın olarak müşteriye derse nasıl hazırlanacağını anlatıyor ve salonun havasız olduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good to know.",
+        "tr": "Bunu bilmek güzel.",
+        "context": "Müşterinin verdiği bilginin işe yarar olduğunu kısaca söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bilginin faydalı olduğunu söyleyen kısa bir cevaptır, zamanı olan tam bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi, güzel"
+          },
+          {
+            "term": "to",
+            "description": "-mek; fiili bağlar"
+          },
+          {
+            "term": "know",
+            "description": "bilmek"
+          }
+        ]
+      },
+      {
+        "sentence": "Please bring a water bottle and wear light clothes.",
+        "tr": "Lütfen bir su şişesi getirin ve ince kıyafetler giyin.",
+        "context": "Müşteriye derse gelirken yanına alacağını ve ne giyeceğini kibarca söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım doğrudan bir rica ve yönlendirme olduğu için ayrı bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen"
+          },
+          {
+            "term": "bring",
+            "description": "getirmek"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "water",
+            "description": "su"
+          },
+          {
+            "term": "bottle",
+            "description": "şişe"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "wear",
+            "description": "giymek"
+          },
+          {
+            "term": "light",
+            "description": "hafif, ince"
+          },
+          {
+            "term": "clothes",
+            "description": "kıyafetler, giysiler"
+          }
+        ]
+      },
+      {
+        "sentence": "There is not much air inside.",
+        "tr": "İçeride pek hava yok.",
+        "context": "Salonun havalandırmasının iyi olmadığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Salonun şu anki havalandırma durumunu anlattığı için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "var olduğunu anlatan kalıbın parçası"
+          },
+          {
+            "term": "is",
+            "description": "-dir; kalıbın parçası"
+          },
+          {
+            "term": "not",
+            "description": "değil, yok"
+          },
+          {
+            "term": "much",
+            "description": "çok, pek"
+          },
+          {
+            "term": "air",
+            "description": "hava"
+          },
+          {
+            "term": "inside",
+            "description": "içeride"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please bring a towel and wear comfortable shoes.",
+        "tr": "Lütfen bir havlu getirin ve rahat ayakkabılar giyin.",
+        "context": "Bir antrenmandan önce talimat veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There is not much space inside.",
+        "tr": "İçeride pek yer yok.",
+        "context": "Salonun dar olduğunu anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good to know. I will bring water.",
+        "tr": "Bilmek güzel. Su getireceğim.",
+        "context": "Faydalı bir öğüde karşılık veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please wear light clothes for the class.",
+        "tr": "Lütfen ders için ince kıyafetler giyin.",
+        "context": "Ne giyileceği konusunda öğüt veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "There is not much air in this room.",
+        "tr": "Bu odada pek hava yok.",
+        "context": "Odanın havasız olduğunu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please bring your own bottle.",
+        "tr": "Lütfen kendi şişenizi getirin.",
+        "context": "Katılımcılardan kişisel bir eşya getirmelerini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Wear light clothes because the room gets warm.",
+        "tr": "İnce kıyafetler giyin çünkü oda ısınıyor.",
+        "context": "Öğüdünün sebebini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Good to know. I will come prepared.",
+        "tr": "Bilmek güzel. Hazırlıklı geleceğim.",
+        "context": "Talimatlara uyacağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please bring a small bag.",
+        "tr": "Lütfen küçük bir çanta getirin.",
+        "context": "Etkinlikten önce basit bir şey istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There is not much time before class.",
+        "tr": "Dersten önce pek zaman yok.",
+        "context": "Dersin başlamasına az kaldığını söylüyorsun."
+      }
+    ]
+  }
+}

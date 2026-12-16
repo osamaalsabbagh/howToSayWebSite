@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Good idea. Are there cows on your uncle's farm?",
+    "tr": "İyi fikir. Amcanın çiftliğinde inek var mı?",
+    "context": "Öneriyi beğendin; ödev için gereken hayvanların orada olup olmadığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "tr": "İyi fikir.",
+        "context": "Arkadaşının önerisini onaylıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir değerlendirmedir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi"
+          },
+          {
+            "term": "idea",
+            "description": "fikir"
+          }
+        ]
+      },
+      {
+        "sentence": "Are there cows on your uncle's farm?",
+        "tr": "Amcanın çiftliğinde inek var mı?",
+        "context": "Çekim için gereken hayvanların arkadaşının amcasının çiftliğinde olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Are there, bir yerde şu an bir şeyin olup olmadığını sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "\"there\" ile soru: var mı"
+          },
+          {
+            "term": "there",
+            "description": "var (kalıbın parçası)"
+          },
+          {
+            "term": "cows",
+            "description": "inekler"
+          },
+          {
+            "term": "on",
+            "description": "-de, -da (yer)"
+          },
+          {
+            "term": "your",
+            "description": "senin"
+          },
+          {
+            "term": "uncle's",
+            "description": "amcanın"
+          },
+          {
+            "term": "farm",
+            "description": "çiftlik"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. Are there horses on your aunt's farm?",
+        "tr": "İyi fikir. Teyzenin çiftliğinde at var mı?",
+        "context": "Planda gereken bir şeyin orada olup olmadığını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Are there buses to the airport?",
+        "tr": "Havalimanına otobüs var mı?",
+        "context": "Otel görevlisine havalimanına nasıl gidebileceğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. Let us ask him.",
+        "tr": "İyi fikir. Ona soralım.",
+        "context": "Arkadaşın yolu bekçiye sormayı öneriyor; sen de katılıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is there a bank on this street?",
+        "tr": "Bu sokakta banka var mı?",
+        "context": "Para çekmen gerekiyor; yoldan geçen birine soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is not a good idea.",
+        "tr": "O iyi bir fikir değil.",
+        "context": "Arkadaşın fırtınada denize girmeyi öneriyor; bunun doğru olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are there fish in this river?",
+        "tr": "Bu nehirde balık var mı?",
+        "context": "Olta takımını hazırlarken köyden birine soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "There are no horses on my grandfather's farm.",
+        "tr": "Dedemin çiftliğinde at yok.",
+        "context": "Arkadaşın bir sonraki ziyaretinizde ata binmek istiyor."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. I will bring some water.",
+        "tr": "İyi fikir. Biraz su getiririm.",
+        "context": "Arkadaşın dağda yürüyüş öneriyor; kabul edip yanında bir şey getirmeyi teklif ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Are there any eggs in the fridge?",
+        "tr": "Buzdolabında hiç yumurta var mı?",
+        "context": "Kahvaltı hazırlamak istiyorsun ve annene soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is there a pool at your hotel?",
+        "tr": "Kaldığın otelde havuz var mı?",
+        "context": "Tatildeki arkadaşına kaldığı oteli soruyorsun."
+      }
+    ]
+  }
+}

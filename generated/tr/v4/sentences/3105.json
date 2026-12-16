@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3105,
+  "sentence": {
+    "en": "My wife is a doctor.",
+    "tr": "Karım doktor.",
+    "context": "Eşinin mesleğini söyle; sen bir erkeksin.",
+    "sourceWord": "wife",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My wife is a doctor.",
+        "tr": "Karım doktor.",
+        "context": "Eşinin ne iş yaptığını birine anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, eşi mesleğe bağlar; Türkçede 'Karım doktor.' yeter ama İngilizcede is gerekir. Meslekten önce de a gelir: a doctor."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; karım'daki -m eki gibi sahibi gösterir."
+          },
+          {
+            "term": "wife",
+            "description": "karı, eş; evli bir erkeğin eşi."
+          },
+          {
+            "term": "is",
+            "description": "olmak fiili; wife ile doctor'ı bağlar, Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir kişinin mesleğinden önce gelir, Türkçede genelde söylenmez."
+          },
+          {
+            "term": "doctor",
+            "description": "doktor; hastaları tedavi eden kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My wife is a doctor.",
+        "tr": "Karım doktor.",
+        "context": "Karının mesleğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My wife is a teacher.",
+        "tr": "Karım öğretmen.",
+        "context": "Karının ne iş yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "His wife is a doctor.",
+        "tr": "Karısı doktor.",
+        "context": "Bir erkekten söz ediyorsun; eşinin mesleğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is your wife a doctor?",
+        "tr": "Karın doktor mu?",
+        "context": "Bir erkek arkadaşına eşinin mesleğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My wife is not a doctor.",
+        "tr": "Karım doktor değil.",
+        "context": "Karının doktor olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My wife works as a doctor.",
+        "tr": "Karım doktor olarak çalışıyor.",
+        "context": "Karının nasıl bir işte çalıştığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My wife was a doctor before she retired.",
+        "tr": "Karım emekli olmadan önce doktordu.",
+        "context": "Karının eski mesleğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My wife will be a doctor soon.",
+        "tr": "Karım yakında doktor olacak.",
+        "context": "Karının gelecekteki mesleğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My wife is a doctor at this hospital.",
+        "tr": "Karım bu hastanede doktor.",
+        "context": "Karının nerede çalıştığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I told them my wife is a doctor.",
+        "tr": "Onlara karımın doktor olduğunu söyledim.",
+        "context": "Birkaç kişiye karının mesleğini söylediğini anlatıyorsun."
+      }
+    ]
+  }
+}

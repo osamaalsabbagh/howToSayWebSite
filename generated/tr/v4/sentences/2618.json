@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2618,
+  "sentence": {
+    "en": "The wall is six meters high.",
+    "tr": "Duvar altı metre yüksekliğinde.",
+    "context": "Bir duvarın yüksekliğini söyle.",
+    "sourceWord": "six",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The wall is six meters high.",
+        "tr": "Duvar altı metre yüksekliğinde.",
+        "context": "Bir duvarın yüksekliğini ölçüyle anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Duvarın ölçüsü değişmeyen bir bilgi; bu yüzden is kullanılır. İngilizcede ölçü sayı + birim + high diye söylenir: six meters high."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir duvarı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "wall",
+            "description": "duvar."
+          },
+          {
+            "term": "is",
+            "description": "olmak fiilinin tekil hâli; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "six",
+            "description": "altı."
+          },
+          {
+            "term": "meters",
+            "description": "metreler; sayıdan sonra çoğul olur."
+          },
+          {
+            "term": "high",
+            "description": "yüksek; ölçüden sonra gelince yüksekliğinde anlamı verir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The wall is six meters high.",
+        "tr": "Duvar altı metre yüksekliğinde.",
+        "context": "Bir duvarın ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The door is two meters high.",
+        "tr": "Kapı iki metre yüksekliğinde.",
+        "context": "Bir kapının ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The room is six meters wide.",
+        "tr": "Oda altı metre genişliğinde.",
+        "context": "Bir odanın ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The tower is fifty meters high.",
+        "tr": "Kule elli metre yüksekliğinde.",
+        "context": "Bir kulenin ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The wall is not six meters high.",
+        "tr": "Duvar altı metre yüksekliğinde değil.",
+        "context": "Duvarın ölçüsüyle ilgili yanlış bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is the wall six meters high?",
+        "tr": "Duvar altı metre yüksekliğinde mi?",
+        "context": "Bir duvarın ölçüsünü soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The fence is one meter high.",
+        "tr": "Çit bir metre yüksekliğinde.",
+        "context": "Alçak bir çitin ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The ceiling is three meters high.",
+        "tr": "Tavan üç metre yüksekliğinde.",
+        "context": "Bir odanın tavanını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We measured the wall yesterday.",
+        "tr": "Dün duvarı ölçtük.",
+        "context": "Yanındakilerle duvara ne yaptığınızı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Six meters is too high for this wall.",
+        "tr": "Altı metre bu duvar için fazla yüksek.",
+        "context": "Bir duvar için düşünülen ölçüyü uygun bulmuyorsun."
+      }
+    ]
+  }
+}

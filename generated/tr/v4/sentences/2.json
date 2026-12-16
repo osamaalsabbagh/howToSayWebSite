@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Can you translate this for me?",
+    "tr": "Bunu benim için çevirebilir misin?",
+    "context": "Bir arkadaşından samimi bir şekilde yardım iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you translate this for me?",
+        "tr": "Bunu benim için çevirebilir misin?",
+        "context": "Bir arkadaşından samimi bir şekilde yardım isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Soruda Can başa gelir, sonra kişi (you) ve fiil (translate) gelir. this çevrilecek şeyi gösterir; for me 'benim için' demektir ve cümlenin sonunda yer alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir; soruyu başlatır, burada birinden samimi bir istekte bulunur."
+          },
+          {
+            "term": "you",
+            "description": "sen; istekte bulunulan kişi."
+          },
+          {
+            "term": "translate",
+            "description": "çevirmek; bir dilden başka bir dile aktarmak."
+          },
+          {
+            "term": "this",
+            "description": "bunu; elindeki ya da yakındaki şey."
+          },
+          {
+            "term": "for",
+            "description": "için; işin kimin yararına yapıldığını gösterir."
+          },
+          {
+            "term": "me",
+            "description": "ben; 'benim için' sözündeki konuşan kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you help me with this?",
+        "tr": "Bu konuda bana yardım edebilir misin?",
+        "context": "Bir arkadaşından elindeki işle ilgili yardım istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can you translate the warning on this bottle for me?",
+        "tr": "Bu şişenin üzerindeki uyarıyı benim için çevirebilir misin?",
+        "context": "Elindeki şişede yabancı dilde bir uyarı var."
+      },
+      {
+        "id": 3,
+        "en": "Can you write this for me?",
+        "tr": "Bunu benim için yazabilir misin?",
+        "context": "Bir arkadaşından senin yerine yazmasını istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you check this for me?",
+        "tr": "Bunu benim için kontrol edebilir misin?",
+        "context": "Bir arkadaşından elindeki işi gözden geçirmesini istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you send this to me?",
+        "tr": "Bunu bana gönderebilir misin?",
+        "context": "Bir arkadaşından bir dosyayı sana yollamasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can you read this for me?",
+        "tr": "Bunu benim için okuyabilir misin?",
+        "context": "Küçük yazıyı okuyamıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you open this for me?",
+        "tr": "Bunu benim için açabilir misin?",
+        "context": "Elindeki kavanozun kapağı çok sıkı."
+      },
+      {
+        "id": 8,
+        "en": "Can you fix this for me?",
+        "tr": "Bunu benim için tamir edebilir misin?",
+        "context": "Bir eşyan bozuldu ve bir arkadaşından yardım istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can you bring this to me?",
+        "tr": "Bunu bana getirebilir misin?",
+        "context": "Bir arkadaşından yanındaki eşyayı sana getirmesini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can you show this to me?",
+        "tr": "Bunu bana gösterebilir misin?",
+        "context": "Bir arkadaşının elindeki şeyi görmek istiyorsun."
+      }
+    ]
+  }
+}

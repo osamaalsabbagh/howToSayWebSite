@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 919,
+  "sentence": {
+    "en": "My car is not working.",
+    "tr": "Arabam çalışmıyor.",
+    "context": "Arabanda bir arıza var; durumunu bildir."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My car is not working",
+        "tr": "Arabam çalışmıyor",
+        "context": "Arabanın şu anda arızalı olduğunu söylerken kullanırsın.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "is not working şu anda süren bir durumu anlatır: araba şimdi çalışmıyor. İngilizcede bozuk bir makine için de work fiili kullanılır; not, is'ten sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; 'arabam'daki -m eki gibi."
+          },
+          {
+            "term": "car",
+            "description": "araba."
+          },
+          {
+            "term": "is",
+            "description": "yardımcı fiil; working ile birlikte şu anki durumu anlatır."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk verir."
+          },
+          {
+            "term": "working",
+            "description": "çalışıyor; burada bir makinenin işlemesi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My phone is not working.",
+        "tr": "Telefonum çalışmıyor.",
+        "context": "Telefonunda şu an bir arıza var."
+      },
+      {
+        "id": 2,
+        "en": "My computer is not working.",
+        "tr": "Bilgisayarım çalışmıyor.",
+        "context": "Bilgisayarında bir sorun var; yardım istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The ticket printer is not working at the moment.",
+        "tr": "Bilet yazıcısı şu anda çalışmıyor.",
+        "context": "Gişede bilet basan makinenin arızalı olduğunu bildiriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The light is not working.",
+        "tr": "Lamba yanmıyor.",
+        "context": "Odada bir sorun fark ettin; karanlıkta kaldın."
+      },
+      {
+        "id": 5,
+        "en": "My watch is not working.",
+        "tr": "Saatim çalışmıyor.",
+        "context": "Kol saatin durmuş."
+      },
+      {
+        "id": 6,
+        "en": "The machine is not working.",
+        "tr": "Makine çalışmıyor.",
+        "context": "Sözü geçen cihazın bozuk olduğunu bildiriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My card is not working.",
+        "tr": "Kartım çalışmıyor.",
+        "context": "Ödeme yaparken kartın kabul edilmiyor."
+      },
+      {
+        "id": 8,
+        "en": "The elevator is not working.",
+        "tr": "Asansör çalışmıyor.",
+        "context": "Birine merdivenleri kullanması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My microphone is not working.",
+        "tr": "Mikrofonum çalışmıyor.",
+        "context": "Bir görüntülü görüşmede sesin karşıya gitmiyor."
+      },
+      {
+        "id": 10,
+        "en": "The heater is not working.",
+        "tr": "Isıtıcı çalışmıyor.",
+        "context": "Oda soğuk; ısınmayla ilgili bir sorun var."
+      }
+    ]
+  }
+}

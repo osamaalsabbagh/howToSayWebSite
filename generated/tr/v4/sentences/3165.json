@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3165,
+  "sentence": {
+    "en": "You are late today.",
+    "tr": "Bugün geç kaldın.",
+    "context": "Karşındakine bugün geciktiğini söyle.",
+    "sourceWord": "you",
+    "sourcePos": "pron."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You are late today.",
+        "tr": "Bugün geç kaldın.",
+        "context": "Birine bugün beklenen saatten sonra geldiğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "are, durumun bugün için geçerli olduğunu anlatır. İngilizcede gecikmek çoğu zaman be late ile söylenir: You are late. Türkçede ise geç kaldın denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen; konuştuğun kişi. Birden fazla kişi için siz de olabilir."
+          },
+          {
+            "term": "are",
+            "description": "you ile kullanılan be; Türkçede ayrı bir karşılığı yok, anlamı geç kaldın içinde kalır."
+          },
+          {
+            "term": "late",
+            "description": "geç; beklenen ya da belirlenen saatten sonra."
+          },
+          {
+            "term": "today",
+            "description": "bugün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You are late today.",
+        "tr": "Bugün geç kaldın.",
+        "context": "Bir arkadaşına bugün geciktiğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is late today.",
+        "tr": "Bugün geç kaldı.",
+        "context": "Bir kadının bugün geciktiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "You are early today.",
+        "tr": "Bugün erken geldin.",
+        "context": "Bir arkadaşına bugün beklenenden önce geldiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you late today?",
+        "tr": "Bugün geç kaldın mı?",
+        "context": "Bir arkadaşına bugün gecikip gecikmediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "You are not late today.",
+        "tr": "Bugün geç kalmadın.",
+        "context": "Bir arkadaşına bugün zamanında olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You were late yesterday.",
+        "tr": "Dün geç kaldın.",
+        "context": "Bir arkadaşına dünkü gecikmesini hatırlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You will be late tomorrow if you leave now.",
+        "tr": "Şimdi çıkarsan yarın geç kalacaksın.",
+        "context": "Bir arkadaşını yola çıkış zamanı konusunda uyarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You are late today because of traffic.",
+        "tr": "Trafik yüzünden bugün geç kaldın.",
+        "context": "Bir arkadaşının bugünkü gecikmesinin sebebini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please explain why you are late today.",
+        "tr": "Lütfen bugün neden geç kaldığını açıkla.",
+        "context": "Bir arkadaşından bugünkü gecikmesinin sebebini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Everyone noticed that you are late today.",
+        "tr": "Herkes bugün geç kaldığını fark etti.",
+        "context": "Bir arkadaşına gecikmesinin göze battığını söylüyorsun."
+      }
+    ]
+  }
+}

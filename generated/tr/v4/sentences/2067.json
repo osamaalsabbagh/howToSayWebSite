@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2067,
+  "sentence": {
+    "en": "My brother is a teacher.",
+    "tr": "Erkek kardeşim öğretmen.",
+    "context": "Birine erkek kardeşinin mesleğini söyle.",
+    "sourceWord": "my",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My brother is a teacher.",
+        "tr": "Erkek kardeşim öğretmen.",
+        "context": "Birine erkek kardeşinin mesleğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, be fiilinin tekil hâlidir; şu anki bir durumu, mesleği anlatır. Türkçede 'Erkek kardeşim öğretmen.' yeter ama İngilizcede is söylenmeli ve meslekten önce a gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; Türkçedeki -im eki gibi."
+          },
+          {
+            "term": "brother",
+            "description": "erkek kardeş."
+          },
+          {
+            "term": "is",
+            "description": "be fiilinin tekil hâli; Türkçede söylenmese de İngilizcede gerekir."
+          },
+          {
+            "term": "a",
+            "description": "bir; meslekten önce gelir, Türkçede söylenmez."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My sister is a doctor.",
+        "tr": "Kız kardeşim doktor.",
+        "context": "Kız kardeşinin mesleğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "His brother is an engineer.",
+        "tr": "Erkek kardeşi mühendis.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My father is a teacher at the school where my brother studied.",
+        "tr": "Babam, erkek kardeşimin okuduğu okulda öğretmen.",
+        "context": "Babanın mesleğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is a teacher at my school.",
+        "tr": "O, okulumda öğretmen.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My brother teaches math.",
+        "tr": "Erkek kardeşim matematik öğretiyor.",
+        "context": "Erkek kardeşinin işinden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Her mother is a nurse.",
+        "tr": "Annesi hemşire.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He is not a teacher.",
+        "tr": "O öğretmen değil.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My brother works at a school.",
+        "tr": "Erkek kardeşim bir okulda çalışıyor.",
+        "context": "Erkek kardeşinin işinden söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My parents are teachers, but they work at different schools.",
+        "tr": "Annemle babam öğretmen ama farklı okullarda çalışıyorlar.",
+        "context": "Anne babanın işinden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I want to be a teacher.",
+        "tr": "Öğretmen olmak istiyorum.",
+        "context": "Gelecekteki meslek isteğini söylüyorsun."
+      }
+    ]
+  }
+}

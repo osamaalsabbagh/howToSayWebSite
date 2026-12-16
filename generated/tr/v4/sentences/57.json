@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 57,
+  "sentence": {
+    "en": "I am not married.",
+    "tr": "Evli değilim.",
+    "context": "Medeni durumunu açıkla."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am not married.",
+        "tr": "Evli değilim.",
+        "context": "Medeni durumun sorulduğunda evli olmadığını açıklamak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz bir durum anlatırken am'den sonra not gelir. Türkçedeki 'değilim' kelimesinin işini am not birlikte görür."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; kişiyi durumuna bağlar."
+          },
+          {
+            "term": "not",
+            "description": "değil; am ile birlikte 'değilim' anlamı verir."
+          },
+          {
+            "term": "married",
+            "description": "evli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is not married.",
+        "tr": "O evli değil.",
+        "context": "Bir kadının medeni durumunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is not married.",
+        "tr": "O evli değil.",
+        "context": "Bir erkeğin medeni durumunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am not married to him.",
+        "tr": "Onunla evli değilim.",
+        "context": "Bir kadın olarak, yanındaki erkeğin eşin olmadığını açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My sister is not married.",
+        "tr": "Kız kardeşim evli değil.",
+        "context": "Ailen hakkında soru soruluyor."
+      },
+      {
+        "id": 5,
+        "en": "They are not married.",
+        "tr": "Onlar evli değil.",
+        "context": "Yanındaki bir çiftin evli olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We are not married yet.",
+        "tr": "Henüz evli değiliz.",
+        "context": "Nişanlınla birlikte durumunuzu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My brother is single.",
+        "tr": "Erkek kardeşim bekâr.",
+        "context": "Kardeşinin henüz bir eşi yok."
+      },
+      {
+        "id": 8,
+        "en": "The teacher is not married.",
+        "tr": "Öğretmen evli değil.",
+        "context": "Bir öğretmen hakkında kişisel bir bilgi veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am not engaged.",
+        "tr": "Nişanlı değilim.",
+        "context": "Biri parmağındaki yüzüğü soruyor."
+      },
+      {
+        "id": 10,
+        "en": "Her son is not married.",
+        "tr": "Oğlu evli değil.",
+        "context": "Bir kadının oğlundan söz ediyorsun."
+      }
+    ]
+  }
+}

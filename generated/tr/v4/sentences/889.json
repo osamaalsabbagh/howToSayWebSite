@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 889,
+  "sentence": {
+    "en": "I live in California.",
+    "tr": "California'da yaşıyorum.",
+    "context": "Nerede oturduğunu söyle.",
+    "enSpeech": {
+      "en-US": {
+        "1": "liv"
+      },
+      "en-GB": {
+        "1": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I live in California.",
+        "tr": "California'da yaşıyorum.",
+        "context": "Nerede oturduğunu söylerken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "live, sürekli bir durumu anlatır ve I ile -s almaz. Türkçede yer önce gelir ve -da eki alır; İngilizcede yer fiilden sonra in ile söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "live",
+            "description": "yaşamak, oturmak."
+          },
+          {
+            "term": "in",
+            "description": "-de/-da; bir yerin içinde."
+          },
+          {
+            "term": "California",
+            "description": "California; ABD'de bir eyalet."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I live in Istanbul.",
+        "tr": "İstanbul'da yaşıyorum.",
+        "context": "Hangi şehirde oturduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She lives in California.",
+        "tr": "O California'da yaşıyor.",
+        "context": "Bir kadının nerede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you live in California?",
+        "tr": "California'da yaşıyor musun?",
+        "context": "Bir arkadaşına nerede oturduğunu soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I live near the beach.",
+        "tr": "Sahilin yakınında yaşıyorum.",
+        "context": "Evinin nerede olduğunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They live in New York.",
+        "tr": "Onlar New York'ta yaşıyor.",
+        "context": "Birkaç kişinin nerede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I live with my family.",
+        "tr": "Ailemle yaşıyorum.",
+        "context": "Kiminle oturduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you live in the city or on the coast?",
+        "tr": "Şehirde mi yaşıyorsun, sahilde mi?",
+        "context": "Bir arkadaşına evinin nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I used to live in California.",
+        "tr": "Eskiden California'da yaşardım.",
+        "context": "Artık orada oturmuyorsun; geçmişini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He lives in a small town.",
+        "tr": "O küçük bir kasabada yaşıyor.",
+        "context": "Bir erkeğin nerede oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I live in the US.",
+        "tr": "ABD'de yaşıyorum.",
+        "context": "Hangi ülkede oturduğunu söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 1226,
+  "sentence": {
+    "en": "I have some open time next week. Would you like to set up a time to meet?",
+    "tr": "Gelecek hafta biraz açık zamanım var. Buluşmak için bir zaman ayarlamak ister misin?",
+    "context": "Takviminde henüz doldurulmamış, açıkta duran bir zaman olduğunu söyle; İngilizcede bunun için 'boş' denmez. Kibarca bir buluşma saati kurmayı öner; fiil iki sözcüklü söylenir."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have some open time next week",
+        "tr": "Gelecek hafta biraz açık zamanım var",
+        "context": "Takviminde dolu olmayan saatler olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede 'zamanım var' demek için have kullanılır ve önce kişi (I) söylenir: I have. Zaman sözü (next week) İngilizcede genelde sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada '…im var' anlamında."
+          },
+          {
+            "term": "some",
+            "description": "biraz, birkaç."
+          },
+          {
+            "term": "open",
+            "description": "boş, dolu olmayan; burada takvimde ayrılmamış."
+          },
+          {
+            "term": "time",
+            "description": "zaman, vakit."
+          },
+          {
+            "term": "next",
+            "description": "gelecek, önümüzdeki."
+          },
+          {
+            "term": "week",
+            "description": "hafta."
+          }
+        ]
+      },
+      {
+        "sentence": "Would you like to set up a time to meet",
+        "tr": "Buluşmak için bir zaman ayarlamak ister misin",
+        "context": "Karşındakine kibarca bir buluşma zamanı belirlemeyi önermek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Would you like to, kibar bir öneri kalıbıdır: '…mek ister misin?'. Soru Would ile başlar, sonra kişi (you) ve istenen iş gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Would",
+            "description": "öneriyi kibar yapar; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would like birlikte kibarca 'istemek' demektir."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; 'ayarlamak'taki -mak eki gibi."
+          },
+          {
+            "term": "set",
+            "description": "ayarlamak; up ile birlikte kullanılır."
+          },
+          {
+            "term": "up",
+            "description": "set ile birlikte 'ayarlamak, düzenlemek' anlamını tamamlar."
+          },
+          {
+            "term": "a",
+            "description": "bir; belli olmayan tek bir şeyi gösterir."
+          },
+          {
+            "term": "time",
+            "description": "zaman."
+          },
+          {
+            "term": "to",
+            "description": "için; amacı gösterir."
+          },
+          {
+            "term": "meet",
+            "description": "buluşmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have time on Monday.",
+        "tr": "Pazartesi vaktim var.",
+        "context": "Ne zaman boş olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Would you like to meet next week?",
+        "tr": "Gelecek hafta buluşmak ister misin?",
+        "context": "Bir arkadaşına kibarca buluşma öneriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can we set up a meeting?",
+        "tr": "Bir toplantı ayarlayabilir miyiz?",
+        "context": "İş yerinde bir görüşme düzenlemeyi öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have some free time tomorrow.",
+        "tr": "Yarın biraz boş vaktim var.",
+        "context": "Buluşmak için uygun olduğun zamanı söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Let us choose a time to meet.",
+        "tr": "Buluşmak için bir zaman seçelim.",
+        "context": "Bir arkadaşınla buluşmayı planlıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you available next week?",
+        "tr": "Gelecek hafta müsait misin?",
+        "context": "Bir arkadaşına boş vakti olup olmadığını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I can meet on Tuesday.",
+        "tr": "Salı günü buluşabilirim.",
+        "context": "Buluşma için uygun bir gün öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Would afternoon work for you?",
+        "tr": "Öğleden sonra sana uyar mı?",
+        "context": "Bir arkadaşına kibarca bir saat öneriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My schedule is open next week.",
+        "tr": "Gelecek hafta programım boş.",
+        "context": "Takviminde boş yerler olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please set up a time with me.",
+        "tr": "Lütfen benimle bir zaman ayarla.",
+        "context": "Birinden seninle görüşmek için bir saat belirlemesini istiyorsun."
+      }
+    ]
+  }
+}

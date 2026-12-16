@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 303,
+  "sentence": {
+    "en": "There is a book under the table.",
+    "tr": "Masanın altında bir kitap var.",
+    "context": "Masanın altında ne olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There is a book under the table.",
+        "tr": "Masanın altında bir kitap var.",
+        "context": "Masanın altında ne bulunduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There is tek bir şeyin bir yerde bulunduğunu anlatır; Türkçedeki 'var' gibi. İngilizcede There is başa gelir ve yer (under the table) sona; Türkçede ise 'var' en sondadır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "Türkçede karşılığı yok; is ile birlikte 'var' anlamını kurar."
+          },
+          {
+            "term": "is",
+            "description": "var; tek bir şey için kullanılır."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyi gösterir."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          },
+          {
+            "term": "under",
+            "description": "altında."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belirli masayı gösterir."
+          },
+          {
+            "term": "table",
+            "description": "masa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There is a book under the table.",
+        "tr": "Masanın altında bir kitap var.",
+        "context": "Masanın altında ne olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There is a bag under the chair.",
+        "tr": "Sandalyenin altında bir çanta var.",
+        "context": "Odada gördüğün bir eşyadan söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There is a cat under the bed.",
+        "tr": "Yatağın altında bir kedi var.",
+        "context": "Saklanan bir hayvanı fark ettin."
+      },
+      {
+        "id": 4,
+        "en": "There is a key under the book.",
+        "tr": "Kitabın altında bir anahtar var.",
+        "context": "Kitabı kaldırınca saklı bir şey buldun."
+      },
+      {
+        "id": 5,
+        "en": "Is there a book under the table?",
+        "tr": "Masanın altında bir kitap var mı?",
+        "context": "Kitap arayan biri olarak soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is no book under the table.",
+        "tr": "Masanın altında kitap yok.",
+        "context": "Masanın altına baktın ama bir şey bulamadın."
+      },
+      {
+        "id": 7,
+        "en": "There is a box under the table.",
+        "tr": "Masanın altında bir kutu var.",
+        "context": "Odada aranan bir şeyin yerini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "There is a toy under the sofa.",
+        "tr": "Kanepenin altında bir oyuncak var.",
+        "context": "Çocuğun kaybettiği bir şeyi buldun."
+      },
+      {
+        "id": 9,
+        "en": "There is a book on the table.",
+        "tr": "Masanın üstünde bir kitap var.",
+        "context": "Kitabın aşağıda değil, yukarıda olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There is a book under the table near the chair.",
+        "tr": "Masanın altında, sandalyenin yakınında bir kitap var.",
+        "context": "Kitabın yerini daha ayrıntılı tarif ediyorsun."
+      }
+    ]
+  }
+}

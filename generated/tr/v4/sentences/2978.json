@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2978,
+  "sentence": {
+    "en": "My uncle lives nearby.",
+    "tr": "Amcam yakında oturuyor.",
+    "context": "Babanın erkek kardeşinin senin yakınında oturduğunu söyle.",
+    "sourceWord": "uncle",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "livz"
+      },
+      "en-GB": {
+        "2": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My uncle lives nearby.",
+        "tr": "Amcam yakında oturuyor.",
+        "context": "Babanın erkek kardeşinin yakınlarda oturduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kalıcı bir durum anlatıldığı için lives kullanılır; my uncle tek kişi olduğu için fiile -s eklenir. İngilizcede uncle hem amca hem dayı demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; amcam'daki -m eki."
+          },
+          {
+            "term": "uncle",
+            "description": "amca ya da dayı; burada amca."
+          },
+          {
+            "term": "lives",
+            "description": "oturuyor, yaşıyor; uncle ile -s alır."
+          },
+          {
+            "term": "nearby",
+            "description": "yakında, yakınlarda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My uncle lives nearby.",
+        "tr": "Amcam yakında oturuyor.",
+        "context": "Babanın erkek kardeşinin evinin uzak olmadığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My aunt lives nearby.",
+        "tr": "Halam yakında oturuyor.",
+        "context": "Babanın kız kardeşinin nerede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My uncle lives far away.",
+        "tr": "Amcam uzakta oturuyor.",
+        "context": "Babanın erkek kardeşinin evinin uzak olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My uncle does not live nearby.",
+        "tr": "Amcam yakında oturmuyor.",
+        "context": "Babanın erkek kardeşinin nerede oturduğu hakkında bilgi veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Does your uncle live nearby?",
+        "tr": "Amcan yakında oturuyor mu?",
+        "context": "Bir arkadaşına babasının erkek kardeşinin nerede oturduğunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My uncle lived nearby before.",
+        "tr": "Amcam önceden yakında oturuyordu.",
+        "context": "Babanın erkek kardeşinin eski evinden söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My uncle will live nearby next year.",
+        "tr": "Amcam gelecek yıl yakında oturacak.",
+        "context": "Babanın erkek kardeşinin ileride nerede oturacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My uncle lives nearby, so I visit him often.",
+        "tr": "Amcam yakında oturuyor, bu yüzden onu sık sık ziyaret ederim.",
+        "context": "Babanın erkek kardeşini neden sık gördüğünü açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Because my uncle lives nearby, he can help us.",
+        "tr": "Amcam yakında oturduğu için bize yardım edebilir.",
+        "context": "Yanındakilere babanın erkek kardeşinin neden yardım edebileceğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If my uncle lives nearby, invite him to dinner.",
+        "tr": "Amcam yakında oturuyorsa onu akşam yemeğine davet et.",
+        "context": "Birine babanın erkek kardeşi hakkında öneride bulunuyorsun."
+      }
+    ]
+  }
+}

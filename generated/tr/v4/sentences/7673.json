@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 7673,
+  "sentence": {
+    "en": "Take a taxi. Otherwise, you will be late.",
+    "tr": "Taksiyle git. Aksi halde geç kalacaksın.",
+    "context": "Bir arkadaşına ne yapması gerektiğini söylüyorsun, sonra yapmazsa ne olacağını ayrı bir cümleyle belirtiyorsun.",
+    "sourceWord": "otherwise",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Take a taxi.",
+        "tr": "Taksiyle git",
+        "context": "Bir arkadaşına daha hızlı bir ulaşım yolu öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Emirde fiil başa gelir ve özne söylenmez. 'Taksiyle git' İngilizcede take a taxi diye söylenir; take burada 'binmek, kullanmak' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Take",
+            "description": "al; burada 'taksiye binmek' anlamında kullanılır."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir taksiyi gösterir."
+          },
+          {
+            "term": "taxi",
+            "description": "taksi."
+          }
+        ]
+      },
+      {
+        "sentence": "Otherwise, you will be late.",
+        "tr": "Aksi halde geç kalacaksın.",
+        "context": "Öneriye uymazsa ne olacağını söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Will, gelecekte olacak bir sonucu anlatır. İngilizcede 'geç kalacaksın' için you will be late denir; be, you ile late'i bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Otherwise",
+            "description": "aksi halde; önceki öneriye uyulmazsa."
+          },
+          {
+            "term": "you",
+            "description": "sen; tek bir kişiye söylenir."
+          },
+          {
+            "term": "will",
+            "description": "-ecek, -acak; gelecekte olacak bir şeyi anlatır."
+          },
+          {
+            "term": "be",
+            "description": "olmak; durumu anlatır (be late: geç kalmak)."
+          },
+          {
+            "term": "late",
+            "description": "geç; zamanından sonra."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Take a taxi. Otherwise, you will be late.",
+        "tr": "Taksiyle git. Aksi halde geç kalacaksın.",
+        "context": "Bir arkadaşına ne yapması gerektiğini söylüyorsun, sonra yapmazsa ne olacağını ayrı bir cümleyle belirtiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I thought otherwise until yesterday.",
+        "tr": "Düne kadar aksini düşünüyordum.",
+        "context": "Geçmişteki bir konuşmada karşındakinden farklı düşündüğünü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She believes otherwise, and so does her brother.",
+        "tr": "O, aksini düşünüyor; erkek kardeşi de öyle.",
+        "context": "Bir kadından ve erkek kardeşinden söz ediyorsun; ikisi de bir sonuca katılmıyor."
+      },
+      {
+        "id": 4,
+        "en": "The report suggests otherwise for small towns.",
+        "tr": "Rapor, küçük kasabalar için aksini gösteriyor.",
+        "context": "Bir iddiayı bir raporun bilgileriyle karşılaştırıyorsun; küçük kasabalarda sonuç farklı."
+      },
+      {
+        "id": 5,
+        "en": "We need a reservation; otherwise, we may have to wait outside.",
+        "tr": "Bir rezervasyona ihtiyacımız var; aksi halde dışarıda beklemek zorunda kalabiliriz.",
+        "context": "Yanındakilerle gideceğin bir restoran için plan yapıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He would otherwise spend the evening alone in his room.",
+        "tr": "O, aksi halde akşamı odasında yalnız geçirirdi.",
+        "context": "Bir erkekten söz ediyorsun; başka bir durum olmasaydı ne yapacağını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The path is muddy near the lake but otherwise easy to follow.",
+        "tr": "Patika, gölün yakınında çamurlu ama bunun dışında takip etmesi kolay.",
+        "context": "Bir yürüyüş yolunu anlatıyorsun; bir bölümü dışında yolu bulmak kolay."
+      },
+      {
+        "id": 8,
+        "en": "They said the parcel was empty, but we found otherwise on Monday.",
+        "tr": "Paketin boş olduğunu söylediler ama biz pazartesi günü aksini gördük.",
+        "context": "Bir paketin açıldığı geçmişteki bir anı anlatıyorsun; başkalarının söylediğinden farklı çıktı."
+      },
+      {
+        "id": 9,
+        "en": "You should arrive early; otherwise, you may miss the opening speech.",
+        "tr": "Erken gelmelisin; aksi halde açılış konuşmasını kaçırabilirsin.",
+        "context": "Bir arkadaşına bir etkinliğe zamanında gelmesini öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The jacket fits well but is otherwise unsuitable for winter walks.",
+        "tr": "Ceket iyi oturuyor ama bunun dışında kış yürüyüşleri için uygun değil.",
+        "context": "Bir ceketi değerlendiriyorsun; bedeni uygun ama kışın yürümek için yetersiz."
+      }
+    ]
+  }
+}

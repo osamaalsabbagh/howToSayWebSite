@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "Alright, I will take it. Anything I should know about taking care of it?",
+    "tr": "Tamam, onu alıyorum. Bakımıyla ilgili bilmem gereken bir şey var mı?",
+    "context": "Kediyi almaya şimdi karar veriyor ve satıcıya ona nasıl bakacağını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alright",
+        "tr": "Tamam.",
+        "context": "Kararını kabul ettiğini belirtiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir onay kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alright",
+            "description": "tamam, peki"
+          }
+        ]
+      },
+      {
+        "sentence": "I will take it",
+        "tr": "Onu alacağım.",
+        "context": "Kediyi satın almaya şu anda karar verdiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will take, konuşanın o anda verdiği bir kararı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "-ecek, -acak"
+          },
+          {
+            "term": "take",
+            "description": "almak; burada satın almak"
+          },
+          {
+            "term": "it",
+            "description": "onu (kedi)"
+          }
+        ]
+      },
+      {
+        "sentence": "Anything I should know about taking care of it",
+        "tr": "Bakımıyla ilgili bilmem gereken bir şey var mı?",
+        "context": "Kediyi götürmeden önce bakımıyla ilgili öğütleri soruyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "should know hafif bir gereklilik ya da öğüt kalıbıdır; taking care of \"bakmak, ilgilenmek\" demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Anything",
+            "description": "herhangi bir şey"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "should",
+            "description": "-meli, gerek (öğüt)"
+          },
+          {
+            "term": "know",
+            "description": "bilmek"
+          },
+          {
+            "term": "about",
+            "description": "hakkında, ilgili"
+          },
+          {
+            "term": "taking",
+            "description": "\"bakmak\" ifadesinin parçası"
+          },
+          {
+            "term": "care",
+            "description": "bakım, ilgi"
+          },
+          {
+            "term": "of",
+            "description": "\"bakmak\" ifadesini tamamlar"
+          },
+          {
+            "term": "it",
+            "description": "onu, ona (sözü geçen hayvan)"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Alright, I will take this one",
+        "tr": "Tamam, bunu alacağım.",
+        "context": "Elindeki ürünü almaya karar veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I will take it today",
+        "tr": "Onu bugün alacağım.",
+        "context": "Bir şeyi alacağını kesinleştiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Anything I should know",
+        "tr": "Bilmem gereken bir şey var mı?",
+        "context": "Yeni bir şeyi denemeden önce soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You should know about the food",
+        "tr": "Mama hakkında bilmelisin.",
+        "context": "Arkadaşına bakım öğütleri veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Taking care of a cat takes time",
+        "tr": "Bir kediye bakmak zaman alır.",
+        "context": "Bir sorumluluğu açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I should ask about the price",
+        "tr": "Fiyatı sormalıyım.",
+        "context": "Satın almadan önce düşünüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Anything else I should buy",
+        "tr": "Almam gereken başka bir şey var mı?",
+        "context": "Mağazada soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will take care of it",
+        "tr": "Ona ben bakacağım.",
+        "context": "Bir hayvanın sorumluluğunu üstleniyorsun."
+      },
+      {
+        "id": 9,
+        "en": "You should know the rules",
+        "tr": "Kuralları bilmelisin.",
+        "context": "Arkadaşına bir işe başlamadan önce söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Alright, tell me about it",
+        "tr": "Tamam, bana ondan bahsedin.",
+        "context": "Satıcıdan sözü geçen bir şey hakkında bilgi istiyorsun."
+      }
+    ]
+  }
+}

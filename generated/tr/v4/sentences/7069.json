@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 7069,
+  "sentence": {
+    "en": "My family lives here, but my friends live elsewhere.",
+    "tr": "Ailem burada yaşıyor ama arkadaşlarım başka yerde yaşıyor.",
+    "context": "Ailenin oturduğu yerle arkadaşlarının oturduğu yeri karşılaştırıyorsun; belirli bir şehir söylemiyorsun.",
+    "sourceWord": "elsewhere",
+    "sourcePos": "adv.",
+    "enSpeech": {
+      "en-US": {
+        "2": "livz",
+        "7": "liv"
+      },
+      "en-GB": {
+        "2": "livz",
+        "7": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My family lives here,",
+        "tr": "Ailem burada yaşıyor",
+        "context": "Ailenin nerede yaşadığını, bulunduğun yeri göstererek söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Family tek bir grup olduğu için fiil lives olur (-s). Here, 'burada' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; Türkçede ek olarak söylenir (ailem)."
+          },
+          {
+            "term": "family",
+            "description": "aile."
+          },
+          {
+            "term": "lives",
+            "description": "yaşamak, oturmak; tek özneyle -s alır."
+          },
+          {
+            "term": "here",
+            "description": "burada."
+          }
+        ]
+      },
+      {
+        "sentence": "but my friends live elsewhere.",
+        "tr": "ama arkadaşlarım başka yerde yaşıyor.",
+        "context": "Arkadaşlarının başka bir yerde yaşadığını söyleyip bir karşıtlık kuruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "But, iki durumu karşılaştırır: 'ama'. Friends çoğul olduğu için fiil live kalır, -s almaz. Elsewhere tek sözcükle 'başka bir yerde' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama; iki durum arasında karşıtlık kurar."
+          },
+          {
+            "term": "my",
+            "description": "benim; Türkçede ek olarak söylenir (arkadaşlarım)."
+          },
+          {
+            "term": "friends",
+            "description": "arkadaşlar."
+          },
+          {
+            "term": "live",
+            "description": "yaşamak, oturmak; çoğul özneyle -s almaz."
+          },
+          {
+            "term": "elsewhere",
+            "description": "başka bir yerde; bildiğin ya da söylenen yerden farklı bir yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My family lives here, but my friends live elsewhere.",
+        "tr": "Ailem burada yaşıyor ama arkadaşlarım başka yerde yaşıyor.",
+        "context": "Ailenin oturduğu yerle arkadaşlarının oturduğu yeri karşılaştırıyorsun; belirli bir şehir söylemiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The answer to this question appears elsewhere in the book.",
+        "tr": "Bu sorunun cevabı kitabın başka bir yerinde geçiyor.",
+        "context": "Bir bilginin aynı kitabın başka bir bölümünde olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She found work elsewhere after the factory closed.",
+        "tr": "Fabrika kapandıktan sonra başka bir yerde iş buldu.",
+        "context": "Bir kadından söz ediyorsun; eski işi bitince başka bir yerde çalışmaya başladı."
+      },
+      {
+        "id": 4,
+        "en": "We have stored the backup elsewhere, on a secure server.",
+        "tr": "Yedeği başka bir yerde, güvenli bir sunucuda sakladık.",
+        "context": "Verilerin kopyasını ayrı bir yerde sakladığını bildiriyorsun; iş tamam."
+      },
+      {
+        "id": 5,
+        "en": "The team is looking elsewhere for support because the funds ran out.",
+        "tr": "Ekip, fon bittiği için destek bulmak amacıyla başka yerlere bakıyor.",
+        "context": "Bir ekibin şu anda başka kaynaklardan yardım aradığını anlatıyorsun; eldeki para bitti."
+      },
+      {
+        "id": 6,
+        "en": "The event will take place elsewhere if it rains.",
+        "tr": "Etkinlik, yağmur yağarsa başka bir yerde yapılacak.",
+        "context": "Bir etkinliğin yerinin yağmur olursa değişeceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please direct your complaints elsewhere; this desk only handles bookings.",
+        "tr": "Lütfen şikâyetlerinizi başka bir yere iletin; bu masa yalnızca rezervasyon işleriyle ilgilenir.",
+        "context": "Bir görevli olarak müşteriye kibarca konuşuyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "His thoughts drifted elsewhere during the lecture about taxes.",
+        "tr": "Aklı, vergiler hakkındaki ders sırasında başka yerlere gitti.",
+        "context": "Bir erkekten söz ediyorsun; vergiler üzerine bir dersi dinlerken dikkati dağıldı."
+      },
+      {
+        "id": 9,
+        "en": "The gallery borrowed paintings displayed elsewhere in the city.",
+        "tr": "Galeri, şehrin başka bir yerinde sergilenen tabloları ödünç aldı.",
+        "context": "Bir galerinin, başka bir yerde sergilenen resimleri ödünç aldığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The same method is used elsewhere in the system.",
+        "tr": "Aynı yöntem sistemin başka bir yerinde de kullanılıyor.",
+        "context": "Bir yöntemin aynı düzenin başka bir kısmında da geçerli olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

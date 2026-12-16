@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 4210,
+  "sentence": {
+    "en": "Please read the notice before entering.",
+    "tr": "Lütfen duyuruyu girmeden önce oku.",
+    "context": "Bir arkadaşına söylüyorsun; kapıya asılı kâğıtta ziyaretçiler için bilgiler var.",
+    "sourceWord": "notice",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "reed"
+      },
+      "en-GB": {
+        "1": "reed"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please read the notice before entering.",
+        "tr": "Lütfen duyuruyu girmeden önce oku.",
+        "context": "Bir arkadaşına söylüyorsun; kapıya asılı kâğıtta ziyaretçiler için bilgiler var.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Emir cümlesinde özne söylenmez; 'Please' ricayı kibarlaştırır. 'before entering' 'girmeden önce' demektir: 'before' + '-ing'."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibarlaştırır."
+          },
+          {
+            "term": "read",
+            "description": "oku; yazıya bakıp anlamak."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir duyuruyu gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "notice",
+            "description": "duyuru, ilan; insanlara bilgi ya da talimat veren kısa yazı."
+          },
+          {
+            "term": "before",
+            "description": "önce; bir işin ondan sonra yapılacağını gösterir."
+          },
+          {
+            "term": "entering",
+            "description": "girmek; bir yerin içine geçmek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please read the notice before entering.",
+        "tr": "Lütfen duyuruyu girmeden önce oku.",
+        "context": "Bir arkadaşına söylüyorsun; kapıya asılı kâğıtta ziyaretçiler için bilgiler var."
+      },
+      {
+        "id": 2,
+        "en": "We have put a notice on the door.",
+        "tr": "Kapıya bir duyuru astık.",
+        "context": "Kapıya bir yazı astığını bildiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The warning escaped my notice.",
+        "tr": "Uyarı dikkatimden kaçtı.",
+        "context": "Bir uyarıyı fark etmediğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The shop will close until further notice.",
+        "tr": "Dükkân, ikinci bir duyuruya kadar kapalı olacak.",
+        "context": "Bir dükkânın ne zaman açılacağının belli olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Her work attracted the editor's notice.",
+        "tr": "Onun çalışması editörün ilgisini çekti.",
+        "context": "Bir kadından söz ediyorsun; işi bir editörün dikkatini çekti."
+      },
+      {
+        "id": 6,
+        "en": "The venue can host meetings at short notice.",
+        "tr": "Mekân, son anda haber verilse bile toplantılara ev sahipliği yapabilir.",
+        "context": "Bir salonun aceleye gelen toplantılara uygun olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The actor received favorable notices after the opening.",
+        "tr": "Oyuncu, ilk gösterimden sonra olumlu eleştiriler aldı.",
+        "context": "Gazetelerin bir oyuncunun performansını övdüğünü anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The landlord posted a repair notice in the hallway.",
+        "tr": "Ev sahibi koridora bir onarım duyurusu astı.",
+        "context": "Bir binadaki yaklaşan işi bildiren yazıyı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The instructions ask readers to take notice of the date.",
+        "tr": "Talimatlar, okuyuculardan tarihe dikkat etmelerini istiyor.",
+        "context": "Bir belgenin tarihe dikkat çektiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The company gave staff advance notice of the move.",
+        "tr": "Şirket, çalışanlara taşınmayı önceden haber verdi.",
+        "context": "İş yeri değişikliğini çalışanlara önceden bildiren bir şirketi anlatıyorsun."
+      }
+    ]
+  }
+}

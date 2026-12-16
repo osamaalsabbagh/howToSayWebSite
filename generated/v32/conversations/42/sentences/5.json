@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Seriously? I have been waiting for that! Can you sign me up?",
+    "ar": "بجدية؟ لقد كنت أنتظر ذلك! هل يمكنك تسجيلي؟",
+    "context": "يُظهر دهشة متحمسة عند سماع الخبر."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Seriously?",
+        "ar": "بجدية؟",
+        "context": "إظهار دهشة وحماس عند سماع الخبر.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة استفهامية مختصرة للتأكد ولا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Seriously",
+            "description": "بجدية أو حقًا"
+          }
+        ]
+      },
+      {
+        "sentence": "I have been waiting for that!",
+        "ar": "لقد كنت أنتظر ذلك!",
+        "context": "يوضح أن الرغبة بدأت سابقًا وما زالت مهمة الآن.",
+        "grammar": {
+          "tense": "المضارع التام المستمر",
+          "tenseEn": "Present Perfect Continuous",
+          "reason": "تستخدم have been waiting لفعل بدأ في الماضي واستمر حتى الوقت الحاضر."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "have",
+            "description": "لدي أو يجب حسب السياق"
+          },
+          {
+            "term": "been",
+            "description": "جزء من صيغة تدل على استمرار سابق"
+          },
+          {
+            "term": "waiting",
+            "description": "أنتظر"
+          },
+          {
+            "term": "for",
+            "description": "لأجل أو منذ حسب السياق"
+          },
+          {
+            "term": "that",
+            "description": "يربط الكلام بالمعلومة"
+          }
+        ]
+      },
+      {
+        "sentence": "Can you sign me up?",
+        "ar": "هل يمكنك تسجيلي؟",
+        "context": "طلب مساعدة في التسجيل.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can تعبر عن القدرة أو الطلب المهذب، وليست زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "هل يمكنك"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "sign",
+            "description": "تسجل أو توقع"
+          },
+          {
+            "term": "me",
+            "description": "ضمير المتكلم مفعولًا به"
+          },
+          {
+            "term": "up",
+            "description": "جزء من تعبير التسجيل"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Seriously? I have been waiting for that! Can you save me a seat?",
+        "ar": "بجدية؟ لقد كنت أنتظر ذلك! هل يمكنك أن تحفظ لي مقعدًا؟",
+        "context": "تقال عند سماع خبر منتظر بحماس."
+      },
+      {
+        "id": 2,
+        "en": "Seriously? You finished the whole book in one day?",
+        "ar": "بجدية؟ أنت أنهيت الكتاب كله في يوم واحد؟",
+        "context": "تُظهر دهشتك عندما يخبرك صديقك أنه قرأ الكتاب بسرعة."
+      },
+      {
+        "id": 3,
+        "en": "I have been waiting for this phone for months.",
+        "ar": "أنا أنتظر هذا الهاتف منذ أشهر.",
+        "context": "تفتح علبة الهاتف الجديد الذي انتظرته طويلًا وما زلت متحمسًا له."
+      },
+      {
+        "id": 4,
+        "en": "She has been waiting for your call all morning.",
+        "ar": "هي تنتظر مكالمتك طوال الصباح.",
+        "context": "تخبر أخاك أن أمكما بقيت تنتظر اتصاله منذ الصباح وحتى الآن."
+      },
+      {
+        "id": 5,
+        "en": "Can you sign me up for the football team?",
+        "ar": "هل يمكنك تسجيلي في فريق كرة القدم؟",
+        "context": "تطلب من صديقك أن يضع اسمك في قائمة لاعبي الفريق."
+      },
+      {
+        "id": 6,
+        "en": "Can you sign my brother up too?",
+        "ar": "هل يمكنك تسجيل أخي أيضًا؟",
+        "context": "تطلب من المدرب أن يضيف اسم أخيك إلى قائمة المشاركين."
+      },
+      {
+        "id": 7,
+        "en": "We have been waiting for the bus since seven.",
+        "ar": "نحن ننتظر الحافلة منذ السابعة.",
+        "context": "تشتكي لشخص في المحطة أنكم ما زلتم تنتظرون منذ وقت طويل."
+      },
+      {
+        "id": 8,
+        "en": "Seriously? They sold all the tickets?",
+        "ar": "بجدية؟ هم باعوا كل التذاكر؟",
+        "context": "تتفاجأ عندما تعرف أن تذاكر الحفل نفدت."
+      },
+      {
+        "id": 9,
+        "en": "I signed up for the cooking class yesterday.",
+        "ar": "أنا سجلت في درس الطبخ أمس.",
+        "context": "تخبر صديقك أنك وضعت اسمك في دورة الطبخ."
+      },
+      {
+        "id": 10,
+        "en": "Have you been waiting for me long?",
+        "ar": "هل أنت تنتظرني منذ وقت طويل؟",
+        "context": "تصل إلى موعدك وتسأل صديقك إن كان قد انتظرك طويلًا."
+      }
+    ]
+  }
+}

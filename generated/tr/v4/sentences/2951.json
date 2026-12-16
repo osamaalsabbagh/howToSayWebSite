@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 2951,
+  "sentence": {
+    "en": "I try to read a few pages every night.",
+    "tr": "Her gece birkaç sayfa okumaya çalışırım.",
+    "context": "Kitap okumayı alışkanlık edinmeye uğraştığını söyle.",
+    "sourceWord": "try",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "3": "reed"
+      },
+      "en-GB": {
+        "3": "reed"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I try to read a few pages every night.",
+        "tr": "Her gece birkaç sayfa okumaya çalışırım.",
+        "context": "Kitap okumayı alışkanlık edinmeye uğraştığını söyle.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her gece tekrarlanan bir alışkanlık anlatıldığı için try kullanılır. İngilizcede every night gibi zaman sözleri genelde cümlenin sonuna gelir; Türkçede ise başta söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "try",
+            "description": "çalışırım, uğraşırım."
+          },
+          {
+            "term": "to",
+            "description": "read'den önce gelir; try to read 'okumaya çalışmak' demektir."
+          },
+          {
+            "term": "read",
+            "description": "okumak."
+          },
+          {
+            "term": "a",
+            "description": "few ile birlikte 'birkaç' anlamı verir."
+          },
+          {
+            "term": "few",
+            "description": "a few birlikte 'birkaç' demektir."
+          },
+          {
+            "term": "pages",
+            "description": "sayfalar; page'in çoğulu. Türkçede 'birkaç'tan sonra tekil söylenir."
+          },
+          {
+            "term": "every",
+            "description": "her."
+          },
+          {
+            "term": "night",
+            "description": "gece."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I try to read a few pages every night.",
+        "tr": "Her gece birkaç sayfa okumaya çalışırım.",
+        "context": "Kitap okumayı alışkanlık edinmeye uğraştığını söyle."
+      },
+      {
+        "id": 2,
+        "en": "She tries every day.",
+        "tr": "Her gün deniyor.",
+        "context": "Bir kadının alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I study every day.",
+        "tr": "Her gün ders çalışırım.",
+        "context": "Günlük alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I do not try every day.",
+        "tr": "Her gün denemem.",
+        "context": "Bir alışkanlığının her gün olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you try every day?",
+        "tr": "Her gün deniyor musun?",
+        "context": "Bir arkadaşına alışkanlığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I tried every day last week.",
+        "tr": "Geçen hafta her gün denedim.",
+        "context": "Geçmişteki bir haftada yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I will try every day.",
+        "tr": "Her gün deneyeceğim.",
+        "context": "Bir söz veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I try every day to learn English.",
+        "tr": "Her gün İngilizce öğrenmeye çalışırım.",
+        "context": "Her günkü çabanın amacını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I try every day, but it is difficult.",
+        "tr": "Her gün deniyorum ama zor.",
+        "context": "Bir çabanın zorluğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If you try every day, you will improve.",
+        "tr": "Her gün denersen gelişeceksin.",
+        "context": "Bir arkadaşına cesaret veriyorsun."
+      }
+    ]
+  }
+}

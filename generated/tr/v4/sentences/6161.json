@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 6161,
+  "sentence": {
+    "en": "Keep the receipt in case you need to return it.",
+    "tr": "Fişi, iade etmen gerekirse diye sakla.",
+    "context": "Bir arkadaşına aldığı bir şey için tavsiye veriyorsun; onu mağazaya geri götürmesi gerekebilir.",
+    "sourceWord": "receipt",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Keep the receipt",
+        "tr": "Fişi sakla",
+        "context": "Bir arkadaşına, aldığı şeyin belgesini atmamasını söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Emir cümlesinde özne yazılmaz; Keep, 'sakla' demektir. The, belirli bir fişi gösterir ve Türkçede ayrı söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Keep",
+            "description": "saklamak; bir şeyi elinde tutmak."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir fişi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "receipt",
+            "description": "fiş; ödemeyi gösteren kâğıt."
+          }
+        ]
+      },
+      {
+        "sentence": "in case you need to return it.",
+        "tr": "iade etmen gerekirse diye.",
+        "context": "Saklamanın nedenini söylüyorsun; aldığı şeyi mağazaya geri vermesi gerekebilir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "In case, 'olur da ... diye' gibi bir önlem nedeni verir; arkasından gelen fiil gelecek için bile will almaz (you need). It, fişi değil, alınan şeyi gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "in",
+            "description": "case ile birlikte 'olur da ... diye' demektir; tek başına 'içinde' anlamındadır."
+          },
+          {
+            "term": "case",
+            "description": "in ile birlikte 'ihtimale karşı' anlamı verir."
+          },
+          {
+            "term": "you",
+            "description": "sen; Türkçede 'etmen' sözcüğündeki -n eki."
+          },
+          {
+            "term": "need",
+            "description": "gerekmek, ihtiyacı olmak."
+          },
+          {
+            "term": "to",
+            "description": "Türkçede ayrı karşılığı yok; need'den sonra gelen fiili bağlar."
+          },
+          {
+            "term": "return",
+            "description": "iade etmek; satın alınan şeyi mağazaya geri vermek."
+          },
+          {
+            "term": "it",
+            "description": "onu; fişi değil, satın alınan şeyi gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Keep the receipt in case you need to return it.",
+        "tr": "Fişi, iade etmen gerekirse diye sakla.",
+        "context": "Bir arkadaşına aldığı bir şey için tavsiye veriyorsun; onu mağazaya geri götürmesi gerekebilir."
+      },
+      {
+        "id": 2,
+        "en": "Please confirm receipt of this letter before Friday.",
+        "tr": "Lütfen bu mektubun alındığını cumadan önce teyit ediniz.",
+        "context": "Resmî bir mektupta, tanımadığın birinden mektubun eline geçtiğini bildirmesini istiyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The receipt shows the date and the total amount.",
+        "tr": "Fiş, tarihi ve toplam tutarı gösteriyor.",
+        "context": "Bir ödeme belgesinin üzerindeki bilgileri anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The clerk issued a receipt for the deposit.",
+        "tr": "Görevli, kapora için bir makbuz düzenledi.",
+        "context": "Geçmişte yaşanan bir ödemeyi anlatıyorsun; peşin verilen paranın belgesi hazırlandı."
+      },
+      {
+        "id": 5,
+        "en": "We have acknowledged receipt of the application.",
+        "tr": "Başvurunun alındığını teyit ettik.",
+        "context": "Ekibin adına tamamlanmış bir bildirimi söylüyorsun; başvurunun ulaştığı gönderene haber verildi."
+      },
+      {
+        "id": 6,
+        "en": "The assistant is checking the receipts against the expense report.",
+        "tr": "Asistan, fişleri masraf raporuyla karşılaştırarak kontrol ediyor.",
+        "context": "Şu anda süren bir kontrolü anlatıyorsun; ödeme belgeleri ile masraf kaydı."
+      },
+      {
+        "id": 7,
+        "en": "The store will send an electronic receipt.",
+        "tr": "Mağaza, elektronik bir fiş gönderecek.",
+        "context": "Bir mağazanın alışverişten sonra ne yapacağını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Payment is required on receipt of the goods.",
+        "tr": "Ödeme, mallar teslim alındığında gerekiyor.",
+        "context": "Bir ödeme kuralını anlatıyorsun; para, mallar eline geçtiğinde ödeniyor."
+      },
+      {
+        "id": 9,
+        "en": "The damaged receipt was still readable.",
+        "tr": "Hasar görmüş fiş hâlâ okunabiliyordu.",
+        "context": "Geçmişte yaşanan bir durumu anlatıyorsun; zarar görmüş belge hâlâ okunuyordu."
+      },
+      {
+        "id": 10,
+        "en": "The museum records the receipt of donated objects.",
+        "tr": "Müze, bağışlanan eşyaların teslim alındığını kaydediyor.",
+        "context": "Bir müzenin kayıt düzenini anlatıyorsun; bağış eşyalar sisteme yazılıyor."
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Yeah, I remember it. You were driving like a maniac, not really practicing.",
+    "tr": "Evet, orayı hatırlıyorum. Manyak gibi araba sürüyordun, pek de pratik yapmıyordun.",
+    "context": "Bir erkek arkadaşınla şakalaşıyorsun: o alanda çok dikkatsiz ve hızlı araba kullanıyordu."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yeah, I remember it.",
+        "tr": "Evet, orayı hatırlıyorum.",
+        "context": "Arkadaşının bahsettiği alanı hatırladığını rahat bir dille söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "remember, şu anki hatırlamayı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yeah",
+            "description": "evet (gündelik)"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "remember",
+            "description": "hatırlamak"
+          },
+          {
+            "term": "it",
+            "description": "bahsedilen yeri gösterir"
+          }
+        ]
+      },
+      {
+        "sentence": "You were driving like a maniac,",
+        "tr": "Manyak gibi araba sürüyordun,",
+        "context": "Arkadaşının o günlerde nasıl araba kullandığını şakayla anlatıyorsun.",
+        "grammar": {
+          "tense": "Geçmişte süregelen zaman",
+          "tenseEn": "Past Continuous",
+          "reason": "were driving, o sırada nasıl araba kullandığını anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen"
+          },
+          {
+            "term": "were",
+            "description": "idin (geçmişte)"
+          },
+          {
+            "term": "driving",
+            "description": "araba sürmek"
+          },
+          {
+            "term": "like",
+            "description": "gibi"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "maniac",
+            "description": "manyak, deli"
+          }
+        ]
+      },
+      {
+        "sentence": "not really practicing.",
+        "tr": "pek de pratik yapmıyordun.",
+        "context": "Arkadaşının yaptığının ciddi bir alıştırma olmadığını şakayla söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Önceki anlatıma bağlı kısa bir ifade; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "not",
+            "description": "değil"
+          },
+          {
+            "term": "really",
+            "description": "gerçekten, pek"
+          },
+          {
+            "term": "practicing",
+            "description": "pratik yapmak"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yeah, I remember it. You were driving like a maniac, not really practicing.",
+        "tr": "Evet, orayı hatırlıyorum. Manyak gibi araba sürüyordun, pek de pratik yapmıyordun.",
+        "context": "Bir erkek arkadaşının dikkatsiz araba kullanmasıyla şakalaşıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "You were driving too fast on the highway.",
+        "tr": "Otoyolda fazla hızlı araba sürüyordun.",
+        "context": "Arkadaşınla arabayla yaptığınız yolculuktan sonra ona sitem ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He drives like a maniac in the city.",
+        "tr": "Şehirde manyak gibi araba sürüyor.",
+        "context": "Her gün dikkatsizce araba kullanan erkek kardeşinden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He was walking around the mall, not really shopping.",
+        "tr": "Alışveriş merkezinde dolaşıyordu, pek de alışveriş yapmıyordu.",
+        "context": "Bir arkadaşından söz ediyorsun; alışveriş merkezinde sadece dolaşmış, bir şey almamış."
+      },
+      {
+        "id": 5,
+        "en": "Yes, I remember it. It was your first car.",
+        "tr": "Evet, onu hatırlıyorum. İlk arabandı.",
+        "context": "Arkadaşın sana eskiden sahip olduğu bir arabanın fotoğrafını gösteriyor."
+      },
+      {
+        "id": 6,
+        "en": "She was playing on her phone, not really studying.",
+        "tr": "Telefonunda oyun oynuyordu, pek de ders çalışmıyordu.",
+        "context": "Annene küçük kız kardeşinin odasında ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We were chatting, not really working.",
+        "tr": "Sohbet ediyorduk, pek de çalışmıyorduk.",
+        "context": "Ofiste iş arkadaşınla aslında ne yaptığınızı dürüstçe söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please do not drive like a maniac.",
+        "tr": "Lütfen manyak gibi araba sürme.",
+        "context": "Arkadaşının arabasında yanında oturuyorsun ve hızından korkuyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They were arguing loudly, not really talking.",
+        "tr": "Yüksek sesle tartışıyorlardı, pek de konuşmuyorlardı.",
+        "context": "Pencerenden duyduğun iki komşudan söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The taxi driver was driving like a maniac.",
+        "tr": "Taksi şoförü manyak gibi araba sürüyordu.",
+        "context": "Ailene havalimanına gidişini anlatıyorsun."
+      }
+    ]
+  }
+}

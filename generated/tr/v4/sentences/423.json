@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 423,
+  "sentence": {
+    "en": "When I went to the store, they did not have any apples.",
+    "tr": "Dükkâna gittiğimde hiç elmaları yoktu.",
+    "context": "Amerika'da alışverişe gittin; dükkândakilerin elinde satacak elma olmadığını sakin bir dille anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "When I went to the store",
+        "tr": "Dükkâna gittiğimde",
+        "context": "Geçmişte bir yere gittiğin anı anlatırken cümleye böyle başlarsın.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Dükkâna gitmek geçmişte olup bitmiş bir iş olduğu için go'nun geçmiş hâli went kullanılır. Türkçede '-diğimde' fiile eklenir; İngilizcede ise When cümlenin başına gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "When",
+            "description": "-diğimde, -ince; burada soru değil, bir şeyin olduğu zamanı bildirir."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. İngilizcede mutlaka söylenir."
+          },
+          {
+            "term": "went",
+            "description": "gittim; go fiilinin geçmiş hâli."
+          },
+          {
+            "term": "to",
+            "description": "-e/-a; gidilen yeri gösterir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir yeri gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "store",
+            "description": "dükkân, market."
+          }
+        ]
+      },
+      {
+        "sentence": "they did not have any apples",
+        "tr": "hiç elmaları yoktu",
+        "context": "Gittiğin dükkânda bulamadığın şeyi anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişte olumsuz cümle did not ile kurulur; ondan sonra fiil yalın hâliyle gelir, bu yüzden had değil have denir. any olumsuz cümlede 'hiç' anlamı katar."
+        },
+        "wordMeanings": [
+          {
+            "term": "they",
+            "description": "onlar; burada dükkândaki çalışanlar."
+          },
+          {
+            "term": "did",
+            "description": "geçmişte olumsuz ve soru cümlesi kurmaya yarar; kendi başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk bildirir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak, elinde bulunmak; did'den sonra yalın hâliyle gelir."
+          },
+          {
+            "term": "any",
+            "description": "hiç; olumsuz cümlede 'hiçbir miktar' demektir."
+          },
+          {
+            "term": "apples",
+            "description": "elmalar; apple kelimesinin çoğulu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "When I went to the market, they did not have bread.",
+        "tr": "Pazara gittiğimde ekmekleri yoktu.",
+        "context": "Alışverişe gittiğin yerde ekmek bulamadığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "When she called, I did not hear the phone.",
+        "tr": "Aradığında telefonu duymadım.",
+        "context": "Bir kadın seni aradı ama çalan telefonu fark etmedin."
+      },
+      {
+        "id": 3,
+        "en": "When we arrived, the shop was closed.",
+        "tr": "Vardığımızda dükkân kapalıydı.",
+        "context": "Arkadaşlarınla gittiğin dükkânı kapalı bulduğunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "When I checked the fridge, there was no milk.",
+        "tr": "Buzdolabına baktığımda süt yoktu.",
+        "context": "Kahvaltı hazırlarken buzdolabını kontrol ettiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "When he went to school, he did not have his book.",
+        "tr": "Okula gittiğinde kitabı yanında yoktu.",
+        "context": "Bir erkek öğrencinin kitabını unuttuğunu anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "When I asked for tea, they did not have any.",
+        "tr": "Çay istediğimde hiç çayları yoktu.",
+        "context": "Bir kafede çay sipariş ettiğini ama bulamadığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "When they reached the station, the bus was gone.",
+        "tr": "İstasyona vardıklarında otobüs gitmişti.",
+        "context": "Birkaç arkadaşının otobüsü kaçırdığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "When I opened the box, it was empty.",
+        "tr": "Kutuyu açtığımda boştu.",
+        "context": "Sana gelen bir kutunun içinin boş çıktığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "When you visited, I was not home.",
+        "tr": "Ziyarete geldiğinde evde değildim.",
+        "context": "Bir arkadaşın seni görmeye geldi ama sen dışarıdaydın."
+      },
+      {
+        "id": 10,
+        "en": "When I went to the bakery, they had no cake.",
+        "tr": "Fırına gittiğimde kekleri yoktu.",
+        "context": "Fırında istediğin tatlıyı bulamadığını anlatıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "The thing is, I really should not go out in this cold weather. My cold might get worse.",
+    "tr": "Mesele şu ki bu soğuk havada gerçekten dışarı çıkmamalıyım. Soğuk algınlığım kötüleşebilir.",
+    "context": "Arkadaşına çekinmenin sebebini, havanın soğukluğunu ve hastalığını öne sürerek açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The thing is, I really should not go out in this cold weather.",
+        "tr": "Mesele şu ki bu soğuk havada gerçekten dışarı çıkmamalıyım.",
+        "context": "Neden tereddüt ettiğini bir girişle açıklıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "The thing is sorunu tanıtır; should not ise kaçınılması gereken bir şeyi anlatır, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli şeyi gösterir"
+          },
+          {
+            "term": "thing",
+            "description": "mesele, şey"
+          },
+          {
+            "term": "is",
+            "description": "olmak (şu anki durum)"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "really",
+            "description": "gerçekten"
+          },
+          {
+            "term": "should",
+            "description": "-meli"
+          },
+          {
+            "term": "not",
+            "description": "değil (olumsuzluk)"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "out",
+            "description": "dışarı"
+          },
+          {
+            "term": "in",
+            "description": "-de"
+          },
+          {
+            "term": "this",
+            "description": "bu"
+          },
+          {
+            "term": "cold",
+            "description": "soğuk"
+          },
+          {
+            "term": "weather",
+            "description": "hava"
+          }
+        ]
+      },
+      {
+        "sentence": "My cold might get worse.",
+        "tr": "Soğuk algınlığım kötüleşebilir.",
+        "context": "Sağlığın için olası bir tehlikeyi anlatıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "might bir ihtimali, get worse ise daha kötü hâle gelmeyi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim"
+          },
+          {
+            "term": "cold",
+            "description": "soğuk algınlığı"
+          },
+          {
+            "term": "might",
+            "description": "-ebilir (ihtimal)"
+          },
+          {
+            "term": "get",
+            "description": "olmak, hâle gelmek"
+          },
+          {
+            "term": "worse",
+            "description": "daha kötü"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The thing is, I really should not walk in this heavy rain. My cough might get worse.",
+        "tr": "Mesele şu ki bu şiddetli yağmurda gerçekten yürümemeliyim. Öksürüğüm kötüleşebilir.",
+        "context": "Sağlığın ve hava yüzünden tereddüt ettiğini açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The thing is, I do not have enough money.",
+        "tr": "Mesele şu ki yeterince param yok.",
+        "context": "Arkadaşın seni geziye çağırıyor; tereddüt etmenin asıl sebebini açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I really should not eat more cake.",
+        "tr": "Gerçekten daha fazla pasta yememeliyim.",
+        "context": "Büyükannen bir dilim daha pasta uzatıyor; çok yediğin için yememen gerektiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The thing is, my car is broken.",
+        "tr": "Mesele şu ki arabam bozuk.",
+        "context": "İş arkadaşına onu neden bırakamayacağının asıl sebebini açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "You should not go out in this hot weather.",
+        "tr": "Bu sıcak havada dışarı çıkmamalısın.",
+        "context": "Yaşlı babana hava çok sıcak olduğu için evde kalmasını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The traffic might get worse after five.",
+        "tr": "Saat 5'ten sonra trafik kötüleşebilir.",
+        "context": "İş arkadaşına yollar dolmadan erken çıkmasını öneriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Her cough might get worse at night.",
+        "tr": "Geceleri öksürüğü kötüleşebilir.",
+        "context": "Bir doktor olarak anneye kızının öksürüğünün gece artabileceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The thing is, I have an exam tomorrow.",
+        "tr": "Mesele şu ki yarın sınavım var.",
+        "context": "Arkadaşların seni geç saate kadar dışarıda kalmaya çağırıyor; neden gelemeyeceğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Kids should not play outside in this cold weather.",
+        "tr": "Çocuklar bu soğuk havada dışarıda oynamamalı.",
+        "context": "Komşuna havanın çocuklar için fazla soğuk olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is it safe to go out in this cold weather?",
+        "tr": "Bu soğuk havada dışarı çıkmak güvenli mi?",
+        "context": "Hastayken doktora soğukta dışarı çıkmanın sana zarar verip vermeyeceğini soruyorsun."
+      }
+    ]
+  }
+}

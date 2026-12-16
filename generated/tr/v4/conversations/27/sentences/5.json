@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "The average price of one bike is about 200 dollars, but the prices vary widely depending on the brand and size.",
+    "tr": "Bir bisikletin ortalama fiyatı yaklaşık 200 dolar, ama fiyatlar markaya ve boyuta göre çok değişiyor.",
+    "context": "Arkadaşına 200 doların sadece ortalama olduğunu, bisikletler arasında büyük farklar bulunduğunu açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The average price of one bike is about 200 dollars",
+        "tr": "Bir bisikletin ortalama fiyatı yaklaşık 200 dolar",
+        "context": "Bir bisikletin fiyatı için genel bir tahmin veriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, şu anki ya da her zamanki fiyat hakkında genel bir bilgi verir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "kastedilen ortalamayı belirtir"
+          },
+          {
+            "term": "average",
+            "description": "ortalama"
+          },
+          {
+            "term": "price",
+            "description": "fiyat"
+          },
+          {
+            "term": "of",
+            "description": "fiyatı bisiklete bağlar"
+          },
+          {
+            "term": "one",
+            "description": "bir, tek"
+          },
+          {
+            "term": "bike",
+            "description": "bisiklet"
+          },
+          {
+            "term": "is",
+            "description": "fiyatı değere bağlar"
+          },
+          {
+            "term": "about",
+            "description": "yaklaşık, aşağı yukarı"
+          },
+          {
+            "term": "200",
+            "description": "iki yüz"
+          },
+          {
+            "term": "dollars",
+            "description": "dolar"
+          }
+        ]
+      },
+      {
+        "sentence": "but the prices vary widely depending on the brand and size.",
+        "tr": "ama fiyatlar markaya ve boyuta göre çok değişiyor.",
+        "context": "Söylediğin rakamın her bisiklet için aynı olmadığını açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "vary, fiyatların farklılığı hakkında genel bir gerçeği anlatır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama"
+          },
+          {
+            "term": "the",
+            "description": "konuşulan fiyatları belirtir"
+          },
+          {
+            "term": "prices",
+            "description": "fiyatlar"
+          },
+          {
+            "term": "vary",
+            "description": "değişmek, farklı olmak"
+          },
+          {
+            "term": "widely",
+            "description": "çok, büyük ölçüde"
+          },
+          {
+            "term": "depending",
+            "description": "-e göre, bağlı olarak"
+          },
+          {
+            "term": "on",
+            "description": "depending ile sebebi bağlar"
+          },
+          {
+            "term": "the",
+            "description": "markayı ve boyutu belirtir"
+          },
+          {
+            "term": "brand",
+            "description": "marka"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "size",
+            "description": "boyut"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The average price is about 100 dollars.",
+        "tr": "Ortalama fiyat yaklaşık 100 dolar.",
+        "context": "Yaklaşık bir tahmin veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The prices vary depending on the size.",
+        "tr": "Fiyatlar boyuta göre değişiyor.",
+        "context": "Fiyat farkının sebebini açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "One bike costs about 200 dollars.",
+        "tr": "Bir bisiklet yaklaşık 200 dolar tutuyor.",
+        "context": "Tek bir bisikletin aşağı yukarı fiyatını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The price depends on the brand.",
+        "tr": "Fiyat markaya bağlı.",
+        "context": "Fiyat farkını açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The average price of one helmet is about 50 dollars.",
+        "tr": "Bir kaskın ortalama fiyatı yaklaşık 50 dolar.",
+        "context": "Bir aksesuarın fiyatını tahmin ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The prices vary widely in this market.",
+        "tr": "Bu pazarda fiyatlar çok değişiyor.",
+        "context": "Bulunduğun pazardaki dükkânlar arasında büyük farklar var."
+      },
+      {
+        "id": 7,
+        "en": "The cost depends on the model and color.",
+        "tr": "Maliyet modele ve renge bağlı.",
+        "context": "Fiyatı etkileyen şeyleri açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The average price of a used bike is lower.",
+        "tr": "Kullanılmış bir bisikletin ortalama fiyatı daha düşük.",
+        "context": "Yeni ve ikinci el bisikletleri karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The prices are about the same in both shops.",
+        "tr": "Fiyatlar iki dükkânda da aşağı yukarı aynı.",
+        "context": "İki dükkânı karşılaştırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The price varies depending on quality.",
+        "tr": "Fiyat kaliteye göre değişiyor.",
+        "context": "Kalitenin fiyatı etkilediğini açıklıyorsun."
+      }
+    ]
+  }
+}

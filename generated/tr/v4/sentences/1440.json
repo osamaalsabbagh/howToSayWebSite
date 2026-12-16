@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 1440,
+  "sentence": {
+    "en": "What is your favorite color, and why do you like it?",
+    "tr": "En sevdiğin renk ne ve neden hoşuna gidiyor?",
+    "context": "Bir arkadaşına en sevdiği rengi ve onu beğenme sebebini sor.",
+    "sourceWord": "color",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your favorite color",
+        "tr": "En sevdiğin renk ne",
+        "context": "Bir arkadaşına en çok hangi rengi sevdiğini sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "What ile başlayan soruda is özneden önce gelir: What is your favorite color. Türkçede soru kelimesi genelde sona yakın gelir, İngilizcede en başa."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; bir şeyi sormak için kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "soruda What kelimesinden hemen sonra gelir; Türkçede ayrıca söylenmez."
+          },
+          {
+            "term": "your",
+            "description": "senin; Türkçede -in eki karşılar."
+          },
+          {
+            "term": "favorite",
+            "description": "en sevilen; en çok beğenilen."
+          },
+          {
+            "term": "color",
+            "description": "renk."
+          }
+        ]
+      },
+      {
+        "sentence": "and why do you like it",
+        "tr": "ve neden hoşuna gidiyor",
+        "context": "Bu rengi sevme sebebini sorar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Genel bir beğeni sorulurken soruyu kurmak için do kullanılır: why do you like. Türkçede soru kendiliğinden kurulur, İngilizcede bu yardımcı kelime gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki soruyu bağlar."
+          },
+          {
+            "term": "why",
+            "description": "neden; sebep sorar."
+          },
+          {
+            "term": "do",
+            "description": "soruyu kurmaya yarayan yardımcı kelime; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen; soru sorulan kişi."
+          },
+          {
+            "term": "like",
+            "description": "sevmek; hoşuna gitmek."
+          },
+          {
+            "term": "it",
+            "description": "onu; burada sözü edilen renk."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your favorite food, and why do you like it?",
+        "tr": "En sevdiğin yemek ne ve neden hoşuna gidiyor?",
+        "context": "Bir arkadaşına en sevdiği yemeği ve sebebini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Which color would make this small room feel brighter?",
+        "tr": "Hangi renk bu küçük odayı daha aydınlık gösterir?",
+        "context": "Bir odanın boyası için fikir soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Why do you like blue?",
+        "tr": "Maviyi neden seviyorsun?",
+        "context": "Bir arkadaşına bir rengi sevme sebebini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What color do you like?",
+        "tr": "Hangi rengi seviyorsun?",
+        "context": "Bir arkadaşına basitçe renk zevkini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My favorite color is green because it reminds me of our garden.",
+        "tr": "En sevdiğim renk yeşil, çünkü bana bahçemizi hatırlatıyor.",
+        "context": "Bir rengi neden sevdiğini açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I like red because it is bright.",
+        "tr": "Kırmızıyı seviyorum, çünkü canlı bir renk.",
+        "context": "Bir rengi sevme sebebini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you mix a warmer color for the background?",
+        "tr": "Arka plan için daha sıcak bir renk karıştırabilir misin?",
+        "context": "Resim yapan bir arkadaşından renkle ilgili bir değişiklik istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Why do you like this color?",
+        "tr": "Bu rengi neden seviyorsun?",
+        "context": "Bir arkadaşına gösterdiğin rengi neden sevdiğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What color should we use for the new club logo?",
+        "tr": "Kulübün yeni logosu için hangi rengi kullanmalıyız?",
+        "context": "Kulüpteki arkadaşlarından renk önerisi istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you like this color?",
+        "tr": "Bu rengi seviyor musun?",
+        "context": "Bir arkadaşına bir renk hakkındaki fikrini soruyorsun."
+      }
+    ]
+  }
+}

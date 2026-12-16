@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 59,
+  "sentence": {
+    "en": "I am not sure.",
+    "tr": "Emin değilim.",
+    "context": "Bir konuda kararsız olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am not sure.",
+        "tr": "Emin değilim.",
+        "context": "Bir konuda kararsız olduğunu ya da bir bilgiden şüphe ettiğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz durum için am'den sonra not gelir. Türkçedeki 'değilim' kelimesinin işini am not birlikte görür."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; kişiyi durumuna bağlar."
+          },
+          {
+            "term": "not",
+            "description": "değil; am ile birlikte 'değilim' anlamı verir."
+          },
+          {
+            "term": "sure",
+            "description": "emin."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am not sure about the address.",
+        "tr": "Adresten emin değilim.",
+        "context": "Arkadaşına yol tarif ederken duraksıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She is not sure yet.",
+        "tr": "Henüz emin değil.",
+        "context": "Bir kadından söz ediyorsun; kararını vermedi."
+      },
+      {
+        "id": 3,
+        "en": "I am sure now.",
+        "tr": "Şimdi eminim.",
+        "context": "Kontrol ettin ve şüphen kalmadı."
+      },
+      {
+        "id": 4,
+        "en": "He is not sure about the time.",
+        "tr": "Saatten emin değil.",
+        "context": "Bir erkekten söz ediyorsun; buluşma saatini tam bilmiyor."
+      },
+      {
+        "id": 5,
+        "en": "We are not sure what happened.",
+        "tr": "Ne olduğundan emin değiliz.",
+        "context": "Arkadaşlarınla olayın ayrıntılarını bilmiyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "I am not sure this is correct.",
+        "tr": "Bunun doğru olduğundan emin değilim.",
+        "context": "Arkadaşının yaptığı hesaba şüpheyle bakıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They are sure about the plan.",
+        "tr": "Plandan eminler.",
+        "context": "Bir grup arkadaşın yaptıkları hazırlığa güveniyor."
+      },
+      {
+        "id": 8,
+        "en": "My brother is not sure about his answer.",
+        "tr": "Erkek kardeşim cevabından emin değil.",
+        "context": "Kardeşin sınavdaki bir soruyu düşünüyor."
+      },
+      {
+        "id": 9,
+        "en": "I am not sure where to go.",
+        "tr": "Nereye gideceğimden emin değilim.",
+        "context": "Yeni bir şehirde yol ayrımındasın."
+      },
+      {
+        "id": 10,
+        "en": "The teacher is sure about the result.",
+        "tr": "Öğretmen sonuçtan emin.",
+        "context": "Bir öğretmenin hesabına güvendiğini anlatıyorsun."
+      }
+    ]
+  }
+}

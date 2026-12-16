@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": 3222,
+  "sentence": {
+    "en": "I have a meeting now, but I will talk to you after.",
+    "tr": "Şimdi bir toplantım var ama sonrasında seninle konuşacağım.",
+    "context": "Bir arkadaşın seninle konuşmak istiyor; şu an toplantıdasın, toplantı bitince konuşacağınıza söz ver.",
+    "sourceWord": "after",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a meeting now,",
+        "tr": "Şimdi bir toplantım var,",
+        "context": "Konuşan kişi şu anda bir toplantıyla meşgul olduğunu söylüyor.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have burada sahip olmayı, yani bir toplantısı olmayı anlatır; bu şu anki bir durumdur. İngilizcede I (ben) söylenir; Türkçede kişi -ım ekinden anlaşılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. İngilizcede düşürülmez."
+          },
+          {
+            "term": "have",
+            "description": "var, sahip olmak; burada konuşanın bir toplantısı, bir randevusu olduğunu gösterir."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belirsiz bir şeyden önce gelir."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı; iş ya da bir konu için yapılan buluşma."
+          },
+          {
+            "term": "now",
+            "description": "şimdi; şu anda."
+          }
+        ]
+      },
+      {
+        "sentence": "but I will talk to you after.",
+        "tr": "ama sonrasında seninle konuşacağım.",
+        "context": "Konuşan kişi, toplantı bitince karşısındakiyle konuşacağına söz veriyor.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will talk ileride olacak bir konuşmayı anlatır ve bir söz verir. after burada tek başına cümlenin sonunda durur; anlamı toplantıdan sonra demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama; şimdiki meşguliyeti sonraki sözle bağlar."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "will",
+            "description": "-ecek, -acak; gelecekte olacak işi gösterir, fiilden önce gelir."
+          },
+          {
+            "term": "talk",
+            "description": "konuşmak."
+          },
+          {
+            "term": "to",
+            "description": "ile; talk kelimesinden sonra konuşulan kişiyi gösterir."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuşulan kişi."
+          },
+          {
+            "term": "after",
+            "description": "sonra, sonrasında; burada tek başına gelir ve sözü geçen toplantıdan sonra demektir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a meeting now, but I will talk to you after.",
+        "tr": "Şimdi bir toplantım var ama sonrasında seninle konuşacağım.",
+        "context": "Konuşmayı, şu an süren toplantının sonrasına erteliyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Let us eat first and talk after.",
+        "tr": "Önce yemek yiyelim, sonra konuşalım.",
+        "context": "Bir arkadaşına konuşmayı yemekten sonraya bırakmayı öneriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She went to the gym and had lunch after.",
+        "tr": "Spor salonuna gitti, sonra da öğle yemeği yedi.",
+        "context": "Bir kadının aynı gün yaptığı iki işi sırasıyla anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We watched the film and talked about it after.",
+        "tr": "Filmi izledik, sonra da onun hakkında konuştuk.",
+        "context": "Bir film izledikten sonra ne yaptığınızı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Finish your homework, and you can play after.",
+        "tr": "Ödevini bitir, sonra oynayabilirsin.",
+        "context": "Bir çocuğa oynamadan önce ne yapması gerektiğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He left the party early and called me after.",
+        "tr": "Partiden erken ayrıldı, sonra da beni aradı.",
+        "context": "Bir erkekten söz ediyorsun; partiden çıktıktan sonra ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The rain stopped, and the sun came out soon after.",
+        "tr": "Yağmur durdu ve kısa süre sonra güneş çıktı.",
+        "context": "Havanın nasıl değiştiğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will clean the kitchen, and we can relax after.",
+        "tr": "Mutfağı temizleyeceğim, sonra dinlenebiliriz.",
+        "context": "Dinlenmeden önce yapacağın ev işini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They signed the contract and celebrated after.",
+        "tr": "Sözleşmeyi imzaladılar, sonra da kutlama yaptılar.",
+        "context": "Birkaç kişinin bir anlaşmayı tamamladıktan sonra ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can we discuss it after?",
+        "tr": "Bunu sonra konuşabilir miyiz?",
+        "context": "Bir konuyu, ikinizin de bildiği bir işin sonrasına bırakmak istiyorsun."
+      }
+    ]
+  }
+}

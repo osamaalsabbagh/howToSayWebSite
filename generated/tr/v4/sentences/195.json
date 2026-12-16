@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 195,
+  "sentence": {
+    "en": "One way or round trip?",
+    "tr": "Tek gidiş mi, gidiş-dönüş mü?",
+    "context": "Gişe görevlisi olarak müşteriye hangi bileti istediğini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "One way or round trip?",
+        "tr": "Tek gidiş mi, gidiş-dönüş mü?",
+        "context": "Gişe görevlisinin müşteriye hangi bilet türünü istediğini sorarken kullandığı kısa sorudur.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu, fiil içermeyen kısa bir sorudur ve iki seçenek or ile bağlanır. Türkçede her seçeneğe 'mi' eklenir; İngilizcede tek bir or yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "One",
+            "description": "bir; way ile birlikte 'tek gidiş'."
+          },
+          {
+            "term": "way",
+            "description": "yol, yön; One way birlikte 'tek gidiş'."
+          },
+          {
+            "term": "or",
+            "description": "ya da; iki seçeneği bağlar, Türkçedeki 'mi ... mi' gibi."
+          },
+          {
+            "term": "round",
+            "description": "tur, dönüş; trip ile birlikte 'gidiş-dönüş'."
+          },
+          {
+            "term": "trip",
+            "description": "yolculuk; round trip birlikte 'gidiş-dönüş'."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "One way or round trip?",
+        "tr": "Tek gidiş mi, gidiş-dönüş mü?",
+        "context": "Gişe görevlisisin; müşteriye bilet türünü soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you want one way or round trip?",
+        "tr": "Tek gidiş mi istiyorsunuz, gidiş-dönüş mü?",
+        "context": "Gişe görevlisisin; müşteriye kibarca hangi bileti istediğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is it one way or round trip?",
+        "tr": "Bu bilet tek gidiş mi, gidiş-dönüş mü?",
+        "context": "Elindeki biletin türünü öğrenmek istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "One way, please.",
+        "tr": "Tek gidiş, lütfen.",
+        "context": "Gişede dönüşü olmayan bilet seçiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Round trip, please.",
+        "tr": "Gidiş-dönüş, lütfen.",
+        "context": "Gişede dönüşü de içeren bilet seçiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need a one-way ticket for tomorrow morning.",
+        "tr": "Yarın sabah için tek gidiş bir bilete ihtiyacım var.",
+        "context": "Ertesi sabah gidip geri dönmeyeceksin."
+      },
+      {
+        "id": 7,
+        "en": "I need a round-trip ticket with an open return date.",
+        "tr": "Dönüş tarihi açık bir gidiş-dönüş biletine ihtiyacım var.",
+        "context": "Döneceğin günü henüz bilmiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "One way is cheaper.",
+        "tr": "Tek gidiş daha ucuz.",
+        "context": "Bilet fiyatlarını karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Round trip is better for me.",
+        "tr": "Gidiş-dönüş benim için daha iyi.",
+        "context": "Sana en uygun bilet türünü seçiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can I change it from one way to round trip?",
+        "tr": "Bunu tek gidişten gidiş-dönüşe çevirebilir miyim?",
+        "context": "Aldığın biletin türünü değiştirmek istiyorsun."
+      }
+    ]
+  }
+}

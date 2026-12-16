@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is wrong. It should be:",
+    "ar": "ذلك خطأ. يجب أن يكون:",
+    "context": "تصحيح مباشر للخطأ السابق بصياغة توضح الشكل الصحيح."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is wrong.",
+        "ar": "ذلك خطأ",
+        "context": "حكم مباشر على الجملة السابقة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "is يصف حالة الشيء الآن على أنه غير صحيح."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "ذلك"
+          },
+          {
+            "term": "is",
+            "description": "يكون أو هو"
+          },
+          {
+            "term": "wrong",
+            "description": "خطأ أو غير صحيح"
+          }
+        ]
+      },
+      {
+        "sentence": "It should be",
+        "ar": "يجب أن يكون",
+        "context": "تمهيد لتقديم الصيغة الصحيحة.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "should تركيب يدل على الصواب أو التوصية، وليس زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "هو أو ذلك الشيء"
+          },
+          {
+            "term": "should",
+            "description": "ينبغي أو يجب"
+          },
+          {
+            "term": "be",
+            "description": "يكون"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Even careful speakers make mistakes.",
+        "ar": "حتى المتحدثون الحذرون يرتكبون أخطاء.",
+        "context": "يقال لتخفيف الخوف من الخطأ."
+      },
+      {
+        "id": 2,
+        "en": "That sign is wrong. It should say open.",
+        "ar": "تلك اللافتة خاطئة. يجب أن تقول مفتوح.",
+        "context": "تصحيح لافتة مكتوبة بخطأ."
+      },
+      {
+        "id": 3,
+        "en": "That total is wrong. It should be fifty.",
+        "ar": "ذلك المجموع خاطئ. يجب أن يكون خمسين.",
+        "context": "تصحيح رقم في حساب."
+      },
+      {
+        "id": 4,
+        "en": "I think that is wrong. Let me check again.",
+        "ar": "أنا أظن أن ذلك خطأ. دعني أتحقق مرة أخرى.",
+        "context": "يقال عند الشك في معلومة."
+      },
+      {
+        "id": 5,
+        "en": "Your sentence is wrong. It should start with a capital letter.",
+        "ar": "جملتك خاطئة. يجب أن تبدأ بحرف كبير.",
+        "context": "تصحيح كتابة جملة."
+      },
+      {
+        "id": 6,
+        "en": "That day is wrong. It should be Friday.",
+        "ar": "ذلك اليوم خاطئ. يجب أن يكون الجمعة.",
+        "context": "تصحيح موعد في جدول."
+      },
+      {
+        "id": 7,
+        "en": "That name is wrong. It should be Samir.",
+        "ar": "ذلك الاسم خاطئ. يجب أن يكون سمير.",
+        "context": "تصحيح اسم في قائمة."
+      },
+      {
+        "id": 8,
+        "en": "No, that is wrong. Try it again slowly.",
+        "ar": "لا، ذلك خطأ. جربه مرة أخرى ببطء.",
+        "context": "يقال لمن يخطئ ليعيد المحاولة."
+      },
+      {
+        "id": 9,
+        "en": "That price is wrong. It should be cheaper.",
+        "ar": "ذلك السعر خاطئ. يجب أن يكون أرخص.",
+        "context": "اعتراض على سعر مكتوب."
+      },
+      {
+        "id": 10,
+        "en": "The map is wrong. It should show the river.",
+        "ar": "الخريطة خاطئة. يجب أن تُظهر النهر.",
+        "context": "تصحيح نقص في خريطة."
+      }
+    ]
+  }
+}

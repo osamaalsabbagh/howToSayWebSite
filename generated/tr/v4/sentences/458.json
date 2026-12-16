@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 458,
+  "sentence": {
+    "en": "He likes juice, but he does not like milk.",
+    "tr": "Meyve suyunu sever ama sütü sevmez.",
+    "context": "Bir erkekten söz ediyorsun; içeceklerdeki zevkini anlat."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He likes juice",
+        "tr": "Meyve suyunu sever",
+        "context": "Bir erkeğin sevdiği içeceği söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her zaman geçerli bir zevk anlatıldığı için like'ın yalın hâli kullanılır; he ile -s alır: likes."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek için kullanılır. Kadın için she denir."
+          },
+          {
+            "term": "likes",
+            "description": "sever; like fiili he ile -s alır."
+          },
+          {
+            "term": "juice",
+            "description": "meyve suyu."
+          }
+        ]
+      },
+      {
+        "sentence": "but he does not like milk",
+        "tr": "ama sütü sevmez",
+        "context": "Aynı kişinin sevmediği içeceği söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz cümle does not ile kurulur; does geldiği için like artık -s almaz. İngilizcede he yeniden söylenir, Türkçede söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama, fakat; zıt iki fikri bağlar."
+          },
+          {
+            "term": "he",
+            "description": "o; aynı erkek. İngilizcede yeniden söylenir."
+          },
+          {
+            "term": "does",
+            "description": "he ile olumsuz cümle kurar; kendi anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk bildirir."
+          },
+          {
+            "term": "like",
+            "description": "sevmek; does'tan sonra -s almaz."
+          },
+          {
+            "term": "milk",
+            "description": "süt."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He likes tea but he does not like coffee.",
+        "tr": "Çayı sever ama kahveyi sevmez.",
+        "context": "Bir erkeğin içecek zevkini anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She likes fish but she does not like meat.",
+        "tr": "Balığı sever ama eti sevmez.",
+        "context": "Bir kadının yemek zevkini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I like juice.",
+        "tr": "Meyve suyunu severim.",
+        "context": "En sevdiğin içeceği söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He does not like milk.",
+        "tr": "Sütü sevmez.",
+        "context": "Bir erkeğin sevmediği içeceği söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They like water but they do not like soda.",
+        "tr": "Suyu severler ama gazlı içecekleri sevmezler.",
+        "context": "Birkaç kişinin içecek zevkini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My brother likes orange juice.",
+        "tr": "Erkek kardeşim portakal suyunu sever.",
+        "context": "Kardeşinin en sevdiği içeceği söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She does not like cold milk.",
+        "tr": "Soğuk sütü sevmez.",
+        "context": "Bir kadının sevmediği bir içeceği söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We like this restaurant but we do not like the music.",
+        "tr": "Bu restoranı seviyoruz ama müziğini sevmiyoruz.",
+        "context": "Arkadaşlarınla bir lokanta hakkındaki görüşünüzü anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He likes breakfast early.",
+        "tr": "Kahvaltıyı erken yapmayı sever.",
+        "context": "Bir erkeğin sabah alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I do not like sweet juice.",
+        "tr": "Tatlı meyve suyunu sevmem.",
+        "context": "Sevmediğin bir tadı söylüyorsun."
+      }
+    ]
+  }
+}

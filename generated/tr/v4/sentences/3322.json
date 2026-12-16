@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3322,
+  "sentence": {
+    "en": "The dog attacked the man.",
+    "tr": "Köpek adama saldırdı.",
+    "context": "Belirli bir köpekten ve belirli bir adamdan söz ediyorsun.",
+    "sourceWord": "attack",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The dog attacked the man.",
+        "tr": "Köpek adama saldırdı.",
+        "context": "Belirli köpeğin belirli erkeğe fiziksel olarak saldırdığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Attacked, saldırının geçmişte gerçekleştiğini gösterir. The, hem belirli köpeği hem de belirli erkeği anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "söz edilen belirli hayvanı gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "dog",
+            "description": "köpek."
+          },
+          {
+            "term": "attacked",
+            "description": "saldırdı."
+          },
+          {
+            "term": "the",
+            "description": "söz edilen belirli kişiyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "man",
+            "description": "adam, erkek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The dog attacked the man.",
+        "tr": "Köpek adama saldırdı.",
+        "context": "Belirli köpeğin erkeğe yaptığı fiziksel saldırıyı anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The dog attacked the child.",
+        "tr": "Köpek çocuğa saldırdı.",
+        "context": "Belirli köpeğin bir çocuğa saldırdığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The cat attacked the man.",
+        "tr": "Kedi adama saldırdı.",
+        "context": "Belirli erkeğe saldıran hayvanın kedi olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The dog did not attack the man.",
+        "tr": "Köpek adama saldırmadı.",
+        "context": "Belirli köpeğin erkeğe saldırdığını reddediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the dog attack the man?",
+        "tr": "Köpek adama saldırdı mı?",
+        "context": "Belirli köpeğin erkeğe saldırıp saldırmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The dog attacks strangers sometimes.",
+        "tr": "Köpek bazen yabancılara saldırır.",
+        "context": "Belirli köpeğin tekrar eden davranışını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The dog may attack the man if it feels scared.",
+        "tr": "Korkarsa köpek adama saldırabilir.",
+        "context": "Belirli köpeğin olası saldırısının koşulunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The angry dog attacked the man.",
+        "tr": "Kızgın köpek adama saldırdı.",
+        "context": "Belirli köpeğin saldırı sırasındaki hâlini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The dog attacked the man because he came too close.",
+        "tr": "Adam çok yaklaştığı için köpek ona saldırdı.",
+        "context": "Belirli köpeğin saldırı nedenini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The dog attacked the man, but someone stopped it.",
+        "tr": "Köpek adama saldırdı ama biri onu durdurdu.",
+        "context": "Belirli köpeğin saldırısının nasıl bittiğini anlatıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 96,
+  "sentence": {
+    "en": "Please write it down.",
+    "tr": "Lütfen kâğıda yazın.",
+    "context": "Birinin az önce söylediği bilgiyi unutmamak için kâğıda yazmasını kibarca iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please write it down.",
+        "tr": "Lütfen kâğıda yazın.",
+        "context": "Biri önemli bir bilgi söylediğinde, unutulmaması için yazılmasını isterken söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please ile başlayan kibar bir istektir; özne söylenmez. write down 'not etmek, kâğıda yazmak' demektir; it gibi kısa bir kelime write ile down'ın arasına girer."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "write",
+            "description": "yazmak."
+          },
+          {
+            "term": "it",
+            "description": "onu; az önce söylenen bilgi. Türkçede düşer ama İngilizcede söylenir."
+          },
+          {
+            "term": "down",
+            "description": "write ile birlikte 'kâğıda geçirmek, not etmek' anlamı verir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please write your name down.",
+        "tr": "Lütfen adınızı kâğıda yazın.",
+        "context": "Bir görevli olarak müşterinin adını kaydetmek istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please write the address down.",
+        "tr": "Lütfen adresi not edin.",
+        "context": "Tanımadığın birinin adresi unutmasını istemiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please write it here.",
+        "tr": "Lütfen buraya yazın.",
+        "context": "Birine yazacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please write the number down.",
+        "tr": "Lütfen numarayı not edin.",
+        "context": "Telefonda birine bir numara veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I need to write this down.",
+        "tr": "Bunu not etmem lazım.",
+        "context": "Önemli bir bilgiyi unutmak istemiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She wrote the message down.",
+        "tr": "Mesajı not etti.",
+        "context": "Bir kadından söz ediyorsun; mesajı unutmamak için yazdı."
+      },
+      {
+        "id": 7,
+        "en": "Please write down the time.",
+        "tr": "Lütfen saati not edin.",
+        "context": "Randevunun saatini birine söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please write your answer down.",
+        "tr": "Lütfen cevabınızı yazın.",
+        "context": "Öğretmen olarak öğrencilere bir alıştırma veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Let me write that down.",
+        "tr": "Bunu not edeyim.",
+        "context": "Biri sana bir bilgi veriyor; unutmamak için yazmak istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please write down every detail.",
+        "tr": "Lütfen her ayrıntıyı yazın.",
+        "context": "Olanların eksiksiz kaydedilmesini istiyorsun."
+      }
+    ]
+  }
+}

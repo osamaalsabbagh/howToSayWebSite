@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Our conversation last night was really helpful. I fixed a few errors after that.",
+    "ar": "محادثتنا الليلة الماضية كانت حقًا مفيدة. أصلحت القليل من الأخطاء بعد ذلك.",
+    "context": "يشير إلى أن حديثهما السابق ساعده في تصحيح بعض الأخطاء في مشروعه."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Our conversation last night was really helpful.",
+        "ar": "كانت محادثتنا الليلة الماضية مفيدة جدًا.",
+        "context": "يصف فائدة حديث سابق.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم was لوصف حالة المحادثة في وقت ماض محدد."
+        },
+        "wordMeanings": [
+          {
+            "term": "Our",
+            "description": "خاص بنا"
+          },
+          {
+            "term": "conversation",
+            "description": "محادثة"
+          },
+          {
+            "term": "last",
+            "description": "الماضية"
+          },
+          {
+            "term": "night",
+            "description": "ليلة"
+          },
+          {
+            "term": "was",
+            "description": "كان أو كانت في الماضي"
+          },
+          {
+            "term": "really",
+            "description": "حقًا"
+          },
+          {
+            "term": "helpful",
+            "description": "مفيد"
+          }
+        ]
+      },
+      {
+        "sentence": "I fixed a few errors after that.",
+        "ar": "أصلحت بعض الأخطاء بعد ذلك.",
+        "context": "يذكر النتيجة العملية بعد المحادثة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "يستخدم fixed لفعل تصحيح اكتمل بعد المحادثة."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "fixed",
+            "description": "أصلحت في الماضي"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل كمية غير محددة"
+          },
+          {
+            "term": "few",
+            "description": "بعض أو قليل"
+          },
+          {
+            "term": "errors",
+            "description": "أخطاء"
+          },
+          {
+            "term": "after",
+            "description": "بعد"
+          },
+          {
+            "term": "that",
+            "description": "ذلك أو رابط للمعلومة"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Our meeting yesterday was really helpful. I fixed two problems after that.",
+        "ar": "كان اجتماعنا أمس مفيدًا جدًا. أصلحت مشكلتين بعد ذلك.",
+        "context": "تقال عند ربط مساعدة سابقة بنتيجة عملية."
+      },
+      {
+        "id": 2,
+        "en": "Your advice was really helpful. I felt calmer after that.",
+        "ar": "نصيحتك كانت مفيدة حقًا. أنا شعرت بهدوء أكبر بعد ذلك.",
+        "context": "تشكر صديقك على نصيحته حين كنت قلقًا قبل مقابلة العمل."
+      },
+      {
+        "id": 3,
+        "en": "The video was really helpful. I fixed my bike after that.",
+        "ar": "الفيديو كان مفيدًا حقًا. أنا أصلحت دراجتي بعد ذلك.",
+        "context": "شاهدت شرحًا مصورًا على الإنترنت ثم أصلحت دراجتك بنفسك."
+      },
+      {
+        "id": 4,
+        "en": "Was the meeting helpful?",
+        "ar": "هل كان الاجتماع مفيدًا؟",
+        "context": "تسأل زميلك بعد خروجه من اجتماع مع المدير."
+      },
+      {
+        "id": 5,
+        "en": "Our talk last night was not very helpful.",
+        "ar": "حديثنا الليلة الماضية لم يكن مفيدًا جدًا.",
+        "context": "تعترف لأخيك أن حديثكما أمس في المساء لم يحل المشكلة."
+      },
+      {
+        "id": 6,
+        "en": "Her phone call was really helpful.",
+        "ar": "مكالمتها الهاتفية كانت مفيدة حقًا.",
+        "context": "تتحدث عن معلمتك التي اتصلت بك وشرحت لك الدرس الصعب."
+      },
+      {
+        "id": 7,
+        "en": "I fixed a few mistakes in my essay after that.",
+        "ar": "أنا أصلحت بضعة أخطاء في مقالي بعد ذلك.",
+        "context": "قرأ أستاذك مقالك وعلّق عليه، ثم صححت ما فيه من أخطاء."
+      },
+      {
+        "id": 8,
+        "en": "We fixed the leak after that.",
+        "ar": "نحن أصلحنا التسريب بعد ذلك.",
+        "context": "شرح لكم السبّاك سبب تسرب الماء في المطبخ، ثم أصلحتموه أنتم."
+      },
+      {
+        "id": 9,
+        "en": "The map was really helpful. We found the hotel after that.",
+        "ar": "الخريطة كانت مفيدة حقًا. نحن وجدنا الفندق بعد ذلك.",
+        "context": "ضعتم في مدينة جديدة ثم استعملتم خريطة للوصول إلى مكان إقامتكم."
+      },
+      {
+        "id": 10,
+        "en": "The class last night was really helpful.",
+        "ar": "الحصة الليلة الماضية كانت مفيدة حقًا.",
+        "context": "تخبر زميلك عن درس مسائي حضرته أمس."
+      }
+    ]
+  }
+}

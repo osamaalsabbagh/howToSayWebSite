@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1904,
+  "sentence": {
+    "en": "Turn left at the traffic light.",
+    "tr": "Trafik ışığında sola dön.",
+    "context": "Birine yol tarif et.",
+    "sourceWord": "left",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Turn left at the traffic light.",
+        "tr": "Trafik ışığında sola dön.",
+        "context": "Birine yol tarif ederken nerede sola döneceğini söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu cümle bir talimat verir; fiil başta gelir ve kişi söylenmez. Türkçede de emirde sen söylenmez ama fiil sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Turn",
+            "description": "dön; yön değiştir."
+          },
+          {
+            "term": "left",
+            "description": "sola; sol yöne."
+          },
+          {
+            "term": "at",
+            "description": "-de/-da; dönülecek yeri gösterir."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada yoldaki trafik ışığı. Türkçede karşılığı yok."
+          },
+          {
+            "term": "traffic",
+            "description": "trafik; araçların yoldaki hareketi."
+          },
+          {
+            "term": "light",
+            "description": "ışık; traffic light: trafik ışığı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Turn right at the corner.",
+        "tr": "Köşeden sağa dön.",
+        "context": "Birine yol tarif ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Go straight at the traffic light.",
+        "tr": "Trafik ışığında düz git.",
+        "context": "Birine yol tarif ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Turn left after the bridge.",
+        "tr": "Köprüden sonra sola dön.",
+        "context": "Birine nerede döneceğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Stop at the traffic light.",
+        "tr": "Trafik ışığında dur.",
+        "context": "Araç kullanan birine talimat veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The traffic light is green.",
+        "tr": "Trafik ışığı yeşil.",
+        "context": "Işığın rengini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Turn left near the school.",
+        "tr": "Okulun yakınında sola dön.",
+        "context": "Bilinen bir yeri göstererek yol tarif ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do not turn left here.",
+        "tr": "Burada sola dönme.",
+        "context": "Araç kullanan birini uyarıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Take the left road.",
+        "tr": "Soldaki yola gir.",
+        "context": "Birine hangi yoldan gideceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Turn slowly at the light.",
+        "tr": "Işıkta yavaşça dön.",
+        "context": "Araç kullanan birine nasıl döneceğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The store is on the left.",
+        "tr": "Mağaza solda.",
+        "context": "Bir dükkânın yerini söylüyorsun."
+      }
+    ]
+  }
+}

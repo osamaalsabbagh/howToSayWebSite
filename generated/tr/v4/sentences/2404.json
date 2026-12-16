@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 2404,
+  "sentence": {
+    "en": "She read the message before leaving.",
+    "tr": "Mesajı çıkmadan önce okudu.",
+    "context": "Bir kadından söz ediyorsun; oradan ayrılmadan önce gelen yazılı mesaja baktı.",
+    "sourceWord": "read",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She read the message before leaving.",
+        "tr": "Mesajı çıkmadan önce okudu.",
+        "context": "Bir kadından söz ediyorsun; oradan ayrılmadan önce gelen yazılı mesaja baktı.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişte olduğu için read kullanılır; yazılışı aynı kalır ama “red” diye okunur. before'dan sonra gelen fiil -ing alır: before leaving."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın)."
+          },
+          {
+            "term": "read",
+            "description": "okudu; geçmişte yazılışı aynıdır, okunuşu “red” olur."
+          },
+          {
+            "term": "the",
+            "description": "belirli şeyi gösterir; gelen mesaj."
+          },
+          {
+            "term": "message",
+            "description": "mesaj."
+          },
+          {
+            "term": "before",
+            "description": "-meden önce."
+          },
+          {
+            "term": "leaving",
+            "description": "çıkmak, ayrılmak; before'dan sonra -ing alır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She read the message before leaving.",
+        "tr": "Mesajı çıkmadan önce okudu.",
+        "context": "Bir kadından söz ediyorsun; oradan ayrılmadan önce gelen yazılı mesaja baktı."
+      },
+      {
+        "id": 2,
+        "en": "He read the message before replying.",
+        "tr": "Cevap vermeden önce mesajı okudu.",
+        "context": "Bir erkekten söz ediyorsun; mesajı yanıtlamadan önce ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She read the email before leaving.",
+        "tr": "Çıkmadan önce e-postayı okudu.",
+        "context": "Bir kadından söz ediyorsun; ayrılmadan önce gelen e-postaya baktı."
+      },
+      {
+        "id": 4,
+        "en": "Did she read the message before leaving?",
+        "tr": "Çıkmadan önce mesajı okudu mu?",
+        "context": "Bir kadının ayrılmadan önce mesajı görüp görmediğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She did not read the message before leaving.",
+        "tr": "Çıkmadan önce mesajı okumadı.",
+        "context": "Bir kadından söz ediyorsun; mesajı görmeden ayrıldı."
+      },
+      {
+        "id": 6,
+        "en": "She read the message and left quickly.",
+        "tr": "Mesajı okudu ve hızlıca çıktı.",
+        "context": "Bir kadından söz ediyorsun; mesajın ardından ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I read your message before the meeting.",
+        "tr": "Toplantıdan önce mesajını okudum.",
+        "context": "Bir arkadaşına mesajını ne zaman okuduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She read the message carefully before leaving.",
+        "tr": "Çıkmadan önce mesajı dikkatle okudu.",
+        "context": "Bir kadından söz ediyorsun; ayrılmadan önce mesajı nasıl okuduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "After she read the message, she left.",
+        "tr": "Mesajı okuduktan sonra çıktı.",
+        "context": "Bir kadından söz ediyorsun; olayların sırasını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She checked the message before she left.",
+        "tr": "Çıkmadan önce mesajı kontrol etti.",
+        "context": "Bir kadından söz ediyorsun; ayrılmadan önce mesaja baktı."
+      }
+    ]
+  }
+}

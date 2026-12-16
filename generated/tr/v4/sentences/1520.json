@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 1520,
+  "sentence": {
+    "en": "I have an earache and need to see a doctor.",
+    "tr": "Kulak ağrım var ve doktora görünmem lazım.",
+    "context": "Kulak ağrından şikâyet et ve muayene olmaya ihtiyacın olduğunu söyle.",
+    "sourceWord": "ear",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have an earache",
+        "tr": "Kulak ağrım var",
+        "context": "Şu anki sağlık sorununu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede bir ağrıdan söz ederken have kullanılır: I have an earache, kulak ağrım var demektir. earache sesli bir harfle başladığı için a yerine an gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. İngilizcede söylenmek zorundadır."
+          },
+          {
+            "term": "have",
+            "description": "burada bir ağrı ya da rahatsızlık çekmek."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli harfle başlayan kelimeden önce a yerine gelir."
+          },
+          {
+            "term": "earache",
+            "description": "kulak ağrısı."
+          }
+        ]
+      },
+      {
+        "sentence": "and need to see a doctor",
+        "tr": "doktora görünmem lazım",
+        "context": "Ağrı yüzünden ne yapılması gerektiğini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "and iki bölümü bağlar ve ikinci bölümde I yeniden söylenmez. need to ve ardından gelen fiil bir ihtiyacı anlatır: need to see."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki durumu bağlar."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacım var, lazım."
+          },
+          {
+            "term": "to",
+            "description": "need'den sonra gelen fiili bağlar; Türkçede tek başına karşılığı yoktur."
+          },
+          {
+            "term": "see",
+            "description": "burada doktora görünmek, muayene olmak."
+          },
+          {
+            "term": "a",
+            "description": "bir; belli olmayan herhangi bir doktoru gösterir."
+          },
+          {
+            "term": "doctor",
+            "description": "doktor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a headache and need to rest.",
+        "tr": "Başım ağrıyor, dinlenmem lazım.",
+        "context": "Bir ağrını ve neye ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She has an earache today.",
+        "tr": "Bugün kulağı ağrıyor.",
+        "context": "Bir kadından söz ediyorsun; sağlık sorununu anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I need to see a doctor soon.",
+        "tr": "Yakında doktora görünmem lazım.",
+        "context": "Muayene olma ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He had an earache last night.",
+        "tr": "Dün gece kulağı ağrıyordu.",
+        "context": "Bir erkekten söz ediyorsun; geçmişteki bir ağrısını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The doctor checked my ear.",
+        "tr": "Doktor kulağımı muayene etti.",
+        "context": "Bir doktor ziyaretini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My ear hurts a lot.",
+        "tr": "Kulağım çok ağrıyor.",
+        "context": "Ağrını doğrudan anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You should see a doctor for the pain.",
+        "tr": "Ağrın için doktora görünmelisin.",
+        "context": "Bir arkadaşına sağlığıyla ilgili öğüt veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She needs medicine for her earache.",
+        "tr": "Kulak ağrısı için ilaca ihtiyacı var.",
+        "context": "Bir kadından söz ediyorsun; tedavi ihtiyacını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I cannot sleep because of the earache.",
+        "tr": "Kulak ağrısı yüzünden uyuyamıyorum.",
+        "context": "Ağrının sana etkisini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The earache started this morning.",
+        "tr": "Kulak ağrısı bu sabah başladı.",
+        "context": "Bir ağrının ne zaman başladığını söylüyorsun."
+      }
+    ]
+  }
+}

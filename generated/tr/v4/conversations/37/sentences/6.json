@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "You always say that! Your meetings can wait, but your son cannot.",
+    "tr": "Hep bunu söylüyorsun! Toplantıların bekleyebilir ama oğlun bekleyemez.",
+    "context": "Eşine, işi aileden önemli tuttuğu için kırgınlığını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You always say that",
+        "tr": "Hep bunu söylüyorsun.",
+        "context": "Eşini hep aynı sözleri tekrarladığı için suçluyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "always ile say, konuşanın şikâyet ettiği tekrarlanan bir alışkanlığı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen"
+          },
+          {
+            "term": "always",
+            "description": "hep, her zaman"
+          },
+          {
+            "term": "say",
+            "description": "söylemek"
+          },
+          {
+            "term": "that",
+            "description": "bu, o söz"
+          }
+        ]
+      },
+      {
+        "sentence": "Your meetings can wait",
+        "tr": "Toplantıların bekleyebilir.",
+        "context": "İşin, aile sorunu kadar acil olmadığını söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can wait bir olasılık kalıbıdır, ertelemenin mümkün olduğunu gösterir; ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Your",
+            "description": "senin"
+          },
+          {
+            "term": "meetings",
+            "description": "toplantılar"
+          },
+          {
+            "term": "can",
+            "description": "-ebilir"
+          },
+          {
+            "term": "wait",
+            "description": "beklemek, ertelenmek"
+          }
+        ]
+      },
+      {
+        "sentence": "but your son cannot",
+        "tr": "ama oğlun bekleyemez.",
+        "context": "Oğlunun durumunun beklemeye gelmediğini vurguluyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "cannot burada önceki cümleden anlaşılan beklemeyi olumsuz yapar."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama, fakat"
+          },
+          {
+            "term": "your",
+            "description": "senin"
+          },
+          {
+            "term": "son",
+            "description": "oğul"
+          },
+          {
+            "term": "cannot",
+            "description": "-amaz, yapamaz"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You always say you are busy",
+        "tr": "Hep meşgul olduğunu söylüyorsun.",
+        "context": "Arkadaşını aynı bahaneyi tekrarladığı için suçluyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Your work can wait",
+        "tr": "İşin bekleyebilir.",
+        "context": "Arkadaşına başka bir şeyin daha önemli olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The meeting can wait, but she cannot",
+        "tr": "Toplantı bekleyebilir ama o bekleyemez.",
+        "context": "İşi, yardıma muhtaç bir kadınla kıyaslıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You always forget the time",
+        "tr": "Hep saati unutuyorsun.",
+        "context": "Arkadaşının tekrarlanan bir alışkanlığından şikâyet ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Your phone can wait",
+        "tr": "Telefonun bekleyebilir.",
+        "context": "Arkadaşından telefonunu bir süre bırakmasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My son cannot wait any longer",
+        "tr": "Oğlum daha fazla bekleyemez.",
+        "context": "Acil bir ihtiyaç var."
+      },
+      {
+        "id": 7,
+        "en": "You always choose work first",
+        "tr": "Hep önce işi seçiyorsun.",
+        "context": "Sitem ederek konuşuyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This problem cannot wait",
+        "tr": "Bu sorun bekleyemez.",
+        "context": "Acil bir iş hakkında konuşuyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Your plans can change",
+        "tr": "Planların değişebilir.",
+        "context": "Arkadaşından esnek olmasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The car can wait, but the child cannot",
+        "tr": "Araba bekleyebilir ama çocuk bekleyemez.",
+        "context": "Öncelikleri sıralıyorsun."
+      }
+    ]
+  }
+}

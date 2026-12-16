@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 238,
+  "sentence": {
+    "en": "I have a reservation.",
+    "tr": "Rezervasyonum var.",
+    "context": "Otelde ya da restoranda önceden yer ayırttığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a reservation.",
+        "tr": "Rezervasyonum var.",
+        "context": "Otelde ya da restoranda önceden yer ayırttığını görevliye söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir durumu anlatır: önceden ayırtılmış bir yerin var. Türkçede 'var' sonda durur ama İngilizcede I have başta gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamı verir."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek ve belli olmayan bir şeyi gösterir, Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "reservation",
+            "description": "rezervasyon; önceden ayırtılmış yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a reservation.",
+        "tr": "Rezervasyonum var.",
+        "context": "Otelde görevliye önceden yer ayırttığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have a hotel reservation.",
+        "tr": "Otel rezervasyonum var.",
+        "context": "Bir otele vardın; resepsiyondaki görevliye söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I have a dinner reservation.",
+        "tr": "Akşam yemeği için rezervasyonum var.",
+        "context": "Bir restorana vardın; garsona söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have a reservation for two.",
+        "tr": "İki kişilik rezervasyonum var.",
+        "context": "Restoranda kaç kişilik yer ayırttığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have a reservation for tonight.",
+        "tr": "Bu akşam için rezervasyonum var.",
+        "context": "Ayırttığın yerin hangi zaman için olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you have a reservation?",
+        "tr": "Rezervasyonunuz var mı?",
+        "context": "Otel görevlisisin; yeni gelen bir misafire kibarca soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We have a reservation.",
+        "tr": "Rezervasyonumuz var.",
+        "context": "Arkadaşlarınla bir restorana vardınız."
+      },
+      {
+        "id": 8,
+        "en": "I do not have a reservation for the evening tour.",
+        "tr": "Akşam turu için rezervasyonum yok.",
+        "context": "Tur firmasında akşamki tura önceden yer ayırtmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have a reservation under my name.",
+        "tr": "Adıma rezervasyonum var.",
+        "context": "Görevli kaydını arıyor; hangi isimle ayırttığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I have a reservation at seven.",
+        "tr": "Saat yedide rezervasyonum var.",
+        "context": "Ayırttığın masanın saatini söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hi, nice to meet you. Please have a seat.",
+    "tr": "Merhaba, tanıştığımıza memnun oldum. Lütfen oturun.",
+    "context": "Görüşmeci kadın olarak adayı samimi bir selamla karşılıyor ve ona yer gösteriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi, nice to meet you.",
+        "tr": "Merhaba, tanıştığımıza memnun oldum.",
+        "context": "İlk kez gördüğün bir adayı kısa ve samimi bir selamla karşılıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım kısa bir kalıp ifadedir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "selam, merhaba; kısa ve samimi"
+          },
+          {
+            "term": "nice",
+            "description": "hoş, güzel"
+          },
+          {
+            "term": "to",
+            "description": "memnuniyeti tanışma eylemine bağlar"
+          },
+          {
+            "term": "meet",
+            "description": "tanışmak, ilk kez görüşmek"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz; burada aday"
+          }
+        ]
+      },
+      {
+        "sentence": "Please have a seat.",
+        "tr": "Lütfen oturun.",
+        "context": "Görüşmeye gelen adaya kibarca yer gösteriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısım doğrudan bir rica olduğu için ayrı bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; ricayı kibar yapar"
+          },
+          {
+            "term": "have",
+            "description": "burada sahip olmak değil, oturma davetinin parçası"
+          },
+          {
+            "term": "a",
+            "description": "bir; tekil isimden önce gelir"
+          },
+          {
+            "term": "seat",
+            "description": "koltuk, oturacak yer"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi, nice to meet you. Please have a seat here.",
+        "tr": "Merhaba, tanıştığımıza memnun oldum. Lütfen buraya oturun.",
+        "context": "Görüşme odasında adaya oturacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Hello, nice to meet you. Please take a seat.",
+        "tr": "Merhaba, tanıştığımıza memnun oldum. Lütfen buyurun, oturun.",
+        "context": "Adayı biraz daha resmî bir selamla karşılayıp oturmasını rica ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hi, it is nice to meet you. Please have a seat.",
+        "tr": "Merhaba, sizinle tanışmak çok güzel. Lütfen oturun.",
+        "context": "Kısaltmadan, cümlenin tam hâliyle tanışmaktan memnun olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Nice to meet you, Ahmed. Please have a seat.",
+        "tr": "Tanıştığımıza memnun oldum Ahmed. Lütfen oturun.",
+        "context": "Selamlamayı kişisel yapmak için adayın adını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hi, welcome. Please have a seat.",
+        "tr": "Merhaba, hoş geldiniz. Lütfen oturun.",
+        "context": "Adayı kısaca karşılayıp oturmasını rica ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Nice to meet you. Please have a seat, and we can begin.",
+        "tr": "Tanıştığımıza memnun oldum. Lütfen oturun, başlayabiliriz.",
+        "context": "Oturma davetini görüşmenin başlamasına bağlıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hi, nice to meet you. Please sit down and make yourself comfortable.",
+        "tr": "Merhaba, tanıştığımıza memnun oldum. Lütfen oturun ve rahatınıza bakın.",
+        "context": "Sorulara geçmeden önce adayı sıcak bir şekilde rahatlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Good afternoon, nice to meet you. Please have a seat.",
+        "tr": "İyi günler, tanıştığımıza memnun oldum. Lütfen oturun.",
+        "context": "Öğleden sonra yapılan resmî bir görüşmede adayı karşılıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi, nice to finally meet you. Please have a seat.",
+        "tr": "Merhaba, sonunda tanıştığımıza memnun oldum. Lütfen oturun.",
+        "context": "Daha önce e-postayla ya da telefonla konuştuğun adayla ilk kez yüz yüze görüşüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hello, thank you for coming. Please have a seat.",
+        "tr": "Merhaba, geldiğiniz için teşekkür ederim. Lütfen oturun.",
+        "context": "Görüşmeye başlamadan önce adaya geldiği için teşekkür ediyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1120,
+  "sentence": {
+    "en": "Who is our teacher?",
+    "tr": "Öğretmenimiz kim?",
+    "context": "Yeni bir sınıf arkadaşına sınıfınızın öğretmeninin kim olduğunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Who is our teacher",
+        "tr": "Öğretmenimiz kim",
+        "context": "Sınıfının öğretmeninin kim olduğunu bir sınıf arkadaşına sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru kelimesi Who başa, is ondan sonra gelir; Türkçede kim sona gelir. our, öğretmenin seninle birlikte sınıftakilere ait olduğunu gösterir; Türkçedeki -imiz gibi."
+        },
+        "wordMeanings": [
+          {
+            "term": "Who",
+            "description": "kim; bir kişiyi sorar."
+          },
+          {
+            "term": "is",
+            "description": "-dir; soruyu kişiye bağlar, Türkçede söylenmez."
+          },
+          {
+            "term": "our",
+            "description": "bizim; Türkçedeki -imiz eki gibi."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Who is the teacher today?",
+        "tr": "Bugünkü öğretmen kim?",
+        "context": "Bir sınıf arkadaşına bugün derse kimin gireceğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Who is our math teacher?",
+        "tr": "Matematik öğretmenimiz kim?",
+        "context": "Bir sınıf arkadaşına bir dersin öğretmenini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Who is in charge of the class?",
+        "tr": "Sınıftan sorumlu kim?",
+        "context": "Sınıfla kimin ilgilendiğini öğrenmek istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Who is your English teacher?",
+        "tr": "İngilizce öğretmenin kim?",
+        "context": "Başka bir okuldaki arkadaşına soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Who is the new teacher?",
+        "tr": "Yeni öğretmen kim?",
+        "context": "Okula yeni bir öğretmen geldi."
+      },
+      {
+        "id": 6,
+        "en": "Who teaches this class?",
+        "tr": "Bu sınıfa kim ders veriyor?",
+        "context": "Bir sınıfın öğretmenini öğrenmek istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Who is our science teacher?",
+        "tr": "Fen öğretmenimiz kim?",
+        "context": "Bir sınıf arkadaşına bir dersin öğretmenini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Who is the substitute teacher?",
+        "tr": "Vekil öğretmen kim?",
+        "context": "Asıl öğretmen gelmedi; yerine gelen kişiyi soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Who is leading the lesson?",
+        "tr": "Dersi kim yönetiyor?",
+        "context": "Sınıfta birden fazla öğretmen var."
+      },
+      {
+        "id": 10,
+        "en": "Who is our homeroom teacher?",
+        "tr": "Sınıf öğretmenimiz kim?",
+        "context": "Sınıfından sorumlu öğretmeni soruyorsun."
+      }
+    ]
+  }
+}

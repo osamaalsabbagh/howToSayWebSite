@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "During the night? While I was asleep?",
+    "tr": "Gece mi? Ben uyurken mi?",
+    "context": "Sen uyurken ciddi bir şey olmasına çok şaşırıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "During the night?",
+        "tr": "Gece mi?",
+        "context": "Olayın ne zaman olduğuna şaşırıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Fiilsiz kısa bir sorudur, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "During",
+            "description": "sırasında, boyunca"
+          },
+          {
+            "term": "the",
+            "description": "belli olanı gösterir"
+          },
+          {
+            "term": "night",
+            "description": "gece"
+          }
+        ]
+      },
+      {
+        "sentence": "While I was asleep?",
+        "tr": "Ben uyurken mi?",
+        "context": "Olayın sen uykudayken olmasına şaşırıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "was, o zamanki hâlini anlatmak için kullanılır (geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "While",
+            "description": "-ken, sırasında"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "was",
+            "description": "idi, -di"
+          },
+          {
+            "term": "asleep",
+            "description": "uykuda, uyuyor"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "During the night? While I was asleep?",
+        "tr": "Gece mi? Ben uyurken mi?",
+        "context": "Sen uykudayken bir şey olmasına şaşırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "During the meeting? While I was speaking?",
+        "tr": "Toplantı sırasında mı? Ben konuşurken mi?",
+        "context": "İş arkadaşının sen konuşurken toplantıdan çıktığını duyup şaşırıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "During lunch? While I was in the kitchen?",
+        "tr": "Öğle yemeğinde mi? Ben mutfaktayken mi?",
+        "context": "Oğlunun sen mutfaktayken bütün tatlıyı yediğini öğrenip şaşırıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "During the film? While we were watching?",
+        "tr": "Film sırasında mı? Biz izlerken mi?",
+        "context": "Erkek kardeşinin sinemada siz filmi izlerken uyuduğunu duyup şaşırıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "During the trip? While she was driving?",
+        "tr": "Yolculukta mı? O araba sürerken mi?",
+        "context": "Kız kardeşinin araba sürerken telefonla konuştuğunu duyup şaşırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "During the exam? While the teacher was here?",
+        "tr": "Sınav sırasında mı? Öğretmen buradayken mi?",
+        "context": "Bir öğrencinin, erkek öğretmen sınıftayken kopya çektiğini duyup şaşırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "During the day? While you were at work?",
+        "tr": "Gündüz mü? Sen işteyken mi?",
+        "context": "Kargonun arkadaşın işteyken evine geldiğini duyup şaşırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "During the storm? While they were outside?",
+        "tr": "Fırtınada mı? Onlar dışarıdayken mi?",
+        "context": "Çocukların fırtına sırasında dışarıda olduğunu duyup şaşırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "During the night? While the baby was asleep?",
+        "tr": "Gece mi? Bebek uyurken mi?",
+        "context": "Komşuların gece bebek uyurken tadilat yaptığını duyup şaşırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "While I was asleep? Why did nobody wake me?",
+        "tr": "Ben uyurken mi? Neden kimse beni uyandırmadı?",
+        "context": "Sen uyurken eve misafir geldiğini öğrenip şaşırıyorsun."
+      }
+    ]
+  }
+}

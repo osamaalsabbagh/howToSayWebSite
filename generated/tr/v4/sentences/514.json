@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 514,
+  "sentence": {
+    "en": "Did it snow yesterday?",
+    "tr": "Dün kar yağdı mı?",
+    "context": "Birine önceki günkü havayı sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Did it snow yesterday?",
+        "tr": "Dün kar yağdı mı?",
+        "context": "Birine önceki gün kar yağıp yağmadığını sorarken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Did, geçmişte olmuş bir şeyi sormak için kullanılır; ondan sonra snow yalın hâliyle gelir. Hava için özne olarak it kullanılır; Türkçede ise 'kar yağdı' denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Did",
+            "description": "geçmişle ilgili soruyu kurar; Türkçedeki '-dı mı' gibi."
+          },
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "snow",
+            "description": "kar yağmak."
+          },
+          {
+            "term": "yesterday",
+            "description": "dün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Did it rain yesterday?",
+        "tr": "Dün yağmur yağdı mı?",
+        "context": "Bir arkadaşına önceki günkü havayı soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It snowed yesterday.",
+        "tr": "Dün kar yağdı.",
+        "context": "Bir arkadaşına önceki günkü havayı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Did it snow last night?",
+        "tr": "Dün gece kar yağdı mı?",
+        "context": "Sabah pencereden bakıp ev halkına soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "It did not snow yesterday.",
+        "tr": "Dün kar yağmadı.",
+        "context": "Bir arkadaşına önceki günkü havayı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Was it cold yesterday?",
+        "tr": "Dün hava soğuk muydu?",
+        "context": "Başka şehirdeki bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Did the weather change yesterday?",
+        "tr": "Dün hava değişti mi?",
+        "context": "Bir arkadaşına önceki günkü havayı soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "It rained all day yesterday.",
+        "tr": "Dün bütün gün yağmur yağdı.",
+        "context": "Bir arkadaşına neden dışarı çıkmadığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Did it snow in the city?",
+        "tr": "Şehirde kar yağdı mı?",
+        "context": "Şehirdeki bir arkadaşına oranın havasını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The snow started yesterday.",
+        "tr": "Kar dün başladı.",
+        "context": "Ne zamandan beri kar yağdığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Did you see the snow yesterday?",
+        "tr": "Dün karı gördün mü?",
+        "context": "Bir arkadaşına yağan karı soruyorsun."
+      }
+    ]
+  }
+}

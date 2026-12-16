@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "The owner is at work and cannot leave now.",
+    "tr": "Ev sahibi işte ve şimdi çıkamıyor.",
+    "context": "Emlak görevlisisin; erkek müşteriye ev sahibinin neden hemen gelemediğini açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The owner is at work",
+        "tr": "Ev sahibi işte",
+        "context": "Ev sahibinin şu an nerede olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, ev sahibinin konuşma anındaki durumunu ve yerini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "konuşmada bilinen ev sahibini gösterir"
+          },
+          {
+            "term": "owner",
+            "description": "sahip, ev sahibi"
+          },
+          {
+            "term": "is",
+            "description": "ev sahibini durumuna veya yerine bağlar"
+          },
+          {
+            "term": "at",
+            "description": "kişinin bulunduğu yeri belirtir"
+          },
+          {
+            "term": "work",
+            "description": "iş, iş yeri"
+          }
+        ]
+      },
+      {
+        "sentence": "and cannot leave now",
+        "tr": "ve şimdi çıkamıyor",
+        "context": "Ev sahibinin bu sırada bulunduğu yerden ayrılamadığını ekliyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Olumsuz bir yapabilme kalıbıdır; cannot çıkmanın şu an mümkün olmadığını anlatır, ayrı bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; işte olmakla çıkamamayı bağlar"
+          },
+          {
+            "term": "cannot",
+            "description": "-amaz, yapamaz"
+          },
+          {
+            "term": "leave",
+            "description": "ayrılmak, çıkmak"
+          },
+          {
+            "term": "now",
+            "description": "şimdi, şu an"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The doctor is at work and cannot answer now.",
+        "tr": "Doktor işte ve şimdi cevap veremiyor.",
+        "context": "Birinin şu an neden müsait olmadığını açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The manager is in a meeting and cannot leave now.",
+        "tr": "Müdür toplantıda ve şimdi çıkamıyor.",
+        "context": "Birinin resmî bir işle meşgul olduğunu açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My brother is at school and cannot call now.",
+        "tr": "Erkek kardeşim okulda ve şimdi arayamıyor.",
+        "context": "Birinin neden şu an iletişim kuramadığını açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The driver is on the road and cannot stop now.",
+        "tr": "Şoför yolda ve şimdi duramıyor.",
+        "context": "Birinin içinde bulunduğu durum yüzünden bir şeyi yapamadığını açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The teacher is in class and cannot speak now.",
+        "tr": "Öğretmen derste ve şimdi konuşamıyor.",
+        "context": "Birinin neden müsait olmadığını kısaca açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She is at work and cannot come now.",
+        "tr": "İşte ve şimdi gelemiyor.",
+        "context": "Bir kadının neden gelemediğini söyleyerek özür diliyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He is busy and cannot help now.",
+        "tr": "Meşgul ve şimdi yardım edemiyor.",
+        "context": "Bir erkeğin şu an yardım edemediğini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The nurse is with a patient and cannot leave now.",
+        "tr": "Hemşire bir hastanın yanında ve şimdi ayrılamıyor.",
+        "context": "Bir kadın sağlık çalışanının görevi yüzünden ayrılamadığını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The owner is abroad and cannot sign today.",
+        "tr": "Ev sahibi yurt dışında ve bugün imzalayamıyor.",
+        "context": "Bir işlemin, birinin bulunduğu yer yüzünden geciktiğini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The assistant is at lunch and cannot help now.",
+        "tr": "Asistan öğle yemeğinde ve şimdi yardım edemiyor.",
+        "context": "Bir çalışanın kısa bir süre müsait olmadığını açıklıyorsun."
+      }
+    ]
+  }
+}

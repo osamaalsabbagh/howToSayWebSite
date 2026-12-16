@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 6470,
+  "sentence": {
+    "en": "Wait here till I come back.",
+    "tr": "Burada ben dönene kadar bekle.",
+    "context": "Bir arkadaşına gündelik, samimi bir dille söylüyorsun; kısa bir süreliğine bir yere gidip geleceksin.",
+    "sourceWord": "till",
+    "sourcePos": "conj./prep."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Wait here",
+        "tr": "Burada bekle",
+        "context": "Bir arkadaşına bulunduğu yerde kalmasını söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Emir cümlesinde özne yazılmaz; Wait, 'bekle' demektir. Here, Türkçedeki gibi 'burada' anlamına gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Wait",
+            "description": "bekle; birinden durmasını istemek."
+          },
+          {
+            "term": "here",
+            "description": "burada."
+          }
+        ]
+      },
+      {
+        "sentence": "till I come back.",
+        "tr": "ben dönene kadar.",
+        "context": "Beklemenin ne zaman biteceğini, yani senin dönüşünü söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Till, 'e kadar' gibi bir zamanı bağlar. Gelecekten söz etsek bile come, 'geleceğim' gibi değil yalın halde kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "till",
+            "description": "-e kadar; until sözcüğünün gündelik biçimi."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne söylenir."
+          },
+          {
+            "term": "come",
+            "description": "gelmek; back ile birlikte 'dönmek' demektir."
+          },
+          {
+            "term": "back",
+            "description": "geri; come ile birlikte 'dönmek' olur."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Wait here till I come back.",
+        "tr": "Burada ben dönene kadar bekle.",
+        "context": "Bir arkadaşına gündelik, samimi bir dille söylüyorsun; kısa bir süreliğine bir yere gidip geleceksin."
+      },
+      {
+        "id": 2,
+        "en": "The shop is open till nine on weekdays.",
+        "tr": "Dükkân hafta içi dokuza kadar açık.",
+        "context": "Bir dükkânın hafta içi çalışma saatini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She read till midnight.",
+        "tr": "O, gece yarısına kadar okudu.",
+        "context": "Bir kadından söz ediyorsun; geç saate kadar okudu."
+      },
+      {
+        "id": 4,
+        "en": "We have kept the room free till now.",
+        "tr": "Odayı şimdiye kadar boş tuttuk.",
+        "context": "Bir odanın bu ana kadar boş bırakıldığını bildiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The team is staying till the work is finished.",
+        "tr": "Ekip, iş bitene kadar kalıyor.",
+        "context": "Ekibin şu anda çalışmaya devam ettiğini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The exhibition will run till Friday.",
+        "tr": "Sergi cumaya kadar sürecek.",
+        "context": "Bir sergi için planı söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please do not decide till you have read the report.",
+        "tr": "Lütfen raporu okuyana kadar karar verme.",
+        "context": "Birine acele etmemesini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The noise continued till dawn.",
+        "tr": "Gürültü şafağa kadar sürdü.",
+        "context": "Geçmişte yaşanan gürültüyü anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The path stays narrow till the bridge.",
+        "tr": "Yol köprüye kadar dar kalıyor.",
+        "context": "Bir patikanın genişliğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Nothing changed till the new manager arrived.",
+        "tr": "Yeni müdür gelene kadar hiçbir şey değişmedi.",
+        "context": "Geçmişte yaşanan değişimin ne zaman başladığını anlatıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2001,
+  "sentence": {
+    "en": "Every member must attend the meeting.",
+    "tr": "Her üye toplantıya katılmalı.",
+    "context": "Bir grubun kuralını açıkla: bu bir zorunluluk, tavsiye değil; hiçbir üye istisna değil.",
+    "sourceWord": "member",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Every member must attend the meeting.",
+        "tr": "Her üye toplantıya katılmalı.",
+        "context": "Bir grubun tüm üyeleri için geçerli bir kuralı açıklarken söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "must bir zorunluluk bildirir; Türkçede '-malı' ile söylenir. must'tan sonra fiil yalın gelir: must attend."
+        },
+        "wordMeanings": [
+          {
+            "term": "Every",
+            "description": "her; istisnasız hepsi, tek tek."
+          },
+          {
+            "term": "member",
+            "description": "üye."
+          },
+          {
+            "term": "must",
+            "description": "-malı; zorunluluk bildirir."
+          },
+          {
+            "term": "attend",
+            "description": "katılmak, hazır bulunmak."
+          },
+          {
+            "term": "the",
+            "description": "belirli olanı gösterir; sözü edilen toplantı."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Every student must bring a notebook.",
+        "tr": "Her öğrenci bir defter getirmeli.",
+        "context": "Bir sınıfın kuralını açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Members must arrive on time.",
+        "tr": "Üyeler zamanında gelmeli.",
+        "context": "Bir grubun kuralını açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "You must attend the class.",
+        "tr": "Derse katılmalısın.",
+        "context": "Bir arkadaşına bunun zorunlu olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Every member must sign the form.",
+        "tr": "Her üye formu imzalamalı.",
+        "context": "Bir grubun kuralını açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "They must attend the meeting tomorrow.",
+        "tr": "Yarın toplantıya katılmalılar.",
+        "context": "Başka insanlar için bir zorunluluğu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Every guest must show a ticket.",
+        "tr": "Her misafir bir bilet göstermeli.",
+        "context": "Bir girişin kuralını açıklıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We must finish the report.",
+        "tr": "Raporu bitirmeliyiz.",
+        "context": "Yanındakilerle birlikte yapman gereken bir işi söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The meeting is important.",
+        "tr": "Toplantı önemli.",
+        "context": "Toplantıya neden katılmak gerektiğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "All members must listen carefully.",
+        "tr": "Bütün üyeler dikkatle dinlemeli.",
+        "context": "Bir gruba talimat veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She must attend the interview.",
+        "tr": "Mülakata katılmalı.",
+        "context": "Bir kadından söz ediyorsun."
+      }
+    ]
+  }
+}

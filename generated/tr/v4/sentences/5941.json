@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 5941,
+  "sentence": {
+    "en": "Once you finish your homework, you can play.",
+    "tr": "Ödevini bir bitirdin mi, oynayabilirsin.",
+    "context": "Bir çocuğa oynamanın şartını söyle: ödev bitince bu izin açılır.",
+    "sourceWord": "once",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Once you finish your homework,",
+        "tr": "Ödevini bir bitirdin mi",
+        "context": "Oyuna izin verilmeden önce ödevin bitmesi gerektiğini belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Once, 'bir … bitirdin mi, bitirince' demektir. İş ileride olacak olsa da once'tan sonra will gelmez; fiil yalın kalır: finish."
+        },
+        "wordMeanings": [
+          {
+            "term": "Once",
+            "description": "bir … -dın mı, -ınca; bir şey olur olmaz."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne söylenir, Türkçede fiilin ekinden anlaşılır."
+          },
+          {
+            "term": "finish",
+            "description": "bitirmek."
+          },
+          {
+            "term": "your",
+            "description": "senin; ödevin sana ait olduğunu gösterir."
+          },
+          {
+            "term": "homework",
+            "description": "ev ödevi."
+          }
+        ]
+      },
+      {
+        "sentence": "you can play.",
+        "tr": "oynayabilirsin",
+        "context": "Ödev bittikten sonra oynamaya izin verildiğini söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can burada izin verir: '-ebilirsin'. can'dan sonra gelen fiil (play) yalın kalır, ek almaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne söylenmek zorunda."
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek; burada izin verildiğini gösterir."
+          },
+          {
+            "term": "play",
+            "description": "oynamak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Once you finish your homework, you can play.",
+        "tr": "Ödevini bir bitirdin mi, oynayabilirsin.",
+        "context": "Bir çocuğa oynamanın şartını söyle: ödev bitince bu izin açılır."
+      },
+      {
+        "id": 2,
+        "en": "Once he found the right key, the rest of us could get inside.",
+        "tr": "O doğru anahtarı bulunca geri kalanımız içeri girebildik.",
+        "context": "Bir erkekten söz ediyorsun; sen de içeri girmeyi bekleyenlerdendin."
+      },
+      {
+        "id": 3,
+        "en": "Once the paint is dry, the frame can be moved.",
+        "tr": "Boya kuruyunca çerçeve taşınabilir.",
+        "context": "Boyanmış bir çerçevenin ne zaman taşınabileceğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The system saves each entry once it is complete.",
+        "tr": "Sistem her girdiyi tamamlandığı anda kaydeder.",
+        "context": "Bir programın bilgileri nasıl kaydettiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Once the doors opened, the audience entered.",
+        "tr": "Kapılar açılınca seyirciler içeri girdi.",
+        "context": "Seyircilerin içeri girdiği anı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The bread will rise once the yeast becomes active.",
+        "tr": "Maya çalışmaya başlayınca ekmek kabaracak.",
+        "context": "Ekmek yaparken hamurun ne zaman kabaracağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Once the agreement is signed, the work can begin.",
+        "tr": "Anlaşma imzalanınca iş başlayabilir.",
+        "context": "İşin başlaması için gereken adımı söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The flowers faded once the hot weather began.",
+        "tr": "Sıcaklar başlayınca çiçekler soldu.",
+        "context": "Sıcak havanın çiçeklere etkisini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Once the files are available, the team will review them.",
+        "tr": "Dosyalar erişime açılınca ekip onları inceleyecek.",
+        "context": "Bir ekibin yapacağı işi anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The puzzle became easier once the pattern was clear.",
+        "tr": "Desen netleşince bulmaca kolaylaştı.",
+        "context": "Bir bulmacayı çözerken yaşananı anlatıyorsun."
+      }
+    ]
+  }
+}

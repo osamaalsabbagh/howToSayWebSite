@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That is funny! I used to be an actor before switching careers.",
+    "tr": "Ne komik! Meslek değiştirmeden önce oyuncuydum.",
+    "context": "Bir adam olarak karşındakinin az önce söylediği tesadüfe gülüyor ve eskiden oyunculuk yaptığını, artık yapmadığını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is funny!",
+        "tr": "Ne komik!",
+        "context": "Karşındakinin az önce söylediği şeyin tuhaf bir tesadüf olduğunu fark edip gülüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir tepkiyi anlattığı için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "bu, şu; az önce söyleneni gösterir"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "funny",
+            "description": "komik, tuhaf"
+          }
+        ]
+      },
+      {
+        "sentence": "I used to be an actor before switching careers.",
+        "tr": "Meslek değiştirmeden önce oyuncuydum.",
+        "context": "Bir adam olarak eskiden yaptığın ama artık yapmadığın işi anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "used to, geçmişte doğru olup artık doğru olmayan bir durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "used",
+            "description": "eskiden ... -di; geçmişteki bir durumu kurar"
+          },
+          {
+            "term": "to",
+            "description": "used to kalıbının parçası"
+          },
+          {
+            "term": "be",
+            "description": "olmak"
+          },
+          {
+            "term": "an",
+            "description": "bir"
+          },
+          {
+            "term": "actor",
+            "description": "oyuncu, aktör"
+          },
+          {
+            "term": "before",
+            "description": "önce"
+          },
+          {
+            "term": "switching",
+            "description": "değiştirmek"
+          },
+          {
+            "term": "careers",
+            "description": "meslekler, kariyer"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is funny! I used to be a teacher before switching careers.",
+        "tr": "Ne komik! Meslek değiştirmeden önce öğretmendim.",
+        "context": "Karşındakinin az önce söylediğine gülüyor, eskiden başka bir meslekte çalıştığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That is funny! I used to be a waiter before switching careers.",
+        "tr": "Ne komik! Meslek değiştirmeden önce garsondum.",
+        "context": "Karşındakinin az önce söylediğine gülüyor, eskiden bir restoranda çalıştığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "That is funny! I used to be an actress before switching careers.",
+        "tr": "Ne komik! Meslek değiştirmeden önce oyuncuydum.",
+        "context": "Bir kadın olarak karşındakinin az önce söylediğine gülüyor, eskiden oyunculuk yaptığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "That is funny! I used to work in theater before switching careers.",
+        "tr": "Ne komik! Meslek değiştirmeden önce tiyatroda çalışırdım.",
+        "context": "Karşındakinin az önce söylediğine gülüyor; belli bir meslek değil, eskiden çalıştığın alanı söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "That is funny! I used to be an actor before becoming a manager.",
+        "tr": "Ne komik! Yönetici olmadan önce oyuncuydum.",
+        "context": "Bir adam olarak karşındakinin az önce söylediğine gülüyor, şimdiki işinin adını da söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "That is funny! I used to be an actor before I entered business.",
+        "tr": "Ne komik! İş dünyasına girmeden önce oyuncuydum.",
+        "context": "Bir adam olarak karşındakinin az önce söylediğine gülüyor; oyunculuğu bıraktıktan sonra iş hayatına geçtiğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That is funny! My brother used to be an actor before switching careers.",
+        "tr": "Ne komik! Erkek kardeşim meslek değiştirmeden önce oyuncuydu.",
+        "context": "Karşındakinin az önce söylediğine gülüyor; kendinden değil, erkek kardeşinden söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "That is funny! I used to be an actor before changing jobs.",
+        "tr": "Ne komik! İş değiştirmeden önce oyuncuydum.",
+        "context": "Bir adam olarak karşındakinin az önce söylediğine gülüyor, iş değişikliğini basitçe söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "That is funny! I used to be an actor before studying software.",
+        "tr": "Ne komik! Yazılım okumadan önce oyuncuydum.",
+        "context": "Bir adam olarak karşındakinin az önce söylediğine gülüyor, eski işini sonra okuduğun bölüme bağlıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "That is funny! I used to be an actor before moving into technology.",
+        "tr": "Ne komik! Teknoloji alanına geçmeden önce oyuncuydum.",
+        "context": "Bir adam olarak karşındakinin az önce söylediğine gülüyor; sanattan teknik bir alana geçtiğini anlatıyorsun."
+      }
+    ]
+  }
+}

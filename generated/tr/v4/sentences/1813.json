@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 1813,
+  "sentence": {
+    "en": "There are one hundred students in the school.",
+    "tr": "Okulda yüz öğrenci var.",
+    "context": "Sözünü ettiğiniz okulun binasında kaç öğrenci olduğunu söyle.",
+    "sourceWord": "hundred",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There are one hundred students in the school.",
+        "tr": "Okulda yüz öğrenci var.",
+        "context": "Bir okulda kaç öğrenci bulunduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bir yerde bir şeylerin var olduğunu söylemek için There are kullanılır; birden fazla şey olduğu için is değil are gelir. İngilizcede yer bilgisi (in the school) sonda durur."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "are ile birlikte bir şeylerin var olduğunu söyler; tek başına çevrilmez."
+          },
+          {
+            "term": "are",
+            "description": "var; birden çok şey için kullanılır."
+          },
+          {
+            "term": "one",
+            "description": "bir; hundred ile 'yüz' sayısını kurar."
+          },
+          {
+            "term": "hundred",
+            "description": "yüz."
+          },
+          {
+            "term": "students",
+            "description": "öğrenciler; Türkçede sayıdan sonra çoğul eki gelmez ama İngilizcede -s alır."
+          },
+          {
+            "term": "in",
+            "description": "-de; bir yerin içinde olmayı gösterir."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir yeri gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "school",
+            "description": "okul."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are fifty people in the room.",
+        "tr": "Odada elli kişi var.",
+        "context": "Bir odada kaç kişi bulunduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There are one hundred books on the shelf.",
+        "tr": "Rafta yüz kitap var.",
+        "context": "Raftaki kitapların sayısını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There are many students in the class.",
+        "tr": "Sınıfta çok öğrenci var.",
+        "context": "Bir sınıfın kalabalık olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There are ten teachers in the school.",
+        "tr": "Okulda on öğretmen var.",
+        "context": "Bir okulda çalışan öğretmen sayısını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "There is one student outside.",
+        "tr": "Dışarıda bir öğrenci var.",
+        "context": "Dışarıda yalnızca tek bir öğrencinin bulunduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There are one hundred chairs in the hall.",
+        "tr": "Salonda yüz sandalye var.",
+        "context": "Bir salonun nasıl hazırlandığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "There are many children in the park.",
+        "tr": "Parkta çok çocuk var.",
+        "context": "Parkın kalabalık olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "There are students in the library.",
+        "tr": "Kütüphanede öğrenciler var.",
+        "context": "Kütüphanede birilerinin bulunduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "There are one hundred names on the list.",
+        "tr": "Listede yüz isim var.",
+        "context": "Bir listedeki isimlerin sayısını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There are people at the door.",
+        "tr": "Kapıda insanlar var.",
+        "context": "Kapıya birilerinin geldiğini haber veriyorsun."
+      }
+    ]
+  }
+}

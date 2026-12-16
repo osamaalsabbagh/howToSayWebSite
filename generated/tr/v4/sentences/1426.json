@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1426,
+  "sentence": {
+    "en": "Our math class starts at nine o'clock.",
+    "tr": "Matematik dersimiz saat dokuzda başlıyor.",
+    "context": "Okul programınızdaki bir dersin her zamanki başlama saatini söyle.",
+    "sourceWord": "class",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Our math class starts at nine o'clock.",
+        "tr": "Matematik dersimiz saat dokuzda başlıyor.",
+        "context": "Okul programındaki bir dersin her zamanki başlama saatini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "starts burada programdaki sabit bir saati anlatır; bu yüzden yalın hâl kullanılır ve tek bir şey için fiile -s eklenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Our",
+            "description": "bizim; dersin bize ait olduğunu gösterir. Türkçede -imiz eki karşılar."
+          },
+          {
+            "term": "math",
+            "description": "matematik."
+          },
+          {
+            "term": "class",
+            "description": "ders."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor; tek bir şey için -s eki alır."
+          },
+          {
+            "term": "at",
+            "description": "-de; belli bir saatle kullanılır."
+          },
+          {
+            "term": "nine",
+            "description": "dokuz."
+          },
+          {
+            "term": "o'clock",
+            "description": "tam saati gösterir; Türkçede saat dokuzda derken saat kelimesi karşılar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Our English class starts at eight o'clock.",
+        "tr": "İngilizce dersimiz saat sekizde başlıyor.",
+        "context": "Okul programındaki bir dersin saatini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Our class moves to the science room after the morning break.",
+        "tr": "Sabah teneffüsünden sonra sınıfımız fen dersliğine geçiyor.",
+        "context": "Okul programına göre sınıfının nereye geçtiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "School starts at seven o'clock.",
+        "tr": "Okul saat yedide başlıyor.",
+        "context": "Okulun sabit başlama saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My math class starts after lunch.",
+        "tr": "Matematik dersim öğle yemeğinden sonra başlıyor.",
+        "context": "Kendi ders programını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Our class ends at ten o'clock.",
+        "tr": "Dersimiz saat onda bitiyor.",
+        "context": "Dersin bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The lesson starts in five minutes.",
+        "tr": "Ders beş dakika sonra başlıyor.",
+        "context": "Dersin başlamak üzere olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Our science class starts at noon.",
+        "tr": "Fen dersimiz öğlen başlıyor.",
+        "context": "Okul programındaki başka bir dersin saatini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The movie starts at nine o'clock.",
+        "tr": "Film saat dokuzda başlıyor.",
+        "context": "Bir gösterimin saatini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The bus leaves at nine o'clock.",
+        "tr": "Otobüs saat dokuzda kalkıyor.",
+        "context": "Otobüsün programdaki hareket saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Our first class starts early.",
+        "tr": "İlk dersimiz erken başlıyor.",
+        "context": "Okul gününün nasıl başladığını anlatıyorsun."
+      }
+    ]
+  }
+}

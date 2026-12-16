@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 64,
+  "sentence": {
+    "en": "I need to go home.",
+    "tr": "Eve gitmem lazım.",
+    "context": "Çok yoruldun; dinlenmek için eve gitmeye ihtiyaç duyduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need",
+        "tr": "lazım",
+        "context": "İhtiyacın olan şeyi söylemeye başlarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "need şu anki bir ihtiyacı anlatır ve yalın hâliyle gelir. Türkçede 'lazım' en sona gelir, İngilizcede need öznenin hemen arkasından gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "need",
+            "description": "ihtiyacı olmak, lazım olmak."
+          }
+        ]
+      },
+      {
+        "sentence": "to go home",
+        "tr": "Eve gitmem",
+        "context": "Neye ihtiyacın olduğunu, yani eve gitmeyi açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "need'den sonra yapılacak iş to ile fiille söylenir. home'dan önce to gelmez: go home, eve gitmek."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; ihtiyacı yapılacak işe bağlar, Türkçedeki '-mek' eki gibi."
+          },
+          {
+            "term": "go",
+            "description": "gitmek."
+          },
+          {
+            "term": "home",
+            "description": "ev; go ile birlikte 'eve' anlamı verir ve önüne to almaz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need to leave now.",
+        "tr": "Şimdi çıkmam lazım.",
+        "context": "Bir randevuya yetişeceksin."
+      },
+      {
+        "id": 2,
+        "en": "She needs to go home early.",
+        "tr": "Eve erken gitmesi lazım.",
+        "context": "Bir kadından söz ediyorsun; çocuğu evde yalnız."
+      },
+      {
+        "id": 3,
+        "en": "I need to rest at home.",
+        "tr": "Evde dinlenmem lazım.",
+        "context": "Hastasın ve çok yorgunsun."
+      },
+      {
+        "id": 4,
+        "en": "He needs to go to work.",
+        "tr": "İşe gitmesi lazım.",
+        "context": "Bir erkekten söz ediyorsun; mesaisi başlıyor."
+      },
+      {
+        "id": 5,
+        "en": "We need to return home.",
+        "tr": "Eve dönmemiz lazım.",
+        "context": "Ailenle misafirliktesiniz ve vakit geç oldu."
+      },
+      {
+        "id": 6,
+        "en": "I need to get home before dinner.",
+        "tr": "Akşam yemeğinden önce eve varmam lazım.",
+        "context": "Evde seni bekleyen bir aile yemeği var."
+      },
+      {
+        "id": 7,
+        "en": "They need to go home after school.",
+        "tr": "Okuldan sonra eve gitmeleri lazım.",
+        "context": "Öğrencilerin dışarıda oyalanmamasını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My father needs to go home now.",
+        "tr": "Babamın şimdi eve gitmesi lazım.",
+        "context": "Baban yorgun ve dinlenmeye ihtiyacı var."
+      },
+      {
+        "id": 9,
+        "en": "I need to go back home.",
+        "tr": "Eve geri dönmem lazım.",
+        "context": "Telefonunu evde unuttuğunu fark ettin."
+      },
+      {
+        "id": 10,
+        "en": "The child needs to go home.",
+        "tr": "Çocuğun eve gitmesi lazım.",
+        "context": "Çocuk parkta yorgunluktan esniyor."
+      }
+    ]
+  }
+}

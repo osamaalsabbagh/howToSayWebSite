@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 1608,
+  "sentence": {
+    "en": "My birthday is in February.",
+    "tr": "Doğum günüm şubatta.",
+    "context": "Doğum gününün hangi ayda olduğunu söyle.",
+    "sourceWord": "February",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My birthday is in February.",
+        "tr": "Doğum günüm şubatta.",
+        "context": "Doğum gününün hangi ayda olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her yıl aynı ayda olan bir tarihi anlattığı için is kullanılır. Aylardan önce in gelir; İngilizcede ay adları büyük harfle başlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "birthday",
+            "description": "doğum günü."
+          },
+          {
+            "term": "is",
+            "description": "-dır/-dir; Türkçede söylenmez ama İngilizcede gereklidir."
+          },
+          {
+            "term": "in",
+            "description": "-da/-de; aylarla kullanılır."
+          },
+          {
+            "term": "February",
+            "description": "şubat; yılın ikinci ayı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My birthday is in March.",
+        "tr": "Doğum günüm martta.",
+        "context": "Doğum gününün ayını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Her birthday is in February.",
+        "tr": "Onun doğum günü şubatta.",
+        "context": "Bir kadının doğum gününden söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The party is in February.",
+        "tr": "Parti şubatta.",
+        "context": "Bir etkinliğin ne zaman olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "February is a short month.",
+        "tr": "Şubat kısa bir ay.",
+        "context": "Bir ayı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My birthday is next week.",
+        "tr": "Doğum günüm gelecek hafta.",
+        "context": "Yaklaşan bir günden söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "His birthday is on Monday.",
+        "tr": "Onun doğum günü pazartesi.",
+        "context": "Bir erkeğin doğum gününün hangi gün olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We celebrate my birthday every year.",
+        "tr": "Her yıl doğum günümü kutlarız.",
+        "context": "Yıllık bir alışkanlığınızı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My sister was born in February.",
+        "tr": "Kız kardeşim şubatta doğdu.",
+        "context": "Kardeşinin doğduğu ayı söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I like February because of my birthday.",
+        "tr": "Doğum günüm olduğu için şubatı severim.",
+        "context": "Bir ayı neden sevdiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The birthday dinner is in February.",
+        "tr": "Doğum günü yemeği şubatta.",
+        "context": "Bir kutlamanın ayını söylüyorsun."
+      }
+    ]
+  }
+}

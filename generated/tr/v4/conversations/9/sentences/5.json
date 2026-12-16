@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Please give me two kilos of the red apples.",
+    "tr": "Lütfen bana kırmızı elmalardan iki kilo verin.",
+    "context": "Bir müşterisin; erkek satıcıdan istediğin elmanın türünü ve miktarını kibarca söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please give me two kilos of the red apples.",
+        "tr": "Lütfen bana kırmızı elmalardan iki kilo verin.",
+        "context": "Satıcıdan, önündeki elmalar arasından belli bir türü ve miktarı kibarca istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "please ile kurulan doğrudan ve kibar bir istektir; ayrı bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar"
+          },
+          {
+            "term": "give",
+            "description": "vermek"
+          },
+          {
+            "term": "me",
+            "description": "bana; elmaları alacak konuşanı gösterir"
+          },
+          {
+            "term": "two",
+            "description": "iki"
+          },
+          {
+            "term": "kilos",
+            "description": "kilo, kilogram"
+          },
+          {
+            "term": "of",
+            "description": "miktarı istenen şeye bağlar"
+          },
+          {
+            "term": "the",
+            "description": "belli bir elma türünü gösterir"
+          },
+          {
+            "term": "red",
+            "description": "kırmızı"
+          },
+          {
+            "term": "apples",
+            "description": "elmalar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please give me one kilo of green apples.",
+        "tr": "Lütfen bana bir kilo yeşil elma verin.",
+        "context": "Satıcıdan belli bir miktar ve türü kibarca istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please give me two kilos of oranges.",
+        "tr": "Lütfen bana iki kilo portakal verin.",
+        "context": "Satıcıdan başka bir meyveyi kibarca istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Give me three kilos of apples, please.",
+        "tr": "Bana üç kilo elma verin, lütfen.",
+        "context": "Satıcıdan isteğini söyleyip kibarlığı en sona ekliyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please give me the fresh apples.",
+        "tr": "Lütfen bana taze elmaları verin.",
+        "context": "Satıcıdan özellikle taze olanları istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please give me half a kilo of grapes.",
+        "tr": "Lütfen bana yarım kilo üzüm verin.",
+        "context": "Satıcıdan az bir miktar istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please give me two bags of apples.",
+        "tr": "Lütfen bana iki poşet elma verin.",
+        "context": "Satıcıdan miktarı ağırlık yerine poşet olarak istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please give me some red apples.",
+        "tr": "Lütfen bana biraz kırmızı elma verin.",
+        "context": "Satıcıdan miktarını tam söylemeden istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please give me two kilos for my family.",
+        "tr": "Lütfen ailem için bana iki kilo verin.",
+        "context": "Satıcıya miktarı neden istediğini de söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please give me the apples from that farm.",
+        "tr": "Lütfen bana o çiftlikten gelen elmaları verin.",
+        "context": "Satıcıdan elmaları geldikleri yere göre seçerek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please give me two kilos today.",
+        "tr": "Lütfen bugün bana iki kilo verin.",
+        "context": "Ürünün adını tekrar etmeden miktarı istiyorsun."
+      }
+    ]
+  }
+}

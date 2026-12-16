@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2540,
+  "sentence": {
+    "en": "He sat in the second seat.",
+    "tr": "İkinci koltuğa oturdu.",
+    "context": "Bir erkeğin sıradaki koltuklardan hangisine oturduğunu söyle.",
+    "sourceWord": "second1 (next after the first)",
+    "sourcePos": "det./number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He sat in the second seat.",
+        "tr": "İkinci koltuğa oturdu.",
+        "context": "Bir erkeğin sıradaki koltuklardan hangisine oturduğunu anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Oturma işi geçmişte olup bitti; sit fiilinin geçmiş hâli sat'tir ve -ed almaz. Türkçede 'koltuğa oturdu' denir, İngilizcede ise in the seat (koltuğun içine) denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o; bir erkek için kullanılır."
+          },
+          {
+            "term": "sat",
+            "description": "oturdu; sit fiilinin geçmiş hâli."
+          },
+          {
+            "term": "in",
+            "description": "-e/-a; koltukla birlikte kullanılır (sit in the seat: koltuğa oturmak)."
+          },
+          {
+            "term": "the",
+            "description": "sıra bildiren kelimelerden önce gelir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "second",
+            "description": "ikinci."
+          },
+          {
+            "term": "seat",
+            "description": "koltuk, oturacak yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He sat in the second seat.",
+        "tr": "İkinci koltuğa oturdu.",
+        "context": "Bir erkeğin nereye oturduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She sat in the first seat.",
+        "tr": "Birinci koltuğa oturdu.",
+        "context": "Bir kadının nereye oturduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He sat in the back seat.",
+        "tr": "Arka koltuğa oturdu.",
+        "context": "Bir erkeğin araçta nereye oturduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did he sit in the second seat?",
+        "tr": "İkinci koltuğa oturdu mu?",
+        "context": "Bir erkeğin nereye oturduğunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He did not sit in the second seat.",
+        "tr": "İkinci koltuğa oturmadı.",
+        "context": "Bir erkeğin oturduğu yer hakkındaki yanlış bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The second seat was empty.",
+        "tr": "İkinci koltuk boştu.",
+        "context": "Bir koltuğun durumunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please take the second seat.",
+        "tr": "Lütfen ikinci koltuğa oturun.",
+        "context": "Tanımadığın birine kibarca yer gösteriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He sat in seat number two.",
+        "tr": "İki numaralı koltuğa oturdu.",
+        "context": "Bir erkeğin koltuk numarasını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The child sat next to him.",
+        "tr": "Çocuk onun yanına oturdu.",
+        "context": "Bir erkeğin yanına kimin oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The second seat is near the window.",
+        "tr": "İkinci koltuk pencereye yakın.",
+        "context": "Bir koltuğun yerini anlatıyorsun."
+      }
+    ]
+  }
+}

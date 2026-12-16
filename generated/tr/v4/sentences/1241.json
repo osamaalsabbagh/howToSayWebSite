@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1241,
+  "sentence": {
+    "en": "I have a question I would like to ask you.",
+    "tr": "Size sormak istediğim bir soru var.",
+    "context": "Tanımadığın birine ya da bir büyüğüne, isteğini çok kibar ve resmi bir dille belirterek bir soru soracağını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a question",
+        "tr": "bir soru var",
+        "context": "Bir şey sormadan önce konuyu kibarca açmak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Türkçede 'bir sorum var' derken İngilizcede I have (sahibim) kullanılır. Özne I her zaman söylenir ve fiil (have) nesneden (a question) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede ayrı söylenmez ama İngilizcede gerekir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamındadır."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir soruyu gösterir."
+          },
+          {
+            "term": "question",
+            "description": "soru."
+          }
+        ]
+      },
+      {
+        "sentence": "I would like to ask you",
+        "tr": "Size sormak istediğim",
+        "context": "Sorunun karşındaki kişiye kibarca sorulacağını açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like, want'ın daha kibar ve resmi hâlidir; tanımadığın biriyle ya da bir büyüğünle konuşurken kullanılır. Bu bölüm question kelimesini açıklar ve araya başka bir kelime konmadan eklenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; yine konuşan kişi."
+          },
+          {
+            "term": "would",
+            "description": "isteği kibar ve resmi yapar; like ile birlikte 'isterim' demektir."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would like = kibarca isterim."
+          },
+          {
+            "term": "to",
+            "description": "fiilin önüne gelir; Türkçedeki '-mak/-mek' gibi."
+          },
+          {
+            "term": "ask",
+            "description": "sormak."
+          },
+          {
+            "term": "you",
+            "description": "size; kibarca hitap edilen kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a question I would like to ask you.",
+        "tr": "Size sormak istediğim bir soru var.",
+        "context": "Bir görevliye resmi bir dille soru soracağını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have something I would like to ask you.",
+        "tr": "Size sormak istediğim bir şey var.",
+        "context": "Tanımadığın birine kibarca hassas bir şey soracaksın."
+      },
+      {
+        "id": 3,
+        "en": "I would like to ask you a question.",
+        "tr": "Size bir soru sormak isterim.",
+        "context": "Bir yetkiliye çok kibarca soru soracağını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have a question I would like to discuss.",
+        "tr": "Konuşmak istediğim bir soru var.",
+        "context": "Bir toplantıda açıklanması gereken bir konuyu kibarca açıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have a question about your service.",
+        "tr": "Hizmetiniz hakkında bir sorum var.",
+        "context": "Bir şirketin müşteri hizmetlerini arıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I would like to ask about the price.",
+        "tr": "Fiyatı sormak isterim.",
+        "context": "Bir mağazada görevliye kibarca fiyat soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I would like to ask about the schedule.",
+        "tr": "Programı sormak isterim.",
+        "context": "Danışma masasında saatleri kibarca öğrenmek istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have a question about this appointment.",
+        "tr": "Bu randevu hakkında bir sorum var.",
+        "context": "Aldığın bir randevunun ayrıntılarını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have a question I would like to send by email.",
+        "tr": "E-postayla göndermek istediğim bir soru var.",
+        "context": "Sorunu kibarca yazılı olarak iletmek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I would like to ask you about the reservation.",
+        "tr": "Size rezervasyonu sormak isterim.",
+        "context": "Otel görevlisine rezervasyonunu kibarca soruyorsun."
+      }
+    ]
+  }
+}

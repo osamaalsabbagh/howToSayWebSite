@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3001,
+  "sentence": {
+    "en": "You can use my phone to call your mother.",
+    "ar": "أنت تستطيع أن تستخدم هاتفي للاتصال بوالدتك.",
+    "context": "تعرض على شخص أن يستعمل جهازك ليكلم والدته، وتذكرها باللفظ العام المعتاد لا بلفظ التدليل المنزلي.",
+    "sourceWord": "use",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "2": "yooz"
+      },
+      "en-GB": {
+        "2": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You can use my phone to call your mother.",
+        "ar": "أنت تستطيع أن تستخدم هاتفي للاتصال بوالدتك.",
+        "context": "تعرض على شخص أن يستعمل جهازك ليكلم والدته، وتذكرها باللفظ العام المعتاد لا بلفظ التدليل المنزلي.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "تركيب بفعل مساعد، فلا زمن مستقل له."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "أنت"
+          },
+          {
+            "term": "can",
+            "description": "تستطيع"
+          },
+          {
+            "term": "use",
+            "description": "تستخدم"
+          },
+          {
+            "term": "my",
+            "description": "ضمير ملكية للمتكلم"
+          },
+          {
+            "term": "phone",
+            "description": "هاتف"
+          },
+          {
+            "term": "to",
+            "description": "لـ"
+          },
+          {
+            "term": "call",
+            "description": "تتصل بـ"
+          },
+          {
+            "term": "your",
+            "description": "ضمير ملكية للمخاطب"
+          },
+          {
+            "term": "mother",
+            "description": "والدة؛ الأم بلفظ عام غير تدليلي"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You can use my phone to call your mother.",
+        "ar": "أنت تستطيع أن تستخدم هاتفي للاتصال بوالدتك.",
+        "context": "تعرض على شخص أن يستعمل جهازك ليكلم والدته، وتذكرها باللفظ العام المعتاد لا بلفظ التدليل المنزلي."
+      },
+      {
+        "id": 2,
+        "en": "She will use it later.",
+        "ar": "ستستخدمه لاحقا.",
+        "context": "تستخدم الجملة مع امرأة أو فتاة."
+      },
+      {
+        "id": 3,
+        "en": "I will use this tool later.",
+        "ar": "سأستخدم هذه الأداة لاحقا.",
+        "context": "توضح الشيء المقصود بدلا من الضمير it."
+      },
+      {
+        "id": 4,
+        "en": "I will not use it later.",
+        "ar": "لن أستخدمه لاحقا.",
+        "context": "تنفي نية الاستعمال في المستقبل."
+      },
+      {
+        "id": 5,
+        "en": "Will you use it later?",
+        "ar": "هل ستستخدمه لاحقا؟",
+        "context": "تسأل شخصا عن نيته."
+      },
+      {
+        "id": 6,
+        "en": "I use it every day.",
+        "ar": "أستخدمه كل يوم.",
+        "context": "تحول الفعل إلى عادة."
+      },
+      {
+        "id": 7,
+        "en": "I used it yesterday.",
+        "ar": "استخدمته أمس.",
+        "context": "تنقل الفعل إلى الماضي."
+      },
+      {
+        "id": 8,
+        "en": "I will use it later today.",
+        "ar": "سأستخدمه في وقت لاحق اليوم.",
+        "context": "تحدد وقتا أقرب للاستعمال."
+      },
+      {
+        "id": 9,
+        "en": "I will use it later because I am busy now.",
+        "ar": "سأستخدمه لاحقا لأنني مشغول الآن.",
+        "context": "توضح سبب التأجيل."
+      },
+      {
+        "id": 10,
+        "en": "If I need it, I will use it later.",
+        "ar": "إذا احتجت إليه، فسأستخدمه لاحقا.",
+        "context": "تربط الاستعمال المستقبلي بشرط."
+      }
+    ]
+  }
+}

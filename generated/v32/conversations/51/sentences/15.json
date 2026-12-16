@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "What did you make? Something simple, right? Maybe salad? Or air?",
+    "ar": "ماذا أعددتِ؟ شيء بسيط، صحيح؟ ربما سلطة؟ أو هواء؟",
+    "context": "الزوج يمزح بأنه يتمنى أن يكون الطعام خفيفًا للغاية، أو حتى أن يكون مجرد هواء، وهو أسلوب طريف لوصف وجبة خفيفة جدًا"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What did you make?",
+        "ar": "ماذا أعددت؟",
+        "context": "يسأل عن نوع الطعام الذي صنعته.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم did make للسؤال عن فعل إعداد حدث قبل الكلام."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ماذا"
+          },
+          {
+            "term": "did",
+            "description": "أداة سؤال أو تأكيد في الماضي"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "make",
+            "description": "تعد أو تصنع"
+          }
+        ]
+      },
+      {
+        "sentence": "Something simple, right?",
+        "ar": "شيء بسيط، صحيح؟",
+        "context": "يتمنى أن يكون الطعام خفيفًا. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "سؤال مختصر محذوف منه الفعل ولا يحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Something",
+            "description": "شيء"
+          },
+          {
+            "term": "simple",
+            "description": "بسيط"
+          },
+          {
+            "term": "right",
+            "description": "صحيح"
+          }
+        ]
+      },
+      {
+        "sentence": "Maybe salad?",
+        "ar": "ربما سلطة؟",
+        "context": "يقترح طعامًا خفيفًا. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة احتمال قصيرة بلا فعل مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Maybe",
+            "description": "ربما"
+          },
+          {
+            "term": "salad",
+            "description": "سلطة"
+          }
+        ]
+      },
+      {
+        "sentence": "Or air?",
+        "ar": "أو هواء؟",
+        "context": "مبالغة فكاهية في طلب الخفة.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة مزاح قصيرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Or",
+            "description": "أو"
+          },
+          {
+            "term": "air",
+            "description": "هواء"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What did you cook? Something light, right? Maybe soup? Or air?",
+        "ar": "ماذا طبخت؟ شيء خفيف، صحيح؟ ربما حساء؟ أو هواء؟",
+        "context": "تقال مازحًا عند تمني طعام خفيف جدًا."
+      },
+      {
+        "id": 2,
+        "en": "What did you buy? Something cheap, right?",
+        "ar": "ماذا اشتريت؟ شيء رخيص، صحيح؟",
+        "context": "صديقك يعود من السوق بكيس صغير، فتسأله مازحًا."
+      },
+      {
+        "id": 3,
+        "en": "What did you make for lunch?",
+        "ar": "ماذا أعددت للغداء؟",
+        "context": "تتصل بأخيك الذي يطبخ في البيت اليوم."
+      },
+      {
+        "id": 4,
+        "en": "Something simple, right? Maybe pasta?",
+        "ar": "شيء بسيط، صحيح؟ ربما معكرونة؟",
+        "context": "تخمن ما طبخه صديقك على العشاء."
+      },
+      {
+        "id": 5,
+        "en": "Maybe tea? Or coffee?",
+        "ar": "ربما شاي؟ أو قهوة؟",
+        "context": "تعرض على ضيفك مشروبًا وتقترح عليه خيارين."
+      },
+      {
+        "id": 6,
+        "en": "What did you make? It smells great.",
+        "ar": "ماذا أعددت؟ رائحته رائعة.",
+        "context": "تدخل البيت فتشم رائحة الطبخ الذي أعده أخوك."
+      },
+      {
+        "id": 7,
+        "en": "Something quick, right? We are late.",
+        "ar": "شيء سريع، صحيح؟ نحن متأخرون.",
+        "context": "تتحدث مع صديقك عن الطعام قبل الذهاب إلى المباراة."
+      },
+      {
+        "id": 8,
+        "en": "What did he make? Maybe a chair?",
+        "ar": "ماذا صنع هو؟ ربما كرسيًا؟",
+        "context": "أخوك النجار يعمل في الورشة منذ الصباح، فتخمن ما صنعه."
+      },
+      {
+        "id": 9,
+        "en": "Maybe chicken? Or fish?",
+        "ar": "ربما دجاج؟ أو سمك؟",
+        "context": "تخمن نوع الطعام الذي أعده أبوك للعشاء."
+      },
+      {
+        "id": 10,
+        "en": "What did you write? Something short, right?",
+        "ar": "ماذا كتبت؟ شيء قصير، صحيح؟",
+        "context": "صديقك أنهى للتو رسالة إلى مديره، فتسأله عنها."
+      }
+    ]
+  }
+}

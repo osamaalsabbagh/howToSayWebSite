@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is not fair. I just cannot leave right now, the project depends on me.",
+    "tr": "Bu adil değil. Sadece şu an çıkamam, proje bana bağlı.",
+    "context": "Eşine kendini savunuyor ve işi hemen bırakmanın neden zor olduğunu açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is not fair",
+        "tr": "Bu adil değil.",
+        "context": "Az önce söylenen bir suçlamaya itiraz ediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is not durumla ilgili şu anki bir değerlendirmeyi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "bu, o söz"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "not",
+            "description": "değil"
+          },
+          {
+            "term": "fair",
+            "description": "adil, hakkaniyetli"
+          }
+        ]
+      },
+      {
+        "sentence": "I just cannot leave right now",
+        "tr": "Sadece şu an çıkamam.",
+        "context": "Hemen işten ayrılamayacağını açıklıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "cannot leave olumsuz bir yapabilme kalıbıdır; right now onu şu ana bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "just",
+            "description": "sadece, basitçe"
+          },
+          {
+            "term": "cannot",
+            "description": "-amam, yapamam"
+          },
+          {
+            "term": "leave",
+            "description": "ayrılmak, çıkmak"
+          },
+          {
+            "term": "right",
+            "description": "tam; \"şu an\" ifadesinde"
+          },
+          {
+            "term": "now",
+            "description": "şimdi, şu an"
+          }
+        ]
+      },
+      {
+        "sentence": "the project depends on me",
+        "tr": "Proje bana bağlı.",
+        "context": "İşte kalman için bir sebep söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "depends konuşanın sorumluluğu hakkında şu anki bir gerçeği anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "bilinen şeyi belirtir"
+          },
+          {
+            "term": "project",
+            "description": "proje"
+          },
+          {
+            "term": "depends",
+            "description": "bağlı olmak"
+          },
+          {
+            "term": "on",
+            "description": "-e (bağlı)"
+          },
+          {
+            "term": "me",
+            "description": "bana, beni"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is not fair to me",
+        "tr": "Bana karşı adil değil.",
+        "context": "Eşinin az önce söylediği isteğe itiraz ediyorsun; sana yapılan muamele adil değil."
+      },
+      {
+        "id": 2,
+        "en": "I cannot leave right now",
+        "tr": "Şu an çıkamam.",
+        "context": "Hemen ayrılmana engel bir durum var."
+      },
+      {
+        "id": 3,
+        "en": "The team depends on me",
+        "tr": "Ekip bana bağlı.",
+        "context": "Sorumluluk hissettiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I just cannot stop today",
+        "tr": "Bugün sadece duramam.",
+        "context": "İş baskısı yüzünden ara veremiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This decision is not fair",
+        "tr": "Bu karar adil değil.",
+        "context": "Bir kararı reddediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The meeting depends on your answer",
+        "tr": "Toplantı senin cevabına bağlı.",
+        "context": "Arkadaşının vereceği kararı bekliyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "She cannot come right now",
+        "tr": "O şu an gelemez.",
+        "context": "Bir kadının geçici bir engeli var."
+      },
+      {
+        "id": 8,
+        "en": "That is not true",
+        "tr": "Bu doğru değil.",
+        "context": "Az önce söylenen bir suçlamayı düzeltiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The project depends on this meeting",
+        "tr": "Proje bu toplantıya bağlı.",
+        "context": "Bir toplantının önemini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I cannot ignore my work",
+        "tr": "İşimi görmezden gelemem.",
+        "context": "İş sorumluluğunu savunuyorsun."
+      }
+    ]
+  }
+}

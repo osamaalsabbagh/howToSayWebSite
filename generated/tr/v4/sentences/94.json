@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 94,
+  "sentence": {
+    "en": "Please fill out this form.",
+    "tr": "Lütfen bu formu doldurun.",
+    "context": "Bir görevli olarak müşteriden elindeki belgeyi doldurmasını kibarca iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please fill out this form.",
+        "tr": "Lütfen bu formu doldurun.",
+        "context": "Resmî bir yerde birinden bir belgeyi doldurmasını kibarca isterken söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please ile başlayan bu cümle kibar bir istektir; İngilizcede böyle isteklerde özne söylenmez. fill out birlikte 'doldurmak' demektir ve fiil nesneden (this form) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "fill",
+            "description": "doldurmak; out ile birlikte form doldurmayı anlatır."
+          },
+          {
+            "term": "out",
+            "description": "fill ile birlikte gelen parça; formdaki boşlukları baştan sona tamamlamayı anlatır."
+          },
+          {
+            "term": "this",
+            "description": "bu; elinde ya da önünde duran şey."
+          },
+          {
+            "term": "form",
+            "description": "form; bilgi yazılacak boşlukları olan belge."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please fill out this application.",
+        "tr": "Lütfen bu başvuruyu doldurun.",
+        "context": "Bir görevli olarak müşteriden resmî bir başvuruyu tamamlamasını istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please write your name here.",
+        "tr": "Lütfen adınızı buraya yazın.",
+        "context": "Birine adını nereye yazacağını gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please fill in this box.",
+        "tr": "Lütfen bu kutucuğu doldurun.",
+        "context": "Formda boş kalan bir yeri gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please complete the form.",
+        "tr": "Lütfen formu tamamlayın.",
+        "context": "Yarım bırakılmış bir formu geri veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please sign this form.",
+        "tr": "Lütfen bu formu imzalayın.",
+        "context": "Resmî bir belgenin imzalanması gerekiyor."
+      },
+      {
+        "id": 6,
+        "en": "Please fill out the form before noon.",
+        "tr": "Lütfen formu öğleden önce doldurun.",
+        "context": "Formun teslim saatini belirtiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please add your address.",
+        "tr": "Lütfen adresinizi ekleyin.",
+        "context": "Formda bir bilgi eksik kalmış."
+      },
+      {
+        "id": 8,
+        "en": "Please answer every question.",
+        "tr": "Lütfen her soruyu cevaplayın.",
+        "context": "Formun nasıl doldurulacağını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please print your phone number.",
+        "tr": "Lütfen telefon numaranızı okunaklı yazın.",
+        "context": "Numaranın kolayca okunmasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please give the form to the clerk.",
+        "tr": "Lütfen formu memura verin.",
+        "context": "Formu doldurduktan sonra ne yapılacağını söylüyorsun."
+      }
+    ]
+  }
+}

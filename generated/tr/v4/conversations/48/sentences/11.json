@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "I did not tell you when we went because you had an exam.",
+    "tr": "Gittiğimizde sana söylemedim çünkü sınavın vardı.",
+    "context": "Arkadaşına, gösteriye gittiğinizi ondan neden sakladığını açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I did not tell you when we went",
+        "tr": "Gittiğimizde sana söylemedim",
+        "context": "O zaman ne yapmadığını açıklıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "did not tell ve went geçmişteki olaylar için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "did",
+            "description": "geçmişte olumsuz ve soru yapar"
+          },
+          {
+            "term": "not",
+            "description": "değil (olumsuz)"
+          },
+          {
+            "term": "tell",
+            "description": "söylemek"
+          },
+          {
+            "term": "you",
+            "description": "sana"
+          },
+          {
+            "term": "when",
+            "description": "-dığında"
+          },
+          {
+            "term": "we",
+            "description": "biz"
+          },
+          {
+            "term": "went",
+            "description": "gittik (geçmiş)"
+          }
+        ]
+      },
+      {
+        "sentence": "because you had an exam.",
+        "tr": "çünkü sınavın vardı.",
+        "context": "Söylememenin sebebini veriyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "had, o zaman var olan bir durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "had",
+            "description": "vardı (geçmiş)"
+          },
+          {
+            "term": "an",
+            "description": "bir"
+          },
+          {
+            "term": "exam",
+            "description": "sınav"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I did not call you when we left because you had an exam.",
+        "tr": "Çıktığımızda seni aramadım çünkü sınavın vardı.",
+        "context": "Bir arkadaşına onu neden aramadığını açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I did not wake you because you were tired.",
+        "tr": "Seni uyandırmadım çünkü yorgundun.",
+        "context": "Kardeşine, sabah onu neden uyandırmadığını açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She did not come because she had a fever.",
+        "tr": "Gelmedi çünkü ateşi vardı.",
+        "context": "Derse gelmeyen kız sınıf arkadaşının nedenini açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We did not wait for you because it was late.",
+        "tr": "Seni beklemedik çünkü geç olmuştu.",
+        "context": "Gece arkadaşınız olmadan eve döndünüz; ona nedenini açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Why did you not tell me when you left?",
+        "tr": "Çıktığında neden bana söylemedin?",
+        "context": "Arkadaşın evden sessizce çıkıp gitti; ona sitemle soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I did not buy it because it was too expensive.",
+        "tr": "Almadım çünkü çok pahalıydı.",
+        "context": "Eşine, mağazada beğendiğin montu neden almadığını açıklıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He did not tell his boss when he was sick.",
+        "tr": "Hastayken patronuna söylemedi.",
+        "context": "Hasta olduğu hâlde çalışmaya devam eden erkek iş arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I did not tell you because I wanted to surprise you.",
+        "tr": "Sana söylemedim çünkü seni şaşırtmak istedim.",
+        "context": "Annene, aldığın hediyeyi ondan neden sakladığını açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They did not go out because it was raining.",
+        "tr": "Dışarı çıkmadılar çünkü yağmur yağıyordu.",
+        "context": "Çocuklarının neden bütün gün evde kaldığını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I did not tell my mother when I failed the test.",
+        "tr": "Sınavdan kaldığımda anneme söylemedim.",
+        "context": "Arkadaşına, kötü bir notu annenden sakladığını itiraf ediyorsun."
+      }
+    ]
+  }
+}

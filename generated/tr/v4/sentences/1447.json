@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 1447,
+  "sentence": {
+    "en": "I use my computer to write reports for work.",
+    "tr": "Bilgisayarımı iş için rapor yazmakta kullanıyorum.",
+    "context": "Bilgisayarını genelde ne için kullandığını anlat.",
+    "sourceWord": "computer",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "yooz"
+      },
+      "en-GB": {
+        "1": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I use my computer",
+        "tr": "bilgisayarımı kullanıyorum",
+        "context": "Bir şeyi genelde ne için kullandığını anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "use genel bir alışkanlığı anlatır; bu yüzden yalın hâl kullanılır. İngilizcede I öznesi söylenmelidir ve fiil nesneden önce gelir: use my computer."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede ekten anlaşılır ama İngilizcede söylenir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "my",
+            "description": "benim; Türkçede -ım eki karşılar."
+          },
+          {
+            "term": "computer",
+            "description": "bilgisayar."
+          }
+        ]
+      },
+      {
+        "sentence": "to write reports for work",
+        "tr": "iş için rapor yazmakta",
+        "context": "Bilgisayarın hangi amaçla kullanıldığını söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "to ile gelen fiil bir amacı gösterir: to write, yani yazmak için. Türkçede -mek için ya da -mekte gibi eklerle söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "amaç bildirir; Türkçede -mek için."
+          },
+          {
+            "term": "write",
+            "description": "yazmak."
+          },
+          {
+            "term": "reports",
+            "description": "raporlar."
+          },
+          {
+            "term": "for",
+            "description": "için."
+          },
+          {
+            "term": "work",
+            "description": "iş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I use my phone to send emails.",
+        "tr": "Telefonumu e-posta göndermek için kullanıyorum.",
+        "context": "Bir cihazı ne için kullandığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She uses her computer for school.",
+        "tr": "Bilgisayarını okul için kullanıyor.",
+        "context": "Bir kadından söz ediyorsun; bilgisayarını ne için kullandığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He uses a laptop to write reports.",
+        "tr": "Rapor yazmak için dizüstü bilgisayar kullanıyor.",
+        "context": "Bir erkekten söz ediyorsun; işinde ne kullandığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We write reports for work every week.",
+        "tr": "Her hafta iş için rapor yazıyoruz.",
+        "context": "Başkalarıyla birlikte düzenli yaptığın bir işi anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I use my computer to study English.",
+        "tr": "Bilgisayarımı İngilizce çalışmak için kullanıyorum.",
+        "context": "Bilgisayarını ne için kullandığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They use computers in the office.",
+        "tr": "Ofiste bilgisayar kullanıyorlar.",
+        "context": "Bir grubun iş yerinde ne kullandığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She wrote a report for work yesterday.",
+        "tr": "Dün iş için bir rapor yazdı.",
+        "context": "Bir kadından söz ediyorsun; işle ilgili ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need my computer to finish the report.",
+        "tr": "Raporu bitirmek için bilgisayarıma ihtiyacım var.",
+        "context": "Bir işi bitirmek için neye ihtiyacın olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He uses his computer every day.",
+        "tr": "Bilgisayarını her gün kullanıyor.",
+        "context": "Bir erkeğin günlük alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I use this program to write reports.",
+        "tr": "Rapor yazmak için bu programı kullanıyorum.",
+        "context": "İşinde kullandığın bir programı gösteriyorsun."
+      }
+    ]
+  }
+}

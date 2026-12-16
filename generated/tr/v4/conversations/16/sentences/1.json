@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Look at all these animals! This place is amazing!",
+    "tr": "Bu hayvanların hepsine bak! Burası harika!",
+    "context": "Hayvanat bahçesine yeni girdin; babana etrafındaki birçok hayvanı gösterip çok etkilendiğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Look at all these animals!",
+        "tr": "Bu hayvanların hepsine bak!",
+        "context": "Babanın dikkatini yakınındaki birçok hayvana çekiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Look doğrudan bir emirdir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Look",
+            "description": "bak"
+          },
+          {
+            "term": "at",
+            "description": "-e (bakılan şey)"
+          },
+          {
+            "term": "all",
+            "description": "hepsi, bütün"
+          },
+          {
+            "term": "these",
+            "description": "bu, bunlar"
+          },
+          {
+            "term": "animals",
+            "description": "hayvanlar"
+          }
+        ]
+      },
+      {
+        "sentence": "This place is amazing!",
+        "tr": "Burası harika!",
+        "context": "İçinde bulunduğun yere hayranlığını anlatıyorsun; muhteşem buluyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, is yerin şu anki durumunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu"
+          },
+          {
+            "term": "place",
+            "description": "yer"
+          },
+          {
+            "term": "is",
+            "description": "şu anki durumu gösterir"
+          },
+          {
+            "term": "amazing",
+            "description": "harika, muhteşem"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Look at these birds!",
+        "tr": "Bu kuşlara bak!",
+        "context": "Yakınındaki kuşları görünce şaşırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This place is beautiful.",
+        "tr": "Burası çok güzel.",
+        "context": "Bulunduğun yeri beğendiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They have a small garden inside.",
+        "tr": "İçeride küçük bir bahçeleri var.",
+        "context": "Bir mekânın içinde olan küçük bir bahçeden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can we see the monkeys next?",
+        "tr": "Sonra maymunları görebilir miyiz?",
+        "context": "Babana sıradaki hayvan olarak maymunlara gitmeyi soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The children want to see the elephants.",
+        "tr": "Çocuklar filleri görmek istiyor.",
+        "context": "Birkaç çocuğun bir bölüme gitme isteğini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We can go inside now.",
+        "tr": "Artık içeri girebiliriz.",
+        "context": "Girişe izin verildi."
+      },
+      {
+        "id": 7,
+        "en": "The lion area is next.",
+        "tr": "Aslanların alanı sırada.",
+        "context": "Hayvanat bahçesini geziyorsunuz; şimdi nereye gideceğinizi söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This garden has many butterflies.",
+        "tr": "Bu bahçede çok kelebek var.",
+        "context": "Kelebeklere ayrılmış bir yeri anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Look at all those animals.",
+        "tr": "Şu hayvanların hepsine bak.",
+        "context": "Uzaktaki bir grup hayvanı gösteriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can we visit the elephants after lunch?",
+        "tr": "Öğle yemeğinden sonra filleri ziyaret edebilir miyiz?",
+        "context": "Bir bölüme daha sonra gitmeyi soruyorsun."
+      }
+    ]
+  }
+}

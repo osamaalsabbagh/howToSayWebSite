@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "You are welcome. Is there anything else I can help you with today?",
+    "tr": "Rica ederim. Bugün size yardımcı olabileceğim başka bir şey var mı?",
+    "context": "Müşteri temsilcisisin; teşekküre karşılık verip müşterinin başka bir isteği olup olmadığını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You are welcome.",
+        "tr": "Rica ederim.",
+        "context": "Sana edilen teşekküre kibarca karşılık veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Teşekküre verilen kalıp bir cevaptır, ayrı bir zaman olarak öğretilmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "siz, sen"
+          },
+          {
+            "term": "are",
+            "description": "kalıp ifadede karşındakini 'hoş karşılanan' durumuna bağlar"
+          },
+          {
+            "term": "welcome",
+            "description": "rica ederim, ne demek"
+          }
+        ]
+      },
+      {
+        "sentence": "Is there anything else I can help you with today?",
+        "tr": "Bugün size yardımcı olabileceğim başka bir şey var mı?",
+        "context": "Görüşmeyi bitirmeden önce müşterinin başka bir ihtiyacı olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Is there şu an bir şeyin olup olmadığını sorar; can ise yardım edebilmeyi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "bir şeyin olup olmadığını soran soruyu başlatır"
+          },
+          {
+            "term": "there",
+            "description": "Is ile 'var mı' anlamı verir"
+          },
+          {
+            "term": "anything",
+            "description": "herhangi bir şey"
+          },
+          {
+            "term": "else",
+            "description": "başka, ek"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek"
+          },
+          {
+            "term": "help",
+            "description": "yardım etmek"
+          },
+          {
+            "term": "you",
+            "description": "size, sana"
+          },
+          {
+            "term": "with",
+            "description": "konusunda, ile ilgili"
+          },
+          {
+            "term": "today",
+            "description": "bugün"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You are welcome.",
+        "tr": "Rica ederim.",
+        "context": "Teşekküre kısaca karşılık veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is there anything else you need?",
+        "tr": "İhtiyacınız olan başka bir şey var mı?",
+        "context": "Görüşmeyi bitirmeden önce müşteriye soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is there anything I can do today?",
+        "tr": "Bugün yapabileceğim bir şey var mı?",
+        "context": "Karşındakine yardım teklif ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You are welcome, and have a nice day.",
+        "tr": "Rica ederim, iyi günler.",
+        "context": "Konuşmayı nazikçe, karşındakine hoş bir gün dileyerek bitiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can I help you with anything else?",
+        "tr": "Başka bir konuda size yardımcı olabilir miyim?",
+        "context": "Müşteri hizmetlerinde çalışıyorsun ve yardım teklif ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is there another problem with the account?",
+        "tr": "Hesapta başka bir sorun var mı?",
+        "context": "Ek bir sorun olup olmadığını kontrol ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I can help you with the form today.",
+        "tr": "Bugün formla ilgili size yardımcı olabilirim.",
+        "context": "Belirli bir konuda yardım teklif ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is there anything else on your order?",
+        "tr": "Siparişinizde başka bir şey var mı?",
+        "context": "Bir satın alma siparişini gözden geçiriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "You are welcome, I am happy to help.",
+        "tr": "Rica ederim, yardımcı olmaktan memnuniyet duyarım.",
+        "context": "Teşekküre samimi bir karşılık veriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is there anything else before we finish?",
+        "tr": "Bitirmeden önce başka bir şey var mı?",
+        "context": "Bir telefon görüşmesini ya da toplantıyı kapatmadan önce soruyorsun."
+      }
+    ]
+  }
+}

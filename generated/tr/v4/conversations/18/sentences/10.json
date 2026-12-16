@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "If you want, we can go together.",
+    "tr": "İstersen birlikte gidebiliriz.",
+    "context": "Kız arkadaşına dükkâna beraber gitmeyi öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "If you want",
+        "tr": "İstersen",
+        "context": "Öneriyi arkadaşının isteğine bağlayarak nazikçe başlıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "if'ten sonra gerçek ya da mümkün bir koşul için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "eğer, koşul bildirir"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          }
+        ]
+      },
+      {
+        "sentence": "we can go together.",
+        "tr": "birlikte gidebiliriz.",
+        "context": "Koşuldan sonra somut öneriyi yapıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can, olanak ya da teklif bildirir; bu yüzden ayrı bir zaman gerektirmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz"
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek, yapabiliriz"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "together",
+            "description": "birlikte"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "If you want, we can eat together.",
+        "tr": "İstersen birlikte yemek yiyebiliriz.",
+        "context": "Arkadaşına nazikçe beraber yemeyi öneriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "If you want, we can study together.",
+        "tr": "İstersen birlikte ders çalışabiliriz.",
+        "context": "Arkadaşına beraber çalışmayı teklif ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "If you want, we can wait here.",
+        "tr": "İstersen burada bekleyebiliriz.",
+        "context": "Arkadaşına bir seçenek sunuyorsun."
+      },
+      {
+        "id": 4,
+        "en": "If you want, we can call him.",
+        "tr": "İstersen onu arayabiliriz.",
+        "context": "Bir erkeği telefonla aramayı öneriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "If you want, we can leave now.",
+        "tr": "İstersen şimdi çıkabiliriz.",
+        "context": "Arkadaşına hemen gitmeyi öneriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "If you want, we can meet later.",
+        "tr": "İstersen sonra buluşabiliriz.",
+        "context": "Görüşmek için başka bir zaman öneriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "If you want, we can buy tickets.",
+        "tr": "İstersen bilet alabiliriz.",
+        "context": "Arkadaşına beraber bilet almayı öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "If you want, we can take a taxi.",
+        "tr": "İstersen taksiye binebiliriz.",
+        "context": "Bir ulaşım yolu öneriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If you want, we can ask Sara.",
+        "tr": "İstersen Sara'ya sorabiliriz.",
+        "context": "Bir kadının fikrini almayı öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If you want, we can go tomorrow.",
+        "tr": "İstersen yarın gidebiliriz.",
+        "context": "Arkadaşına daha sonraki bir gün seçeneği sunuyorsun."
+      }
+    ]
+  }
+}

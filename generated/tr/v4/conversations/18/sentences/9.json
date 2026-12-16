@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "Okay, I will stop by before the concert.",
+    "tr": "Tamam, konserden önce uğrarım.",
+    "context": "Konserden önce kısa bir süre o dükkâna gideceğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Okay",
+        "tr": "Tamam",
+        "context": "Planı açıklamadan önce kabul ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kabul ya da konuya geçiş sözcüğüdür, zamanı olan bir fiil değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Okay",
+            "description": "tamam, kabul ya da hazır olma"
+          }
+        ]
+      },
+      {
+        "sentence": "I will stop by before the concert.",
+        "tr": "Konserden önce uğrayacağım.",
+        "context": "Konserden önce dükkâna kısa bir ziyaret yapma kararını söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will + stop by gelecekteki bir karar ya da planı, before da bunun zamanını gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir"
+          },
+          {
+            "term": "stop",
+            "description": "durmak; \"by\" ile birlikte uğramak"
+          },
+          {
+            "term": "by",
+            "description": "\"stop\" ile kısa uğrama anlamını tamamlar"
+          },
+          {
+            "term": "before",
+            "description": "önce"
+          },
+          {
+            "term": "the",
+            "description": "bilinen konseri belirtir"
+          },
+          {
+            "term": "concert",
+            "description": "konser"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Okay, I will stop by after work.",
+        "tr": "Tamam, işten sonra uğrayacağım.",
+        "context": "Mesai bitince kısa bir ziyaret yapacağını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I will stop by before dinner.",
+        "tr": "Akşam yemeğinden önce uğrayacağım.",
+        "context": "Kısa ziyaretinin zamanını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I will stop by the shop tomorrow.",
+        "tr": "Yarın dükkâna uğrayacağım.",
+        "context": "Bir dükkâna gitme planını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will stop by your office later.",
+        "tr": "Sonra ofisine uğrayacağım.",
+        "context": "Bir arkadaşına iş yerine kısa bir ziyaret yapacağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I will stop by the bank first.",
+        "tr": "Önce bankaya uğrayacağım.",
+        "context": "Başka bir şeyden önce yapacağın işi söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I will stop by before the meeting.",
+        "tr": "Toplantıdan önce uğrayacağım.",
+        "context": "Bir randevudan önce kısa bir ziyaret yapacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I will stop by for five minutes.",
+        "tr": "Beş dakikalığına uğrayacağım.",
+        "context": "Ziyaretinin kısa olacağını belirtiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will stop by on my way home.",
+        "tr": "Eve giderken uğrayacağım.",
+        "context": "Ziyareti dönüş yoluna bağlıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I will stop by the cafe tonight.",
+        "tr": "Bu akşam kafeye uğrayacağım.",
+        "context": "Gideceğin bir yeri söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I will stop by and get the bag.",
+        "tr": "Uğrayıp çantayı alacağım.",
+        "context": "Kısa ziyaretinin amacını söylüyorsun."
+      }
+    ]
+  }
+}

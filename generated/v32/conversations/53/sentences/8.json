@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "From the street. So I looked out the window.",
+    "ar": "من الشارع. لذلك نظرت من النافذة.",
+    "context": "توضح أن الصراخ كان من الشارع وأنها نظرت من النافذة لترى ما يحدث."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "From the street.",
+        "ar": "من الشارع.",
+        "context": "تحدد مصدر الصراخ. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة جواب مختصرة بلا فعل مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "From",
+            "description": "من"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "street",
+            "description": "الشارع"
+          }
+        ]
+      },
+      {
+        "sentence": "So I looked out the window.",
+        "ar": "لذلك نظرت من النافذة.",
+        "context": "تشرح رد فعلها لمعرفة ما يحدث.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم looked لأن النظر حدث في الماضي بعد سماع الصوت."
+        },
+        "wordMeanings": [
+          {
+            "term": "So",
+            "description": "لذلك أو إذًا"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "looked",
+            "description": "نظرت في الماضي"
+          },
+          {
+            "term": "out",
+            "description": "إلى الخارج"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "window",
+            "description": "نافذة"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "From the garden. So I looked out the door.",
+        "ar": "من الحديقة. لذلك نظرت من الباب.",
+        "context": "تقال لتحديد مصدر صوت وما فعلته بعده."
+      },
+      {
+        "id": 2,
+        "en": "From the kitchen. So I went to check.",
+        "ar": "من المطبخ. لذلك أنا ذهبت لأتفقد الأمر.",
+        "context": "تخبر أمك أن رائحة الدخان كانت تأتي من المطبخ وما فعلته بعدها."
+      },
+      {
+        "id": 3,
+        "en": "From upstairs. So I called the neighbor.",
+        "ar": "من الطابق العلوي. لذلك أنا اتصلت بالجار.",
+        "context": "تشرح أن الماء كان يتسرب من الشقة التي فوقك وما فعلته."
+      },
+      {
+        "id": 4,
+        "en": "From the roof. So I went up the stairs.",
+        "ar": "من السطح. لذلك أنا صعدت الدرج.",
+        "context": "تشرح أن صوت الطرق كان قادمًا من السطح وما فعلته بعدها."
+      },
+      {
+        "id": 5,
+        "en": "From the window. So I closed it.",
+        "ar": "من النافذة. لذلك أنا أغلقتها.",
+        "context": "تشرح لأخيك أن الهواء البارد كان يدخل من النافذة وما فعلته."
+      },
+      {
+        "id": 6,
+        "en": "From the bakery. So I bought some bread.",
+        "ar": "من المخبز. لذلك أنا اشتريت بعض الخبز.",
+        "context": "تشرح لصديقك أن الرائحة الطيبة كانت تأتي من المخبز وما فعلته."
+      },
+      {
+        "id": 7,
+        "en": "From the car. So he looked under the seat.",
+        "ar": "من السيارة. لذلك هو نظر تحت المقعد.",
+        "context": "تحكي كيف وجد أخوك هاتفه الذي كان يرنّ داخل السيارة."
+      },
+      {
+        "id": 8,
+        "en": "From the street. So she closed the curtains.",
+        "ar": "من الشارع. لذلك هي أغلقت الستائر.",
+        "context": "تحكي أن أختك انزعجت من الضوء القادم من الشارع وما فعلته."
+      },
+      {
+        "id": 9,
+        "en": "So I looked out the window, but I saw nothing.",
+        "ar": "لذلك أنا نظرت من النافذة، لكنني لم أرَ شيئًا.",
+        "context": "تحكي لزوجك أنك بحثت عن مصدر الصوت في الليل دون فائدة."
+      },
+      {
+        "id": 10,
+        "en": "Did it come from the street? Did you look out the window?",
+        "ar": "هل جاء من الشارع؟ هل نظرت من النافذة؟",
+        "context": "تسأل أختك عن الصوت الذي سمعته في الليل وما فعلته."
+      }
+    ]
+  }
+}

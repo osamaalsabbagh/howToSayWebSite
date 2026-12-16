@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1432,
+  "sentence": {
+    "en": "Please close the door quietly.",
+    "tr": "Lütfen kapıyı sessizce kapat.",
+    "context": "İçeridekileri rahatsız etmemesi için birinden kapıyı ses çıkarmadan kapatmasını iste.",
+    "sourceWord": "close1",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "1": "cloze"
+      },
+      "en-GB": {
+        "1": "cloze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please close the door quietly.",
+        "tr": "Lütfen kapıyı sessizce kapat.",
+        "context": "Birinden, kimseyi rahatsız etmemek için kapıyı ses çıkarmadan kapatmasını isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Cümle kibar bir istektir: Please ardından fiil yalın hâliyle gelir ve özne söylenmez. İngilizcede quietly gibi işin nasıl yapıldığını anlatan kelime genelde en sona gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "close",
+            "description": "kapatmak."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; burada oradaki kapı."
+          },
+          {
+            "term": "door",
+            "description": "kapı."
+          },
+          {
+            "term": "quietly",
+            "description": "sessizce; ses çıkarmadan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please open the door slowly.",
+        "tr": "Lütfen kapıyı yavaşça aç.",
+        "context": "Birinden kapıyı dikkatle açmasını istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please close the window quietly.",
+        "tr": "Lütfen pencereyi sessizce kapat.",
+        "context": "İçeridekileri rahatsız etmemek için birinden rica ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Close the door before you leave.",
+        "tr": "Gitmeden önce kapıyı kapat.",
+        "context": "Birine çıkmadan önce yapacağı şeyi hatırlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please speak quietly in the room.",
+        "tr": "Lütfen odada alçak sesle konuş.",
+        "context": "Odada sessizlik gerektiğini birine söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please close the door behind you.",
+        "tr": "Lütfen arkandan kapıyı kapat.",
+        "context": "Odaya giren ya da çıkan birinden rica ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please walk quietly in the hall.",
+        "tr": "Lütfen koridorda sessizce yürü.",
+        "context": "Sessiz olunması gereken bir yerde birinden rica ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Close the door gently.",
+        "tr": "Kapıyı usulca kapat.",
+        "context": "Birine kapıyı çarpmamasını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please turn off the light quietly.",
+        "tr": "Lütfen ışığı sessizce kapat.",
+        "context": "Birinden kimseyi rahatsız etmeden ışığı kapatmasını istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please keep the room quiet.",
+        "tr": "Lütfen odayı sessiz tut.",
+        "context": "Birinden odada gürültü olmamasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please close the gate carefully.",
+        "tr": "Lütfen bahçe kapısını dikkatlice kapat.",
+        "context": "Birinden kapıyı güvenli şekilde kapatmasını istiyorsun."
+      }
+    ]
+  }
+}

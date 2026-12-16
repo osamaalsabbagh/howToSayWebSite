@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 22,
+  "sentence": {
+    "en": "I have already eaten.",
+    "tr": "Ben çoktan yedim.",
+    "context": "Yemeğini bitirdiğini, artık aç olmadığını vurgula."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have already eaten.",
+        "tr": "Ben çoktan yedim.",
+        "context": "Yemek teklif edildiğinde, yemeğin bittiğini ve artık aç olmadığını vurgulamak için söylenir.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "have ile eaten birlikte, yeme işinin bittiğini ve sonucunun şimdi önemli olduğunu gösterir: artık aç değilsin. already, have ile eaten arasına girer."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "burada 'sahip olmak' değil; eaten ile birlikte işin bittiğini ve sonucunun şimdi sürdüğünü gösterir."
+          },
+          {
+            "term": "already",
+            "description": "çoktan, zaten; işin beklenenden önce yapıldığını gösterir."
+          },
+          {
+            "term": "eaten",
+            "description": "yemiş; eat fiilinin have'den sonra gelen biçimi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have already called him.",
+        "tr": "Onu çoktan aradım.",
+        "context": "Bir erkeği araman hatırlatılıyor; arama işi çoktan tamam."
+      },
+      {
+        "id": 2,
+        "en": "She has already left.",
+        "tr": "O çoktan gitti.",
+        "context": "Bir kadını arıyorlar; artık burada değil."
+      },
+      {
+        "id": 3,
+        "en": "We have already paid.",
+        "tr": "Çoktan ödedik.",
+        "context": "Arkadaşlarınla hesabı kapattınız; artık borcunuz yok."
+      },
+      {
+        "id": 4,
+        "en": "He has already finished.",
+        "tr": "O çoktan bitirdi.",
+        "context": "Bir erkekten söz ediyorsun; işi tamam, artık boşta."
+      },
+      {
+        "id": 5,
+        "en": "I have already answered.",
+        "tr": "Çoktan cevap verdim.",
+        "context": "Aynı soru tekrar geliyor; senin cevabın zaten ortada."
+      },
+      {
+        "id": 6,
+        "en": "They have already arrived.",
+        "tr": "Çoktan geldiler.",
+        "context": "Misafirleri soruyorlar; hepsi şu an içeride."
+      },
+      {
+        "id": 7,
+        "en": "I have already bought the ticket.",
+        "tr": "Bileti çoktan aldım.",
+        "context": "Bilet cebinde; tekrar almana gerek yok."
+      },
+      {
+        "id": 8,
+        "en": "My brother has already eaten.",
+        "tr": "Erkek kardeşim çoktan yedi.",
+        "context": "Kardeşin tok; ona yemek hazırlamaya gerek yok."
+      },
+      {
+        "id": 9,
+        "en": "The meeting has already started.",
+        "tr": "Toplantı çoktan başladı.",
+        "context": "Geç geldin; toplantı şu anda sürüyor."
+      },
+      {
+        "id": 10,
+        "en": "I have already sent the message.",
+        "tr": "Mesajı çoktan gönderdim.",
+        "context": "Mesaj gitti; artık karşı tarafın cevabını bekliyorsun."
+      }
+    ]
+  }
+}

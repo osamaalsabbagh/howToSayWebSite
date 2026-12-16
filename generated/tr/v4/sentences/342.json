@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 342,
+  "sentence": {
+    "en": "What is the name of the company you work for?",
+    "tr": "Çalıştığın şirketin adı ne?",
+    "context": "Birine hangi şirkette çalıştığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the name of the company",
+        "tr": "şirketin adı ne?",
+        "context": "Bir şirketin adını sorar; hangi şirket olduğunu sonraki kısım söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "What is bir bilgiyi sorar. the name of the company 'şirketin adı' demektir; İngilizcede önce ad (name), sonra of ile kime ait olduğu (the company) gelir, Türkçede ise tersi."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; soru kelimesi."
+          },
+          {
+            "term": "is",
+            "description": "olmak; tek bir şey sorulduğu için kullanılır."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "name",
+            "description": "ad, isim."
+          },
+          {
+            "term": "of",
+            "description": "ait olmayı gösterir; Türkçedeki '-in' ekinin işini görür."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şirketi gösterir: karşındakinin çalıştığı şirket."
+          },
+          {
+            "term": "company",
+            "description": "şirket, firma."
+          }
+        ]
+      },
+      {
+        "sentence": "you work for",
+        "tr": "çalıştığın",
+        "context": "Hangi şirketin sorulduğunu, karşındakinin çalıştığı yer olarak tamamlar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "work burada kişinin nerede çalıştığını, süregelen bir durumu anlatır. you work for, company kelimesini niteler; Türkçede 'çalıştığın' ismin önüne gelir, İngilizcede ise isimden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen; konuştuğun kişi."
+          },
+          {
+            "term": "work",
+            "description": "çalışmak."
+          },
+          {
+            "term": "for",
+            "description": "için; work for = bir yerde, bir işveren için çalışmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the name of your company?",
+        "tr": "Şirketinin adı ne?",
+        "context": "Bir arkadaşına doğrudan iş yerini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What company do you work for?",
+        "tr": "Hangi şirkette çalışıyorsun?",
+        "context": "Yaşıtın olan yeni bir tanıdığına işini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I work for a small company.",
+        "tr": "Küçük bir şirkette çalışıyorum.",
+        "context": "İş yerini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She works for a travel company.",
+        "tr": "Bir seyahat şirketinde çalışıyor.",
+        "context": "Bir kadından söz ediyorsun; işini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "What is the name of the hotel you work for?",
+        "tr": "Çalıştığın otelin adı ne?",
+        "context": "Bir arkadaşına iş yerini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What is the address of the company?",
+        "tr": "Şirketin adresi ne?",
+        "context": "Sözü geçen firmanın nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you work for this company?",
+        "tr": "Bu şirkette mi çalışıyorsun?",
+        "context": "Bir arkadaşının iş yerini doğrulamak istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The company I work for is new.",
+        "tr": "Çalıştığım şirket yeni.",
+        "context": "İş yerini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What is the name of your manager?",
+        "tr": "Müdürünün adı ne?",
+        "context": "Bir arkadaşına iş yerindeki yöneticisini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He works for an international company.",
+        "tr": "Uluslararası bir şirkette çalışıyor.",
+        "context": "Bir erkekten söz ediyorsun; büyük bir firmada çalışıyor."
+      }
+    ]
+  }
+}

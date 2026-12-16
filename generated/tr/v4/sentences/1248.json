@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1248,
+  "sentence": {
+    "en": "Please take a seat, the doctor will see you soon.",
+    "tr": "Lütfen bir koltuğa geçin, doktor sizi birazdan görecek.",
+    "context": "Bir muayenehanede gelen hastaya kibarca boş bir yer göster."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please take a seat,",
+        "tr": "Lütfen bir koltuğa geçin,",
+        "context": "Resmî bir yerde gelen birini kibarca oturmaya davet eder.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kibar bir rica kalıbıdır, zaman bildirmez. Take a seat, sit down demenin daha resmî bir yoludur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; ricayı kibarlaştırır."
+          },
+          {
+            "term": "take",
+            "description": "almak; take a seat kalıbında 'oturmak' anlamı verir."
+          },
+          {
+            "term": "a",
+            "description": "bir; belirli olmayan tek bir şeyi gösterir."
+          },
+          {
+            "term": "seat",
+            "description": "oturacak yer, koltuk."
+          }
+        ]
+      },
+      {
+        "sentence": "the doctor will see you soon.",
+        "tr": "doktor sizi birazdan görecek.",
+        "context": "Bekleyen hastaya doktorun kısa süre içinde onunla ilgileneceğini söyler.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Doktorun görmesi biraz sonra olacağı için will ile gelecek kurulur: will + fiil. Türkçede -ecek fiile eklenir; İngilizcede will fiilden önce ayrı yazılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "belirli, oradaki doktoru gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "doctor",
+            "description": "doktor."
+          },
+          {
+            "term": "will",
+            "description": "-ecek; ileride olacak bir şeyi gösterir."
+          },
+          {
+            "term": "see",
+            "description": "görmek; burada muayene için kabul etmek."
+          },
+          {
+            "term": "you",
+            "description": "sizi; karşındaki kişi."
+          },
+          {
+            "term": "soon",
+            "description": "birazdan, yakında."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please take a seat, the manager will see you soon.",
+        "tr": "Lütfen bir koltuğa geçin, müdür sizi birazdan görecek.",
+        "context": "Bir ofiste görüşme için bekleyen birini karşılıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Please sit down, the teacher will come soon.",
+        "tr": "Lütfen oturun, öğretmen birazdan gelecek.",
+        "context": "Sınıfa gelen öğrencilere yerlerini gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The doctor will call you soon.",
+        "tr": "Doktor sizi birazdan çağıracak.",
+        "context": "Sırasını bekleyen bir hastaya bilgi veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please wait here, she will see you soon.",
+        "tr": "Lütfen burada bekleyin, sizi birazdan görecek.",
+        "context": "Kadın bir yöneticinin ziyaretçisini kibarca karşılıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please take a seat in the office.",
+        "tr": "Lütfen ofiste bir koltuğa geçin.",
+        "context": "Bir ziyaretçiyi resmî bir dille içeri buyur ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The doctor will be here soon.",
+        "tr": "Doktor birazdan burada olacak.",
+        "context": "Bekleyen bir hastayı kibarca rahatlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please take a seat and wait.",
+        "tr": "Lütfen bir koltuğa geçin ve bekleyin.",
+        "context": "Bekleme salonunda bir ziyaretçiyi karşılıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The nurse will help you soon.",
+        "tr": "Hemşire size birazdan yardım edecek.",
+        "context": "Hastanede bekleyen bir hastaya bilgi veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please come in and take the chair beside the doctor.",
+        "tr": "Lütfen içeri girin ve doktorun yanındaki sandalyeye oturun.",
+        "context": "Muayene odasına bir hastayı kibarca davet ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please take a seat near the door.",
+        "tr": "Lütfen kapıya yakın bir koltuğa geçin.",
+        "context": "Bir ziyaretçiye nereye oturacağını kibarca gösteriyorsun."
+      }
+    ]
+  }
+}

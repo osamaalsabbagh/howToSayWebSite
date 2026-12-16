@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2006,
+  "sentence": {
+    "en": "The table is two meters long.",
+    "tr": "Masa iki metre uzunluğunda.",
+    "context": "Bir masanın boyunu söyle.",
+    "sourceWord": "meter",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The table is two meters long.",
+        "tr": "Masa iki metre uzunluğunda.",
+        "context": "Bir masanın uzunluğunu ölçüsüyle söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede bir şeyin ölçüsü is + sayı + long ile söylenir: two meters long 'iki metre uzunluğunda' demektir. Türkçede 'olmak' söylenmez ama İngilizcede is gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli olanı gösterir; sözü edilen masa."
+          },
+          {
+            "term": "table",
+            "description": "masa."
+          },
+          {
+            "term": "is",
+            "description": "olmak; burada masayı ölçüsüne bağlar."
+          },
+          {
+            "term": "two",
+            "description": "iki."
+          },
+          {
+            "term": "meters",
+            "description": "metre; uzunluk ölçüsü (çoğul)."
+          },
+          {
+            "term": "long",
+            "description": "uzunluğunda; sayıdan sonra gelince bir şeyin boyunu bildirir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The room is five meters wide.",
+        "tr": "Oda beş metre genişliğinde.",
+        "context": "Bir odanın ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The wall is three meters high.",
+        "tr": "Duvar üç metre yüksekliğinde.",
+        "context": "Bir duvarın ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The table is very long.",
+        "tr": "Masa çok uzun.",
+        "context": "Belli bir masayı anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "This rope is two meters long.",
+        "tr": "Bu ip iki metre uzunluğunda.",
+        "context": "Elindeki bir ipi ölçtün."
+      },
+      {
+        "id": 5,
+        "en": "The desk is one meter wide.",
+        "tr": "Çalışma masası bir metre genişliğinde.",
+        "context": "Bir mobilyanın ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The road is ten kilometers long.",
+        "tr": "Yol on kilometre uzunluğunda.",
+        "context": "Belli bir yolun ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The box is twenty centimeters high.",
+        "tr": "Kutu yirmi santimetre yüksekliğinde.",
+        "context": "Bir kutunun ölçüsünü söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The garden is thirty meters long.",
+        "tr": "Bahçe otuz metre uzunluğunda.",
+        "context": "Bir bahçeyi tarif ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The table is made of wood.",
+        "tr": "Masa ahşaptan yapılmış.",
+        "context": "Bir masanın neyden yapıldığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The bridge is two hundred meters long.",
+        "tr": "Köprü iki yüz metre uzunluğunda.",
+        "context": "Bir köprünün ölçüsünü söylüyorsun."
+      }
+    ]
+  }
+}

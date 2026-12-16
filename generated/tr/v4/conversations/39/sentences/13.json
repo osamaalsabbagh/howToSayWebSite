@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "sentence": {
+    "en": "I will give you a bag of cat food. Feed it three times a day.",
+    "tr": "Size bir torba kedi maması vereceğim. Onu günde üç kez besleyin.",
+    "context": "Müşteriye kediyi düzenli olarak nasıl besleyeceğini anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I will give you a bag of cat food",
+        "tr": "Size bir torba kedi maması vereceğim.",
+        "context": "Kediyle birlikte müşteriye ne vereceğini söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will give, satıcının birazdan yapacağı bir eylemi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "-ecek, -acak"
+          },
+          {
+            "term": "give",
+            "description": "vermek"
+          },
+          {
+            "term": "you",
+            "description": "size, sana"
+          },
+          {
+            "term": "a",
+            "description": "tekil isimden önce gelir"
+          },
+          {
+            "term": "bag",
+            "description": "torba, poşet"
+          },
+          {
+            "term": "of",
+            "description": "-den, dolusu"
+          },
+          {
+            "term": "cat",
+            "description": "kedi; burada mamayı niteler"
+          },
+          {
+            "term": "food",
+            "description": "yiyecek, mama"
+          }
+        ]
+      },
+      {
+        "sentence": "Feed it three times a day",
+        "tr": "Onu günde üç kez besleyin.",
+        "context": "Müşteriye kediyi kaç kez besleyeceğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Feed, öğüt ya da talimat vermek için kullanılan emir kalıbıdır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Feed",
+            "description": "besle"
+          },
+          {
+            "term": "it",
+            "description": "onu (kedi)"
+          },
+          {
+            "term": "three",
+            "description": "üç"
+          },
+          {
+            "term": "times",
+            "description": "kez, defa"
+          },
+          {
+            "term": "a",
+            "description": "her, -de (günde)"
+          },
+          {
+            "term": "day",
+            "description": "gün"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will give you a small bag",
+        "tr": "Size küçük bir torba vereceğim.",
+        "context": "Müşteriye bir şey vermek üzeresin."
+      },
+      {
+        "id": 2,
+        "en": "Feed it twice a day",
+        "tr": "Onu günde iki kez besleyin.",
+        "context": "Bir hayvanın bakımı için talimat veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Give the cat fresh food",
+        "tr": "Kediye taze mama verin.",
+        "context": "Kedi bakımıyla ilgili öğüt veriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will give you cat food",
+        "tr": "Size kedi maması vereceğim.",
+        "context": "Hayvan dükkânında müşteriyle konuşuyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Feed the dog every morning",
+        "tr": "Köpeği her sabah besleyin.",
+        "context": "Günlük talimat veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The bag of food is here",
+        "tr": "Mama torbası burada.",
+        "context": "Yiyeceği teslim ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Feed it at night",
+        "tr": "Onu gece besleyin.",
+        "context": "Bir hayvanın beslenme saatini belirtiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I will give you a receipt",
+        "tr": "Size bir fiş vereceğim.",
+        "context": "Satıştan sonra söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Three times a day is enough",
+        "tr": "Günde üç kez yeterli.",
+        "context": "Tekrarlanan bir düzenden söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Cat food is on the shelf",
+        "tr": "Kedi maması rafta.",
+        "context": "Bir ürünün yerini söylüyorsun."
+      }
+    ]
+  }
+}

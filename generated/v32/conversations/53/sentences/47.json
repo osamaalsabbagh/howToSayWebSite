@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 47,
+  "sentence": {
+    "en": "They said the driver pressed a hidden switch under the steering wheel before stepping out.",
+    "ar": "قالوا إن السائق ضغط قاطعًا خفيًا تحت عجلة القيادة قبل الترجل خارجًا.",
+    "context": "القاطع هنا زر خفي يُضغط لقطع أو إعادة وصل شيء ما مثل الوقود للمحرك أو الكهرباء."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "They said",
+        "ar": "قالوا.",
+        "context": "ينقل كلام الجيران.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم said لأن الكلام نُقل في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "They",
+            "description": "هم"
+          },
+          {
+            "term": "said",
+            "description": "قالوا في الماضي"
+          }
+        ]
+      },
+      {
+        "sentence": "the driver pressed a hidden switch under the steering wheel",
+        "ar": "إن السائق ضغط زرًا خفيًا تحت عجلة القيادة.",
+        "context": "يشرح سبب تعطل السيارة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم pressed لأن الضغط حدث قبل خروجه."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "driver",
+            "description": "سائق"
+          },
+          {
+            "term": "pressed",
+            "description": "ضغط في الماضي"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "hidden",
+            "description": "خفي"
+          },
+          {
+            "term": "switch",
+            "description": "زر أو قاطع"
+          },
+          {
+            "term": "under",
+            "description": "تحت"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "steering",
+            "description": "قيادة"
+          },
+          {
+            "term": "wheel",
+            "description": "عجلة"
+          }
+        ]
+      },
+      {
+        "sentence": "before stepping out.",
+        "ar": "قبل أن يخرج.",
+        "context": "يحدد توقيت الضغط على الزر. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "stepping out عبارة زمنية مختصرة وليست زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "قبل"
+          },
+          {
+            "term": "stepping",
+            "description": "النزول أو الخطو"
+          },
+          {
+            "term": "out",
+            "description": "إلى الخارج"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "They said the driver pressed a hidden button under the seat before stepping out.",
+        "ar": "قالوا إن السائق ضغط زرًا خفيًا تحت المقعد قبل أن يخرج.",
+        "context": "تقال لشرح سبب خفي وراء تعطل شيء."
+      },
+      {
+        "id": 2,
+        "en": "He pressed a small switch before stepping out of the car.",
+        "ar": "هو ضغط مفتاحًا صغيرًا قبل الترجل من السيارة.",
+        "context": "تصف ما فعله سائق قبل أن ينزل من سيارته."
+      },
+      {
+        "id": 3,
+        "en": "Press the switch under the table to turn on the lamp.",
+        "ar": "اضغط على المفتاح تحت الطاولة لتشغيل المصباح.",
+        "context": "تشرح لصديقك الضيف كيف يشعل المصباح، والمفتاح هنا زر الكهرباء."
+      },
+      {
+        "id": 4,
+        "en": "They said the key was hidden under the mat.",
+        "ar": "هم قالوا إن المفتاح كان مخبأً تحت الممسحة.",
+        "context": "تنقل لزوجتك ما قاله أصحاب البيت عن مكان مفتاح الباب."
+      },
+      {
+        "id": 5,
+        "en": "She took off her shoes before stepping inside.",
+        "ar": "هي خلعت حذاءها قبل أن تخطو إلى الداخل.",
+        "context": "تصف ضيفة خلعت حذاءها عند الباب قبل دخول البيت."
+      },
+      {
+        "id": 6,
+        "en": "Where is the hidden switch?",
+        "ar": "أين القاطع الخفي؟",
+        "context": "لا تعمل السيارة فتسأل صاحبها عن مكان الزر المخفي الذي يقطع الكهرباء عنها."
+      },
+      {
+        "id": 7,
+        "en": "They said she pressed the red switch before leaving the room.",
+        "ar": "هم قالوا إنها ضغطت على المفتاح الأحمر قبل أن تغادر الغرفة.",
+        "context": "تنقل ما قاله العمال عن موظفة ضغطت زر التوقف في المصنع قبل خروجها."
+      },
+      {
+        "id": 8,
+        "en": "Did you press the switch before leaving?",
+        "ar": "هل ضغطتَ على المفتاح قبل المغادرة؟",
+        "context": "تسأل أخاك إن كان قد ضغط زر إطفاء المدفأة قبل خروجه."
+      },
+      {
+        "id": 9,
+        "en": "My father hid a spare key under the car.",
+        "ar": "أبي خبّأ مفتاحًا احتياطيًا تحت السيارة.",
+        "context": "تخبر صديقك أن أباك وضع مفتاحًا إضافيًا للسيارة في مكان سري أسفلها."
+      },
+      {
+        "id": 10,
+        "en": "Wait for the bus to stop before stepping out.",
+        "ar": "انتظر حتى تتوقف الحافلة قبل أن تنزل.",
+        "context": "تنصح ابنك الصغير ألا ينزل من الحافلة وهي تتحرك."
+      }
+    ]
+  }
+}

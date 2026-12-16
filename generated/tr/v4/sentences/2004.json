@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 2004,
+  "sentence": {
+    "en": "I received a message from my teacher.",
+    "tr": "Öğretmenimden bir mesaj aldım.",
+    "context": "Kısa bir yazılı ya da telefon mesajından söz ediyorsun, uzun bir mektuptan değil.",
+    "sourceWord": "message",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I received a message from my teacher.",
+        "tr": "Öğretmenimden bir mesaj aldım.",
+        "context": "Öğretmeninden kısa bir mesaj geldiğini anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "received, receive (almak) fiilinin geçmiş hâlidir; sonuna -d eklenmiştir. from my teacher mesajın kimden geldiğini söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "received",
+            "description": "aldım; receive fiilinin geçmiş hâli."
+          },
+          {
+            "term": "a",
+            "description": "bir; tek bir mesaj."
+          },
+          {
+            "term": "message",
+            "description": "mesaj; kısa yazılı ya da sesli haber."
+          },
+          {
+            "term": "from",
+            "description": "-den; kimden geldiğini gösterir."
+          },
+          {
+            "term": "my",
+            "description": "benim."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She received a message from her friend.",
+        "tr": "Arkadaşından bir mesaj aldı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I got a message from my manager.",
+        "tr": "Müdürümden bir mesaj aldım.",
+        "context": "İşle ilgili bir mesajdan söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He received an email from the school.",
+        "tr": "Okuldan bir e-posta aldı.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We received a message yesterday.",
+        "tr": "Dün bir mesaj aldık.",
+        "context": "Yanındakilerle birlikte aldığın bir mesajdan söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My teacher sent me a message.",
+        "tr": "Öğretmenim bana bir mesaj gönderdi.",
+        "context": "Kimin sana yazdığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I read the message quickly.",
+        "tr": "Mesajı hızlıca okudum.",
+        "context": "Gelen bir mesajla ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They received messages from students.",
+        "tr": "Öğrencilerden mesajlar aldılar.",
+        "context": "Başka insanlardan söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She received a phone message.",
+        "tr": "Bir telefon mesajı aldı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I received a message about the homework.",
+        "tr": "Ödevle ilgili bir mesaj aldım.",
+        "context": "Gelen bir mesajın konusunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The message came from my teacher.",
+        "tr": "Mesaj öğretmenimden geldi.",
+        "context": "Bir mesajın kimden geldiğini söylüyorsun."
+      }
+    ]
+  }
+}

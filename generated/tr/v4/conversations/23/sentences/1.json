@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Come in, I want to show you my new bedroom.",
+    "tr": "Gel içeri, sana yeni yatak odamı göstermek istiyorum.",
+    "context": "Kız arkadaşını odana davet ediyor ve uyuduğun yeni odayı göstermek istiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Come in",
+        "tr": "Gel içeri",
+        "context": "Arkadaşını doğrudan içeri davet ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emir kalıbıdır, bu yüzden ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Come",
+            "description": "gel, konuşana doğru gel"
+          },
+          {
+            "term": "in",
+            "description": "içeri"
+          }
+        ]
+      },
+      {
+        "sentence": "I want to show you my new bedroom.",
+        "tr": "sana yeni yatak odamı göstermek istiyorum.",
+        "context": "Arkadaşını neden içeri çağırdığını açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "want, konuşanın şu anki isteğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir, \"-mek\" anlamını kurar"
+          },
+          {
+            "term": "show",
+            "description": "göstermek"
+          },
+          {
+            "term": "you",
+            "description": "sana"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "new",
+            "description": "yeni"
+          },
+          {
+            "term": "bedroom",
+            "description": "yatak odası"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Come in, I want to show you my kitchen.",
+        "tr": "Gel içeri, sana mutfağımı göstermek istiyorum.",
+        "context": "Bir arkadaşını evinin bir bölümünü görmeye çağırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Come in, I want to show you my new desk.",
+        "tr": "Gel içeri, sana yeni çalışma masamı göstermek istiyorum.",
+        "context": "Odandaki yeni bir eşyayı göstermek istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Come here, I want to show you a picture.",
+        "tr": "Buraya gel, sana bir fotoğraf göstermek istiyorum.",
+        "context": "Bir arkadaşının dikkatini bir şeye çekiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Come in, I want to show you the living room.",
+        "tr": "Gel içeri, sana oturma odasını göstermek istiyorum.",
+        "context": "Evinde bir misafiri karşılıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Come in, I want to show you my new chair.",
+        "tr": "Gel içeri, sana yeni sandalyemi göstermek istiyorum.",
+        "context": "Yeni aldığın bir şeyi paylaşıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Come inside, I want to show you something.",
+        "tr": "İçeri gel, sana bir şey göstermek istiyorum.",
+        "context": "İçeride bir şey göstermek istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Come in, I want to show you my room.",
+        "tr": "Gel içeri, sana odamı göstermek istiyorum.",
+        "context": "Bir arkadaşını kendi odanı görmeye davet ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I want to show you my new phone.",
+        "tr": "Sana yeni telefonumu göstermek istiyorum.",
+        "context": "Yeni bir cihazını paylaşıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I want to show you where I study.",
+        "tr": "Sana nerede ders çalıştığımı göstermek istiyorum.",
+        "context": "Bir arkadaşına çalıştığın yeri tanıtıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Come in, I want to show you the balcony.",
+        "tr": "Gel içeri, sana balkonu göstermek istiyorum.",
+        "context": "Bir arkadaşını evin bir bölümünü görmeye çağırıyorsun."
+      }
+    ]
+  }
+}

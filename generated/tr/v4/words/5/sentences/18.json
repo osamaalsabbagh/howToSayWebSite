@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 18,
+  "sentence": {
+    "en": "I am having pasta. What about you?",
+    "tr": "Ben makarna yiyorum. Ya sen?",
+    "context": "Restoranda şu anda ne yiyeceğine karar verdin, kararını söylüyor ve karşındakinin seçimini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am having pasta.",
+        "tr": "Ben makarna yiyeceğim.",
+        "context": "Karşındakine birazdan yemeyi planladığın yemeği söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Am having burada sadece şu an olan bir şey için değil, yakın ve kesin bir plan için kullanılır (şimdiki zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Ben; yemeği seçen kişi."
+          },
+          {
+            "term": "am",
+            "description": "I ile birlikte gelip süregelen fiili kuran biçim."
+          },
+          {
+            "term": "having",
+            "description": "Yemek açısından: yiyor, yiyecek."
+          },
+          {
+            "term": "pasta",
+            "description": "Makarna; bir yemek türü."
+          }
+        ]
+      },
+      {
+        "sentence": "What about you?",
+        "tr": "Ya sen?",
+        "context": "Kendi seçimini söyledikten sonra karşındakinin seçimini öğrenmek için sorulan nazik bir soru.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "What about başka birinin fikrini ya da seçimini soran kalıp bir sözdür; ayrı bir zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "Burada “peki ya …?” anlamındaki kalıbın parçası."
+          },
+          {
+            "term": "about",
+            "description": "Hakkında; kişi hakkında soran kalıbı tamamlar."
+          },
+          {
+            "term": "you",
+            "description": "Sen; cevap vermesi beklenen kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am having soup. What about you?",
+        "tr": "Ben çorba içiyorum. Ya sen?",
+        "context": "Şu anda yemeğini seçip kararını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am having tea. What about you?",
+        "tr": "Ben çay içiyorum. Ya sen?",
+        "context": "Şu anda içeceğini seçip sipariş ederken kararını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She is having salad for lunch.",
+        "tr": "Öğle yemeği için salata yiyor.",
+        "context": "Bir kadının şu anda öğle yemeği için seçtiği yemeği söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We are having dinner at eight.",
+        "tr": "Akşam yemeğini saat sekizde yiyoruz.",
+        "context": "Belli bir saati olan kesin bir plan için kullanılır."
+      },
+      {
+        "id": 5,
+        "en": "I am having coffee before work.",
+        "tr": "İşten önce kahve içiyorum.",
+        "context": "Şu sıralar ayarladığın yakın bir plandan söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What about your order?",
+        "tr": "Peki ya senin siparişin?",
+        "context": "Restoranda birinin seçimini sorarken söylenir."
+      },
+      {
+        "id": 7,
+        "en": "I am having rice today.",
+        "tr": "Bugün pilav yiyorum.",
+        "context": "Bugünkü yemeğinin pilav olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They are having pizza tonight.",
+        "tr": "Bu akşam pizza yiyecekler.",
+        "context": "Bir grubun yemek planından söz ederken söylenir."
+      },
+      {
+        "id": 9,
+        "en": "I am having a sandwich.",
+        "tr": "Bir sandviç yiyorum.",
+        "context": "Şu anda basit bir öğün seçip kararını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "What about you after lunch?",
+        "tr": "Peki ya sen, öğle yemeğinden sonra?",
+        "context": "Karşındakinin planını sorarken söylenir."
+      }
+    ]
+  }
+}

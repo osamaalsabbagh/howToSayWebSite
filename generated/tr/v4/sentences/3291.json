@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3291,
+  "sentence": {
+    "en": "The architect designed the building.",
+    "tr": "Mimar binayı tasarladı.",
+    "context": "Belirli bir yapının planını çizen kişiden söz ediyorsun.",
+    "sourceWord": "architect",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The architect designed the building.",
+        "tr": "Mimar binayı tasarladı.",
+        "context": "Belirli yapının planını bir mimarın hazırladığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Designed, tasarlama işinin geçmişte tamamlandığını gösterir. İki kez kullanılan the, belirli mimarı ve belirli binayı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "söz edilen belirli kişiyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "architect",
+            "description": "mimar."
+          },
+          {
+            "term": "designed",
+            "description": "tasarladı, planını hazırladı."
+          },
+          {
+            "term": "the",
+            "description": "söz edilen belirli yapıyı gösterir; Türkçede belirtme ekiyle anlaşılır."
+          },
+          {
+            "term": "building",
+            "description": "bina, yapı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The architect designed the building.",
+        "tr": "Mimar binayı tasarladı.",
+        "context": "Belirli yapının planını kimin hazırladığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The architect designed the house.",
+        "tr": "Mimar evi tasarladı.",
+        "context": "Belirli evin planını mimarın hazırladığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The engineer designed the building.",
+        "tr": "Mühendis binayı tasarladı.",
+        "context": "Belirli binanın planını bir mühendisin hazırladığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The architect did not design the building.",
+        "tr": "Mimar binayı tasarlamadı.",
+        "context": "Belirli yapının tasarımını mimarın yapmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the architect design the building?",
+        "tr": "Mimar binayı tasarladı mı?",
+        "context": "Belirli binanın tasarımını kimin yaptığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The architect designs buildings every year.",
+        "tr": "Mimar her yıl binalar tasarlar.",
+        "context": "Bir mimarın düzenli meslek çalışmalarını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The architect will design the building next month.",
+        "tr": "Mimar binayı gelecek ay tasarlayacak.",
+        "context": "Belirli yapının planının ne zaman hazırlanacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The famous architect designed the building.",
+        "tr": "Ünlü mimar binayı tasarladı.",
+        "context": "Belirli yapıyı tanınmış bir mimarın hazırladığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The architect designed the building to use more light.",
+        "tr": "Mimar binayı daha fazla ışıktan yararlanmak için tasarladı.",
+        "context": "Belirli yapının tasarımındaki amacı açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The architect designed the building, but the owner changed the plan.",
+        "tr": "Mimar binayı tasarladı ama sahibi planı değiştirdi.",
+        "context": "Tasarımın sonradan nasıl değiştiğini anlatıyorsun."
+      }
+    ]
+  }
+}

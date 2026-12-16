@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3459,
+  "sentence": {
+    "en": "Press the green button to start the machine.",
+    "tr": "Makineyi başlatmak için yeşil düğmeye bas.",
+    "context": "Bir arkadaşına makinenin kullanımını gösteriyorsun.",
+    "sourceWord": "button",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Press the green button",
+        "tr": "Yeşil düğmeye bas",
+        "context": "Makinedeki belirli düğmeye basma talimatı verir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emirdir; okuyucuya doğrudan hangi düğmeye basacağı söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Press",
+            "description": "bas."
+          },
+          {
+            "term": "the",
+            "description": "Belirli şeyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "green",
+            "description": "yeşil."
+          },
+          {
+            "term": "button",
+            "description": "düğme."
+          }
+        ]
+      },
+      {
+        "sentence": "to start the machine",
+        "tr": "makineyi başlatmak için",
+        "context": "Düğmeye basmanın amacını açıklar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "`To`, burada amacı gösterir: düğmeye basmanın amacı makineyi çalıştırmaktır."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "-mek için; amacı gösterir."
+          },
+          {
+            "term": "start",
+            "description": "başlatmak, çalıştırmak."
+          },
+          {
+            "term": "the",
+            "description": "Belirli şeyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "machine",
+            "description": "makine."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Press the green button to start the machine.",
+        "tr": "Makineyi başlatmak için yeşil düğmeye bas.",
+        "context": "Bir arkadaşına makineyi nasıl çalıştıracağını gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Press this button to open the door.",
+        "tr": "Kapıyı açmak için bu düğmeye bas.",
+        "context": "Bir arkadaşına kapıyı hangi düğmeyle açacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The red button stops the machine.",
+        "tr": "Kırmızı düğme makineyi durdurur.",
+        "context": "Kırmızı düğmenin görevini açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not touch that button.",
+        "tr": "O düğmeye dokunma.",
+        "context": "Bir arkadaşını uzaktaki düğmeden uzak durması için uyarıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Which button turns on the light?",
+        "tr": "Hangi düğme ışığı açıyor?",
+        "context": "Işığı çalıştıran düğmeyi soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The button is next to the screen.",
+        "tr": "Düğme ekranın yanında.",
+        "context": "Belirli düğmenin yerini tarif ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hold the button for five seconds.",
+        "tr": "Düğmeyi beş saniye basılı tut.",
+        "context": "Bir arkadaşına düğmeye ne kadar süre basacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The button does not work.",
+        "tr": "Düğme çalışmıyor.",
+        "context": "Belirli düğmeye basınca sonuç alınmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She pushed the wrong button.",
+        "tr": "Yanlış düğmeye bastı.",
+        "context": "Bir kadının hata yaptığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "A small button controls the fan.",
+        "tr": "Küçük bir düğme vantilatörü kontrol ediyor.",
+        "context": "Vantilatörü yöneten düğmeyi tarif ediyorsun."
+      }
+    ]
+  }
+}

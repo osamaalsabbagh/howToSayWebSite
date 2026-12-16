@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "I have three years of experience in software development.",
+    "tr": "Yazılım geliştirmede üç yıllık deneyimim var.",
+    "context": "Aday olarak görüşmeciye iş tecrübenin ne kadar olduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have three years of experience in software development.",
+        "tr": "Yazılım geliştirmede üç yıllık deneyimim var.",
+        "context": "Görüşmede hangi alanda ve ne kadar süre çalıştığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Aday bugün sahip olduğu mesleki deneyimi bir gerçek olarak söylediği için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; burada adayın kendisi"
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak, -im var"
+          },
+          {
+            "term": "three",
+            "description": "üç"
+          },
+          {
+            "term": "years",
+            "description": "yıllar; deneyimin süresi"
+          },
+          {
+            "term": "of",
+            "description": "yıl sayısını deneyime bağlar"
+          },
+          {
+            "term": "experience",
+            "description": "deneyim, tecrübe"
+          },
+          {
+            "term": "in",
+            "description": "-de, alanında"
+          },
+          {
+            "term": "software",
+            "description": "yazılım"
+          },
+          {
+            "term": "development",
+            "description": "geliştirme"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have three years of experience in mobile app development.",
+        "tr": "Mobil uygulama geliştirmede üç yıllık deneyimim var.",
+        "context": "Tecrübenin telefon uygulamaları alanında olduğunu belirtiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I have three years of experience in backend development.",
+        "tr": "Arka uç geliştirmede üç yıllık deneyimim var.",
+        "context": "Yazılımın sunucu tarafındaki belli bir teknik alanı söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I have three years of experience working with React Native.",
+        "tr": "React Native ile çalışma konusunda üç yıllık deneyimim var.",
+        "context": "Tecrübeni belli bir teknolojiye bağlıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have almost three years of experience in software development.",
+        "tr": "Yazılım geliştirmede neredeyse üç yıllık deneyimim var.",
+        "context": "Sürenin tam üç yıl olmadığını, biraz eksik olduğunu belirtiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have over three years of experience in software development.",
+        "tr": "Yazılım geliştirmede üç yıldan fazla deneyimim var.",
+        "context": "Tecrübenin söylediğin sayıyı geçtiğini vurguluyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I have three years of professional experience in software development.",
+        "tr": "Yazılım geliştirmede üç yıllık profesyonel deneyimim var.",
+        "context": "Tecrübenin gerçek bir işte, resmî olarak kazanıldığını belirtiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I have three years of experience building business software.",
+        "tr": "İş yazılımları geliştirme konusunda üç yıllık deneyimim var.",
+        "context": "Şirketler için ne tür programlar yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have three years of experience in software development and testing.",
+        "tr": "Yazılım geliştirme ve test etme konusunda üç yıllık deneyimim var.",
+        "context": "Geliştirmenin yanına test işini de ekliyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I have three years of experience, mostly in software development.",
+        "tr": "Üç yıllık deneyimim var, çoğu yazılım geliştirmede.",
+        "context": "Tecrübenin büyük kısmının bu alanda olduğunu belirtiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I have three years of experience in software development, including team projects.",
+        "tr": "Ekip projeleri de dahil, yazılım geliştirmede üç yıllık deneyimim var.",
+        "context": "Bir ekip içinde çalıştığın tecrübeyi de ekliyorsun."
+      }
+    ]
+  }
+}

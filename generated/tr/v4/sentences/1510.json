@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1510,
+  "sentence": {
+    "en": "She needs to dress quickly because they are late.",
+    "tr": "Çabucak giyinmesi lazım çünkü geç kaldılar.",
+    "context": "Bir kadından söz ediyorsun; onlar gecikti, hemen giyinmeye ihtiyacı var.",
+    "sourceWord": "dress",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She needs to dress quickly",
+        "tr": "çabucak giyinmesi lazım",
+        "context": "Bir kadının hemen giyinmeye ihtiyacı olduğunu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "needs to ve ardından gelen fiil bir ihtiyacı anlatır: needs to dress. She tekil olduğu için need fiili -s alır."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız."
+          },
+          {
+            "term": "needs",
+            "description": "ihtiyacı var, lazım."
+          },
+          {
+            "term": "to",
+            "description": "needs'ten sonra gelen fiili bağlar; Türkçede tek başına karşılığı yoktur."
+          },
+          {
+            "term": "dress",
+            "description": "giyinmek; burada fiil olarak kullanılır."
+          },
+          {
+            "term": "quickly",
+            "description": "çabucak, hızlıca."
+          }
+        ]
+      },
+      {
+        "sentence": "because they are late",
+        "tr": "çünkü geç kaldılar",
+        "context": "Acelenin nedenini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "because nedeni anlatan bölümü başlatır ve ardından tam bir cümle gelir. Gecikme şu anki bir durum olduğu için are kullanılır: they are late."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü, -diği için; nedeni gösterir."
+          },
+          {
+            "term": "they",
+            "description": "onlar; birden fazla kişi."
+          },
+          {
+            "term": "are",
+            "description": "they ile kullanılır ve şu anki durumu anlatır; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "late",
+            "description": "geç kalmış, gecikmiş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He needs to leave quickly because he is late.",
+        "tr": "Geç kaldığı için çabucak çıkması lazım.",
+        "context": "Bir erkekten söz ediyorsun; acele etmesinin nedenini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She needs to get dressed now.",
+        "tr": "Şimdi giyinmesi lazım.",
+        "context": "Bir kadından söz ediyorsun; çıkmadan önceki hazırlığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They are late for school.",
+        "tr": "Okula geç kaldılar.",
+        "context": "Birkaç öğrencinin şu anki durumunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Dress quickly before the taxi arrives.",
+        "tr": "Taksi gelmeden çabucak giyin.",
+        "context": "Birine taksi beklerken acele etmesini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She dressed quickly this morning.",
+        "tr": "Bu sabah çabucak giyindi.",
+        "context": "Bir kadından söz ediyorsun; sabahki hazırlığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We need to hurry because we are late.",
+        "tr": "Geç kaldığımız için acele etmemiz lazım.",
+        "context": "Yanındakilerle birlikte gecikmiş durumdasın."
+      },
+      {
+        "id": 7,
+        "en": "He needs to dress for work.",
+        "tr": "İş için giyinmesi lazım.",
+        "context": "Bir erkekten söz ediyorsun; işe hazırlanıyor."
+      },
+      {
+        "id": 8,
+        "en": "Please dress quickly.",
+        "tr": "Lütfen çabuk giyin.",
+        "context": "Birinden doğrudan acele etmesini istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She is late for the party.",
+        "tr": "Partiye geç kaldı.",
+        "context": "Bir kadından söz ediyorsun; şu anki durumunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They need to leave soon.",
+        "tr": "Birazdan çıkmaları lazım.",
+        "context": "Birkaç kişinin gitme vaktinin yaklaştığını söylüyorsun."
+      }
+    ]
+  }
+}

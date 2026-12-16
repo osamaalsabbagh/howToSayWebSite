@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 5532,
+  "sentence": {
+    "en": "I would join you except that I have to work.",
+    "tr": "Çalışmak zorunda olmam dışında size katılırdım.",
+    "context": "Arkadaşların seni bir etkinliğe çağırıyor; onlara katılmana engel olan tek şeyi söylüyorsun. İngilizcede 'ama' değil, 'dışında' anlamındaki sözcük bir bağlaç olarak kullanılır.",
+    "sourceWord": "except",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would join you",
+        "tr": "size katılırdım",
+        "context": "Bir etkinliğe katılmak istiyorsun ama bir engel var.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Would join gerçekleşmesi bir koşula bağlı olan katılmayı anlatır. Would sonrasında join değişmeden gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "would",
+            "description": "-rdım; burada engel olmasa gerçekleşecek sonucu gösterir."
+          },
+          {
+            "term": "join",
+            "description": "katılmak; başkalarıyla aynı etkinlikte yer almak."
+          },
+          {
+            "term": "you",
+            "description": "size; katılmak istediğin birden fazla kişi."
+          }
+        ]
+      },
+      {
+        "sentence": "except that I have to work.",
+        "tr": "çalışmak zorunda olmam dışında.",
+        "context": "Sana engel olan tek şey çalışma zorunluluğundur.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Have to work var olan çalışma zorunluluğunu anlatır. Except that bu engeli önceki düşünceye bağlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "except",
+            "description": "dışında; burada tek engeli getirir."
+          },
+          {
+            "term": "that",
+            "description": "Ardından engeli açıklayan cümleyi bağlar."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "have",
+            "description": "Have to kalıbının zorunluluk bildiren parçasıdır."
+          },
+          {
+            "term": "to",
+            "description": "Have ile birlikte ardından yapılması gereken eylemi getirir."
+          },
+          {
+            "term": "work",
+            "description": "çalışmak; işini yapmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would join you except that I have to work.",
+        "tr": "Çalışmak zorunda olmam dışında size katılırdım.",
+        "context": "Arkadaşların seni bir etkinliğe çağırıyor; onlara katılmana engel olan tek şeyi söylüyorsun. İngilizcede 'ama' değil, 'dışında' anlamındaki sözcük bir bağlaç olarak kullanılır."
+      },
+      {
+        "id": 2,
+        "en": "The apartment is perfect except that the kitchen is small.",
+        "tr": "Daire, mutfağının küçük olması dışında mükemmel.",
+        "context": "Daireyi beğeniyorsun; tek kusuru mutfağın boyutu."
+      },
+      {
+        "id": 3,
+        "en": "She remembered nothing except that the room was cold.",
+        "tr": "Odanın soğuk olduğundan başka hiçbir şey hatırlamadı.",
+        "context": "Bir kadının geçmişten yalnızca tek ayrıntıyı hatırladığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We rarely use the balcony except when the weather is warm.",
+        "tr": "Havanın sıcak olduğu zamanlar dışında balkonu nadiren kullanırız.",
+        "context": "Balkonu daha sık kullandığınız tek durumu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The copy matches the original except that one paragraph is missing.",
+        "tr": "Bir paragrafın eksik olması dışında kopya aslıyla aynı.",
+        "context": "İki metin arasındaki tek farkı açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The shop was quiet except when a delivery arrived.",
+        "tr": "Bir teslimat geldiği zamanlar dışında dükkân sessizdi.",
+        "context": "Geçmişte dükkânın gürültülendiği tek durumu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He agreed to the plan except that he wanted an earlier start.",
+        "tr": "Planı kabul etti, yalnız daha erken başlanmasını istedi.",
+        "context": "Bir erkeğin planla ilgili tek çekincesini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The path is easy except where it crosses loose stones.",
+        "tr": "Gevşek taşların üzerinden geçtiği yer dışında patika kolay.",
+        "context": "Patikanın yalnızca bir bölümünün zor olduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The equipment worked well except that the fan made a loud noise.",
+        "tr": "Fanın yüksek bir gürültü çıkarması dışında ekipman iyi çalıştı.",
+        "context": "Ekipmanın geçmişteki tek kusurunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The two versions are identical except that the newer one includes a map.",
+        "tr": "Daha yeni olanın bir harita içermesi dışında iki sürüm aynı.",
+        "context": "İki sürüm arasındaki tek eklemeyi açıklıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hello, I am here for the job interview.",
+    "tr": "Merhaba, iş görüşmesi için geldim.",
+    "context": "Bir şirkete iş görüşmesi için geldin ve kendini tanıtarak konuşmayı başlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello, I am here for the job interview.",
+        "tr": "Merhaba, iş görüşmesi için geldim.",
+        "context": "Görüşme yapılacak yere vardın ve orada olma sebebini kibarca söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Aday şu anda orada bulunduğunu ve neden geldiğini anlattığı için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "merhaba; resmî ortamda da uygun nazik selam"
+          },
+          {
+            "term": "I",
+            "description": "ben; burada adayın kendisi"
+          },
+          {
+            "term": "am",
+            "description": "-im, olmak; adayın şu an orada olduğunu gösterir"
+          },
+          {
+            "term": "here",
+            "description": "burada, bu yerde"
+          },
+          {
+            "term": "for",
+            "description": "için; gelme amacını gösterir"
+          },
+          {
+            "term": "the",
+            "description": "bilinen, belli olan görüşmeyi gösterir"
+          },
+          {
+            "term": "job",
+            "description": "iş, meslek"
+          },
+          {
+            "term": "interview",
+            "description": "görüşme, mülakat"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good morning, I am here for the job interview.",
+        "tr": "Günaydın, iş görüşmesi için geldim.",
+        "context": "Sabah resepsiyona vardın ve görüşme için geldiğini resmî bir selamla söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Hello, I am here for the interview at ten.",
+        "tr": "Merhaba, saat ondaki görüşme için geldim.",
+        "context": "Resepsiyonda randevunun saatini de söyleyerek neden geldiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I am here for the marketing job interview.",
+        "tr": "Merhaba, pazarlama pozisyonu için iş görüşmesine geldim.",
+        "context": "Şirkette birden fazla görüşme var; hangi işin görüşmesine geldiğini belirtiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hello, I am here for my scheduled job interview.",
+        "tr": "Merhaba, planlanmış iş görüşmem için geldim.",
+        "context": "Görüşmenin önceden ayarlandığını, rastgele gelmediğini belirtiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hi, I am here for the job interview with Ms. Ahmed.",
+        "tr": "Selam, Ahmed Hanım'la iş görüşmesi için geldim.",
+        "context": "Resepsiyonda samimi bir selamla görüşmeyi yapacak kadının adını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hello, I am here for the job interview. My name is Omar.",
+        "tr": "Merhaba, iş görüşmesi için geldim. Adım Omar.",
+        "context": "Geliş sebebini söyledikten sonra adını da ekliyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Hello, I am here for the software developer interview.",
+        "tr": "Merhaba, yazılım geliştirici görüşmesi için geldim.",
+        "context": "Genel bir ifade yerine pozisyonun adını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Excuse me, I am here for the job interview.",
+        "tr": "Afedersiniz, iş görüşmesi için geldim.",
+        "context": "Meşgul bir resepsiyon görevlisinin sözünü kibarca kesiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hello, I am here for the job interview, but I am a few minutes early.",
+        "tr": "Merhaba, iş görüşmesi için geldim ama birkaç dakika erkenim.",
+        "context": "Randevudan biraz önce vardın ve bunu açıkça söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hello, I am here for the job interview. Should I wait here?",
+        "tr": "Merhaba, iş görüşmesi için geldim. Burada mı bekleyeyim?",
+        "context": "Geliş sebebini söyledikten sonra nerede bekleyeceğini soruyorsun."
+      }
+    ]
+  }
+}

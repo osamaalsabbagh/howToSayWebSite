@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 5908,
+  "sentence": {
+    "en": "He cannot swim. Neither can I.",
+    "tr": "O yüzme bilmiyor. Ben de bilmiyorum.",
+    "context": "Bir erkekten söz ediyorsun; ikiniz de aynı durumdasınız.",
+    "sourceWord": "neither",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He cannot swim.",
+        "tr": "O yüzme bilmiyor",
+        "context": "Bir erkeğin yüzme bilmediğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can, yapabilmeyi gösterir; olumsuzu cannot'tır (can ve not bitişik yazılır). Can ve cannot'tan sonra fiil yalın halde kalır: cannot swim. He yazılır; Türkçede 'o' çoğu zaman söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o (erkek); bir erkek kişiyi gösterir. İngilizcede özne yazılır."
+          },
+          {
+            "term": "cannot",
+            "description": "yapamaz; bir şeyi yapabilme gücü yok. Olumsuz hali bitişik yazılır."
+          },
+          {
+            "term": "swim",
+            "description": "yüzmek; suyun üzerinde hareket etmek."
+          }
+        ]
+      },
+      {
+        "sentence": "Neither can I.",
+        "tr": "Ben de bilmiyorum.",
+        "context": "Kendinin de aynı durumda olduğunu ekliyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Neither, 'ben de' gibi ama olumsuz bir 'de' demektir: aynı şey ikinci kişi için de doğru değildir. Neither'dan sonra yardımcı fiil özneden önce gelir: neither can I. Yüzmek söylenmez; önceki cümlede geçtiği için can yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "Neither",
+            "description": "'de' (olumsuz); ilk kişi için olumsuz olan şeyin ikinci kişi için de olumsuz olduğunu söyler."
+          },
+          {
+            "term": "can",
+            "description": "yapabilir; burada yüzmeyi yapabilir demektir, ama yüzmek tekrar edilmez."
+          },
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi. Neither'dan sonra özne can'den sonra gelir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He cannot swim. Neither can I.",
+        "tr": "O yüzme bilmiyor. Ben de bilmiyorum.",
+        "context": "Bir erkekten söz ediyorsun; ikiniz de aynı durumdasınız."
+      },
+      {
+        "id": 2,
+        "en": "I will not attend, and neither will my brother, because we are both working.",
+        "tr": "Ben katılmayacağım, erkek kardeşim de katılmayacak, çünkü ikimiz de çalışıyoruz.",
+        "context": "Kendinden ve erkek kardeşinden söz ediyorsun; ikiniz de iş yüzünden gelemeyeceksiniz."
+      },
+      {
+        "id": 3,
+        "en": "The printer does not work. Neither does the scanner after the power surge.",
+        "tr": "Yazıcı çalışmıyor. Elektrik dalgalanmasından sonra tarayıcı da çalışmıyor.",
+        "context": "İki cihazdan söz ediyorsun; elektrikle ilgili bir sorun yaşandı ve ikisi de bozuk."
+      },
+      {
+        "id": 4,
+        "en": "We were not ready, and neither were they, when the inspection began.",
+        "tr": "Denetim başladığında biz hazır değildik, onlar da hazır değildi.",
+        "context": "İki grubun geçmişte aynı durumda yakalandığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The answer is not clear. Neither is the question at the top of the page.",
+        "tr": "Cevap net değil. Sayfanın üstündeki soru da net değil.",
+        "context": "Bir belgede hem cevabın hem de bir sorunun anlaşılmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You should not rush, and neither should I, if we want to avoid mistakes.",
+        "tr": "Hatalardan kaçınmak istiyorsak acele etmemelisin, ben de etmemeliyim.",
+        "context": "Bir arkadaşına ve kendine acele etmeme önerisi veriyorsun; amaç hata yapmamak."
+      },
+      {
+        "id": 7,
+        "en": "The first attempt did not succeed. Neither did the second, despite the changes.",
+        "tr": "İlk deneme başarılı olmadı. Değişikliklere rağmen ikincisi de olmadı.",
+        "context": "Geçmişte yaptığın iki denemeden söz ediyorsun; ikincisinden önce bir şeyler değiştirilmişti."
+      },
+      {
+        "id": 8,
+        "en": "The guests have not arrived, and neither has the host, although the doors are open.",
+        "tr": "Misafirler gelmedi, ev sahibi de gelmedi; oysa kapılar açık.",
+        "context": "Bir davetin şu anki durumunu anlatıyorsun; yer hazır ama kimse gelmedi."
+      },
+      {
+        "id": 9,
+        "en": "The old plan was not practical. Neither is the new one with its much higher costs.",
+        "tr": "Eski plan pratik değildi. Çok daha yüksek maliyetiyle yenisi de değil.",
+        "context": "İki planı karşılaştırıyorsun; yenisinin sorunu eskisindeki gibi, üstelik daha pahalı."
+      },
+      {
+        "id": 10,
+        "en": "I do not like coffee, and neither does my wife, so we usually order tea.",
+        "tr": "Ben kahveyi sevmem, karım da sevmez, bu yüzden genelde çay söyleriz.",
+        "context": "Kendinden ve eşinden söz ediyorsun; ikiniz de kahveyi sevmiyorsunuz; genelde ne içtiğinizi söylüyorsun."
+      }
+    ]
+  }
+}

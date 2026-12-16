@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 5000,
+  "sentence": {
+    "en": "Text me after work.",
+    "tr": "Bana işten sonra mesaj at.",
+    "context": "Birinden mesai bitince sana telefondan yazmasını iste; gündelik bir dille.",
+    "sourceWord": "text",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Text me after work.",
+        "tr": "Bana işten sonra mesaj at.",
+        "context": "Birinden mesai bitince sana telefondan yazmasını iste; gündelik bir dille.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir istek cümlesidir; fiille (Text) başlar ve kişi söylenmez. text burada 'mesaj atmak' anlamında fiildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Text",
+            "description": "mesaj at; text fiilinin istek hâli."
+          },
+          {
+            "term": "me",
+            "description": "bana."
+          },
+          {
+            "term": "after",
+            "description": "sonra; bir şeyden sonraki zamanı gösterir."
+          },
+          {
+            "term": "work",
+            "description": "iş; burada mesai, çalışma saatleri."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Text me after work.",
+        "tr": "Bana işten sonra mesaj at.",
+        "context": "Birinden mesai bitince sana telefondan yazmasını iste; gündelik bir dille."
+      },
+      {
+        "id": 2,
+        "en": "The plumber texted a photograph of the finished repair.",
+        "tr": "Tesisatçı biten onarımın fotoğrafını mesajla gönderdi.",
+        "context": "Bir ustanın işi bitirince ne gönderdiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please text your preferred day so we can arrange the visit.",
+        "tr": "Ziyareti ayarlayabilmemiz için lütfen istediğiniz günü mesajla gönderin.",
+        "context": "Bir müşteriden kibarca, siz diye ziyaret için gün istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is texting a warning about the closed road to the other drivers.",
+        "tr": "Diğer sürücülere kapalı yol hakkında mesajla uyarı gönderiyor.",
+        "context": "Bir kadının yoldaki bir sorunu başkalarına bildirdiğini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He texts his neighbours before starting noisy work.",
+        "tr": "Gürültülü bir işe başlamadan önce komşularına mesaj atar.",
+        "context": "Bir erkeğin komşularına nasıl haber verdiğini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The theatre will text a reminder to bring proof of the discount.",
+        "tr": "Tiyatro, indirim belgesini getirmeyi hatırlatan bir mesaj gönderecek.",
+        "context": "İndirimli bilet alanlara gelecek bildirimi anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I have texted the corrected date to everyone who received the invitation.",
+        "tr": "Davetiye alan herkese düzeltilmiş tarihi mesajla gönderdim.",
+        "context": "Bir davetteki hatayı nasıl düzelttiğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They texted during the interval to arrange a meeting outside.",
+        "tr": "Ara sırasında dışarıda buluşmak için mesajlaştılar.",
+        "context": "Bir gösterinin arasında bir grubun ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The coordinator texts a weather update before each outdoor session.",
+        "tr": "Koordinatör her açık hava etkinliğinden önce hava durumunu mesajla bildirir.",
+        "context": "Koordinatörün katılımcılara düzenli olarak ne gönderdiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We are texting questions to the live discussion panel.",
+        "tr": "Canlı tartışma paneline mesajla sorular gönderiyoruz.",
+        "context": "Yanındakilerle bir panele nasıl katıldığınızı anlatıyorsun."
+      }
+    ]
+  }
+}

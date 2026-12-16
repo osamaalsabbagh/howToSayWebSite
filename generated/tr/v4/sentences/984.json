@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 984,
+  "sentence": {
+    "en": "Is there a hospital nearby?",
+    "tr": "Yakınlarda bir hastane var mı?",
+    "context": "Bulunduğun yerin civarında hastane olup olmadığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there a hospital nearby",
+        "tr": "Yakınlarda bir hastane var mı",
+        "context": "Bulunduğun bölgede hastane olup olmadığını sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Is there, bir şeyin olup olmadığını sorar; Türkçedeki var mı gibidir. Soru olduğu için Is başa gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "var mı sorusunun parçası; soruyu başlatır."
+          },
+          {
+            "term": "there",
+            "description": "Is ile birlikte var demektir; burada orada anlamı taşımaz."
+          },
+          {
+            "term": "a",
+            "description": "bir; herhangi bir hastane."
+          },
+          {
+            "term": "hospital",
+            "description": "hastane."
+          },
+          {
+            "term": "nearby",
+            "description": "yakınlarda, civarda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there a pharmacy nearby?",
+        "tr": "Yakınlarda bir eczane var mı?",
+        "context": "İlaç alman gerekiyor."
+      },
+      {
+        "id": 2,
+        "en": "Is there a hospital nearby with a twenty-four-hour reception?",
+        "tr": "Yakınlarda danışması yirmi dört saat açık olan bir hastane var mı?",
+        "context": "Gecenin herhangi bir saatinde bile başvurabileceğin bir hastane arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is there a restroom nearby?",
+        "tr": "Yakınlarda bir tuvalet var mı?",
+        "context": "Dışarıdasın ve lavaboya gitmen gerekiyor."
+      },
+      {
+        "id": 4,
+        "en": "Is there a hotel nearby for relatives visiting patients?",
+        "tr": "Yakınlarda hastaları ziyarete gelen yakınlar için bir otel var mı?",
+        "context": "Hastanede yatan bir yakınını ziyarete geldin; kalacak yer arıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is there a bus stop nearby for the hospital shuttle?",
+        "tr": "Yakınlarda hastane servisi için bir otobüs durağı var mı?",
+        "context": "Hastanenin kendi servis aracına binmek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is there a doctor nearby?",
+        "tr": "Yakınlarda bir doktor var mı?",
+        "context": "Birinin acilen tıbbi yardıma ihtiyacı var."
+      },
+      {
+        "id": 7,
+        "en": "Is there a store nearby?",
+        "tr": "Yakınlarda bir mağaza var mı?",
+        "context": "Alışveriş yapacak bir yer arıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is there a cafe nearby?",
+        "tr": "Yakınlarda bir kafe var mı?",
+        "context": "Oturup dinlenecek bir yer arıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Is there a taxi nearby?",
+        "tr": "Yakınlarda bir taksi var mı?",
+        "context": "Bir yere gitmek için araca ihtiyacın var."
+      },
+      {
+        "id": 10,
+        "en": "Is there a clinic nearby?",
+        "tr": "Yakınlarda bir klinik var mı?",
+        "context": "Muayene olmak için küçük bir sağlık merkezi arıyorsun."
+      }
+    ]
+  }
+}

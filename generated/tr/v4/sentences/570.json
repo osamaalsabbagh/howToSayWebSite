@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 570,
+  "sentence": {
+    "en": "No, I am American.",
+    "tr": "Hayır, Amerikalıyım.",
+    "context": "Biri seni başka bir ülkeden sandı; onu düzelt."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No,",
+        "tr": "Hayır,",
+        "context": "Cümlenin ilk kısmı; karşındakinin yanlış tahminini reddedersin.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "No, bir şeyi reddetmek ya da düzeltmek için cümlenin başında kullanılan kısa bir cevaptır; ardından virgül gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır."
+          }
+        ]
+      },
+      {
+        "sentence": "I am American.",
+        "tr": "Amerikalıyım.",
+        "context": "Cümlenin ikinci kısmı; doğru milliyetini söylersin.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Milliyet be fiili (am) ile söylenir; Türkçede düşen özne (I) İngilizcede söylenmek zorundadır. Milliyet kelimesi büyük harfle başlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşer ama İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "-im; be fiilinin I ile kullanılan hâli."
+          },
+          {
+            "term": "American",
+            "description": "Amerikalı; milliyet kelimesi büyük harfle yazılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I am Canadian.",
+        "tr": "Hayır, Kanadalıyım.",
+        "context": "Biri seni Amerikalı sandı; onu düzeltiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No, I am Turkish.",
+        "tr": "Hayır, Türküm.",
+        "context": "Biri seni başka bir ülkeden sandı; onu düzeltiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No, she is American.",
+        "tr": "Hayır, o Amerikalı.",
+        "context": "Biri bir kadını başka bir ülkeden sandı; düzeltiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "No, he is from Boston.",
+        "tr": "Hayır, o Boston'dan.",
+        "context": "Biri bir erkeğin başka bir şehirden olduğunu sandı."
+      },
+      {
+        "id": 5,
+        "en": "No, I am from Chicago.",
+        "tr": "Hayır, Chicago'danım.",
+        "context": "Biri seni başka bir şehirden sandı."
+      },
+      {
+        "id": 6,
+        "en": "No, we are American.",
+        "tr": "Hayır, biz Amerikalıyız.",
+        "context": "Biri seni ve arkadaşlarını başka bir ülkeden sandı."
+      },
+      {
+        "id": 7,
+        "en": "No, my husband is American.",
+        "tr": "Hayır, kocam Amerikalı.",
+        "context": "Biri kocanın başka bir ülkeden olduğunu sandı."
+      },
+      {
+        "id": 8,
+        "en": "No, I am a student.",
+        "tr": "Hayır, öğrenciyim.",
+        "context": "Biri seni öğretmen sandı."
+      },
+      {
+        "id": 9,
+        "en": "No, they are American.",
+        "tr": "Hayır, onlar Amerikalı.",
+        "context": "Biri birkaç kişiyi başka bir ülkeden sandı."
+      },
+      {
+        "id": 10,
+        "en": "No, my name is John.",
+        "tr": "Hayır, benim adım John.",
+        "context": "Biri sana yanlış bir isimle seslendi."
+      }
+    ]
+  }
+}

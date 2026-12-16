@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 4158,
+  "sentence": {
+    "en": "A friend of mine lives nearby.",
+    "tr": "Bir arkadaşım yakınlarda oturuyor.",
+    "context": "Adını söylemeden bir arkadaşından söz ediyorsun.",
+    "sourceWord": "mine (belongs to me)",
+    "sourcePos": "pron.",
+    "enSpeech": {
+      "en-US": {
+        "4": "livz"
+      },
+      "en-GB": {
+        "4": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "A friend of mine lives nearby.",
+        "tr": "Bir arkadaşım yakınlarda oturuyor.",
+        "context": "Adını söylemeden bir arkadaşından söz ediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede 'bir arkadaşım' demek için 'a friend of mine' denir; 'my friend' belli bir arkadaşı gösterir. Türkçede 'bir' ve '-ım' eki yeter. 'lives' sonundaki -s, tek bir kişi için gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "A",
+            "description": "bir; belirsiz, tek bir arkadaşı gösterir."
+          },
+          {
+            "term": "friend",
+            "description": "arkadaş; sevdiğin, görüştüğün kişi."
+          },
+          {
+            "term": "of",
+            "description": "Türkçede ayrı karşılığı yok; 'a friend of mine' = 'benim arkadaşlarımdan biri' = 'bir arkadaşım'."
+          },
+          {
+            "term": "mine",
+            "description": "benim, benimki; arkadaşın konuşana ait olduğunu gösterir."
+          },
+          {
+            "term": "lives",
+            "description": "oturuyor; bir yerde yaşıyor. -s, tek kişi için gelen ektir."
+          },
+          {
+            "term": "nearby",
+            "description": "yakınlarda; uzak olmayan bir yerde."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "A friend of mine lives nearby.",
+        "tr": "Bir arkadaşım yakınlarda oturuyor.",
+        "context": "Adını söylemeden bir arkadaşından söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Your bag is larger than mine, but mine has more pockets.",
+        "tr": "Çantan benimkinden büyük ama benimkinde daha çok cep var.",
+        "context": "Bir arkadaşınla iki çantayı karşılaştırıyorsun; biri büyük, diğerinin cebi çok."
+      },
+      {
+        "id": 3,
+        "en": "The red cup is mine, and the blue one belongs to my sister.",
+        "tr": "Kırmızı fincan benim, mavi olan da kız kardeşime ait.",
+        "context": "Masada iki fincan var; kime ait olduklarını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "That idea was mine originally, although the team developed it together.",
+        "tr": "O fikir aslen benimdi; gerçi ekip onu birlikte geliştirdi.",
+        "context": "Bir fikrin ilk kimden çıktığını söylüyorsun; ama ekibin katkısını da kabul ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please put yours beside mine so we can compare the colors.",
+        "tr": "Renkleri karşılaştırabilmemiz için lütfen seninkini benimkinin yanına koy.",
+        "context": "Bir arkadaşından, iki eşyayı yan yana koymasını rica ediyorsun; ikisi de az önce konuşulan eşyalar."
+      },
+      {
+        "id": 6,
+        "en": "The responsibility will be mine if anything goes wrong during the trip.",
+        "tr": "Gezi sırasında bir şey ters giderse sorumluluk bende olacak.",
+        "context": "Yaklaşan bir gezi için sorumluluğu üstlendiğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Her handwriting is neater than mine even when she writes in a hurry.",
+        "tr": "Onun el yazısı, aceleyle yazdığında bile benimkinden daha düzgün.",
+        "context": "Bir kadından söz ediyorsun; yazısını kendi yazınla karşılaştırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have found mine under the chair, but yours is still missing.",
+        "tr": "Benimkini sandalyenin altında buldum ama seninki hâlâ kayıp.",
+        "context": "Bir arkadaşınla ikinizin de eşyası kayıptı; birini buldun, diğeri hâlâ aranıyor."
+      },
+      {
+        "id": 9,
+        "en": "The choice is yours, but the cost is mine, so please compare the prices.",
+        "tr": "Seçim senin ama maliyet bende, o yüzden lütfen fiyatları karşılaştır.",
+        "context": "Bir arkadaşına karar hakkını veriyorsun; ödemeyi sen yapacaksın."
+      },
+      {
+        "id": 10,
+        "en": "This photograph is an old favorite of mine.",
+        "tr": "Bu fotoğraf eski favorilerimden biri.",
+        "context": "Uzun zamandır sevdiğin bir fotoğraftan söz ediyorsun."
+      }
+    ]
+  }
+}

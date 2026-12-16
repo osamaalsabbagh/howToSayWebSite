@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 66,
+  "sentence": {
+    "en": "Is Mr. Smith an American?",
+    "tr": "Bay Smith bir Amerikalı mı?",
+    "context": "Bir adamın uyruğunu sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is Mr. Smith an American?",
+        "tr": "Bay Smith bir Amerikalı mı?",
+        "context": "Bir adamın hangi ülkeden olduğunu öğrenmek için sorulan bir sorudur.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede soru sormak için Is öznenin önüne geçer: Mr. Smith is, Is Mr. Smith olur. Türkçede ise soru sondaki 'mı' ile yapılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "-mı; tek bir kişi ya da şey için kullanılır ve soruda başa geçer."
+          },
+          {
+            "term": "Mr",
+            "description": "Bay; bir erkeğin soyadından önce kullanılan saygı sözü."
+          },
+          {
+            "term": "Smith",
+            "description": "sorulan adamın soyadı."
+          },
+          {
+            "term": "an",
+            "description": "bir; sesli bir sesle başlayan kelimeden önce a yerine gelir."
+          },
+          {
+            "term": "American",
+            "description": "Amerikalı; Amerika Birleşik Devletleri vatandaşı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is she a teacher?",
+        "tr": "O öğretmen mi?",
+        "context": "Bir kadının mesleğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is he an engineer?",
+        "tr": "O mühendis mi?",
+        "context": "Bir erkeğin mesleğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is your friend American?",
+        "tr": "Arkadaşın Amerikalı mı?",
+        "context": "Bir tanıdığına arkadaşının nereli olduğunu soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is the doctor Canadian?",
+        "tr": "Doktor Kanadalı mı?",
+        "context": "Hastanedeki yabancı bir doktorun nereli olduğunu merak ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is Mr. Brown at home?",
+        "tr": "Bay Brown evde mi?",
+        "context": "Bir eve gidip kapıyı açan kişiye soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Is this man a visitor?",
+        "tr": "Bu adam ziyaretçi mi?",
+        "context": "Ofiste yanında duran tanımadığın biri hakkında soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is your father Turkish?",
+        "tr": "Baban Türk mü?",
+        "context": "Bir arkadaşına ailesinin kökenini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is Ms. Green a manager?",
+        "tr": "Bayan Green müdür mü?",
+        "context": "İş yerinde bir kadının görevini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Is that student from Egypt?",
+        "tr": "O öğrenci Mısır'dan mı?",
+        "context": "Uzaktaki bir erkek öğrenciyi gösterip soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Is your brother a doctor?",
+        "tr": "Erkek kardeşin doktor mu?",
+        "context": "Arkadaşına kardeşinin mesleğini soruyorsun."
+      }
+    ]
+  }
+}

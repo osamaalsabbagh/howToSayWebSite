@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 2105,
+  "sentence": {
+    "en": "No, I do not want any coffee.",
+    "tr": "Hayır, hiç kahve istemiyorum.",
+    "context": "Sana kahve teklif ediliyor; reddet.",
+    "sourceWord": "no",
+    "sourcePos": "exclam."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No",
+        "tr": "Hayır",
+        "context": "Bir teklifi açıkça reddederken söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "No kısa ve açık bir ret sözüdür; cevabın başında gelir ve virgülle ayrılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not want any coffee.",
+        "tr": "hiç kahve istemiyorum",
+        "context": "Reddettiğin şeyin kahve olduğunu söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "do not, fiili olumsuz yapar ve want'tan önce gelir. any olumsuz cümlede 'hiç' anlamı verir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben."
+          },
+          {
+            "term": "do",
+            "description": "not ile birlikte olumsuzluk kurar; kendi anlamı yok."
+          },
+          {
+            "term": "not",
+            "description": "değil; Türkçedeki -me/-ma."
+          },
+          {
+            "term": "want",
+            "description": "istemek."
+          },
+          {
+            "term": "any",
+            "description": "hiç; olumsuz cümlede."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I do not want tea.",
+        "tr": "Hayır, çay istemiyorum.",
+        "context": "Sana çay teklif ediliyor."
+      },
+      {
+        "id": 2,
+        "en": "I do not want any sugar.",
+        "tr": "Hiç şeker istemiyorum.",
+        "context": "İçeceğin hazırlanırken tercihini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No, thank you; I have already had enough coffee this morning.",
+        "tr": "Hayır, teşekkür ederim; bu sabah zaten yeterince kahve içtim.",
+        "context": "Sana kahve teklif ediliyor; kibarca reddediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She does not want coffee.",
+        "tr": "Kahve istemiyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you want any coffee?",
+        "tr": "Kahve istiyor musun?",
+        "context": "Bir arkadaşına kahve teklif ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I want some water instead.",
+        "tr": "Onun yerine biraz su istiyorum.",
+        "context": "Teklif edilen içecek yerine başka bir şey istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No, I am not hungry.",
+        "tr": "Hayır, aç değilim.",
+        "context": "Sana yemek teklif ediliyor."
+      },
+      {
+        "id": 8,
+        "en": "He does not drink coffee.",
+        "tr": "Kahve içmez.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I do not need any help.",
+        "tr": "Hiç yardıma ihtiyacım yok.",
+        "context": "Bir yardım teklifini geri çeviriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "No, I do not want more coffee, but a little water would be nice.",
+        "tr": "Hayır, daha fazla kahve istemiyorum ama biraz su iyi olur.",
+        "context": "Sana tekrar kahve teklif ediliyor."
+      }
+    ]
+  }
+}

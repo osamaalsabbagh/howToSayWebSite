@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "That boy just pushed me! I am angry now!",
+    "ar": "ذلك الصبي دفعني للتو! أنا غاضب الآن!",
+    "context": "الطفل يعبر عن انزعاجه بعد احتكاك مع طفل آخر"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That boy just pushed me!",
+        "ar": "ذلك الصبي دفعني للتو!",
+        "context": "يخبر الطفل عن فعل حدث قبل لحظات.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "استعمل pushed لأن الدفع حدث وانتهى للتو، وjust يوضح قرب الحدث."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "ذلك أو أن حسب السياق."
+          },
+          {
+            "term": "boy",
+            "description": "صبي."
+          },
+          {
+            "term": "just",
+            "description": "للتو أو فقط."
+          },
+          {
+            "term": "pushed",
+            "description": "دفع في الماضي."
+          },
+          {
+            "term": "me",
+            "description": "أنا بصيغة المفعول."
+          }
+        ]
+      },
+      {
+        "sentence": "I am angry now!",
+        "ar": "أنا غاضب الآن!",
+        "context": "يعبر الطفل عن شعوره الحالي بعد الحادثة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "استعمل am لوصف حالة حالية عند المتكلم."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم المفرد."
+          },
+          {
+            "term": "am",
+            "description": "صيغة مع المتكلم تدل على الحالة الآن."
+          },
+          {
+            "term": "angry",
+            "description": "غاضب."
+          },
+          {
+            "term": "now",
+            "description": "الآن."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please do not run ahead.",
+        "ar": "من فضلك لا تركض إلى الأمام.",
+        "context": "تحذير طفل من الابتعاد."
+      },
+      {
+        "id": 2,
+        "en": "That girl just pushed me!",
+        "ar": "تلك الفتاة دفعتني للتو!",
+        "context": "تشتكي من طفلة اصطدمت بك."
+      },
+      {
+        "id": 3,
+        "en": "That man just stepped on my foot!",
+        "ar": "ذلك الرجل داس على قدمي للتو!",
+        "context": "تشتكي من شخص آذاك."
+      },
+      {
+        "id": 4,
+        "en": "That boy just took my ice cream!",
+        "ar": "ذلك الصبي أخذ بوظتي للتو!",
+        "context": "تشتكي من أخذ شيء يخصك."
+      },
+      {
+        "id": 5,
+        "en": "I am angry because he pushed me.",
+        "ar": "أنا غاضب لأنه دفعني.",
+        "context": "تشرح سبب غضبك."
+      },
+      {
+        "id": 6,
+        "en": "That boy just pushed my little sister!",
+        "ar": "ذلك الصبي دفع أختي الصغيرة للتو!",
+        "context": "تدافع عن أختك الصغيرة."
+      },
+      {
+        "id": 7,
+        "en": "I am angry now, and I want to go home!",
+        "ar": "أنا غاضب الآن وأريد أن أذهب إلى البيت!",
+        "context": "تقول إنك لم تعد تريد البقاء."
+      },
+      {
+        "id": 8,
+        "en": "Dad, that boy just pushed me in line!",
+        "ar": "أبي، ذلك الصبي دفعني في الطابور للتو!",
+        "context": "تخبر والدك بما حدث."
+      },
+      {
+        "id": 9,
+        "en": "That boy just pushed me, and I fell down!",
+        "ar": "ذلك الصبي دفعني للتو وسقطت على الأرض!",
+        "context": "تصف نتيجة الدفع."
+      },
+      {
+        "id": 10,
+        "en": "I am not angry now, but he must say sorry.",
+        "ar": "لست غاضبًا الآن، لكن عليه أن يعتذر.",
+        "context": "تخفف غضبك لكنك تطلب اعتذارًا."
+      }
+    ]
+  }
+}

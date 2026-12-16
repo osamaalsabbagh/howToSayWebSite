@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hey Lucas, I am good. How are you?",
+    "tr": "Selam Lucas, iyiyim. Sen nasılsın?",
+    "context": "Arkadaşının rahat selamına aynı şekilde karşılık verip hâlinin iyi olduğunu söylüyor, sonra ona da soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hey Lucas,",
+        "tr": "Selam Lucas,",
+        "context": "Cevabına arkadaşını rahat bir selamla başlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Selam ve hitap; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hey",
+            "description": "selam, merhaba"
+          },
+          {
+            "term": "Lucas",
+            "description": "Lucas, kişi adı"
+          }
+        ]
+      },
+      {
+        "sentence": "I am good.",
+        "tr": "İyiyim.",
+        "context": "Arkadaşına hâlinin iyi olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "am, şu anki durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "-im (ben ile)"
+          },
+          {
+            "term": "good",
+            "description": "iyi"
+          }
+        ]
+      },
+      {
+        "sentence": "How are you?",
+        "tr": "Sen nasılsın?",
+        "context": "Aynı soruyu arkadaşına geri soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "are, şu anki durumu sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "nasıl"
+          },
+          {
+            "term": "are",
+            "description": "-sin (soru, durum)"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hey Lucas, I am good. How are you?",
+        "tr": "Selam Lucas, iyiyim. Sen nasılsın?",
+        "context": "Bir arkadaşının selamına karşılık verip sen de hâlini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am fine, thank you. And you?",
+        "tr": "İyiyim, teşekkür ederim. Ya sen?",
+        "context": "Hâlini soran bir arkadaşına teşekkür edip ona da soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hi Sam, I am great today.",
+        "tr": "Selam Sam, bugün harikayım.",
+        "context": "Bir arkadaşına bugün kendini çok iyi hissettiğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I am a little tired. How about you?",
+        "tr": "Biraz yorgunum. Ya sen?",
+        "context": "Uzun bir günün sonunda arkadaşına hâlini söyleyip onunkini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We are good. How are your kids?",
+        "tr": "Biz iyiyiz. Çocukların nasıl?",
+        "context": "Ailen adına cevap verip arkadaşının çocuklarını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hey Tom, I am good. What about you?",
+        "tr": "Selam Tom, iyiyim. Ya sen?",
+        "context": "Bir erkek arkadaşının sorusuna cevap verip aynı şeyi ona soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am not bad. How is work?",
+        "tr": "Fena değilim. İşler nasıl?",
+        "context": "Arkadaşına hâlinin idare ettiğini söyleyip işini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He is good. How is your brother?",
+        "tr": "O iyi. Erkek kardeşin nasıl?",
+        "context": "Arkadaşın babanı soruyor; iyi olduğunu söyleyip onun erkek kardeşini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am good, thanks. How was your trip?",
+        "tr": "İyiyim, sağ ol. Yolculuğun nasıldı?",
+        "context": "Yolculuktan yeni dönen bir arkadaşına cevap verip yolculuğunu soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Good morning. I am well. How are you, sir?",
+        "tr": "Günaydın. İyiyim. Siz nasılsınız efendim?",
+        "context": "Yaşça büyük bir adama ya da müdürüne kibarca cevap verip hâlini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 133,
+  "sentence": {
+    "en": "This does not work.",
+    "tr": "Bu çalışmıyor.",
+    "context": "Elindeki aletin bozuk olduğunu, hiç işe yaramadığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This does not work.",
+        "tr": "Bu çalışmıyor.",
+        "context": "Elindeki bir aletin ya da cihazın bozuk olduğunu, işlemediğini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede olumsuzluk fiile ek olarak gelmez; fiilin önüne does not konur. This tek bir şeyi gösterdiği için do yerine does kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; elindeki ya da yakındaki şey."
+          },
+          {
+            "term": "does",
+            "description": "yardımcı kelime; tek bir şeyden söz ederken not ile olumsuz cümle kurar. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; fiili olumsuz yapar, Türkçedeki -me, -ma eki gibi."
+          },
+          {
+            "term": "work",
+            "description": "çalışmak; burada bir aletin işlemesi, görevini yapması."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This phone does not work.",
+        "tr": "Bu telefon çalışmıyor.",
+        "context": "Elindeki telefon bir türlü açılmıyor."
+      },
+      {
+        "id": 2,
+        "en": "The key does not work.",
+        "tr": "Anahtar çalışmıyor.",
+        "context": "Kapıyı anahtarla açmaya uğraşıyorsun ama açılmıyor."
+      },
+      {
+        "id": 3,
+        "en": "This plan does not work.",
+        "tr": "Bu plan işe yaramıyor.",
+        "context": "Denediğiniz yol hiçbir sonuç vermiyor."
+      },
+      {
+        "id": 4,
+        "en": "The machine does not work.",
+        "tr": "Makine çalışmıyor.",
+        "context": "Fabrikada bir makine durdu, bir türlü çalıştıramıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This button does not work.",
+        "tr": "Bu düğme çalışmıyor.",
+        "context": "Bir düğmeye basıyorsun ama hiçbir şey olmuyor."
+      },
+      {
+        "id": 6,
+        "en": "My computer does not work today.",
+        "tr": "Bilgisayarım bugün çalışmıyor.",
+        "context": "Sabahtan beri bilgisayarında sorun var."
+      },
+      {
+        "id": 7,
+        "en": "That method does not work for me.",
+        "tr": "O yöntem bende işe yaramıyor.",
+        "context": "Bir arkadaşının önerdiği yolu denedin ama sana faydası olmadı."
+      },
+      {
+        "id": 8,
+        "en": "The light does not work.",
+        "tr": "Lamba yanmıyor.",
+        "context": "Düğmeye bastığın hâlde oda karanlık kalıyor."
+      },
+      {
+        "id": 9,
+        "en": "This card does not work here.",
+        "tr": "Bu kart burada geçmiyor.",
+        "context": "Dükkânda ödeme yaparken kartın kabul edilmiyor."
+      },
+      {
+        "id": 10,
+        "en": "The old charger does not work.",
+        "tr": "Eski şarj aleti çalışmıyor.",
+        "context": "Telefonunu eski aletle şarj edemiyorsun."
+      }
+    ]
+  }
+}

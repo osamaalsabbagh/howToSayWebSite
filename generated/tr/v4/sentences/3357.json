@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 3357,
+  "sentence": {
+    "en": "Finish your work before you leave.",
+    "tr": "İşini gitmeden önce bitir.",
+    "context": "Birine önce işini tamamlamasını, sonra çıkmasını söyle.",
+    "sourceWord": "before",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Finish your work",
+        "tr": "İşini bitir",
+        "context": "Birinden işini tamamlamasını istemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emir cümlesidir: fiil (Finish) başa gelir ve kişi söylenmez. your work 'senin işin' demektir; sahiplik kelimesi isimden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Finish",
+            "description": "bitir; emir olarak başa gelir."
+          },
+          {
+            "term": "your",
+            "description": "senin; işin kime ait olduğunu gösterir."
+          },
+          {
+            "term": "work",
+            "description": "iş."
+          }
+        ]
+      },
+      {
+        "sentence": "before you leave",
+        "tr": "gitmeden önce",
+        "context": "İşin ne zamana kadar bitmesi gerektiğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple in a Time Clause",
+          "reason": "before you leave ileride olacak bir şeyi anlatsa da İngilizcede bu tür zaman sözlerinde will kullanılmaz; fiil (leave) yalın kalır. Türkçede '-meden önce' ile söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce, -meden önce."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede bu kısımda da kişi söylenir."
+          },
+          {
+            "term": "leave",
+            "description": "gitmek, ayrılmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Finish your work before you leave.",
+        "tr": "İşini gitmeden önce bitir.",
+        "context": "Bir iş arkadaşına çıkmadan önce işini tamamlamasını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Finish your homework before you leave.",
+        "tr": "Gitmeden önce ödevini bitir.",
+        "context": "Bir çocuğa ödevini tamamlamasını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Finish your work before you go home.",
+        "tr": "Eve gitmeden önce işini bitir.",
+        "context": "Bir iş arkadaşına söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not finish your work before you leave.",
+        "tr": "Gitmeden önce işini bitirme.",
+        "context": "Birine işi şimdi tamamlamamasını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please finish your work before you leave.",
+        "tr": "Lütfen gitmeden önce işini bitir.",
+        "context": "Birinden kibarca işini tamamlamasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You must finish your work before you leave.",
+        "tr": "Gitmeden önce işini bitirmelisin.",
+        "context": "Birine bunun zorunlu olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Finish your work before the meeting starts.",
+        "tr": "Toplantı başlamadan önce işini bitir.",
+        "context": "Bir iş arkadaşına süreyi hatırlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Finish your work before you leave the office.",
+        "tr": "Ofisten çıkmadan önce işini bitir.",
+        "context": "İş yerinde birine söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Finish your work before you leave, or the report will be late.",
+        "tr": "Gitmeden önce işini bitir, yoksa rapor gecikecek.",
+        "context": "Birine işi bitirmezse ne olacağını hatırlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The manager said, \"Finish your work before you leave.\"",
+        "tr": "Müdür, \"Gitmeden önce işini bitir.\" dedi.",
+        "context": "Müdürün söylediğini aktarıyorsun."
+      }
+    ]
+  }
+}

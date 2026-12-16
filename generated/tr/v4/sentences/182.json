@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 182,
+  "sentence": {
+    "en": "How long is the flight?",
+    "tr": "Uçuş ne kadar sürüyor?",
+    "context": "Uçak yolculuğunun süresini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How long is the flight?",
+        "tr": "Uçuş ne kadar sürüyor?",
+        "context": "Bir uçak yolculuğunun ne kadar süreceğini öğrenmek için sorulur.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "How long is ..., bir şeyin süresini sormanın kısa yoludur. Soruda is, özneden (the flight) önce gelir; Türkçede 'sürüyor' dersin ama İngilizcede böyle bir fiil kullanılmaz, is yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "nasıl; long ile birlikte süreyi sorar."
+          },
+          {
+            "term": "long",
+            "description": "uzun; How long birlikte 'ne kadar (süre)' demektir."
+          },
+          {
+            "term": "is",
+            "description": "-dır; the flight'ı soruya bağlar, İngilizcede atlanmaz."
+          },
+          {
+            "term": "the",
+            "description": "belli, konuşulan uçuşu gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "flight",
+            "description": "uçuş, uçak yolculuğu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How long is the flight?",
+        "tr": "Uçuş ne kadar sürüyor?",
+        "context": "Bilet almadan önce uçuşun süresini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How long is the flight with a stop in Paris?",
+        "tr": "Paris'te ara iniş yapan uçuş ne kadar sürüyor?",
+        "context": "Yolda Paris'te duran bir uçuşun süresini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How long is the drive?",
+        "tr": "Araba yolculuğu ne kadar sürüyor?",
+        "context": "Bir yere arabayla gideceksin; yolun süresini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How long is the bus ride?",
+        "tr": "Otobüs yolculuğu ne kadar sürüyor?",
+        "context": "Otobüsle gideceğin yolun süresini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How long is the train ride?",
+        "tr": "Tren yolculuğu ne kadar sürüyor?",
+        "context": "Trenle gideceğin yolun süresini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How long is the meeting?",
+        "tr": "Toplantı ne kadar sürüyor?",
+        "context": "Katılacağın toplantının süresini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How long is the class?",
+        "tr": "Ders ne kadar sürüyor?",
+        "context": "Bir dersin ne kadar süreceğini öğrenmek istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "How long is the wait?",
+        "tr": "Bekleme süresi ne kadar?",
+        "context": "Bir sırada bekliyorsun; ne kadar bekleyeceğini soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How long is the movie?",
+        "tr": "Film ne kadar sürüyor?",
+        "context": "Sinemada filmin süresini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How long is the tour?",
+        "tr": "Tur ne kadar sürüyor?",
+        "context": "Gezi turuna katılmadan önce süresini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 250,
+  "sentence": {
+    "en": "Sorry, we do not accept credit cards.",
+    "tr": "Üzgünüm, kredi kartı kabul etmiyoruz.",
+    "context": "Kasiyer olarak müşteriye kartla ödeme yapılamadığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Üzgünüm",
+        "context": "Müşteriye hoş olmayan bir haberi yumuşak bir dille vermeden önce söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu tek kelimelik bir özürdür ve içinde fiil yoktur. Kötü bir haberi yumuşatmak için cümlenin başına gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "üzgünüm, kusura bakmayın; kötü bir haberden önce kibarlık katar."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not accept credit cards",
+        "tr": "kredi kartı kabul etmiyoruz",
+        "context": "Dükkânın kredi kartıyla ödeme almadığını söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Dükkânın genel ve değişmeyen kuralını anlatır. Olumsuz cümlede do not, accept'ten önce gelir; Türkçede bu 'kabul etmiyoruz'daki olumsuzluk ekiyle söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; burada dükkân adına konuşanlar. İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "do",
+            "description": "yardımcı kelime; not ile olumsuz cümle kurar, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; cümleyi olumsuz yapar."
+          },
+          {
+            "term": "accept",
+            "description": "kabul etmek."
+          },
+          {
+            "term": "credit",
+            "description": "kredi; kredi kartı adının parçası."
+          },
+          {
+            "term": "cards",
+            "description": "kartlar; burada ödeme kartları."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not accept credit cards.",
+        "tr": "Üzgünüm, kredi kartı kabul etmiyoruz.",
+        "context": "Kasiyersin; kartla ödemek isteyen müşteriye durumu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we do not accept debit cards.",
+        "tr": "Üzgünüm, banka kartı kabul etmiyoruz.",
+        "context": "Kasiyersin; müşterinin banka kartıyla ödeyemeyeceğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, we do not accept checks.",
+        "tr": "Üzgünüm, çek kabul etmiyoruz.",
+        "context": "Kasiyersin; müşteriye çekle ödeme alınmadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we do not accept payments in foreign currency.",
+        "tr": "Üzgünüm, yabancı parayla ödeme kabul etmiyoruz.",
+        "context": "Kasiyersin; turist bir müşteri kendi ülkesinin parasıyla ödemek istiyor."
+      },
+      {
+        "id": 5,
+        "en": "We do not accept credit cards here.",
+        "tr": "Burada kredi kartı kabul etmiyoruz.",
+        "context": "Dükkânın ödeme kuralını müşteriye anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, the card machine is not working.",
+        "tr": "Üzgünüm, kart makinesi çalışmıyor.",
+        "context": "Kasiyersin; kartla ödeme cihazı bozuk."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, cash only.",
+        "tr": "Üzgünüm, sadece nakit.",
+        "context": "Kasiyersin; müşteriye kısaca ödeme şeklini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We accept cash, but not credit cards.",
+        "tr": "Nakit kabul ediyoruz ama kredi kartı değil.",
+        "context": "Müşteriye hangi ödeme şekillerinin geçerli olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, we cannot take credit cards today.",
+        "tr": "Üzgünüm, bugün kredi kartı alamıyoruz.",
+        "context": "Kasiyersin; kart sisteminde geçici bir sorun var."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, we do not accept cards for small payments.",
+        "tr": "Üzgünüm, küçük ödemelerde kart kabul etmiyoruz.",
+        "context": "Kasiyersin; müşteri çok az bir tutarı kartla ödemek istiyor."
+      }
+    ]
+  }
+}

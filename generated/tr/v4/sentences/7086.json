@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 7086,
+  "sentence": {
+    "en": "Please ensure that all windows are closed.",
+    "tr": "Lütfen bütün pencerelerin kapalı olmasını sağlayın.",
+    "context": "Resmî bir duyuruda dinleyenlerden, bütün pencerelerin gerçekten kapalı olmasının sorumluluğunu üstlenmeleri isteniyor.",
+    "sourceWord": "ensure",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please ensure",
+        "tr": "Lütfen",
+        "context": "Birinden kibarca bir şeyin yapılmasını rica ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please, rica için kullanılır: 'lütfen'. Ensure, 'sağlamak' demektir; Türkçede fiil cümlenin sonunda gelir, o yüzden 'sağlayın' diğer parçada."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; bir isteği kibarca söylemek için."
+          },
+          {
+            "term": "ensure",
+            "description": "sağlayın; bir şeyin kesinlikle olmasını güvenceye alın. Türkçede cümlenin sonuna gelir."
+          }
+        ]
+      },
+      {
+        "sentence": "that all windows are closed.",
+        "tr": "bütün pencerelerin kapalı olmasını sağlayın.",
+        "context": "Neyin kesinlikle olmasını istediğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "That, ensure'dan sonra gelen olayı bağlar; Türkçede 'olmasını' gibi bir ek ister. All windows are closed, 'bütün pencereler kapalı' demektir; are çoğul özneyle durumu söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "Türkçede ayrı karşılığı yok; ensure'dan sonra gelen olayı bağlar (kapalı olmasını)."
+          },
+          {
+            "term": "all",
+            "description": "bütün, hepsi; hiçbirini dışarıda bırakmayan."
+          },
+          {
+            "term": "windows",
+            "description": "pencereler; evlerde ışık ve hava giren açıklıklar. Çoğul."
+          },
+          {
+            "term": "are",
+            "description": "çoğul özneyle (windows) durumu söyleyen 'olmak' fiili; Türkçede 'olması' sözünde saklıdır."
+          },
+          {
+            "term": "closed",
+            "description": "kapalı; açık olmayan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please ensure that all windows are closed.",
+        "tr": "Lütfen bütün pencerelerin kapalı olmasını sağlayın.",
+        "context": "Resmî bir duyuruda dinleyenlerden, bütün pencerelerin gerçekten kapalı olmasının sorumluluğunu üstlenmeleri isteniyor."
+      },
+      {
+        "id": 2,
+        "en": "The guards ensure the safety of the visitors at night.",
+        "tr": "Muhafızlar, geceleri ziyaretçilerin güvenliğini sağlar.",
+        "context": "Tarihî bir sarayı anlatıyorsun; geceleri de oradaki görevliler ziyaretçileri korur."
+      },
+      {
+        "id": 3,
+        "en": "The seal ensures a tight fit.",
+        "tr": "Conta, sıkı oturmayı sağlar.",
+        "context": "Bir kapaktaki contayı anlatıyorsun; hiç boşluk kalmasını önlüyor."
+      },
+      {
+        "id": 4,
+        "en": "She ensured that everyone received a copy.",
+        "tr": "Herkesin bir kopya almasını sağladı.",
+        "context": "Bir kadından söz ediyorsun; herkese bir nüsha ulaşması için uğraştı."
+      },
+      {
+        "id": 5,
+        "en": "We have ensured equal access to the materials.",
+        "tr": "Materyallere eşit erişimi sağladık.",
+        "context": "Şimdiye kadar yaptığınız işi anlatıyorsun; herkes materyallere aynı şekilde ulaşabiliyor."
+      },
+      {
+        "id": 6,
+        "en": "The team is ensuring continuity during the move.",
+        "tr": "Ekip, taşınma sırasında sürekliliği sağlıyor.",
+        "context": "Bir ekibi izliyorsun; şu anda taşınma sürerken işlerin kesilmemesi için çalışıyorlar."
+      },
+      {
+        "id": 7,
+        "en": "The extra support will ensure stability.",
+        "tr": "Ek destek denge sağlayacak.",
+        "context": "Bir yapıyı anlatıyorsun; eklenen destek sallanmasını önleyecek."
+      },
+      {
+        "id": 8,
+        "en": "Please ensure accurate spelling of each name.",
+        "tr": "Lütfen her ismin doğru yazılmasını sağlayın.",
+        "context": "Tanımadığın birine kibarca rica ediyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The organizer ensured a place for every speaker.",
+        "tr": "Organizatör, her konuşmacıya yer sağladı.",
+        "context": "Bir organizatörden söz ediyorsun; hiçbir konuşmacı dışarıda kalmadı."
+      },
+      {
+        "id": 10,
+        "en": "Regular coordination ensures smooth handovers in this process.",
+        "tr": "Düzenli koordinasyon, bu süreçte sorunsuz devir teslimi sağlar.",
+        "context": "Bir sürecin nasıl işlediğini anlatıyorsun; düzenli iletişim, işlerin sorunsuz devredilmesine yarıyor."
+      }
+    ]
+  }
+}

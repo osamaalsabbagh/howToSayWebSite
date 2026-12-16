@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 3419,
+  "sentence": {
+    "en": "Book your appointment before Friday.",
+    "tr": "Randevunu cumadan önce ayırt.",
+    "context": "Birine yapması gereken bir işi hatırlat.",
+    "sourceWord": "book",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Book your appointment",
+        "tr": "Randevunu ayırt",
+        "context": "Birine randevu ayarlamasını söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emir cümlesidir: fiil (book) yalın haliyle başta gelir ve özne söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Book",
+            "description": "ayırt, önceden ayarla; burada emirdir."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "appointment",
+            "description": "randevu; görüşme ya da hizmet için belli bir saat."
+          }
+        ]
+      },
+      {
+        "sentence": "before Friday",
+        "tr": "cumadan önce",
+        "context": "İşin en geç ne zamana kadar yapılacağını söyler.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "before (önce), Türkçedekinin tersine zamandan önce gelir: before Friday = cumadan önce. Gün adları İngilizcede büyük harfle yazılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce; -den önce."
+          },
+          {
+            "term": "Friday",
+            "description": "cuma."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Book your appointment before Friday.",
+        "tr": "Randevunu cumadan önce ayırt.",
+        "context": "Bir arkadaşına yapması gereken bir işi ve son gününü hatırlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Book your appointment online.",
+        "tr": "Randevunu internetten ayırt.",
+        "context": "Bir arkadaşına randevunun nasıl alınacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do not book your appointment too late.",
+        "tr": "Randevunu çok geç ayırtma.",
+        "context": "Bir arkadaşını geç kalmaması için uyarıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Did you book your appointment?",
+        "tr": "Randevunu ayırttın mı?",
+        "context": "Bir arkadaşına randevu işini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She booked her appointment yesterday.",
+        "tr": "Dün randevusunu ayırttı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He is booking his appointment now.",
+        "tr": "Şimdi randevusunu ayırtıyor.",
+        "context": "Bir erkekten söz ediyorsun; o anda ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You should book your appointment early.",
+        "tr": "Randevunu erken ayırtmalısın.",
+        "context": "Bir arkadaşına öğüt veriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Book the appointment before the clinic closes.",
+        "tr": "Klinik kapanmadan önce randevuyu ayırt.",
+        "context": "Bir arkadaşına randevu almasını hatırlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The clinic will book an appointment for you.",
+        "tr": "Klinik senin için bir randevu ayarlayacak.",
+        "context": "Bir arkadaşına kliniğin yapacağı işi anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please book an appointment with the doctor.",
+        "tr": "Lütfen doktordan bir randevu al.",
+        "context": "Bir arkadaşından doktor randevusu almasını rica ediyorsun."
+      }
+    ]
+  }
+}

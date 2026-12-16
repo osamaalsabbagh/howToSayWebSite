@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "During the night? While I was asleep?",
+    "ar": "خلال الليل؟ بينما كنت نائمًا؟",
+    "context": "يتفاجأ أن شيئًا خطيرًا حدث وهو نائم."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "During the night?",
+        "ar": "خلال الليل؟",
+        "context": "يعبر عن الدهشة من توقيت الحدث. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "عبارة استفهامية ظرفية بلا فعل مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "During",
+            "description": "خلال"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "night",
+            "description": "ليل"
+          }
+        ]
+      },
+      {
+        "sentence": "While I was asleep?",
+        "ar": "بينما كنت نائمًا؟",
+        "context": "يتعجب أن الأمر حدث أثناء نومه.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم was لوصف حالته في ذلك الوقت الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "While",
+            "description": "بينما"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "was",
+            "description": "كان في الماضي"
+          },
+          {
+            "term": "asleep",
+            "description": "نائم"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "During the night? While I was asleep?",
+        "ar": "خلال الليل؟ بينما كنت نائمًا؟",
+        "context": "تقال عند الدهشة من حدوث شيء أثناء النوم."
+      },
+      {
+        "id": 2,
+        "en": "During the meeting? While I was speaking?",
+        "ar": "خلال الاجتماع؟ بينما كنت أنا أتكلم؟",
+        "context": "تتفاجأ أن زميلك خرج من الاجتماع وأنت تلقي كلمتك."
+      },
+      {
+        "id": 3,
+        "en": "During lunch? While I was in the kitchen?",
+        "ar": "خلال الغداء؟ بينما كنت أنا في المطبخ؟",
+        "context": "تتفاجأ أن ابنك أكل الحلوى كلها وأنت في المطبخ."
+      },
+      {
+        "id": 4,
+        "en": "During the film? While we were watching?",
+        "ar": "خلال الفيلم؟ بينما كنا نحن نشاهد؟",
+        "context": "تستغرب أن أخاك نام في السينما وأنتم تشاهدون الفيلم معًا."
+      },
+      {
+        "id": 5,
+        "en": "During the trip? While she was driving?",
+        "ar": "خلال الرحلة؟ بينما كانت هي تقود؟",
+        "context": "تتفاجأ أن أختك تكلمت بالهاتف وهي تقود السيارة."
+      },
+      {
+        "id": 6,
+        "en": "During the exam? While the teacher was here?",
+        "ar": "خلال الامتحان؟ بينما كان المعلم هنا؟",
+        "context": "تتفاجأ أن طالبًا غشّ والمعلم موجود في الصف."
+      },
+      {
+        "id": 7,
+        "en": "During the day? While you were at work?",
+        "ar": "خلال النهار؟ بينما كنت أنت في العمل؟",
+        "context": "تستغرب أن الطرد وصل إلى بيت صديقك وهو في عمله."
+      },
+      {
+        "id": 8,
+        "en": "During the storm? While they were outside?",
+        "ar": "خلال العاصفة؟ بينما كانوا هم في الخارج؟",
+        "context": "تتفاجأ أن الأطفال كانوا خارج البيت وقت العاصفة."
+      },
+      {
+        "id": 9,
+        "en": "During the night? While the baby was asleep?",
+        "ar": "خلال الليل؟ بينما كان الطفل نائمًا؟",
+        "context": "تتفاجأ أن الجيران قاموا بأعمال صيانة ليلًا والرضيع نائم."
+      },
+      {
+        "id": 10,
+        "en": "While I was asleep? Why did nobody wake me?",
+        "ar": "بينما كنت أنا نائمًا؟ لماذا لم يوقظني أحد؟",
+        "context": "تتفاجأ أن ضيوفًا زاروا البيت وأنت نائم."
+      }
+    ]
+  }
+}

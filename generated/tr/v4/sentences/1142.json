@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 1142,
+  "sentence": {
+    "en": "Can I have your input on this project I am working on?",
+    "tr": "Üzerinde çalıştığım bu proje hakkında katkını alabilir miyim?",
+    "context": "Yakın bir iş arkadaşından, gündelik bir dille, projeni geliştirmek için görüş ve katkısını iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can I have your input on this project",
+        "tr": "bu proje hakkında katkını alabilir miyim",
+        "context": "Birinden kibarca görüş ve öneri istemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can I have 'alabilir miyim' demektir ve kibar bir istektir. Türkçede 'üzerinde çalıştığım' projeden önce gelir; İngilizcede bu açıklama projeden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir miyim; bir şey isterken."
+          },
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "have",
+            "description": "almak."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "input",
+            "description": "fikir ve öneri, katkı."
+          },
+          {
+            "term": "on",
+            "description": "hakkında, -e dair."
+          },
+          {
+            "term": "this",
+            "description": "bu."
+          },
+          {
+            "term": "project",
+            "description": "proje."
+          }
+        ]
+      },
+      {
+        "sentence": "I am working on",
+        "tr": "Üzerinde çalıştığım",
+        "context": "Projenin şu anda sürdüğünü belirtir.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am + working şu sıralar süren işi gösterir. work on 'üzerinde çalışmak' demektir; on burada cümlenin sonunda kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; Türkçede düşebilir ama İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılan 'olmak' biçimi; -ing'li fiille süren işi gösterir."
+          },
+          {
+            "term": "working",
+            "description": "çalışmak."
+          },
+          {
+            "term": "on",
+            "description": "üzerinde; work ile birlikte."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can I have your opinion on this?",
+        "tr": "Bu konuda fikrini alabilir miyim?",
+        "context": "Bir arkadaşının düşüncesini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can I get your input on the report?",
+        "tr": "Rapor hakkında fikir ve önerilerini alabilir miyim?",
+        "context": "Bir iş arkadaşından raporun için görüş istiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am working on a new plan.",
+        "tr": "Yeni bir plan üzerinde çalışıyorum.",
+        "context": "Şu anda süren bir işini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Could you share your ideas?",
+        "tr": "Fikirlerinizi paylaşabilir misiniz?",
+        "context": "Birinden kibarca öneri istiyorsun; ona siz diye sesleniyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you review this project?",
+        "tr": "Bu projeyi inceleyebilir misin?",
+        "context": "Görüş istemeden önce bir arkadaşından yardım istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I need your input before Friday.",
+        "tr": "Cumadan önce fikir ve önerilerine ihtiyacım var.",
+        "context": "Bir iş arkadaşına son tarihi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can I ask for your feedback?",
+        "tr": "Geri bildirimini isteyebilir miyim?",
+        "context": "Bir arkadaşından değerlendirme istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She is working on a team project.",
+        "tr": "Bir ekip projesi üzerinde çalışıyor.",
+        "context": "Bir kadının şu anki işini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Your input would help this project.",
+        "tr": "Fikir ve önerilerin bu projeye yardımcı olur.",
+        "context": "Bir arkadaşına katkısının önemini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can we discuss the project today?",
+        "tr": "Projeyi bugün konuşabilir miyiz?",
+        "context": "Bir görüşme öneriyorsun."
+      }
+    ]
+  }
+}

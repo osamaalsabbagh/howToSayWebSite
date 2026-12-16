@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 500,
+  "sentence": {
+    "en": "Would you like something to drink?",
+    "tr": "İçecek bir şey ister misiniz?",
+    "context": "Misafirine kibarca ikramda bulun; hangi içecek olduğunu belirtmiyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Would you like something to drink?",
+        "tr": "İçecek bir şey ister misiniz?",
+        "context": "Misafirine hangi içecek olduğunu belirtmeden kibarca ikramda bulunurken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like, kibar bir istek kalıbıdır. something to drink 'içecek bir şey' demektir; to drink, o şeyin ne için olduğunu söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "Would",
+            "description": "soruyu kibar yapar; soruda you'dan önce gelir."
+          },
+          {
+            "term": "you",
+            "description": "siz; karşındaki kişi."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile birlikte kibar bir istek."
+          },
+          {
+            "term": "something",
+            "description": "bir şey; belli olmayan bir şey."
+          },
+          {
+            "term": "to",
+            "description": "something kelimesini fiile bağlar; 'içilecek' anlamı verir."
+          },
+          {
+            "term": "drink",
+            "description": "içmek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Would you like something to eat?",
+        "tr": "Yiyecek bir şey ister misiniz?",
+        "context": "Misafirine kibarca yemek ikram ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I would like something to drink.",
+        "tr": "İçecek bir şey isterim.",
+        "context": "Ev sahibi ne istediğini soruyor; kibarca cevap veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Would you like water?",
+        "tr": "Su ister misiniz?",
+        "context": "Misafirine kibarca belli bir içecek ikram ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She would like juice.",
+        "tr": "O meyve suyu ister.",
+        "context": "Garsona yanındaki kadının isteğini kibarca söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you want something cold?",
+        "tr": "Soğuk bir şey istiyor musun?",
+        "context": "Sıcak bir günde bir arkadaşına içecek öneriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We have something to drink.",
+        "tr": "İçecek bir şeyimiz var.",
+        "context": "Misafirine evde içecek olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Would you like a warm drink while we wait?",
+        "tr": "Beklerken sıcak bir içecek ister misiniz?",
+        "context": "Birlikte beklediğin bir misafire kibarca ikramda bulunuyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need something to drink.",
+        "tr": "İçecek bir şeye ihtiyacım var.",
+        "context": "Çok susadın."
+      },
+      {
+        "id": 9,
+        "en": "Would they like coffee?",
+        "tr": "Onlar kahve ister mi?",
+        "context": "Bir grup misafirden söz ediyorsun; ev sahibine onların isteğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please bring something to drink.",
+        "tr": "Lütfen içecek bir şey getirin.",
+        "context": "Toplantıda görevliden kibarca rica ediyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "The result is delayed.",
+    "tr": "Sonuç gecikiyor.",
+    "context": "Sonuçların açıklanmasında şu anda bir gecikme var."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The result is delayed.",
+        "tr": "Sonuç gecikiyor.",
+        "context": "Sonucun beklenen zamanda açıklanmadığını bildirmek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is delayed sonucun şu anki durumunu anlatır: şu an gecikmiş durumda."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Bilinen sonucu gösteren belirlilik sözcüğü; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "result",
+            "description": "Sonuç, beklenen not."
+          },
+          {
+            "term": "is",
+            "description": "-dir; sonucu durumuna bağlar."
+          },
+          {
+            "term": "delayed",
+            "description": "Gecikmiş, beklenen zamanda olmamış."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The exam result is delayed.",
+        "tr": "Sınav sonucu gecikti.",
+        "context": "Bir sınav sonucunun geciktiğini haber veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The announcement is delayed.",
+        "tr": "Duyuru gecikiyor.",
+        "context": "Resmî bir duyuru şu anda zamanında yapılamıyor."
+      },
+      {
+        "id": 3,
+        "en": "The bus is delayed.",
+        "tr": "Otobüs rötarlı.",
+        "context": "Şu anda otobüsün geç kaldığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The report is delayed.",
+        "tr": "Rapor gecikti.",
+        "context": "Yazılı bir işin geciktiğini haber veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My grade is delayed.",
+        "tr": "Notum gecikti.",
+        "context": "Kendi notunun hâlâ görünmediğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The meeting is delayed.",
+        "tr": "Toplantı gecikiyor.",
+        "context": "Toplantının başlaması beklenenden geç oluyor; durum şu an böyle."
+      },
+      {
+        "id": 7,
+        "en": "The answer is delayed.",
+        "tr": "Cevap gecikiyor.",
+        "context": "Henüz ulaşmayan bir yanıtı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The result is not ready yet.",
+        "tr": "Sonuç henüz hazır değil.",
+        "context": "Neden beklendiğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The website is delayed today.",
+        "tr": "Site bugün gecikiyor.",
+        "context": "Sonuçların internette geç yayımlandığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The final mark is delayed.",
+        "tr": "Final notu gecikti.",
+        "context": "Belirli bir notun geciktiğini haber veriyorsun."
+      }
+    ]
+  }
+}

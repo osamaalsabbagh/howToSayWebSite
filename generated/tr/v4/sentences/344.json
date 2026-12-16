@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 344,
+  "sentence": {
+    "en": "What is your address?",
+    "tr": "Adresin ne?",
+    "context": "Bir arkadaşına nerede oturduğunu, adresini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your address?",
+        "tr": "Adresin ne?",
+        "context": "Bir arkadaşına nerede oturduğunu, adresini sorarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "What is bir bilgiyi sorar. your 'senin' demektir ve İngilizcede ayrı bir kelime olarak isimden önce gelir; Türkçede ise ismin sonuna ek olarak eklenir (adresin)."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; soru kelimesi."
+          },
+          {
+            "term": "is",
+            "description": "olmak; tek bir şey sorulduğu için kullanılır."
+          },
+          {
+            "term": "your",
+            "description": "senin; konuştuğun kişiye ait."
+          },
+          {
+            "term": "address",
+            "description": "adres; oturduğun yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your phone number?",
+        "tr": "Telefon numaran ne?",
+        "context": "Bir arkadaşından iletişim bilgisini istiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What is your address for the next two weeks?",
+        "tr": "Önümüzdeki iki hafta için adresiniz ne?",
+        "context": "Bir müşteriye iki hafta boyunca nerede kalacağını kibarca soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What is your home address?",
+        "tr": "Ev adresin ne?",
+        "context": "Bir arkadaşına oturduğu evin adresini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My address is on this paper.",
+        "tr": "Adresim bu kâğıtta.",
+        "context": "Adresini birine yazılı olarak veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Please write your address here.",
+        "tr": "Lütfen adresinizi buraya yazın.",
+        "context": "Form dolduran birine kibarca söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can you give me your address?",
+        "tr": "Bana adresini verebilir misin?",
+        "context": "Bir arkadaşından adresini rica ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What is the address of the hotel?",
+        "tr": "Otelin adresi ne?",
+        "context": "Kalacağın yerin nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is this your correct address?",
+        "tr": "Doğru adresiniz bu mu?",
+        "context": "Bir müşterinin bilgilerini kibarca kontrol ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I need your address for delivery.",
+        "tr": "Teslimat için adresinize ihtiyacım var.",
+        "context": "Bir müşteriyle siparişin gönderimini ayarlıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The driver needs your address.",
+        "tr": "Şoförün adresinize ihtiyacı var.",
+        "context": "Bir müşteriye araç ayarlarken bilgi istiyorsun."
+      }
+    ]
+  }
+}

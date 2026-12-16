@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 62,
+  "sentence": {
+    "en": "I am very busy. I do not have time now.",
+    "tr": "Çok meşgulüm. Şimdi vaktim yok.",
+    "context": "Çok meşgul olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am very busy.",
+        "tr": "Çok meşgulüm.",
+        "context": "Önce ne kadar meşgul olduğunu söyleyerek asıl durumu belirtir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Kişinin durumunu anlatırken am ile bir sıfat kullanılır; very sıfattan önce gelip onu güçlendirir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; kişiyi durumuna bağlar."
+          },
+          {
+            "term": "very",
+            "description": "çok; sıfatı güçlendirir."
+          },
+          {
+            "term": "busy",
+            "description": "meşgul, işi olan."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not have time now.",
+        "tr": "Şimdi vaktim yok.",
+        "context": "Meşgul olmanın sonucunu, yani şimdi zaman ayıramayacağını ekler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede 'vaktim yok' demek için have kullanılır ve olumsuz için önüne do not gelir: I do not have time. now cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; ikinci cümlede de özne yeniden söylenir."
+          },
+          {
+            "term": "do",
+            "description": "olumsuz cümle kurmaya yarayan yardımcı kelime; tek başına anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; fiili olumsuz yapar."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'vaktim var' demenin yolu."
+          },
+          {
+            "term": "time",
+            "description": "vakit, zaman."
+          },
+          {
+            "term": "now",
+            "description": "şimdi, şu an."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am busy now.",
+        "tr": "Şu an meşgulüm.",
+        "context": "Arkadaşın seni hemen bir yere çağırıyor."
+      },
+      {
+        "id": 2,
+        "en": "She is very busy today.",
+        "tr": "Bugün çok meşgul.",
+        "context": "Bir kadından söz ediyorsun; günü toplantılarla dolu."
+      },
+      {
+        "id": 3,
+        "en": "I do not have time to cook before work.",
+        "tr": "İşten önce yemek yapacak vaktim yok.",
+        "context": "Sabahlarını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He does not have time now.",
+        "tr": "Şu an vakti yok.",
+        "context": "Bir erkeği soruyorlar; o işinin başında."
+      },
+      {
+        "id": 5,
+        "en": "We are busy this morning.",
+        "tr": "Bu sabah meşgulüz.",
+        "context": "Ekibinle öğleden önce boş vaktiniz yok."
+      },
+      {
+        "id": 6,
+        "en": "They do not have time for a meeting.",
+        "tr": "Toplantı için vakitleri yok.",
+        "context": "Bir grup çalışanın programı dolu."
+      },
+      {
+        "id": 7,
+        "en": "I am too busy to talk.",
+        "tr": "Konuşamayacak kadar meşgulüm.",
+        "context": "Telefon çalıyor ama elin kolun dolu."
+      },
+      {
+        "id": 8,
+        "en": "My manager is very busy.",
+        "tr": "Müdürüm çok meşgul.",
+        "context": "Biri yöneticinle görüşmek istiyor."
+      },
+      {
+        "id": 9,
+        "en": "I do not have time to wait.",
+        "tr": "Bekleyecek vaktim yok.",
+        "context": "Otobüs gecikti; acele bir işin var."
+      },
+      {
+        "id": 10,
+        "en": "The doctor is busy now.",
+        "tr": "Doktor şu an meşgul.",
+        "context": "Bekleme salonunda bir hastaya bilgi veriyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "Oh, look at the clock. It is two o'clock already. I have an appointment at the hospital at three, and I like to arrive early.",
+    "tr": "Aa, saate bak. Saat şimdiden iki olmuş. Saat üçte hastanede randevum var ve erken varmayı severim.",
+    "context": "Duvardaki saate bakıp arkadaşına gitmen gerektiğini söylüyorsun; randevuna hep erken gitmeyi sevdiğini ekliyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh, look at the clock.",
+        "tr": "Aa, saate bak.",
+        "context": "Karşındakinin dikkatini saate çekiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Saate bakmayı söyleyen doğrudan bir emirdir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "fark etme ya da duygu ünlemi"
+          },
+          {
+            "term": "look",
+            "description": "bakmak"
+          },
+          {
+            "term": "at",
+            "description": "-e (look ile)"
+          },
+          {
+            "term": "the",
+            "description": "belirli şeyi gösterir"
+          },
+          {
+            "term": "clock",
+            "description": "saat (duvar saati)"
+          }
+        ]
+      },
+      {
+        "sentence": "It is two o'clock already.",
+        "tr": "Saat şimdiden iki olmuş.",
+        "context": "Şu anki saati söylüyorsun ve sandığından geç olduğuna şaşırıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, şu anki saati anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "saati gösterir"
+          },
+          {
+            "term": "is",
+            "description": "olmak (şu anki durum)"
+          },
+          {
+            "term": "two",
+            "description": "iki"
+          },
+          {
+            "term": "o'clock",
+            "description": "saat ... (tam saat)"
+          },
+          {
+            "term": "already",
+            "description": "şimdiden, çoktan"
+          }
+        ]
+      },
+      {
+        "sentence": "I have an appointment at the hospital at three,",
+        "tr": "Saat üçte hastanede randevum var,",
+        "context": "Gitmen gerekmesinin sebebini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have, şu an sahip olunan planlı bir randevuyu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak, var"
+          },
+          {
+            "term": "an",
+            "description": "bir"
+          },
+          {
+            "term": "appointment",
+            "description": "randevu"
+          },
+          {
+            "term": "at",
+            "description": "-de"
+          },
+          {
+            "term": "the",
+            "description": "belirli şeyi gösterir"
+          },
+          {
+            "term": "hospital",
+            "description": "hastane"
+          },
+          {
+            "term": "at",
+            "description": "-de (saat)"
+          },
+          {
+            "term": "three",
+            "description": "üç"
+          }
+        ]
+      },
+      {
+        "sentence": "and I like to arrive early.",
+        "tr": "ve erken varmayı severim.",
+        "context": "Bir yere her zaman erken gitmeyi tercih ettiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "like, kalıcı bir tercihi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "like",
+            "description": "sevmek, hoşlanmak"
+          },
+          {
+            "term": "to",
+            "description": "fiili bağlar"
+          },
+          {
+            "term": "arrive",
+            "description": "varmak, ulaşmak"
+          },
+          {
+            "term": "early",
+            "description": "erken"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have an appointment at the clinic at five.",
+        "tr": "Saat beşte klinikte randevum var.",
+        "context": "Neden acele ettiğini açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Look at the time. It is ten already.",
+        "tr": "Saate bak. Saat şimdiden on olmuş.",
+        "context": "Kafede arkadaşınla sohbet ederken vaktin geçtiğini fark ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I like to wake up early on weekends.",
+        "tr": "Hafta sonları erken kalkmayı severim.",
+        "context": "Hafta sonu alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She likes to arrive early for class.",
+        "tr": "Derse erken gelmeyi sever.",
+        "context": "Üniversitedeki bir kız arkadaşının alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you have an appointment with the dentist?",
+        "tr": "Diş hekimiyle randevunuz var mı?",
+        "context": "Klinikte resepsiyonist olarak yeni gelen birine soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "It is already dark outside.",
+        "tr": "Dışarısı şimdiden karardı.",
+        "context": "Pencereden bakıp akşamın çabuk geldiğine şaşırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I do not like to arrive late.",
+        "tr": "Bir yere geç varmayı sevmem.",
+        "context": "Arkadaşına neden evden şimdi çıkmak istediğini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We have a flight at six in the morning.",
+        "tr": "Sabah altıda uçağımız var.",
+        "context": "Ailenle yolculuğa hazırlanıyorsunuz ve erken yatmak istiyorsunuz."
+      },
+      {
+        "id": 9,
+        "en": "Oh no, it is noon already!",
+        "tr": "Eyvah, öğle olmuş bile!",
+        "context": "Tatil gününde geç uyanıp saate bakıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My father always arrives early at the mosque.",
+        "tr": "Babam camiye hep erken varır.",
+        "context": "Babanın cuma günleri alışkanlığını anlatıyorsun."
+      }
+    ]
+  }
+}

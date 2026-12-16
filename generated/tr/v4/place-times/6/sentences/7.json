@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "The student did not pass.",
+    "tr": "Öğrenci geçmedi.",
+    "context": "Bir erkek öğrencinin sınavı geçemediğini duyuruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The student did not pass.",
+        "tr": "Öğrenci geçmedi.",
+        "context": "Bir öğrencinin sınavı ya da dersi geçemediğini bildirmek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "did not pass basit geçmiş zamanın olumsuzudur; did kullanılınca pass fiili yalın hâline döner."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Bağlamda bilinen öğrenciyi gösteren belirlilik sözcüğü; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "student",
+            "description": "Öğrenci."
+          },
+          {
+            "term": "did",
+            "description": "Geçmişte olumsuz cümle kuran yardımcı sözcük."
+          },
+          {
+            "term": "not",
+            "description": "Değil; olumsuzluk katar."
+          },
+          {
+            "term": "pass",
+            "description": "Geçmek, sınavı başarmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The student did not pass the exam.",
+        "tr": "Öğrenci sınavı geçmedi.",
+        "context": "Bir erkek öğrencinin kaldığını duyuruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She did not pass math.",
+        "tr": "Matematikten geçmedi.",
+        "context": "Bir kızın belirli bir dersten kaldığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He did not pass this time.",
+        "tr": "Bu sefer geçmedi.",
+        "context": "Bir erkeğin tek bir denemesinden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The class did not pass the test.",
+        "tr": "Sınıf sınavı geçmedi.",
+        "context": "Toplu bir sonucu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I did not pass the final exam.",
+        "tr": "Final sınavını geçmedim.",
+        "context": "Kaldığını kendin söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The student needs another chance.",
+        "tr": "Öğrencinin bir şansa daha ihtiyacı var.",
+        "context": "Bir erkek öğrenci geçemedikten sonra yorum yapıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They did not pass because the exam was hard.",
+        "tr": "Sınav zor olduğu için geçmediler.",
+        "context": "Bir grubun neden kaldığını açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My friend did not pass the course.",
+        "tr": "Arkadaşım dersi geçmedi.",
+        "context": "Bir erkek arkadaşının sonucunu haber veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The result shows he did not pass.",
+        "tr": "Sonuç onun geçmediğini gösteriyor.",
+        "context": "Bir erkek öğrencinin resmî sonucunu okuyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The student did not give up.",
+        "tr": "Öğrenci pes etmedi.",
+        "context": "Kaldıktan sonra yılmayan bir erkek öğrenciyi anlatıyorsun."
+      }
+    ]
+  }
+}

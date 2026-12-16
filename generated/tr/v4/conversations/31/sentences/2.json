@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Yes. I got my boots and scarf ready. Let us leave in ten minutes.",
+    "tr": "Evet. Botlarımı ve atkımı hazırladım. On dakika sonra çıkalım.",
+    "context": "Yağmurlu havada çıkmak için giyeceklerini hazırladığını söyleyip çıkış saati öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes.",
+        "tr": "Evet.",
+        "context": "Dışarı çıkmayı kabul ediyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Ayrı bir zaman taşımayan kısa bir cevap sözcüğüdür."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet, onay"
+          }
+        ]
+      },
+      {
+        "sentence": "I got my boots and scarf ready.",
+        "tr": "Botlarımı ve atkımı hazırladım.",
+        "context": "Yağmur ve soğuk için gereken eşyalarını önceden hazırladığını söylüyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "got ready, konuşmadan önce tamamlanmış bir hazırlığı anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben, konuşan kişi"
+          },
+          {
+            "term": "got",
+            "description": "burada: bir hale getirdim"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "boots",
+            "description": "botlar, uzun yağmur ayakkabıları"
+          },
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "scarf",
+            "description": "atkı"
+          },
+          {
+            "term": "ready",
+            "description": "hazır"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us leave in ten minutes.",
+        "tr": "On dakika sonra çıkalım.",
+        "context": "Arkadaşına yakın bir çıkış zamanı öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us bir öneri kalıbıdır; in ten minutes yakın bir zamanı belirtir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "birlikte bir şey önermek için"
+          },
+          {
+            "term": "us",
+            "description": "biz"
+          },
+          {
+            "term": "leave",
+            "description": "ayrılmak, çıkmak"
+          },
+          {
+            "term": "in",
+            "description": "belli bir süre sonra"
+          },
+          {
+            "term": "ten",
+            "description": "on"
+          },
+          {
+            "term": "minutes",
+            "description": "dakika"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes. I got my coat ready.",
+        "tr": "Evet. Montumu hazırladım.",
+        "context": "Dışarı çıkmaya hazırlandığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Let us leave in five minutes.",
+        "tr": "Beş dakika sonra çıkalım.",
+        "context": "Yakın bir çıkış zamanı öneriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I got my umbrella ready.",
+        "tr": "Şemsiyemi hazırladım.",
+        "context": "Yağmurda çıkmadan önce konuşuyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My boots are ready by the door.",
+        "tr": "Botlarım kapının yanında hazır.",
+        "context": "Çıkmak için her şeyin yerinde olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Let us go in ten minutes.",
+        "tr": "On dakika sonra gidelim.",
+        "context": "Bir saat üzerinde anlaşıyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "I got my bag ready.",
+        "tr": "Çantamı hazırladım.",
+        "context": "Evden çıkmadan önce konuşuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes. I am ready to leave.",
+        "tr": "Evet. Çıkmaya hazırım.",
+        "context": "Tamamen hazır olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She got her scarf ready.",
+        "tr": "Atkısını hazırladı.",
+        "context": "Bir kadının soğuğa hazırlandığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Let us leave before the rain gets worse.",
+        "tr": "Yağmur artmadan çıkalım.",
+        "context": "Çıkmak için acele ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I got everything ready.",
+        "tr": "Her şeyi hazır ettim.",
+        "context": "Hazırlığı bitirdiğini söylüyorsun."
+      }
+    ]
+  }
+}

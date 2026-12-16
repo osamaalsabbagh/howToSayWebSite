@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3325,
+  "sentence": {
+    "en": "She attends school in Ankara.",
+    "tr": "Okula Ankara'da devam ediyor.",
+    "context": "Bir kızdan söz ediyorsun; düzenli olarak derslere katılıyor.",
+    "sourceWord": "attend",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She attends school in Ankara.",
+        "tr": "Okula Ankara'da devam ediyor.",
+        "context": "Bir kızın Ankara'da düzenli olarak okula gittiğini anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "`attends`, düzenli olarak devam ettiği için kullanılır. `She` bir kadın ya da kızı gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız."
+          },
+          {
+            "term": "attends",
+            "description": "devam eder, katılır; `she` ile kullanıldığı için sonuna `s` gelir."
+          },
+          {
+            "term": "school",
+            "description": "okul; öğrencilerin eğitim gördüğü yer."
+          },
+          {
+            "term": "in",
+            "description": "bir şehirde ya da yerde bulunmayı gösterir."
+          },
+          {
+            "term": "Ankara",
+            "description": "Ankara; Türkiye'nin başkenti."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She attends school in Ankara.",
+        "tr": "Okula Ankara'da devam ediyor.",
+        "context": "Bir kızın düzenli eğitim gördüğü şehri söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He attends school in Ankara.",
+        "tr": "Okula Ankara'da devam ediyor.",
+        "context": "Bir erkek çocuğun eğitim gördüğü şehri söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She attends university in Ankara.",
+        "tr": "Üniversiteye Ankara'da devam ediyor.",
+        "context": "Bir kadının üniversiteye gittiği şehri söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She does not attend school in Ankara.",
+        "tr": "Okula Ankara'da devam etmiyor.",
+        "context": "Bir kızın Ankara'da okumadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Does she attend school in Ankara?",
+        "tr": "Okula Ankara'da mı devam ediyor?",
+        "context": "Bir kızın eğitim gördüğü şehri soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She attended school in Ankara last year.",
+        "tr": "Geçen yıl okula Ankara'da devam etti.",
+        "context": "Bir kızın geçen yıl nerede okuduğunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She will attend school in Ankara next year.",
+        "tr": "Gelecek yıl okula Ankara'da devam edecek.",
+        "context": "Bir kızın gelecek yılki eğitimini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She attends a private school in Ankara.",
+        "tr": "Özel bir okula Ankara'da devam ediyor.",
+        "context": "Bir kızın okul türünü ve şehrini belirtiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She attends school in Ankara because her family lives there.",
+        "tr": "Ailesi orada yaşadığı için okula Ankara'da devam ediyor.",
+        "context": "Bir kızın Ankara'da okuma nedenini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She attends school in Ankara, but she visits Istanbul often.",
+        "tr": "Okula Ankara'da devam ediyor, ama İstanbul'u sık sık ziyaret ediyor.",
+        "context": "Bir kızın okuduğu ve ziyaret ettiği şehirleri karşılaştırıyorsun."
+      }
+    ]
+  }
+}

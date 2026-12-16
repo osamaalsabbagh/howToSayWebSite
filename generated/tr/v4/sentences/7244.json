@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 7244,
+  "sentence": {
+    "en": "I cannot guarantee that the train will be on time.",
+    "tr": "Trenin zamanında olacağını garanti edemem.",
+    "context": "Trenin gecikip gecikmeyeceği senin elinde değil; kesin bir söz veremiyorsun.",
+    "sourceWord": "guarantee",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I cannot guarantee",
+        "tr": "garanti edemem",
+        "context": "Kesin bir söz veremeyeceğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Cannot, 'yapamam' demektir ve tek sözcük olarak yazılır. İngilizcede özne (I) söylenir, Türkçede fiil ekinden anlaşılır (edemem)."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne söylenir."
+          },
+          {
+            "term": "cannot",
+            "description": "-emem; yapamamayı söyler; tek sözcük yazılır."
+          },
+          {
+            "term": "guarantee",
+            "description": "garanti etmek; kesin söz vermek."
+          }
+        ]
+      },
+      {
+        "sentence": "that the train will be on time.",
+        "tr": "Trenin zamanında olacağını.",
+        "context": "Söz veremediğin şeyin, trenin zamanında gelmesi olduğunu belirtiyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Will be, gelecekte olacak bir şeyi anlatır. That, ardından gelen cümleyi guarantee fiiline bağlar; Türkçede bu iş ekle yapılır (olacağını)."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "Türkçede ayrı söylenmez; ardından gelen cümleyi guarantee fiiline bağlar (olacağını)."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir treni gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "train",
+            "description": "tren."
+          },
+          {
+            "term": "will",
+            "description": "-ecek; gelecekte olacak şeyi söyler."
+          },
+          {
+            "term": "be",
+            "description": "olmak."
+          },
+          {
+            "term": "on",
+            "description": "zamanında; on time birlikte 'zamanında' demektir."
+          },
+          {
+            "term": "time",
+            "description": "zaman; on time birlikte 'zamanında' olur."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I cannot guarantee that the train will be on time.",
+        "tr": "Trenin zamanında olacağını garanti edemem.",
+        "context": "Trenin gecikip gecikmeyeceği senin elinde değil; kesin bir söz veremiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The organizer guarantees a seat for every registered guest.",
+        "tr": "Organizatör, kayıtlı her konuğa bir yer garanti ediyor.",
+        "context": "Bir etkinlik düzenleyicisinin verdiği kesin sözü anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She guaranteed the accuracy of the translation.",
+        "tr": "Çevirinin doğruluğunu garanti etti.",
+        "context": "Bir kadından söz ediyorsun; çevirinin doğru olduğuna kesin söz verdi."
+      },
+      {
+        "id": 4,
+        "en": "We have guaranteed equal time for all speakers.",
+        "tr": "Tüm konuşmacılara eşit süre garanti ettik.",
+        "context": "Kendin ve ekibin adına, herkese aynı süreyi güvence altına aldığınızı bildiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The team is guaranteeing access during the move.",
+        "tr": "Ekip, taşınma sırasında erişimi garanti ediyor.",
+        "context": "Bir ekibin şu anda verdiği güvenceyi anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The agreement will guarantee a place for the exhibition.",
+        "tr": "Anlaşma, sergi için bir yer garanti edecek.",
+        "context": "Bir anlaşmanın ileride sağlayacağı güvenceyi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please do not guarantee a result before checking the details.",
+        "tr": "Lütfen ayrıntıları kontrol etmeden bir sonuç garanti etme.",
+        "context": "Bir arkadaşına, acele kesin söz vermemesini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The company guaranteed delivery by Friday at the latest.",
+        "tr": "Şirket, en geç cumaya kadar teslimatı garanti etti.",
+        "context": "Bir şirketin geçmişte teslim tarihi için verdiği sözü anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "A good start does not guarantee success.",
+        "tr": "İyi bir başlangıç başarıyı garanti etmez.",
+        "context": "İyi başlamanın sonucu kesin kılmadığını genel olarak söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The host guaranteed complete privacy for the interview.",
+        "tr": "Ev sahibi, görüşme için tam gizlilik garanti etti.",
+        "context": "Bir ev sahibinin geçmişte verdiği gizlilik sözünü anlatıyorsun."
+      }
+    ]
+  }
+}

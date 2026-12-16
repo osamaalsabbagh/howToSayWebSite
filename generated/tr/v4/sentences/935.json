@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 935,
+  "sentence": {
+    "en": "Sorry, I do not have a pencil.",
+    "tr": "Üzgünüm, kurşun kalemim yok.",
+    "context": "Bir arkadaşın kalem istedi; özür dileyerek elinde olmadığını söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Üzgünüm",
+        "context": "Birinin isteğini yerine getiremeyince özür dilemek için söylersin.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu tek bir özür kelimesi, tam bir cümle değil; tek başına da söylenebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "üzgünüm, özür dilerim; özür dilerken söylenir."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not have a pencil",
+        "tr": "kurşun kalemim yok",
+        "context": "Senden istenen şeyin sende olmadığını söylersin.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuz cümlede fiilden önce do not gelir: I do not have. Türkçede 'kalemim yok' denir; İngilizcede ise I (ben) mutlaka söylenir ve sahip olmak için have kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede her zaman söylenir."
+          },
+          {
+            "term": "do",
+            "description": "yardımcı kelime; not ile birlikte olumsuz cümle kurar, tek başına çevrilmez."
+          },
+          {
+            "term": "not",
+            "description": "değil, -me; cümleyi olumsuz yapar."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; Türkçedeki 'var' (kalemim var) gibi."
+          },
+          {
+            "term": "a",
+            "description": "Türkçede tam karşılığı yok; herhangi bir tek şeyi gösterir, 'bir' gibi."
+          },
+          {
+            "term": "pencil",
+            "description": "kurşun kalem."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I do not have a pen.",
+        "tr": "Üzgünüm, kalemim yok.",
+        "context": "Bir arkadaşın yazmak için kalem istedi; veremiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, I do not have my phone.",
+        "tr": "Üzgünüm, telefonum yanımda değil.",
+        "context": "Biri telefonunla bir şeye bakmanı istiyor ama telefonun sende değil."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, I do not have enough money.",
+        "tr": "Üzgünüm, yeterli param yok.",
+        "context": "Bir şey satın almak istiyorsun ama ödeyemiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, I do not have the key.",
+        "tr": "Üzgünüm, anahtar bende değil.",
+        "context": "Biri sözü geçen kapıyı açmanı istiyor ama açamıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, I do not have time.",
+        "tr": "Üzgünüm, vaktim yok.",
+        "context": "Bir arkadaşın yardım istiyor ama çok meşgulsün."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, I do not have your book.",
+        "tr": "Üzgünüm, kitabın bende değil.",
+        "context": "Bir arkadaşın kitabının nerede olduğunu soruyor."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, I do not have a ticket.",
+        "tr": "Üzgünüm, biletim yok.",
+        "context": "Girişte görevli senden bilet istiyor."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, I do not have change.",
+        "tr": "Üzgünüm, bozuk param yok.",
+        "context": "Biri büyük bir parayı bozdurmak istiyor."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, I do not have the address.",
+        "tr": "Üzgünüm, adres bende yok.",
+        "context": "Biri sana bir yerin adresini soruyor."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, I do not have an answer.",
+        "tr": "Üzgünüm, bir cevabım yok.",
+        "context": "Biri sana bir soru sordu ama ne diyeceğini bilmiyorsun."
+      }
+    ]
+  }
+}

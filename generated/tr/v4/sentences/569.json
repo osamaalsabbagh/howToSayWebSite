@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 569,
+  "sentence": {
+    "en": "My son studies computers.",
+    "tr": "Oğlum bilgisayar alanında okuyor.",
+    "context": "Oğlunun genel olarak hangi konuda okuduğunu söyle; bölümün tam adını değil, sadece konusunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My son studies computers.",
+        "tr": "Oğlum bilgisayar alanında okuyor.",
+        "context": "Oğlunun üniversitede hangi alanda eğitim gördüğünü söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Özne tek kişi (My son) olduğu için fiile -s eklenir: study → studies. study burada, Türkçedeki 'bilgisayar alanında okumak' gibi, bir alanda eğitim görmeyi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim."
+          },
+          {
+            "term": "son",
+            "description": "oğul, erkek evlat."
+          },
+          {
+            "term": "studies",
+            "description": "okuyor, eğitim görüyor; study fiilinin tek kişi için hâli."
+          },
+          {
+            "term": "computers",
+            "description": "bilgisayarlar; burada bilgisayar alanı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My daughter studies medicine.",
+        "tr": "Kızım tıp okuyor.",
+        "context": "Kızının üniversitedeki bölümünü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My son studies how computers store information.",
+        "tr": "Oğlum bilgisayarların bilgiyi nasıl sakladığını inceliyor.",
+        "context": "Oğlunun çalıştığı konuyu ayrıntılı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She studies computers.",
+        "tr": "Bilgisayar okuyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He studies law.",
+        "tr": "Hukuk okuyor.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My brother studies engineering.",
+        "tr": "Erkek kardeşim mühendislik okuyor.",
+        "context": "Kardeşinin üniversitedeki bölümünü söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Her son studies business.",
+        "tr": "Oğlu işletme okuyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My son studies at night.",
+        "tr": "Oğlum geceleri ders çalışıyor.",
+        "context": "Oğlunun çalışma alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They study computers.",
+        "tr": "Bilgisayar okuyorlar.",
+        "context": "Birkaç öğrenciden söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My son studies in Boston.",
+        "tr": "Oğlum Boston'da okuyor.",
+        "context": "Oğlunun hangi şehirde öğrenci olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Your son studies science.",
+        "tr": "Oğlun fen bilimleri okuyor.",
+        "context": "Arkadaşına oğlunun bölümünü hatırlatıyorsun."
+      }
+    ]
+  }
+}

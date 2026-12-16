@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 1672,
+  "sentence": {
+    "en": "She lives on the fourth floor of the building.",
+    "tr": "O, binanın dördüncü katında oturuyor.",
+    "context": "Bir kadından söz ediyorsun; evinin hangi katta olduğunu söyle.",
+    "sourceWord": "fourth",
+    "sourcePos": "number",
+    "enSpeech": {
+      "en-US": {
+        "1": "livz"
+      },
+      "en-GB": {
+        "1": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She lives on the fourth floor of the building.",
+        "tr": "O, binanın dördüncü katında oturuyor.",
+        "context": "Bir kadının bir binanın hangi katında oturduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Süren bir durumu anlattığı için live kullanılır ve She'den sonra lives olur. Türkçede 'binanın dördüncü katı' derken İngilizcede sıra tersine döner: the fourth floor of the building."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın için); erkek için he denir."
+          },
+          {
+            "term": "lives",
+            "description": "oturuyor, yaşıyor; She'den sonra live fiiline -s eklenir."
+          },
+          {
+            "term": "on",
+            "description": "-da/-de; katlardan söz ederken kullanılır."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli bir katı gösterir."
+          },
+          {
+            "term": "fourth",
+            "description": "dördüncü."
+          },
+          {
+            "term": "floor",
+            "description": "kat."
+          },
+          {
+            "term": "of",
+            "description": "-ın/-in; katın hangi binaya ait olduğunu bağlar."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli bir binayı gösterir."
+          },
+          {
+            "term": "building",
+            "description": "bina."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He lives on the second floor.",
+        "tr": "İkinci katta oturuyor.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "They live on the fourth floor.",
+        "tr": "Dördüncü katta oturuyorlar.",
+        "context": "Birkaç kişinin evinin katını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The office is on the first floor.",
+        "tr": "Ofis birinci katta.",
+        "context": "Ofisin yerini tarif ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She moved to a new building.",
+        "tr": "Yeni bir binaya taşındı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The fourth floor is quiet.",
+        "tr": "Dördüncü kat sessiz.",
+        "context": "Binadaki bir katı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We live in the same building.",
+        "tr": "Aynı binada oturuyoruz.",
+        "context": "Biriyle komşu olduğunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The elevator goes to the fourth floor.",
+        "tr": "Asansör dördüncü kata çıkıyor.",
+        "context": "Asansörün nereye kadar gittiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Her apartment is on the top floor.",
+        "tr": "Onun dairesi en üst katta.",
+        "context": "Bir kadının dairesinin yerini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This building has four floors.",
+        "tr": "Bu bina dört katlı.",
+        "context": "Yanındaki binayı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She lives near the stairs.",
+        "tr": "Merdivenlerin yakınında oturuyor.",
+        "context": "Bir kadının binadaki evinin yerini söylüyorsun."
+      }
+    ]
+  }
+}

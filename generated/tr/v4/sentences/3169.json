@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3169,
+  "sentence": {
+    "en": "This is your seat.",
+    "tr": "Bu senin koltuğun.",
+    "context": "Birine oturacağı yeri göster.",
+    "sourceWord": "your",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This is your seat.",
+        "tr": "Bu senin koltuğun.",
+        "context": "Birine oturacağı yeri gösterirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, koltuğun kime ait olduğunu şu an söyler. İngilizcede bu cümlede is gerekir; Türkçede koltuğun tek başına yeter."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; konuşana yakın olan şeyi gösterir."
+          },
+          {
+            "term": "is",
+            "description": "This ile your seat sözünü bağlar; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "seat",
+            "description": "koltuk, yer; oturulacak yer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This is your seat.",
+        "tr": "Bu senin koltuğun.",
+        "context": "Bir arkadaşına oturacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This is my seat.",
+        "tr": "Bu benim koltuğum.",
+        "context": "Yanındaki koltuğun sana ait olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "That is your seat.",
+        "tr": "O senin koltuğun.",
+        "context": "Bir arkadaşına biraz uzaktaki koltuğu gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is this your seat?",
+        "tr": "Bu senin koltuğun mu?",
+        "context": "Bir arkadaşına yanındaki koltuğun onun olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This is not your seat.",
+        "tr": "Bu senin koltuğun değil.",
+        "context": "Bir arkadaşına yanındaki koltuğun ona ait olmadığını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This was your seat yesterday.",
+        "tr": "Dün bu senin koltuğundu.",
+        "context": "Bir arkadaşına dün nerede oturduğunu hatırlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This will be your seat tomorrow.",
+        "tr": "Yarın bu senin koltuğun olacak.",
+        "context": "Bir arkadaşına ertesi gün oturacağı yeri gösteriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please sit here; this is your seat.",
+        "tr": "Lütfen buraya otur, bu senin koltuğun.",
+        "context": "Bir arkadaşını oturacağı yere yönlendiriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The ticket says this is your seat.",
+        "tr": "Bilette bunun senin koltuğun olduğu yazıyor.",
+        "context": "Bir arkadaşının biletine bakıp yerini gösteriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I think this is your seat, not mine.",
+        "tr": "Sanırım bu benim değil, senin koltuğun.",
+        "context": "Bir arkadaşınla iki koltuğun karıştığını fark ediyorsun."
+      }
+    ]
+  }
+}

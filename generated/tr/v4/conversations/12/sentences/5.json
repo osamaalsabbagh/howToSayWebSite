@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Yes, I am.",
+    "tr": "Evet, oradan arıyorum.",
+    "context": "Temsilci kayıtlı numaradan arayıp aramadığını sordu; kısaca evet diyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes",
+        "tr": "Evet.",
+        "context": "Sorulan soruya doğrudan olumlu cevap veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Onaylayan kısa bir cevap kelimesidir, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          }
+        ]
+      },
+      {
+        "sentence": "I am",
+        "tr": "Öyle.",
+        "context": "'… mı arıyorsunuz?' sorusuna, fiili tekrar etmeden kısaca 'evet, ben öyleyim' diye karşılık veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorudaki geri kalan kısım anlaşıldığı için atılmış kısa bir cevaptır, ayrı bir zaman olarak anlatılmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "am",
+            "description": "are ile sorulan soruya cevabı onaylar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, I am ready.",
+        "tr": "Evet, hazırım.",
+        "context": "Hazır olup olmadığın soruldu; bir erkek olarak cevap veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Yes, I am calling now.",
+        "tr": "Evet, şu anda arıyorum.",
+        "context": "Şu anda telefonla aradığını doğruluyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Yes, I am the customer.",
+        "tr": "Evet, müşteri benim.",
+        "context": "Kimliğini doğruluyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Yes, I am using that number.",
+        "tr": "Evet, o numarayı kullanıyorum.",
+        "context": "Sorulan numarayı şu sıralar kullandığını doğruluyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yes, I am at home.",
+        "tr": "Evet, evdeyim.",
+        "context": "Nerede olduğunu doğruluyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I am listening.",
+        "tr": "Evet, dinliyorum.",
+        "context": "Karşındakini şu an dinlediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes, I am sure.",
+        "tr": "Evet, eminim.",
+        "context": "Emin olduğunu doğruluyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Yes, I am waiting.",
+        "tr": "Evet, bekliyorum.",
+        "context": "Şu anda beklediğini doğruluyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Yes, I am the owner.",
+        "tr": "Evet, sahibi benim.",
+        "context": "Bir şeyin sahibi olduğunu doğruluyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Yes, I am here.",
+        "tr": "Evet, buradayım.",
+        "context": "Orada olduğunu doğruluyorsun."
+      }
+    ]
+  }
+}

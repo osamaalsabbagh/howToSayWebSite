@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3040,
+  "sentence": {
+    "en": "The wall is white.",
+    "tr": "Duvar beyaz.",
+    "context": "Duvarın rengini söyle.",
+    "sourceWord": "wall",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The wall is white.",
+        "tr": "Duvar beyaz.",
+        "context": "Bir duvarın rengini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, duvarı rengine bağlar; Türkçede 'Duvar beyaz.' yeter ama İngilizcede is şarttır. Renk is'ten sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli duvarı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "wall",
+            "description": "duvar."
+          },
+          {
+            "term": "is",
+            "description": "duvarı rengine bağlar; Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "white",
+            "description": "beyaz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The wall is white.",
+        "tr": "Duvar beyaz.",
+        "context": "Bir duvarın rengini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The door is white.",
+        "tr": "Kapı beyaz.",
+        "context": "Bir kapının rengini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The wall is blue.",
+        "tr": "Duvar mavi.",
+        "context": "Duvarın hangi renk olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The wall is not white.",
+        "tr": "Duvar beyaz değil.",
+        "context": "Duvarın rengi hakkında konuşuyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the wall white?",
+        "tr": "Duvar beyaz mı?",
+        "context": "Duvarın rengini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The wall was white before.",
+        "tr": "Duvar önceden beyazdı.",
+        "context": "Duvarın eski rengini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The wall will be white after painting.",
+        "tr": "Boyandıktan sonra duvar beyaz olacak.",
+        "context": "Duvarın ileride hangi renk olacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The wall is white in the living room.",
+        "tr": "Oturma odasında duvar beyaz.",
+        "context": "Evdeki bir duvarın rengini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The wall is white because we painted it yesterday.",
+        "tr": "Dün boyadığımız için duvar beyaz.",
+        "context": "Duvarın renginin sebebini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If the wall is white, the room looks brighter.",
+        "tr": "Duvar beyazsa oda daha aydınlık görünür.",
+        "context": "Duvar renginin odaya etkisini söylüyorsun."
+      }
+    ]
+  }
+}

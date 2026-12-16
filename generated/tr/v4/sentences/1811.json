@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1811,
+  "sentence": {
+    "en": "The weather was cold. However, we enjoyed the trip.",
+    "tr": "Hava soğuktu. Ancak geziden keyif aldık.",
+    "context": "Kötü havaya rağmen yolculuğunuzun güzel geçtiğini iki ayrı cümleyle anlat.",
+    "sourceWord": "however",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The weather was cold.",
+        "tr": "Hava soğuktu.",
+        "context": "Gezinin iyi olmayan yanını, yani soğuk havayı anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Havanın geçmişteki durumu anlatıldığı için is yerine was kullanılır. Türkçede 'soğuktu' tek kelime ama İngilizcede was ayrıca söylenmelidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; Türkçede karşılığı yok, burada o günkü hava."
+          },
+          {
+            "term": "weather",
+            "description": "hava; havanın durumu."
+          },
+          {
+            "term": "was",
+            "description": "-di; is kelimesinin geçmişteki şekli."
+          },
+          {
+            "term": "cold",
+            "description": "soğuk."
+          }
+        ]
+      },
+      {
+        "sentence": "However, we enjoyed the trip.",
+        "tr": "Ancak geziden keyif aldık.",
+        "context": "Soğuk havaya rağmen gezinin güzel geçtiğini anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Keyif alma geçmişte olduğu için enjoy yerine enjoyed kullanılır. However yeni cümlenin başına gelir ve ardından virgül konur; önceki cümleye zıt bir şey söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "However",
+            "description": "ancak, yine de; önceki söze zıt bir şey getirir."
+          },
+          {
+            "term": "we",
+            "description": "biz; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "enjoyed",
+            "description": "keyif aldık; enjoy kelimesinin geçmişteki şekli."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; Türkçede karşılığı yok, burada yaptığınız gezi."
+          },
+          {
+            "term": "trip",
+            "description": "gezi, yolculuk."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The room was small. However, it was clean.",
+        "tr": "Oda küçüktü. Ancak temizdi.",
+        "context": "Kaldığın bir odanın kötü ve iyi yanını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It was raining. However, we played outside.",
+        "tr": "Yağmur yağıyordu. Ancak dışarıda oynadık.",
+        "context": "Arkadaşlarınla kötü havaya rağmen ne yaptığınızı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The test was hard. However, she passed.",
+        "tr": "Sınav zordu. Ancak geçti.",
+        "context": "Bir kadından söz ediyorsun; zor bir sınavın sonucunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He was tired. However, he kept working.",
+        "tr": "Yorgundu. Ancak çalışmaya devam etti.",
+        "context": "Bir erkekten söz ediyorsun; yorgunluğuna rağmen ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The food was cold. However, it tasted good.",
+        "tr": "Yemek soğuktu. Ancak tadı güzeldi.",
+        "context": "Yediğin bir yemeğin kötü ve iyi yanını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The trip was long. However, we enjoyed it.",
+        "tr": "Yolculuk uzundu. Ancak keyfini çıkardık.",
+        "context": "Arkadaşlarınla yaptığınız uzun bir yolculuğu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "It was late. However, they stayed.",
+        "tr": "Geç olmuştu. Ancak kaldılar.",
+        "context": "Birkaç kişinin geç saate rağmen ayrılmadığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The road was busy. However, we arrived on time.",
+        "tr": "Yol kalabalıktı. Ancak zamanında vardık.",
+        "context": "Arkadaşlarınla trafiğe rağmen yolculuğunuzun nasıl bittiğini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The hotel was old. However, the service was good.",
+        "tr": "Otel eskiydi. Ancak hizmet iyiydi.",
+        "context": "Kaldığın bir oteli değerlendiriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She was nervous. However, she spoke clearly.",
+        "tr": "Gergindi. Ancak net konuştu.",
+        "context": "Bir kadından söz ediyorsun; heyecanına rağmen nasıl konuştuğunu anlatıyorsun."
+      }
+    ]
+  }
+}

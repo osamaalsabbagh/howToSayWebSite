@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 786,
+  "sentence": {
+    "en": "What is the temperature?",
+    "tr": "Hava kaç derece?",
+    "context": "Termometrenin şu an gösterdiği sıcaklık değerini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the temperature?",
+        "tr": "Hava kaç derece?",
+        "context": "Havanın ya da bir şeyin kaç derece olduğunu öğrenmek istediğinde sorarsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Türkçede \"kaç derece\" denir ama İngilizcede soru What ile kurulur. the, sözü edilen belli sıcaklığı gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; burada sıcaklığın değerini sorar, Türkçedeki \"kaç\" gibi."
+          },
+          {
+            "term": "is",
+            "description": "-dir; soruda the temperature'dan önce gelir."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; sözü edilen belli şeyi gösterir."
+          },
+          {
+            "term": "temperature",
+            "description": "sıcaklık, derece."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the weather?",
+        "tr": "Hava nasıl?",
+        "context": "Dışarı çıkmadan önce arkadaşına soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What is the temperature outside?",
+        "tr": "Dışarısı kaç derece?",
+        "context": "Pencereden bakıyorsun ama havayı kestiremiyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What is the temperature today?",
+        "tr": "Bugün hava kaç derece?",
+        "context": "Sabah giyinmeden önce soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What is the room temperature?",
+        "tr": "Oda kaç derece?",
+        "context": "İçerisi biraz sıcak geliyor; termostata bakan arkadaşına soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the temperature high?",
+        "tr": "Sıcaklık yüksek mi?",
+        "context": "Yürüyüşe çıkmadan önce havayı soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What is the temperature in Istanbul?",
+        "tr": "İstanbul'da hava kaç derece?",
+        "context": "İstanbul'daki bir arkadaşına telefonda soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What is the temperature at night?",
+        "tr": "Geceleri hava kaç derece?",
+        "context": "Kamp yapacağın yerin havasını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What is the water temperature?",
+        "tr": "Su kaç derece?",
+        "context": "Denize girmeden önce soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What is the temperature now?",
+        "tr": "Şu an hava kaç derece?",
+        "context": "Dışarı çıkmak üzeresin."
+      },
+      {
+        "id": 10,
+        "en": "What is the temperature in summer?",
+        "tr": "Yazın hava kaç derece?",
+        "context": "Tatile gideceğin yerin iklimini soruyorsun."
+      }
+    ]
+  }
+}

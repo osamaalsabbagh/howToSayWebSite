@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 7418,
+  "sentence": {
+    "en": "Please lower your voice; the baby is sleeping.",
+    "tr": "Lütfen sesini alçalt; bebek uyuyor.",
+    "context": "Yüksek sesle konuşan birine, bebek şu anda uyuduğu için söylüyorsun.",
+    "sourceWord": "lower",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please lower your voice;",
+        "tr": "Lütfen sesini alçalt;",
+        "context": "Yüksek sesle konuşan birinden sesini kısmasını kibarca istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please isteği kibar yapar. Emir cümlesinde özne söylenmez; lower, 'alçalt' demektir ve yalın kalır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen; isteği kibar yapar."
+          },
+          {
+            "term": "lower",
+            "description": "alçalt, kıs; sesi daha az yüksek yap (emir biçimi, fiil yalın kalır)."
+          },
+          {
+            "term": "your",
+            "description": "senin; sesin sana ait olduğunu gösterir (Türkçede -n eki)."
+          },
+          {
+            "term": "voice",
+            "description": "ses; konuşurken çıkan ses."
+          }
+        ]
+      },
+      {
+        "sentence": "the baby is sleeping.",
+        "tr": "bebek uyuyor.",
+        "context": "Sessiz olmanın sebebini, yani bebeğin şu anda uyuduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Is sleeping, şu anda süren bir işi anlatır: is ile fiilin -ing biçimi birlikte kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "Belirli bir bebeği gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "baby",
+            "description": "bebek."
+          },
+          {
+            "term": "is",
+            "description": "-yor; işin şu anda sürdüğünü gösterir; sleeping ile birlikte kullanılır."
+          },
+          {
+            "term": "sleeping",
+            "description": "uyuyor; sleep sözcüğünün -ing biçimi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please lower your voice; the baby is sleeping.",
+        "tr": "Lütfen sesini alçalt; bebek uyuyor.",
+        "context": "Yüksek sesle konuşan birine, bebek şu anda uyuduğu için söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The government lowered the tax on bread last year.",
+        "tr": "Hükümet geçen yıl ekmek üzerindeki vergiyi düşürdü.",
+        "context": "Hükümetin geçmişte temel bir gıdadaki vergiyi azalttığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The crane lowers materials into the pit.",
+        "tr": "Vinç, malzemeleri çukura indirir.",
+        "context": "Bir vincin yükleri yukarıdan aşağı indirdiğini anlatıyorsun; her seferinde yaptığı iş bu."
+      },
+      {
+        "id": 4,
+        "en": "She lowered her eyes.",
+        "tr": "O, gözlerini indirdi.",
+        "context": "Bir kadından söz ediyorsun; bakışını yere çevirdi."
+      },
+      {
+        "id": 5,
+        "en": "We have lowered our expectations.",
+        "tr": "Beklentilerimizi düşürdük.",
+        "context": "Beklentilerinizi azalttığınızı bildiriyorsun; bu durum şimdi de geçerli."
+      },
+      {
+        "id": 6,
+        "en": "The workers are lowering the flag.",
+        "tr": "İşçiler bayrağı indiriyor.",
+        "context": "Şu anda bayrağı aşağı çeken işçileri anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The shop will lower its prices next week.",
+        "tr": "Dükkân gelecek hafta fiyatlarını düşürecek.",
+        "context": "Bir dükkânın ileride yapacağı indirimi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please lower the chair slightly.",
+        "tr": "Lütfen sandalyeyi biraz alçalt.",
+        "context": "Bir arkadaşından sandalyenin yüksekliğini biraz azaltmasını istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The cold wind lowered the temperature.",
+        "tr": "Soğuk rüzgâr sıcaklığı düşürdü.",
+        "context": "Bir rüzgârın sıcaklığı azalttığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The manager lowered the target.",
+        "tr": "Yönetici hedefi düşürdü.",
+        "context": "Bir yöneticinin ekipten beklediği düzeyi azalttığını anlatıyorsun."
+      }
+    ]
+  }
+}

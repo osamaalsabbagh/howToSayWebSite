@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2100,
+  "sentence": {
+    "en": "The meeting starts at nine o'clock.",
+    "tr": "Toplantı saat dokuzda başlıyor.",
+    "context": "Toplantının tam saat başı başlama zamanını söyle.",
+    "sourceWord": "nine",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The meeting starts at nine o'clock.",
+        "tr": "Toplantı saat dokuzda başlıyor.",
+        "context": "Bir toplantının başlama saatini söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "starts, takvimde belli olan bir saati anlatır; the meeting tek bir şey olduğu için fiil -s alır. o'clock yalnızca tam saatlerde kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Türkçede karşılığı yok; belli toplantıyı gösterir."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          },
+          {
+            "term": "starts",
+            "description": "başlıyor, başlar."
+          },
+          {
+            "term": "at",
+            "description": "-de; saati gösterir."
+          },
+          {
+            "term": "nine",
+            "description": "dokuz."
+          },
+          {
+            "term": "o'clock",
+            "description": "saat; tam saat başını gösterir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The class starts at eight o'clock.",
+        "tr": "Ders saat sekizde başlıyor.",
+        "context": "Bir dersin saatini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The train leaves at nine, so we should reach the platform by a quarter to nine.",
+        "tr": "Tren dokuzda kalkıyor, bu yüzden en geç dokuza çeyrek kala perona varmalıyız.",
+        "context": "Başkalarıyla birlikte bir yolculuk için zamanı hesaplıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Our meeting starts at noon.",
+        "tr": "Toplantımız öğlen başlıyor.",
+        "context": "Katılacağın toplantının saatini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The meeting starts soon.",
+        "tr": "Toplantı birazdan başlıyor.",
+        "context": "Toplantının yaklaştığını hatırlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "She arrives at nine o'clock.",
+        "tr": "Saat dokuzda geliyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The store opens at nine, but the cafe next door opens at eight.",
+        "tr": "Mağaza dokuzda açılıyor ama yanındaki kafe sekizde açılıyor.",
+        "context": "Yan yana iki yerin açılış saatlerini karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The call starts at nine o'clock.",
+        "tr": "Görüşme saat dokuzda başlıyor.",
+        "context": "Bir telefon görüşmesinin saatini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We meet at nine every Monday.",
+        "tr": "Her pazartesi dokuzda buluşuruz.",
+        "context": "Başkalarıyla düzenli buluşmanı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The meeting ends at ten o'clock.",
+        "tr": "Toplantı saat onda bitiyor.",
+        "context": "Toplantının bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please come before nine o'clock.",
+        "tr": "Lütfen saat dokuzdan önce gel.",
+        "context": "Bir arkadaşından erken gelmesini istiyorsun."
+      }
+    ]
+  }
+}

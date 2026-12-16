@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "id": 3220,
+  "sentence": {
+    "en": "Finish your work after you eat.",
+    "tr": "İşini yemek yiyince bitir.",
+    "context": "Birine önce yemesini, işini ondan sonra tamamlamasını söyle.",
+    "sourceWord": "after",
+    "sourcePos": "conj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Finish your work",
+        "tr": "İşini bitir",
+        "context": "Birine işini tamamlamasını söylemek için kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emir cümlesidir; kişi söylenmez ve fiil (Finish) başa gelir. Your 'senin' demektir; Türkçede bu anlam 'işini' kelimesindeki ekle verilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Finish",
+            "description": "bitirmek; burada 'bitir'."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "work",
+            "description": "iş; yapılacak görev."
+          }
+        ]
+      },
+      {
+        "sentence": "after you eat.",
+        "tr": "yemek yiyince",
+        "context": "İşin ne zaman bitirileceğini, yani yemekten sonra olacağını belirtmek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "After ile başlayan kısım zamanı gösterir. İş ileride olacak olsa da after'dan sonra will kullanılmaz; eat yalın hâliyle gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "after",
+            "description": "-ince, -dikten sonra; bir işin öbüründen sonra geleceğini gösterir."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede burada da söylenmesi gerekir."
+          },
+          {
+            "term": "eat",
+            "description": "yemek yemek."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Finish your work after you eat.",
+        "tr": "İşini yemek yiyince bitir.",
+        "context": "Birine önce yemek yemesini, sonra işine dönmesini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Finish your homework after you eat.",
+        "tr": "Yemek yedikten sonra ödevini bitir.",
+        "context": "Bir öğrenciye önce yemesini, sonra ödevini tamamlamasını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Finish your work after you rest.",
+        "tr": "Dinlendikten sonra işini bitir.",
+        "context": "Birine önce biraz dinlenmesini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not finish your work before you eat.",
+        "tr": "Yemek yemeden önce işini bitirme.",
+        "context": "Birine işini yemekten önce tamamlamamasını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you finish your work after you eat?",
+        "tr": "Yemek yedikten sonra işini bitirebilir misin?",
+        "context": "Bir arkadaşından kibarca işini yemekten sonra tamamlamasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "You finished your work after you ate.",
+        "tr": "İşini yemek yedikten sonra bitirdin.",
+        "context": "Birine daha önce işleri hangi sırayla yaptığını hatırlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You will finish your work after you eat.",
+        "tr": "Yemek yedikten sonra işini bitireceksin.",
+        "context": "Birine işlerin ileride hangi sırayla olacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Finish your work after you eat dinner.",
+        "tr": "Akşam yemeğini yedikten sonra işini bitir.",
+        "context": "Birine işini akşam yemeğinden sonra tamamlamasını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Finish your work after you eat, so you can focus.",
+        "tr": "Odaklanabilmen için işini yemek yedikten sonra bitir.",
+        "context": "Birine bu sıralamanın nedenini de söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Finish your work after you eat, but do not stay up late.",
+        "tr": "Yemek yedikten sonra işini bitir ama çok geç yatma.",
+        "context": "Birine işini söylerken bir de uyarıda bulunuyorsun."
+      }
+    ]
+  }
+}

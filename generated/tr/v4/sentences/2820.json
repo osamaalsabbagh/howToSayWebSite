@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2820,
+  "sentence": {
+    "en": "My teacher explained the lesson.",
+    "tr": "Öğretmenim dersi açıkladı.",
+    "context": "Senin öğretmeninin derste konuyu anlattığını söyle.",
+    "sourceWord": "teacher",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My teacher explained the lesson.",
+        "tr": "Öğretmenim dersi açıkladı.",
+        "context": "Kendi öğretmeninin derste konuyu anlattığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "explained, bitmiş bir işi anlatır; explain fiiline -ed eklenerek yapılır. İngilizcede fiil (explained) nesneden (the lesson) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; 'öğretmenim'deki -im ekinin anlamı."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          },
+          {
+            "term": "explained",
+            "description": "açıkladı, anlattı; explain fiilinin geçmiş hâli."
+          },
+          {
+            "term": "the",
+            "description": "belli bir dersi gösterir; Türkçede 'dersi'deki -i eki bu işi görür."
+          },
+          {
+            "term": "lesson",
+            "description": "ders; sınıfta işlenen konu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My teacher explained the lesson.",
+        "tr": "Öğretmenim dersi açıkladı.",
+        "context": "Öğretmeninin derste yaptığı bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The teacher explained the rule.",
+        "tr": "Öğretmen kuralı açıkladı.",
+        "context": "Öğretmenin derste ne yaptığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She explained the answer clearly.",
+        "tr": "Cevabı net bir şekilde anlattı.",
+        "context": "Bir kadının nasıl açıklama yaptığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He explained the problem to us.",
+        "tr": "Bize sorunu açıkladı.",
+        "context": "Yanındakilerle bir erkeğin size anlattığı şeyden söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My teacher explained the homework.",
+        "tr": "Öğretmenim ödevi açıkladı.",
+        "context": "Öğretmeninin ödevle ilgili yaptığı açıklamayı söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They explained the plan yesterday.",
+        "tr": "Dün planı açıkladılar.",
+        "context": "Bir grubun dün yaptığı açıklamadan söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The teacher did not explain the lesson.",
+        "tr": "Öğretmen dersi açıklamadı.",
+        "context": "Öğretmenin yapmadığı bir şeyi söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Did your teacher explain the lesson?",
+        "tr": "Öğretmenin dersi açıkladı mı?",
+        "context": "Bir arkadaşına öğretmeninin derste ne yaptığını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Our teacher explained the lesson twice.",
+        "tr": "Öğretmenimiz dersi iki kez açıkladı.",
+        "context": "Yanındakilerle öğretmeninizin derste yaptığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My teacher explained the lesson after class.",
+        "tr": "Öğretmenim dersi ders saatinden sonra açıkladı.",
+        "context": "Öğretmeninin açıklamayı ne zaman yaptığını söylüyorsun."
+      }
+    ]
+  }
+}

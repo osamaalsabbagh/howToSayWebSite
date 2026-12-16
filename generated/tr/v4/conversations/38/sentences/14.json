@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "Dad, are you paying with your card again?",
+    "tr": "Baba, yine kartınla mı ödüyorsun?",
+    "context": "Babana nasıl ödeme yapacağını soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Dad",
+        "tr": "Baba.",
+        "context": "Soru sormadan önce babana sesleniyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir sesleniş kelimesidir, zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Dad",
+            "description": "baba, babacığım"
+          }
+        ]
+      },
+      {
+        "sentence": "are you paying with your card again",
+        "tr": "Yine kartınla mı ödüyorsun?",
+        "context": "Babanın şimdi nasıl ödeyeceğini soruyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "are paying (şimdiki zaman) burada yakın bir planı ya da şu anki durumda olacak bir eylemi sormak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "are",
+            "description": "\"sen\" ile soru yapan yardımcı kelime"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "paying",
+            "description": "ödüyorsun"
+          },
+          {
+            "term": "with",
+            "description": "ile"
+          },
+          {
+            "term": "your",
+            "description": "senin"
+          },
+          {
+            "term": "card",
+            "description": "kart"
+          },
+          {
+            "term": "again",
+            "description": "yine, tekrar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Are you paying with cash",
+        "tr": "Nakit mi ödüyorsun?",
+        "context": "Arkadaşına şimdi nasıl ödeyeceğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Are you using your card again",
+        "tr": "Yine kartını mı kullanıyorsun?",
+        "context": "Arkadaşının ödeme alışkanlığını fark ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Dad, are we leaving now",
+        "tr": "Baba, şimdi gidiyor muyuz?",
+        "context": "Babana yakın bir planı soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is paying with her card",
+        "tr": "Kendi kartıyla ödüyor.",
+        "context": "Bir kadının şu anda nasıl ödeme yaptığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Are they paying today",
+        "tr": "Bugün ödüyorlar mı?",
+        "context": "Birkaç kişinin planlanmış ödemesini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you buying coffee again",
+        "tr": "Yine kahve mi alıyorsun?",
+        "context": "Arkadaşının aynı şeyi tekrar yaptığını görüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am paying with my phone",
+        "tr": "Telefonumla ödüyorum.",
+        "context": "Telefonla ödeme yapıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Dad, do you have your card",
+        "tr": "Baba, kartın yanında mı?",
+        "context": "Ödemeden önce babana soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Are you waiting here again",
+        "tr": "Yine burada mı bekliyorsun?",
+        "context": "Aynı durum tekrar oluyor."
+      },
+      {
+        "id": 10,
+        "en": "We are paying at the counter",
+        "tr": "Tezgâhta ödüyoruz.",
+        "context": "Alışveriş sırasında şu anda nerede ödeme yaptığınızı söylüyorsun."
+      }
+    ]
+  }
+}

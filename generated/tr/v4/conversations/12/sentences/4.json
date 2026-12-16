@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Are you calling from the number registered with your order?",
+    "tr": "Siparişinizde kayıtlı olan numaradan mı arıyorsunuz?",
+    "context": "Müşteri temsilcisisin; müşterinin şu an aradığı numaranın siparişteki numara olup olmadığını kontrol ediyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Are you calling from the number registered with your order?",
+        "tr": "Siparişinizde kayıtlı olan numaradan mı arıyorsunuz?",
+        "context": "Müşteriye şu an hangi numaradan aradığını kibarca soruyorsun.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Present Continuous, şu anda süren aramanın hangi numaradan yapıldığını sorar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "karşındakine şu an yaptığı bir şeyi soran soruyu başlatır"
+          },
+          {
+            "term": "you",
+            "description": "siz, sen"
+          },
+          {
+            "term": "calling",
+            "description": "şu an arıyorsunuz"
+          },
+          {
+            "term": "from",
+            "description": "-den, -dan"
+          },
+          {
+            "term": "the",
+            "description": "belirli bir numarayı gösterir"
+          },
+          {
+            "term": "number",
+            "description": "telefon numarası"
+          },
+          {
+            "term": "registered",
+            "description": "kayıtlı"
+          },
+          {
+            "term": "with",
+            "description": "ile bağlantılı, -de"
+          },
+          {
+            "term": "your",
+            "description": "sizin"
+          },
+          {
+            "term": "order",
+            "description": "sipariş"
+          }
+        ]
+      },
+      {
+        "sentence": "registered with your order",
+        "tr": "siparişinizde kayıtlı olan",
+        "context": "Numarayı tarif ediyorsun: siparişe bağlı olarak kaydedilmiş numara.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Numarayı siparişe bağlı kayıtlı numara olarak tanımlayan kısa bir nitelemedir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "registered",
+            "description": "kayıtlı"
+          },
+          {
+            "term": "with",
+            "description": "ile bağlantılı, -de"
+          },
+          {
+            "term": "your",
+            "description": "sizin"
+          },
+          {
+            "term": "order",
+            "description": "sipariş"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Are you calling from your mobile number?",
+        "tr": "Cep telefonu numaranızdan mı arıyorsunuz?",
+        "context": "Müşteriye aramanın hangi numaradan geldiğini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Are you calling from the number on your account?",
+        "tr": "Hesabınızdaki numaradan mı arıyorsunuz?",
+        "context": "Müşteri hizmetlerinde kimlik kontrolü yapıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Are you calling about your order?",
+        "tr": "Siparişinizle ilgili mi arıyorsunuz?",
+        "context": "Müşterinin aramasının sebebini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Are you calling from the office?",
+        "tr": "Ofisten mi arıyorsunuz?",
+        "context": "Karşındakine nereden aradığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Are you calling from the registered phone?",
+        "tr": "Kayıtlı telefondan mı arıyorsunuz?",
+        "context": "Müşterinin bilgilerini kontrol ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Are you calling about the shipping date?",
+        "tr": "Kargo tarihiyle ilgili mi arıyorsunuz?",
+        "context": "Müşterinin hangi konuda aradığını teyit ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Are you using the number registered with the account?",
+        "tr": "Hesapta kayıtlı olan numarayı mı kullanıyorsunuz?",
+        "context": "Müşterinin şu an kullandığı numarayı kontrol ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Are you calling from another number?",
+        "tr": "Başka bir numaradan mı arıyorsunuz?",
+        "context": "Arayan numara kayıtlı numaradan farklı görünüyor."
+      },
+      {
+        "id": 9,
+        "en": "Are you calling to update your order?",
+        "tr": "Siparişinizi güncellemek için mi arıyorsunuz?",
+        "context": "Müşterinin siparişini değiştirmek isteyip istemediğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Are you calling from the same phone?",
+        "tr": "Aynı telefondan mı arıyorsunuz?",
+        "context": "Numaranın değişmediğinden emin olmak istiyorsun."
+      }
+    ]
+  }
+}

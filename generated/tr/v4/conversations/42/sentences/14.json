@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "Great. I will be at the college cafe. Let us grab some coffee when you get here.",
+    "tr": "Harika. Kolejin kafesinde olacağım. Buraya gelince biraz kahve alalım.",
+    "context": "Arkadaşına nerede olacağını söyleyip geldiğinde birlikte kahve içmeyi öneriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great.",
+        "tr": "Harika.",
+        "context": "Gelme kararına sevinçle karşılık veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir değerlendirme kelimesidir, ayrı bir zaman taşımaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "harika"
+          }
+        ]
+      },
+      {
+        "sentence": "I will be at the college cafe.",
+        "tr": "Kolejin kafesinde olacağım.",
+        "context": "Sonra nerede olacağını söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "will be, gelecekte bulunulacak yeri anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "gelecek bildirir"
+          },
+          {
+            "term": "be",
+            "description": "olmak"
+          },
+          {
+            "term": "at",
+            "description": "-de (yer)"
+          },
+          {
+            "term": "the",
+            "description": "belirli şeyi gösterir"
+          },
+          {
+            "term": "college",
+            "description": "kolej, yüksekokul"
+          },
+          {
+            "term": "cafe",
+            "description": "kafe"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us grab some coffee when you get here.",
+        "tr": "Buraya gelince biraz kahve alalım.",
+        "context": "Arkadaşın vardığında birlikte kahve içmeyi öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us bir öneri bildirir; when you get here eylemin zamanını belirler."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "izin ver; birlikte yapmaya çağırır"
+          },
+          {
+            "term": "us",
+            "description": "bizi, bize"
+          },
+          {
+            "term": "grab",
+            "description": "kapmak; burada içmek"
+          },
+          {
+            "term": "some",
+            "description": "biraz"
+          },
+          {
+            "term": "coffee",
+            "description": "kahve"
+          },
+          {
+            "term": "when",
+            "description": "-dığında, ne zaman"
+          },
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "get",
+            "description": "varmak, gelmek"
+          },
+          {
+            "term": "here",
+            "description": "buraya"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will be at the campus library. Let us grab some tea when you get here.",
+        "tr": "Kampüs kütüphanesinde olacağım. Buraya gelince biraz çay alalım.",
+        "context": "Varınca buluşup bir şey içmeyi ayarlıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I will be at the bus station at six.",
+        "tr": "Saat 6'da otobüs terminalinde olacağım.",
+        "context": "Arkadaşına buluşma saatinde seni nerede bulacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Let us grab some lunch after class.",
+        "tr": "Dersten sonra bir şeyler yiyelim.",
+        "context": "Sınıf arkadaşına dersten sonra birlikte hızlıca öğle yemeği yemeyi öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Call me when you get here.",
+        "tr": "Buraya gelince beni ara.",
+        "context": "Arkadaşından bulunduğun yere varınca seni aramasını istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Where will you be after work?",
+        "tr": "İşten sonra nerede olacaksın?",
+        "context": "Buluşmak için arkadaşına mesaiden sonra nerede olacağını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do you want to grab some coffee?",
+        "tr": "Biraz kahve almak ister misin?",
+        "context": "İş arkadaşını gündelik bir şekilde hızlıca kahve içmeye çağırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We will be at home all evening.",
+        "tr": "Bütün akşam evde olacağız.",
+        "context": "Arkadaşına bu akşam istediği saatte uğrayabileceğini, evde olacağınızı söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Great. See you at the cafe.",
+        "tr": "Harika. Kafede görüşürüz.",
+        "context": "Buluşma planını sevinçle kabul edip yeri onaylıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Let us meet at the library tomorrow.",
+        "tr": "Yarın kütüphanede buluşalım.",
+        "context": "Sınıf arkadaşına birlikte çalışmak için bir buluşma yeri öneriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Will you be at the college tomorrow?",
+        "tr": "Yarın kolejde olacak mısın?",
+        "context": "Buluşmak için sınıf arkadaşına yarın kolejde olup olmayacağını soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 741,
+  "sentence": {
+    "en": "Do you have an appointment?",
+    "tr": "Randevunuz var mı?",
+    "context": "Muayenehanede görevli olarak gelen kişiye önceden ayarlanmış bir görüşmesi olup olmadığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you have an appointment?",
+        "tr": "Randevunuz var mı?",
+        "context": "Bir muayenehanede ya da ofiste görevli, gelen kişiye önceden alınmış bir randevusu olup olmadığını sormak için söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soru olduğu için başa Do gelir ve have değişmez. appointment ünlü sesle başladığı için önüne a değil an gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "soruyu kuran yardımcı kelime; Türkçe karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "siz; burada görevlinin konuştuğu kişi."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada Türkçedeki 'var' anlamında."
+          },
+          {
+            "term": "an",
+            "description": "bir; ünlü sesle başlayan kelimeden önce a yerine gelir."
+          },
+          {
+            "term": "appointment",
+            "description": "randevu; önceden belirlenmiş görüşme zamanı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you have an interview?",
+        "tr": "Mülakatın var mı?",
+        "context": "Arkadaşın şık giyinmiş; nereye gittiğini merak ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you have an account?",
+        "tr": "Hesabınız var mı?",
+        "context": "Bankada görevli olarak bir müşteriye kibarca, siz diye soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Do you have an idea?",
+        "tr": "Bir fikrin var mı?",
+        "context": "Arkadaşınla bir soruna çözüm arıyorsunuz."
+      },
+      {
+        "id": 4,
+        "en": "Do you have an address?",
+        "tr": "Bir adresin var mı?",
+        "context": "Arkadaşına bir şey göndermek istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you have an answer?",
+        "tr": "Bir cevabın var mı?",
+        "context": "Arkadaşına sorduğun sorunun yanıtını bekliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do they have an appointment?",
+        "tr": "Randevuları var mı?",
+        "context": "Görevli olarak bekleme salonundaki birkaç kişiden söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you have an appointment with the eye specialist?",
+        "tr": "Göz uzmanıyla randevunuz var mı?",
+        "context": "Hastanede görevli olarak bir hastaya kibarca, siz diye soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Do you have a ticket?",
+        "tr": "Biletiniz var mı?",
+        "context": "Girişte görevli olarak gelen birine kibarca, siz diye soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you have a doctor today?",
+        "tr": "Bugün doktorun var mı?",
+        "context": "Arkadaşına bugün doktora gidip gitmeyeceğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you have a meeting now?",
+        "tr": "Şimdi toplantın var mı?",
+        "context": "İş arkadaşınla konuşmak istiyorsun ama meşgul görünüyor."
+      }
+    ]
+  }
+}

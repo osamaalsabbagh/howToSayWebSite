@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3338,
+  "sentence": {
+    "en": "The doctor is available now.",
+    "tr": "Doktor şu anda müsait.",
+    "context": "Bekleyen bir hastaya, doktorla şimdi görüşülebileceğini söylüyorsun.",
+    "sourceWord": "available",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The doctor is available now.",
+        "tr": "Doktor şu anda müsait.",
+        "context": "Bekleyen bir hastaya doktorla şu anda görüşülebileceğini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "`is`, doktorun şu anki durumunu bildirir. `now` bu durumun içinde bulunduğumuz anda geçerli olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir kişiyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "doctor",
+            "description": "doktor; hastaları muayene ve tedavi eden kişi."
+          },
+          {
+            "term": "is",
+            "description": "özneyi bir özellikle bağlar."
+          },
+          {
+            "term": "available",
+            "description": "müsait; kendisiyle görüşülebilir ya da iletişim kurulabilir."
+          },
+          {
+            "term": "now",
+            "description": "şimdi; şu anda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The doctor is available now.",
+        "tr": "Doktor şu anda müsait.",
+        "context": "Hastaya doktorla şimdi görüşebileceğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The manager is available now.",
+        "tr": "Müdür şu anda müsait.",
+        "context": "Birine müdürle şimdi görüşebileceğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The doctor has no appointments available until Thursday.",
+        "tr": "Perşembeye kadar doktor için boş randevu yok.",
+        "context": "En erken randevu zamanını açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The doctor is not available now.",
+        "tr": "Doktor şu anda müsait değil.",
+        "context": "Doktorla şimdi görüşülemeyeceğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is the doctor available now?",
+        "tr": "Doktor şu anda müsait mi?",
+        "context": "Doktorla hemen görüşüp görüşemeyeceğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The doctor was available yesterday.",
+        "tr": "Doktor dün müsaitti.",
+        "context": "Doktorun dünkü durumunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The doctor will be available tomorrow.",
+        "tr": "Doktor yarın müsait olacak.",
+        "context": "Doktorla yarın görüşülebileceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The doctor is available now for a short call.",
+        "tr": "Doktor şu anda kısa bir görüşme için müsait.",
+        "context": "Doktorla yapılabilecek görüşmenin kısa olduğunu belirtiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The doctor is available now because one appointment was canceled.",
+        "tr": "Bir randevu iptal edildiği için doktor şu anda müsait.",
+        "context": "Doktorun neden boş vakti olduğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The doctor is available now, but the nurse is busy.",
+        "tr": "Doktor şu anda müsait, ama hemşire meşgul.",
+        "context": "Klinikteki iki çalışanın durumunu karşılaştırıyorsun."
+      }
+    ]
+  }
+}

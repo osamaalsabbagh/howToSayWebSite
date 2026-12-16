@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "Great. I will be at the college cafe. Let us grab some coffee when you get here.",
+    "ar": "عظيم. سأكون في مقهى الجامعة، دعنا نتناول بعض القهوة عندما تصبح هنا.",
+    "context": "يدعوه للقاء في المقهى الجامعي لتناول القهوة معًا."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great.",
+        "ar": "رائع.",
+        "context": "رد إيجابي على قرار الحضور.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة تقييم قصيرة لا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "رائع أو عظيم"
+          }
+        ]
+      },
+      {
+        "sentence": "I will be at the college cafe.",
+        "ar": "سأكون في مقهى الكلية.",
+        "context": "يحدد مكان وجوده لاحقًا.",
+        "grammar": {
+          "tense": "المستقبل البسيط",
+          "tenseEn": "Future Simple",
+          "reason": "تستخدم will be للتعبير عن مكان مستقبلي."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "will",
+            "description": "سوف أو يدل على المستقبل"
+          },
+          {
+            "term": "be",
+            "description": "تكون"
+          },
+          {
+            "term": "at",
+            "description": "في مكان أو وقت محدد"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "college",
+            "description": "الكلية"
+          },
+          {
+            "term": "cafe",
+            "description": "مقهى"
+          }
+        ]
+      },
+      {
+        "sentence": "Let us grab some coffee when you get here.",
+        "ar": "دعنا نتناول بعض القهوة عندما تصل إلى هنا.",
+        "context": "اقتراح للقاء بعد وصوله.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us تستخدم للاقتراح، وwhen you get here يحدد وقت الفعل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "دع"
+          },
+          {
+            "term": "us",
+            "description": "نحن أو إيانا"
+          },
+          {
+            "term": "grab",
+            "description": "نتناول أو نأخذ بسرعة"
+          },
+          {
+            "term": "some",
+            "description": "بعض"
+          },
+          {
+            "term": "coffee",
+            "description": "قهوة"
+          },
+          {
+            "term": "when",
+            "description": "متى"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "get",
+            "description": "تصل أو تصبح حسب السياق"
+          },
+          {
+            "term": "here",
+            "description": "هنا"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will be at the campus library. Let us grab some tea when you get here.",
+        "ar": "سأكون في مكتبة الحرم الجامعي. دعنا نتناول بعض الشاي عندما تصل إلى هنا.",
+        "context": "تقال لترتيب لقاء ومشروب بعد الوصول."
+      },
+      {
+        "id": 2,
+        "en": "I will be at the bus station at six.",
+        "ar": "أنا سأكون في محطة الحافلات في السادسة.",
+        "context": "تخبر صديقك أين تجده في الموعد."
+      },
+      {
+        "id": 3,
+        "en": "Let us grab some lunch after class.",
+        "ar": "دعنا نتناول بعض الغداء بعد الدرس.",
+        "context": "تقترح على زميلك أن تأكلا شيئًا بسرعة بعد المحاضرة."
+      },
+      {
+        "id": 4,
+        "en": "Call me when you get here.",
+        "ar": "اتصل بي عندما تصل إلى هنا.",
+        "context": "تطلب من صديقك أن يتصل بك فور وصوله إلى مكانك."
+      },
+      {
+        "id": 5,
+        "en": "Where will you be after work?",
+        "ar": "أين ستكون بعد العمل؟",
+        "context": "تسأل صديقك عن مكانه بعد الدوام لتلتقيا."
+      },
+      {
+        "id": 6,
+        "en": "Do you want to grab some coffee?",
+        "ar": "هل تريد أن نتناول بعض القهوة؟",
+        "context": "تدعو زميلك بشكل غير رسمي لشرب قهوة سريعة."
+      },
+      {
+        "id": 7,
+        "en": "We will be at home all evening.",
+        "ar": "نحن سنكون في البيت طوال المساء.",
+        "context": "تخبر صديقك أنه يستطيع زيارتكم في أي وقت هذا المساء."
+      },
+      {
+        "id": 8,
+        "en": "Great. See you at the cafe.",
+        "ar": "عظيم. أراك في المقهى.",
+        "context": "توافق على الموعد بحماس وتؤكد مكان اللقاء."
+      },
+      {
+        "id": 9,
+        "en": "Let us meet at the library tomorrow.",
+        "ar": "دعنا نلتقي في المكتبة غدًا.",
+        "context": "تقترح على زميلك مكانًا للدراسة معًا."
+      },
+      {
+        "id": 10,
+        "en": "Will you be at the college tomorrow?",
+        "ar": "هل ستكون في الكلية غدًا؟",
+        "context": "تسأل زميلك إن كان سيحضر إلى الكلية لتلتقيا."
+      }
+    ]
+  }
+}

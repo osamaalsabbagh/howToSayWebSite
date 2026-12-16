@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 1333,
+  "sentence": {
+    "en": "He is a teacher.",
+    "tr": "O bir öğretmen.",
+    "context": "Bir erkeğin mesleğini söyle.",
+    "sourceWord": "be",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He is a teacher.",
+        "tr": "O bir öğretmen.",
+        "context": "Bir erkeğin mesleğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, birinin ne olduğunu ya da mesleğini söylerken kullanılır; Türkçede çoğu zaman söylenmez. İngilizcede meslekten önce a gelir: a teacher."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "o (erkek); kadın için she denir."
+          },
+          {
+            "term": "is",
+            "description": "-dir; he ile kullanılır."
+          },
+          {
+            "term": "a",
+            "description": "bir; meslek söylerken isimden önce gelir."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She is a doctor.",
+        "tr": "O bir doktor.",
+        "context": "Bir kadının mesleğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He is a student in the evening class at our college.",
+        "tr": "O, yüksekokulumuzun akşam sınıfında öğrenci.",
+        "context": "Bir erkeğin okuldaki durumunu anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My father is the caretaker of this building.",
+        "tr": "Babam bu binanın kapıcısı.",
+        "context": "Babanın işini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is an artist.",
+        "tr": "O bir sanatçı.",
+        "context": "Bir kadının mesleğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He is the teacher who runs our chess club.",
+        "tr": "Satranç kulübümüzü yöneten öğretmen o.",
+        "context": "Bir erkeği tanıtıyorsun; hangi öğretmen olduğunu belirtiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They are teachers.",
+        "tr": "Onlar öğretmen.",
+        "context": "Birkaç kişinin mesleğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I am a nurse.",
+        "tr": "Ben hemşireyim.",
+        "context": "Kendi mesleğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He was a teacher before.",
+        "tr": "Eskiden öğretmendi.",
+        "context": "Bir erkeğin önceki mesleğini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She is a manager.",
+        "tr": "O bir yönetici.",
+        "context": "Bir kadının işini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He is a teacher at my school.",
+        "tr": "O, okulumda öğretmen.",
+        "context": "Bir erkekten söz ediyorsun."
+      }
+    ]
+  }
+}

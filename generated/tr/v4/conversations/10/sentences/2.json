@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Good morning. If you want to see this apartment, we usually arrange a viewing in advance because the key is with the owner.",
+    "tr": "Günaydın. Bu daireyi görmek isterseniz, genelde önceden bir gezme randevusu ayarlıyoruz çünkü anahtar ev sahibinde.",
+    "context": "Emlak ofisinde görevlisin; daireyi görmek isteyen erkek müşteriye evi gezdirmeyi neden önceden planladığınızı açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good morning.",
+        "tr": "Günaydın.",
+        "context": "Sabah bir ofise girip görevliye kibarca selam veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir sabah selamıdır; kendi zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "iyi; günün başındaki kibar selamın parçası"
+          },
+          {
+            "term": "morning",
+            "description": "sabah; selamı tamamlar"
+          }
+        ]
+      },
+      {
+        "sentence": "If you want to see this apartment",
+        "tr": "Bu daireyi görmek isterseniz",
+        "context": "Görevli olarak müşteriye, daireyi görmek istemesi durumunda ne olduğunu anlatmaya başlıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Gerçek bir koşul cümlesinde Present Simple, müşterinin şu anki veya olası isteğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "eğer, -se/-sa"
+          },
+          {
+            "term": "you",
+            "description": "siz"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "to",
+            "description": "want'tan sonra fiilden önce gelir"
+          },
+          {
+            "term": "see",
+            "description": "görmek, gezip bakmak"
+          },
+          {
+            "term": "this",
+            "description": "bu; belli daireyi gösterir"
+          },
+          {
+            "term": "apartment",
+            "description": "daire"
+          }
+        ]
+      },
+      {
+        "sentence": "we usually arrange a viewing in advance",
+        "tr": "genelde önceden bir gezme randevusu ayarlıyoruz",
+        "context": "Ofisinizin daireleri göstermek için her zaman nasıl çalıştığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, ofiste her zaman yapılan bir işlemi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; ofis çalışanlarını gösterir"
+          },
+          {
+            "term": "usually",
+            "description": "genelde, çoğunlukla"
+          },
+          {
+            "term": "arrange",
+            "description": "ayarlamak, düzenlemek"
+          },
+          {
+            "term": "a",
+            "description": "tekil isimden önce bir"
+          },
+          {
+            "term": "viewing",
+            "description": "evi gezip görme"
+          },
+          {
+            "term": "in",
+            "description": "in advance kalıbının parçası"
+          },
+          {
+            "term": "advance",
+            "description": "in ile birlikte önceden"
+          }
+        ]
+      },
+      {
+        "sentence": "because the key is with the owner.",
+        "tr": "çünkü anahtar ev sahibinde.",
+        "context": "Neden önceden randevu gerektiğinin sebebini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, şu anki bir sebebi anlatır: anahtar ev sahibinde duruyor."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "çünkü"
+          },
+          {
+            "term": "the",
+            "description": "belli bir anahtarı gösterir"
+          },
+          {
+            "term": "key",
+            "description": "dairenin anahtarı"
+          },
+          {
+            "term": "is",
+            "description": "anahtarı yerine bağlar"
+          },
+          {
+            "term": "with",
+            "description": "-de, birinin yanında"
+          },
+          {
+            "term": "the",
+            "description": "belli bir kişiyi gösterir"
+          },
+          {
+            "term": "owner",
+            "description": "ev sahibi, mal sahibi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "If you want to see the house, we can arrange a viewing.",
+        "tr": "Evi görmek isterseniz, bir gezme randevusu ayarlayabiliriz.",
+        "context": "Emlak görevlisi olarak müşteriye sonraki adımı söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "We usually arrange a viewing in advance.",
+        "tr": "Genelde önceden bir gezme randevusu ayarlıyoruz.",
+        "context": "Ofisin her zamanki usulünü anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The key is with the owner today.",
+        "tr": "Anahtar bugün ev sahibinde.",
+        "context": "Daireyi hemen gösterememenin sebebini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "If you want to rent it, we need your information.",
+        "tr": "Kiralamak isterseniz, bilgilerinize ihtiyacımız var.",
+        "context": "Müşteriye, daireyi tutmak isterse gereken şeyi söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We usually call the owner before a viewing.",
+        "tr": "Gezmeden önce genelde ev sahibini arıyoruz.",
+        "context": "Daireyi göstermeden önce her zaman yaptığınız bir adımı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "If you want to see this room, come tomorrow.",
+        "tr": "Bu odayı görmek isterseniz, yarın gelin.",
+        "context": "Müşteriye görmek için başka bir gün öneriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We arrange viewings in advance because the owner is busy.",
+        "tr": "Gezme randevularını önceden ayarlıyoruz çünkü ev sahibi meşgul.",
+        "context": "Önceden randevu almanın sebebini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The key is with our manager.",
+        "tr": "Anahtar müdürümüzde.",
+        "context": "Anahtarın kimde olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If you want to see it, we can check the schedule.",
+        "tr": "Görmek isterseniz, programa bakabiliriz.",
+        "context": "Müşteriye uygun bir saat bulmayı teklif ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We usually need one day to arrange a viewing.",
+        "tr": "Bir gezme randevusu ayarlamak için genelde bir güne ihtiyacımız var.",
+        "context": "Randevunun hazırlanması için her zamanki süreyi söylüyorsun."
+      }
+    ]
+  }
+}

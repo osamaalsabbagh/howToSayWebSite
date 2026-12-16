@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 2000,
+  "sentence": {
+    "en": "She is a member of the book club.",
+    "tr": "O, kitap kulübünün bir üyesi.",
+    "context": "Bir kadından söz ediyorsun.",
+    "sourceWord": "member",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is a member of the book club.",
+        "tr": "O, kitap kulübünün bir üyesi.",
+        "context": "Bir kadının bir kitap kulübüne üye olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir durum için is kullanılır. İngilizcede birinin ne olduğunu söylerken tekil isimden önce a gerekir: a member."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın); İngilizce kadın için she kullanır."
+          },
+          {
+            "term": "is",
+            "description": "be fiilinin tekil hâli."
+          },
+          {
+            "term": "a",
+            "description": "bir; birçok üyeden biri."
+          },
+          {
+            "term": "member",
+            "description": "üye."
+          },
+          {
+            "term": "of",
+            "description": "-in; üyeyi kulübe bağlar."
+          },
+          {
+            "term": "the",
+            "description": "belirli olanı gösterir; bilinen kulüp."
+          },
+          {
+            "term": "book",
+            "description": "kitap; kulübün türünü söyler."
+          },
+          {
+            "term": "club",
+            "description": "kulüp."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is a member of the team.",
+        "tr": "O, takımın bir üyesi.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She joined the book club.",
+        "tr": "Kitap kulübüne katıldı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am a member of this group.",
+        "tr": "Bu grubun bir üyesiyim.",
+        "context": "Kendini tanıtıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They are members of the club.",
+        "tr": "Onlar kulübün üyeleri.",
+        "context": "Başka insanlardan söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The book club meets every week.",
+        "tr": "Kitap kulübü her hafta toplanır.",
+        "context": "Bir kulübün düzenini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She reads books with the club.",
+        "tr": "Kulüple birlikte kitap okuyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He became a member last year.",
+        "tr": "Geçen yıl üye oldu.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Every member gets a card.",
+        "tr": "Her üye bir kart alır.",
+        "context": "Bir kulübün kurallarını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She is not a club member.",
+        "tr": "Kulüp üyesi değil.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The club has many members.",
+        "tr": "Kulübün birçok üyesi var.",
+        "context": "Bir kulübü anlatıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Yes, it is. I cleaned it this morning.",
+    "tr": "Evet, temiz. Bu sabah temizledim.",
+    "context": "Banyonun temiz olduğunu onaylıyor ve ne zaman temizlediğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, it is.",
+        "tr": "Evet, temiz.",
+        "context": "Kısa bir cevapla banyonun temiz olduğunu onaylıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Cevapta is kullanılır, çünkü \"Is it clean?\" sorusuna uyar ve şu anki durumu onaylar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          },
+          {
+            "term": "it",
+            "description": "o (bahsedilen yer)"
+          },
+          {
+            "term": "is",
+            "description": "\"-dir\"; sorudaki niteliği onaylar"
+          }
+        ]
+      },
+      {
+        "sentence": "I cleaned it this morning.",
+        "tr": "Bu sabah temizledim.",
+        "context": "Neden emin olduğunu, günün erken saatinde temizlediğini söyleyerek açıklıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "cleaned kullanılır, çünkü temizleme geçmişte belli bir zamanda, bu sabah bitti."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "cleaned",
+            "description": "temizledim"
+          },
+          {
+            "term": "it",
+            "description": "onu (bahsedilen yer)"
+          },
+          {
+            "term": "this",
+            "description": "bu"
+          },
+          {
+            "term": "morning",
+            "description": "sabah"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, it is. I checked it today.",
+        "tr": "Evet, öyle. Bugün kontrol ettim.",
+        "context": "Bir şeyin durumunu onaylayıp sebebini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I cleaned the room this morning.",
+        "tr": "Odayı bu sabah temizledim.",
+        "context": "Belli bir zamanda bitirdiğin temizliği söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Yes, it is clean now.",
+        "tr": "Evet, şimdi temiz.",
+        "context": "Temizliği doğrudan onaylıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I washed it this morning.",
+        "tr": "Bu sabah yıkadım.",
+        "context": "Sabah bitirdiğin bir işi, bir eşyayı yıkadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yes, it is ready.",
+        "tr": "Evet, hazır.",
+        "context": "Bir şeyin hazır olduğunu kısaca söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I opened it this morning.",
+        "tr": "Bu sabah açtım.",
+        "context": "Geçmişte belli bir zamanda yaptığın bir işi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes, it is safe.",
+        "tr": "Evet, güvenli.",
+        "context": "Bir şeyin güvenli olduğunu onaylıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I fixed it this morning.",
+        "tr": "Bu sabah tamir ettim.",
+        "context": "Bir eşyanın tamirini daha önce bitirdiğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Yes, it is empty.",
+        "tr": "Evet, boş.",
+        "context": "Bir yerin ya da kabın boş olduğunu onaylıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I called him this morning.",
+        "tr": "Onu bu sabah aradım.",
+        "context": "Bir erkeği belli bir zamanda telefonla aradığını söylüyorsun."
+      }
+    ]
+  }
+}

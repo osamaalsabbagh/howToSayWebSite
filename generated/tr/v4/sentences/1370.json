@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 1370,
+  "sentence": {
+    "en": "The lecture was so boring that I almost fell asleep.",
+    "tr": "Ders o kadar sıkıcıydı ki neredeyse uyuyakalıyordum.",
+    "context": "Üniversitede bir hocanın kürsüden yaptığı uzun anlatımı dinledin.",
+    "sourceWord": "boring",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The lecture was so boring",
+        "tr": "Ders o kadar sıkıcıydı",
+        "context": "Dersin ne kadar sıkıcı olduğunu söyler.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Geçmişteki bir durumu anlattığı için is'in geçmiş hali was kullanılır. so (o kadar), sıfattan önce gelip onun ne kadar güçlü olduğunu gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; burada dinlenen ders. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "lecture",
+            "description": "ders, konferans; bir hocanın uzun anlatımı."
+          },
+          {
+            "term": "was",
+            "description": "-di; geçmişteki durumu gösterir."
+          },
+          {
+            "term": "so",
+            "description": "o kadar, öyle."
+          },
+          {
+            "term": "boring",
+            "description": "sıkıcı; insanı sıkan."
+          }
+        ]
+      },
+      {
+        "sentence": "that I almost fell asleep.",
+        "tr": "ki neredeyse uyuyakalıyordum",
+        "context": "Sıkıcılığın sonucunu söyler.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "so ... that kalıbında that sonucu bağlar (ki). fall asleep (uykuya dalmak) geçmişte fell asleep olur; almost (neredeyse) bunun az kalsın olacağını gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "ki; so ile birlikte sonucu bağlar."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmek zorundadır."
+          },
+          {
+            "term": "almost",
+            "description": "neredeyse, az kalsın."
+          },
+          {
+            "term": "fell",
+            "description": "fall fiilinin geçmiş hali; asleep ile 'uykuya daldı' demektir."
+          },
+          {
+            "term": "asleep",
+            "description": "uykuda; fell asleep = uykuya daldı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The movie was so boring that I left early.",
+        "tr": "Film o kadar sıkıcıydı ki erken çıktım.",
+        "context": "Sıkıcı bir filmi anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The class was so long that I got tired.",
+        "tr": "Ders o kadar uzundu ki yoruldum.",
+        "context": "Uzun bir dersi anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I almost fell asleep during the lecture.",
+        "tr": "Ders sırasında neredeyse uyuyakalıyordum.",
+        "context": "Sıkıcı ya da yorucu bir dersi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The lecture was interesting today.",
+        "tr": "Ders bugün ilginçti.",
+        "context": "Dinlediğin bir dersi değerlendiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The book was so boring that I stopped reading.",
+        "tr": "Kitap o kadar sıkıcıydı ki okumayı bıraktım.",
+        "context": "Yarım bıraktığın bir kitabı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She was so tired that she fell asleep.",
+        "tr": "O kadar yorgundu ki uyuyakaldı.",
+        "context": "Bir kadından söz ediyorsun; yorgunluğun sonucunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The meeting was boring.",
+        "tr": "Toplantı sıkıcıydı.",
+        "context": "Katıldığın bir toplantıyı değerlendiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I fell asleep on the sofa.",
+        "tr": "Kanepede uyuyakaldım.",
+        "context": "Nerede uyuduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The talk was so slow that everyone got bored.",
+        "tr": "Konuşma o kadar yavaştı ki herkes sıkıldı.",
+        "context": "Dinlediğin bir konuşmayı anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He almost missed the end of the lecture.",
+        "tr": "Dersin sonunu neredeyse kaçırıyordu.",
+        "context": "Bir erkekten söz ediyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 5064,
+  "sentence": {
+    "en": "My twin lives in another city.",
+    "tr": "İkizim başka bir şehirde yaşıyor.",
+    "context": "Seninle aynı gün doğan kardeşinin nerede oturduğunu anlatıyorsun.",
+    "sourceWord": "twin",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "livz"
+      },
+      "en-GB": {
+        "2": "livz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My twin lives in another city.",
+        "tr": "İkizim başka bir şehirde yaşıyor.",
+        "context": "Seninle aynı gün doğan kardeşinin nerede oturduğunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "My, Türkçede 'ikizim' sonundaki -im ekiyle söylenir; İngilizcede ayrı bir sözcük gerekir. Lives, he/she/it özneleriyle -s alır; burada özne my twin."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; -im ekiyle söylenir."
+          },
+          {
+            "term": "twin",
+            "description": "ikiz; aynı anda doğan kardeş."
+          },
+          {
+            "term": "lives",
+            "description": "yaşıyor; bir yerde oturuyor."
+          },
+          {
+            "term": "in",
+            "description": "-de; yeri gösterir."
+          },
+          {
+            "term": "another",
+            "description": "başka bir; farklı bir."
+          },
+          {
+            "term": "city",
+            "description": "şehir; büyük yerleşim yeri."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My twin lives in another city.",
+        "tr": "İkizim başka bir şehirde yaşıyor.",
+        "context": "Seninle aynı gün doğan kardeşinin nerede oturduğunu anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This vase is the twin of the broken one from the same workshop.",
+        "tr": "Bu vazo, aynı atölyeden çıkan kırık olanın ikizi.",
+        "context": "Birbirinin tıpatıp aynı iki vazodan biri kırıldı; elindeki diğerini gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The twins chose different subjects at university.",
+        "tr": "İkizler üniversitede farklı dersler seçti.",
+        "context": "Aynı anda doğan iki kişinin okulda ayrı yollara gittiğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The missing earring has an identical twin in the box.",
+        "tr": "Kayıp küpenin kutuda birebir aynı bir ikizi var.",
+        "context": "Kayıp küpenin eşinin kutuda durduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The other twin will arrive on Friday.",
+        "tr": "Diğer ikiz cuma günü gelecek.",
+        "context": "Aynı anda doğan iki kişiden ikincisinin ne zaman geleceğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Her twin recognized the handwriting immediately.",
+        "tr": "Onun ikizi el yazısını hemen tanıdı.",
+        "context": "Bir kadından söz ediyorsun; ikizi yazıyı görür görmez tanıdı."
+      },
+      {
+        "id": 7,
+        "en": "The factory uses a digital twin to test changes.",
+        "tr": "Fabrika, değişiklikleri denemek için dijital ikiz kullanıyor.",
+        "context": "Bir fabrikanın gerçek sistemin bilgisayardaki kopyasıyla denemeler yaptığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Their voices helped us tell the twins apart.",
+        "tr": "Sesleri, ikizleri birbirinden ayırt etmemize yardımcı oldu.",
+        "context": "İki kişinin seslerinin birbirinden farklı olduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The twins were adopted by different families.",
+        "tr": "İkizler farklı aileler tarafından evlat edinildi.",
+        "context": "Aynı anda doğan iki kişinin ayrı ailelere verildiğini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Each twin gave the same answer independently.",
+        "tr": "Her ikiz aynı cevabı birbirinden bağımsız olarak verdi.",
+        "context": "Aynı anda doğan iki kişinin ayrı ayrı sorulunca aynı yanıtı verdiğini anlatıyorsun."
+      }
+    ]
+  }
+}

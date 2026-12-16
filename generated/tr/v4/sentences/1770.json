@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 1770,
+  "sentence": {
+    "en": "Hello? Is anyone here?",
+    "tr": "Merhaba? Burada kimse var mı?",
+    "context": "Boş görünen bir yere girince sesini yükseltip içeride birinin olup olmadığını sor.",
+    "sourceWord": "hello",
+    "sourcePos": "exclam./n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello? Is anyone here?",
+        "tr": "Merhaba? Burada kimse var mı?",
+        "context": "Boş görünen bir yere girince sesini yükseltip içeride birinin olup olmadığını sor.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Hello burada selam değil, birinin duyup duymadığını anlamak için seslenmedir. Soruda is başa gelir: Is anyone here? Türkçede ise soru için sona mı eklenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "merhaba; burada içeride biri var mı diye seslenme."
+          },
+          {
+            "term": "Is",
+            "description": "'var mı' sorusunu kurar; soruda başa gelir."
+          },
+          {
+            "term": "anyone",
+            "description": "kimse, biri."
+          },
+          {
+            "term": "here",
+            "description": "burada."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello? Is anyone here?",
+        "tr": "Merhaba? Burada kimse var mı?",
+        "context": "Boş görünen bir yere girince sesini yükseltip içeride birinin olup olmadığını sor."
+      },
+      {
+        "id": 2,
+        "en": "They shouted hello from the bus.",
+        "tr": "Otobüsten merhaba diye bağırdılar.",
+        "context": "Birkaç kişinin yüksek sesle selam verdiğini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She waved at me from across the street.",
+        "tr": "Sokağın karşısından bana el salladı.",
+        "context": "Bir kadından söz ediyorsun; seni uzaktan gördü."
+      },
+      {
+        "id": 4,
+        "en": "He shouted my name from the door.",
+        "tr": "Kapıdan adımı bağırarak seslendi.",
+        "context": "Bir erkekten söz ediyorsun; sana biraz uzaktan seslendi."
+      },
+      {
+        "id": 5,
+        "en": "We said hello from the window.",
+        "tr": "Pencereden merhaba dedik.",
+        "context": "Birkaç kişiyle birlikte içeriden birini selamladınız."
+      },
+      {
+        "id": 6,
+        "en": "They waved and smiled at us.",
+        "tr": "Bize el sallayıp gülümsediler.",
+        "context": "Birkaç kişinin size gösterdiği dostluğu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I shouted hello across the garden.",
+        "tr": "Bahçenin öbür ucuna merhaba diye bağırdım.",
+        "context": "Uzaktaki birini yüksek sesle selamladın."
+      },
+      {
+        "id": 8,
+        "en": "We waved to the children outside.",
+        "tr": "Dışarıdaki çocuklara el salladık.",
+        "context": "Birkaç kişiyle birlikte çocukları selamladınız."
+      },
+      {
+        "id": 9,
+        "en": "He shouted from across the hall.",
+        "tr": "Salonun öbür ucundan bağırdı.",
+        "context": "Bir erkekten söz ediyorsun; uzaktan seslendi."
+      },
+      {
+        "id": 10,
+        "en": "She waved goodbye from the street.",
+        "tr": "Sokaktan el sallayarak veda etti.",
+        "context": "Bir kadından söz ediyorsun; dışarıdan vedalaştı."
+      }
+    ]
+  }
+}

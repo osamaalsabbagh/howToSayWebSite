@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 4598,
+  "sentence": {
+    "en": "The newspaper reported that the bridge was closed.",
+    "tr": "Gazete köprünün kapalı olduğunu bildirdi.",
+    "context": "Bir gazetenin okurlarına verdiği bir haberi aktar.",
+    "sourceWord": "report",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The newspaper reported",
+        "tr": "Gazete bildirdi",
+        "context": "Bir haber kaynağının daha önce yayımladığı bir haberi aktarırken kullanılır; sıradan bir söz değil, yayımlanan bir haberdir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Haber geçmişte verildi; reported, report fiilinin geçmiş hâlidir ve burada bir haberi okurlara duyurmak demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir şeyi gösterir; burada sözü edilen gazete. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "newspaper",
+            "description": "gazete."
+          },
+          {
+            "term": "reported",
+            "description": "bildirdi, haber verdi; report fiilinin geçmiş hâli."
+          }
+        ]
+      },
+      {
+        "sentence": "that the bridge was closed.",
+        "tr": "köprünün kapalı olduğunu",
+        "context": "Haberin içeriğini söyler: köprü o sırada geçişe açık değildi.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "That, haberin içeriğini başlatır; Türkçedeki “-duğunu” eki gibi. Haber geçmişte verildiği için köprünün durumu da was ile geçmişte anlatılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "-duğunu; haberin içeriğini önceki söze bağlar."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; burada sözü edilen köprü."
+          },
+          {
+            "term": "bridge",
+            "description": "köprü."
+          },
+          {
+            "term": "was",
+            "description": "idi; geçmişteki durumu gösterir."
+          },
+          {
+            "term": "closed",
+            "description": "kapalı; geçişe açık değil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The newspaper reported that the bridge was closed.",
+        "tr": "Gazete köprünün kapalı olduğunu bildirdi.",
+        "context": "Bir gazetenin okurlarına verdiği bir haberi aktar."
+      },
+      {
+        "id": 2,
+        "en": "The caretaker reported a smell of gas near the kitchen.",
+        "tr": "Bina görevlisi, mutfağın yakınında bir gaz kokusu bildirdi.",
+        "context": "Kontrol edilmesi gereken bir durumu haber veren birini anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We report the number of meals served at the end of each day.",
+        "tr": "Her günün sonunda sunulan yemek sayısını bildiririz.",
+        "context": "Yanındakilerle her gün yaptığın bir kayıt işini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The correspondent is reporting from a village cut off by snow.",
+        "tr": "Muhabir, karla yolu kapanmış bir köyden haber aktarıyor.",
+        "context": "Bir muhabirin şu anda ulaşılması zor bir yerden yayın yaptığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The survey has reported growing interest in shared gardens.",
+        "tr": "Anket, ortak bahçelere ilginin arttığını bildirdi.",
+        "context": "Katılımcıların cevaplarından çıkan bir eğilimi anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The new curator will report directly to the museum's trustees.",
+        "tr": "Yeni küratör doğrudan müzenin mütevelli heyetine bağlı olacak.",
+        "context": "Yeni bir göreve başlayacak birinin kime bağlı olacağını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please report for the costume fitting with the shoes you will wear on stage.",
+        "tr": "Lütfen kostüm provasına sahnede giyeceğin ayakkabılarla gel.",
+        "context": "Bir oyuncuya gösteri kıyafetlerinin denenmesine nasıl gelmesi gerektiğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The monitoring system reports a fault whenever the pressure drops too low.",
+        "tr": "İzleme sistemi, basınç fazla düştüğü her seferde arıza bildiriyor.",
+        "context": "Bir sistemin belli bir sınır aşılınca kendiliğinden verdiği uyarıyı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The audience reported difficulty hearing the questions from the back rows.",
+        "tr": "Seyirciler, arka sıralardan soruları duymakta zorlandıklarını bildirdi.",
+        "context": "Bir salondaki sesle ilgili şikâyetleri anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The doctor reported an improvement in her condition.",
+        "tr": "Doktor, durumunda bir iyileşme olduğunu bildirdi.",
+        "context": "Bir kadının sağlık durumundaki olumlu değişikliğin haber verildiğini anlatıyorsun."
+      }
+    ]
+  }
+}

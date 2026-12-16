@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2002,
+  "sentence": {
+    "en": "The menu includes several vegetarian dishes.",
+    "tr": "Menü birkaç vejetaryen yemek içeriyor.",
+    "context": "Bir restoranın menüsünden söz ediyorsun; vejetaryen yemekler birkaç tane, ama sayıları az sayılmaz.",
+    "sourceWord": "menu",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The menu includes several vegetarian dishes.",
+        "tr": "Menü birkaç vejetaryen yemek içeriyor.",
+        "context": "Bir restoranın menüsünde neler bulunduğunu anlatırken söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Değişmeyen bir durum anlatıldığı için includes kullanılır; menu tek olduğu için fiil -s alır. several 'birkaç' demektir ve çoğul isimle gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli olanı gösterir; sözü edilen menü."
+          },
+          {
+            "term": "menu",
+            "description": "menü, yemek listesi."
+          },
+          {
+            "term": "includes",
+            "description": "içeriyor; include fiili, özne tek olduğu için -s alır."
+          },
+          {
+            "term": "several",
+            "description": "birkaç; ikiden fazla ama çok değil."
+          },
+          {
+            "term": "vegetarian",
+            "description": "vejetaryen; etsiz."
+          },
+          {
+            "term": "dishes",
+            "description": "yemekler; burada tabaklar değil, yemek çeşitleri."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The menu includes fresh salads.",
+        "tr": "Menü taze salatalar içeriyor.",
+        "context": "Bir restoranın menüsünden söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This restaurant has vegetarian dishes.",
+        "tr": "Bu restoranda vejetaryen yemekler var.",
+        "context": "Bulunduğun bir restorandan söz ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The menu includes several desserts.",
+        "tr": "Menü birkaç tatlı içeriyor.",
+        "context": "Bir restoranın menüsünden söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They serve vegetarian food.",
+        "tr": "Vejetaryen yemek sunuyorlar.",
+        "context": "Bir restoranın neler sunduğunu anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The menu is clear.",
+        "tr": "Menü anlaşılır.",
+        "context": "Bir menünün kolay okunduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We ordered two dishes.",
+        "tr": "İki yemek sipariş ettik.",
+        "context": "Bir restoranda yanındakilerle ne istediğini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The menu includes drinks.",
+        "tr": "Menüde içecekler var.",
+        "context": "Bir restoranın menüsünden söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She prefers vegetarian dishes.",
+        "tr": "Vejetaryen yemekleri tercih ediyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Several dishes are spicy.",
+        "tr": "Birkaç yemek acı.",
+        "context": "Bir menüdeki yemekleri anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The waiter gave us the menu.",
+        "tr": "Garson bize menüyü verdi.",
+        "context": "Yanındakilerle bir restorana gittin."
+      }
+    ]
+  }
+}

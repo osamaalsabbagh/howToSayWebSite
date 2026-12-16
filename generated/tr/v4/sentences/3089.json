@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3089,
+  "sentence": {
+    "en": "The road goes west.",
+    "tr": "Yol batıya gidiyor.",
+    "context": "Yolun hangi yöne uzandığını söyle.",
+    "sourceWord": "west",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The road goes west.",
+        "tr": "Yol batıya gidiyor.",
+        "context": "Bir yolun hangi yöne uzandığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "goes, yolun her zaman aynı yöne uzandığını anlatır; tek bir özneyle fiile -es eklenir. west burada önüne to almadan batıya demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli olanı gösterir; burada sözü edilen yol."
+          },
+          {
+            "term": "road",
+            "description": "yol."
+          },
+          {
+            "term": "goes",
+            "description": "gidiyor, uzanıyor; go fiiline -es eklenmiş hali."
+          },
+          {
+            "term": "west",
+            "description": "batıya; burada önüne to almaz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The road goes west.",
+        "tr": "Yol batıya gidiyor.",
+        "context": "Bir yolun yönünü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The road goes east after the bridge.",
+        "tr": "Yol köprüden sonra doğuya gidiyor.",
+        "context": "Bir yolun yönünün nerede değiştiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This road goes north.",
+        "tr": "Bu yol kuzeye gidiyor.",
+        "context": "Yanında duran bir yolun yönünü söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The trail goes west through the forest.",
+        "tr": "Patika ormanın içinden batıya gidiyor.",
+        "context": "Doğada bir yürüyüş yolunun yönünü anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Does the road go west?",
+        "tr": "Yol batıya gidiyor mu?",
+        "context": "Bir yolun yönünü soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The road does not go west from here.",
+        "tr": "Yol buradan batıya gitmiyor.",
+        "context": "Bir yolun bulunduğun yerden hangi yöne gitmediğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The old road went west.",
+        "tr": "Eski yol batıya gidiyordu.",
+        "context": "Eski bir yolun yönünü anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The new road will go west.",
+        "tr": "Yeni yol batıya gidecek.",
+        "context": "Yapılacak bir yolun yönünü söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Follow the road as it goes west.",
+        "tr": "Batıya giden yolu takip et.",
+        "context": "Bir arkadaşına yol tarif ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The river goes west near the village.",
+        "tr": "Nehir köyün yakınında batıya akıyor.",
+        "context": "Bir nehrin yönünü anlatıyorsun."
+      }
+    ]
+  }
+}

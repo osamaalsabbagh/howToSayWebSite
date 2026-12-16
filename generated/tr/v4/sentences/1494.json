@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1494,
+  "sentence": {
+    "en": "This math problem is very difficult.",
+    "tr": "Bu matematik problemi çok zor.",
+    "context": "Öğretmenine saygılı, düzgün bir dille önündeki ödev sorusu hakkında ne düşündüğünü söyle.",
+    "sourceWord": "difficult",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This math problem is very difficult.",
+        "tr": "Bu matematik problemi çok zor.",
+        "context": "Çözmek için çok çaba gereken bir soruyu anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Problemin şu anki hali anlatıldığı için is kullanılır. İngilizcede very sıfattan önce gelir: very difficult; math da problem'den önce gelip türünü gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; önündeki belli problemi gösterir."
+          },
+          {
+            "term": "math",
+            "description": "matematik."
+          },
+          {
+            "term": "problem",
+            "description": "problem; çözülmesi gereken soru."
+          },
+          {
+            "term": "is",
+            "description": "-dir; problemi niteliğine bağlar."
+          },
+          {
+            "term": "very",
+            "description": "çok."
+          },
+          {
+            "term": "difficult",
+            "description": "zor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This question is very difficult.",
+        "tr": "Bu soru çok zor.",
+        "context": "Önündeki bir soruda zorlandığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The math problem is easy.",
+        "tr": "Matematik problemi kolay.",
+        "context": "Bilinen bir soruyu değerlendiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This lesson is difficult for me.",
+        "tr": "Bu ders benim için zor.",
+        "context": "Öğrenmekte zorlandığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We solved a difficult problem.",
+        "tr": "Zor bir problem çözdük.",
+        "context": "Başkalarıyla birlikte başardığın bir şeyi anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The answer is difficult to find.",
+        "tr": "Cevabı bulmak zor.",
+        "context": "Bir sorunun çok düşünmeyi gerektirdiğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This homework is very long.",
+        "tr": "Bu ödev çok uzun.",
+        "context": "Yorucu bir ödevi anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Math can be difficult sometimes.",
+        "tr": "Matematik bazen zor olabilir.",
+        "context": "Bu ders hakkında genel bir görüş söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Please explain this problem.",
+        "tr": "Lütfen bu problemi açıklayın.",
+        "context": "Öğretmeninden kibarca yardım istiyorsun; ona siz diye hitap ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This problem needs more time.",
+        "tr": "Bu problem daha fazla zaman istiyor.",
+        "context": "Bir soru üzerinde daha çok düşünmek gerektiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The test was very difficult.",
+        "tr": "Sınav çok zordu.",
+        "context": "Bitmiş bir sınavı değerlendiriyorsun."
+      }
+    ]
+  }
+}

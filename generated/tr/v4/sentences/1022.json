@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1022,
+  "sentence": {
+    "en": "Could you tell me where the nearest ATM is?",
+    "tr": "En yakın bankamatiğin nerede olduğunu söyleyebilir misiniz?",
+    "context": "Para çekmen gerekiyor; tanımadığın birinden çok kibarca yardım iste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Could you tell me",
+        "tr": "söyleyebilir misiniz",
+        "context": "Tanımadığın birinden kibarca bilgi istemek için söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Could you, kibar bir rica kalıbıdır; burada geçmişi anlatmaz. İngilizcede soru Could ile başlar ve you fiilden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Could",
+            "description": "-ebilir misiniz; ricayı daha kibar yapar."
+          },
+          {
+            "term": "you",
+            "description": "siz; burada kibarca konuşulan kişi. İngilizcede sen ve siz için aynı kelime kullanılır."
+          },
+          {
+            "term": "tell",
+            "description": "söylemek; bir bilgiyi vermek."
+          },
+          {
+            "term": "me",
+            "description": "bana; konuşan kişiyi gösterir."
+          }
+        ]
+      },
+      {
+        "sentence": "where the nearest ATM is",
+        "tr": "En yakın bankamatiğin nerede olduğunu",
+        "context": "İstenen bilgiyi, yani en yakın bankamatiğin yerini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bu bölüm sorunun içinde durduğu için soru sırası kullanılmaz ve is sona gelir: Where is the ATM? değil, where the ATM is denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "where",
+            "description": "nerede; yer sorar."
+          },
+          {
+            "term": "the",
+            "description": "belirli olanı gösterir; burada bölgedeki en yakın olan. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "nearest",
+            "description": "en yakın; mesafe olarak."
+          },
+          {
+            "term": "ATM",
+            "description": "bankamatik; para çekilen makine."
+          },
+          {
+            "term": "is",
+            "description": "bulunmak; bankamatiğin bir yerde olduğunu söyler."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Where is the nearest ATM?",
+        "tr": "En yakın bankamatik nerede?",
+        "context": "Para çekmen gerekiyor; birine doğrudan soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Could you tell me where the bank is?",
+        "tr": "Bankanın nerede olduğunu söyleyebilir misiniz?",
+        "context": "Tanımadığın birine bankanın yerini kibarca soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Could you tell me where the restroom is?",
+        "tr": "Tuvaletin nerede olduğunu söyleyebilir misiniz?",
+        "context": "Halka açık bir yerde tanımadığın birine kibarca soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is there an ATM nearby?",
+        "tr": "Yakınlarda bankamatik var mı?",
+        "context": "Nakit paraya ihtiyacın var; birine soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I need to find an ATM.",
+        "tr": "Bir bankamatik bulmam lazım.",
+        "context": "Para çekmen gerekiyor ve ihtiyacını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Could you show me the nearest ATM?",
+        "tr": "Bana en yakın bankamatiği gösterebilir misiniz?",
+        "context": "Tanımadığın birinden kibarca yol göstermesini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Where can I withdraw money?",
+        "tr": "Nereden para çekebilirim?",
+        "context": "Para çekebileceğin bir yer soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Is the ATM working?",
+        "tr": "Bankamatik çalışıyor mu?",
+        "context": "Makineyi kullanmadan önce soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Could you tell me where the nearest bank is?",
+        "tr": "En yakın bankanın nerede olduğunu söyleyebilir misiniz?",
+        "context": "Yakında bir banka arıyorsun; tanımadığın birine kibarca soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The ATM is near the entrance.",
+        "tr": "Bankamatik girişin yakınında.",
+        "context": "Birine makinenin yerini basitçe tarif ediyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3649,
+  "sentence": {
+    "en": "He paid twenty dollars, but I paid double.",
+    "tr": "O yirmi dolar ödedi, ama ben iki kat ödedim.",
+    "context": "Bir erkek arkadaşınla ödediğiniz parayı karşılaştırıyorsun.",
+    "sourceWord": "double",
+    "sourcePos": "pron."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He paid twenty dollars",
+        "tr": "O yirmi dolar ödedi",
+        "context": "İlk bölüm karşılaştırmanın temel miktarını verir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Ödeme geçmişte tamamlandığı için `paid` kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "bir erkek için o"
+          },
+          {
+            "term": "paid",
+            "description": "ödedi"
+          },
+          {
+            "term": "twenty",
+            "description": "yirmi"
+          },
+          {
+            "term": "dollars",
+            "description": "dolar"
+          }
+        ]
+      },
+      {
+        "sentence": "but I paid double",
+        "tr": "ama ben iki kat ödedim",
+        "context": "İkinci bölüm, konuşanın ilk miktarın iki katını ödediğini gösterir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Konuşanın ödemesi de geçmişte tamamlandığı için yine `paid` kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "ama; farklı iki durumu bağlar"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "paid",
+            "description": "ödedim"
+          },
+          {
+            "term": "double",
+            "description": "iki katı; önceki miktarın iki misli"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He paid twenty dollars, but I paid double.",
+        "tr": "O yirmi dolar ödedi, ama ben iki kat ödedim.",
+        "context": "Bir erkek arkadaşınla ödediğiniz parayı karşılaştırıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "They expected ten visitors, but double arrived.",
+        "tr": "On ziyaretçi beklediler ama iki katı kadar kişi geldi.",
+        "context": "Beklenen ve gelen kişi sayılarını karşılaştırıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The restaurant served one portion, but he requested double.",
+        "tr": "Restoran bir porsiyon servis etti ama o iki katını istedi.",
+        "context": "Bir erkeğin iki porsiyon istediğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The bag weighed ten kilograms; the suitcase weighed double.",
+        "tr": "Çanta on kilogramdı; bavul iki katı ağırlığındaydı.",
+        "context": "İki eşyanın ağırlığını karşılaştırıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The first task took an hour; the second took double.",
+        "tr": "İlk iş bir saat sürdü; ikincisi iki kat uzun sürdü.",
+        "context": "İki işin sürelerini karşılaştırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I cycled ten miles; she cycled double.",
+        "tr": "Ben bisikletle on mil gittim; o ise yirmi mil gitti.",
+        "context": "Bir kadınla katettiğiniz mesafeleri karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She needed five people; he recruited double.",
+        "tr": "Beş kişiye ihtiyacı vardı; o ise iki katı kadar kişiyi işe aldı.",
+        "context": "Bir kadınla bir erkeğin kişi sayılarını karşılaştırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The basic license allows two installations; the upgraded one allows double.",
+        "tr": "Temel lisans iki kuruluma izin veriyor; gelişmiş olan dört kuruluma izin veriyor.",
+        "context": "İki lisansın kurulum sınırlarını karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He offered thirty dollars; she asked for double.",
+        "tr": "O otuz dolar teklif etti; kadın iki katını istedi.",
+        "context": "Bir erkeğin teklifiyle kadının talebini karşılaştırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I asked for one copy; the printer produced double.",
+        "tr": "Bir kopya istedim; yazıcı iki katını çıkardı.",
+        "context": "İstediğinden fazla kopya çıktığını anlatıyorsun."
+      }
+    ]
+  }
+}

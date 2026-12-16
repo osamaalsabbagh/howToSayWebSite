@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3000,
+  "sentence": {
+    "en": "Have you ever used chopsticks?",
+    "tr": "Hiç yemek çubuğu kullandın mı?",
+    "context": "Bir arkadaşına Doğu Asya sofralarındaki o iki ince çubuğu hayatında bir kez olsun kullanıp kullanmadığını sor.",
+    "sourceWord": "use",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Have you ever used chopsticks?",
+        "tr": "Hiç yemek çubuğu kullandın mı?",
+        "context": "Bir arkadaşına Doğu Asya sofralarındaki o iki ince çubuğu hayatında bir kez olsun kullanıp kullanmadığını sor.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "Hayatının herhangi bir anındaki deneyimi soruyoruz; bu yüzden have ile used birlikte kullanılır. Soru Have ile başlar; ever 'hiç' anlamını katar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Have",
+            "description": "soruyu kurar ve used ile birlikte deneyimi sorar; burada 'sahip olmak' anlamında değil."
+          },
+          {
+            "term": "you",
+            "description": "sen; karşındaki kişi."
+          },
+          {
+            "term": "ever",
+            "description": "hiç; şimdiye kadar herhangi bir zamanda."
+          },
+          {
+            "term": "used",
+            "description": "kullandın; use fiilinin have ile gelen biçimi."
+          },
+          {
+            "term": "chopsticks",
+            "description": "yemek çubukları."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Have you ever used chopsticks?",
+        "tr": "Hiç yemek çubuğu kullandın mı?",
+        "context": "Bir arkadaşına Doğu Asya sofralarındaki o iki ince çubuğu hayatında bir kez olsun kullanıp kullanmadığını sor."
+      },
+      {
+        "id": 2,
+        "en": "She has used it before.",
+        "tr": "Daha önce kullandı.",
+        "context": "Bir kadının konuşulan bir eşyayı önceden kullandığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "They have used this tool before.",
+        "tr": "Bu aleti daha önce kullandılar.",
+        "context": "Bir grubun elindeki aleti önceden kullandığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They have not used it before.",
+        "tr": "Daha önce kullanmadılar.",
+        "context": "Bir grubun konuşulan eşyayı önceden kullanmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Have they used it before?",
+        "tr": "Daha önce kullandılar mı?",
+        "context": "Bir grubun konuşulan eşyayı önceden kullanıp kullanmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "They used it yesterday.",
+        "tr": "Dün kullandılar.",
+        "context": "Bir grubun konuşulan eşyayı dün kullandığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "They will use it later.",
+        "tr": "Sonra kullanacaklar.",
+        "context": "Bir grubun konuşulan eşyayı ileride kullanacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They have used it before, so they can help.",
+        "tr": "Daha önce kullandılar, bu yüzden yardım edebilirler.",
+        "context": "Bir grubun neden yardım edebileceğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "They have used it before at school.",
+        "tr": "Daha önce okulda kullandılar.",
+        "context": "Bir grubun konuşulan eşyayı nerede kullandığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "If they have used it before, ask them to show you.",
+        "tr": "Daha önce kullandılarsa sana göstermelerini iste.",
+        "context": "Bir arkadaşına, konuşulan eşyayı bilen bir gruptan yardım istemesini öneriyorsun."
+      }
+    ]
+  }
+}

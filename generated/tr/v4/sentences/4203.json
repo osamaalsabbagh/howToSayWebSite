@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 4203,
+  "sentence": {
+    "en": "None of my friends live nearby.",
+    "tr": "Arkadaşlarımın hiçbiri yakında oturmuyor.",
+    "context": "Mahallende tanıdığın kimse olmadığını anlatıyorsun.",
+    "sourceWord": "none",
+    "sourcePos": "pron.",
+    "enSpeech": {
+      "en-US": {
+        "4": "liv"
+      },
+      "en-GB": {
+        "4": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "None of my friends live nearby.",
+        "tr": "Arkadaşlarımın hiçbiri yakında oturmuyor.",
+        "context": "Mahallende tanıdığın kimse olmadığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "None, kendi başına olumsuzdur; bu yüzden fiil olumlu kalır: none of my friends live (do not live olmaz). None of, 'hiçbiri' demektir: Türkçede 'arkadaşlarımın hiçbiri' deriz. Nearby, 'yakında' demektir ve fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "None",
+            "description": "hiçbiri; kendi başına olumsuzdur."
+          },
+          {
+            "term": "of",
+            "description": "-ın; grubu 'hiçbiri' ile bağlar: arkadaşlarımın hiçbiri."
+          },
+          {
+            "term": "my",
+            "description": "benim; konuşan kişiye ait olanı gösterir."
+          },
+          {
+            "term": "friends",
+            "description": "arkadaşlar; çoğul olduğu için -s alır."
+          },
+          {
+            "term": "live",
+            "description": "oturmak, yaşamak; bir yerde evi olmak. none ile yalın hali kullanılır."
+          },
+          {
+            "term": "nearby",
+            "description": "yakında; çok uzak olmayan bir yerde."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "None of my friends live nearby.",
+        "tr": "Arkadaşlarımın hiçbiri yakında oturmuyor.",
+        "context": "Mahallende tanıdığın kimse olmadığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "None of this information is new to the researchers who wrote the earlier report.",
+        "tr": "Bu bilgilerin hiçbiri, önceki raporu yazan araştırmacılar için yeni değil.",
+        "context": "Bir grup araştırmacının zaten her şeyi bildiğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We asked for help, but none arrived.",
+        "tr": "Yardım istedik ama hiçbir yardım gelmedi.",
+        "context": "Geçmişte destek istediğini ve kimsenin cevap vermediğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "None of the windows were broken.",
+        "tr": "Pencerelerin hiçbiri kırık değildi.",
+        "context": "Geçmişte kontrol ettiğin pencerelerde kırık olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I have tried several methods, but none has worked.",
+        "tr": "Birkaç yöntem denedim ama hiçbiri işe yaramadı.",
+        "context": "Çeşitli yolları denediğini bildiriyorsun; hiçbiri sonuç vermedi."
+      },
+      {
+        "id": 6,
+        "en": "Please choose none of the listed options.",
+        "tr": "Lütfen listedeki seçeneklerin hiçbirini seçme.",
+        "context": "Birine listedeki seçeneklerin tamamını bırakmasını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "None of us will forget the experience.",
+        "tr": "Hiçbirimiz deneyimi unutmayacağız.",
+        "context": "Kendin ve yanındakiler için bir yaşantının hep akılda kalacağını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The box should contain screws, but there are none.",
+        "tr": "Kutuda vidalar olmalı ama hiç yok.",
+        "context": "Bir kutudan beklediğin parçaların yerinde olmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "None of the cake remains.",
+        "tr": "Pastadan hiçbir şey kalmadı.",
+        "context": "Bir yemeğin hepsinin bittiğini söylüyorsun; bir parça bile yok."
+      },
+      {
+        "id": 10,
+        "en": "She invited many guests, but none could attend.",
+        "tr": "Birçok misafir davet etti ama hiçbiri katılamadı.",
+        "context": "Bir kadından söz ediyorsun; davet ettiği kişilerin hepsi gelemedi."
+      }
+    ]
+  }
+}

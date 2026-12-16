@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 962,
+  "sentence": {
+    "en": "Hello, how are you?",
+    "tr": "Merhaba, nasılsın?",
+    "context": "Birini selamla ve halini sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "tr": "Merhaba",
+        "context": "Biriyle karşılaşınca konuşmayı başlatmak için söylediğin genel selamdır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu sabit bir selamlama kelimesi, cümle değil. Hello herkese, resmî ya da samimi her durumda söylenebilir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "merhaba; herkese söylenebilen genel selam."
+          }
+        ]
+      },
+      {
+        "sentence": "how are you",
+        "tr": "nasılsın",
+        "context": "Selamdan sonra karşındakinin hâlini sorarken kullanırsın.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soruda how başa gelir, ardından are ve you gelir. Türkçede tek kelime (nasılsın) yeterken İngilizcede you mutlaka söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "nasıl."
+          },
+          {
+            "term": "are",
+            "description": "-sın; soruda you'yu hâline bağlar."
+          },
+          {
+            "term": "you",
+            "description": "sen ya da siz; konuştuğun kişi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi, how are you?",
+        "tr": "Selam, nasılsın?",
+        "context": "Bir arkadaşını samimi bir şekilde selamlıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Good morning, how are your parents after their trip?",
+        "tr": "Günaydın, annenle baban yolculuktan sonra nasıllar?",
+        "context": "Sabah bir arkadaşına, yolculuktan dönen ailesinin hâlini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Hello, how is your day?",
+        "tr": "Merhaba, günün nasıl?",
+        "context": "Gün ortasında bir arkadaşını selamlıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Hello, are you okay?",
+        "tr": "Merhaba, iyi misin?",
+        "context": "Arkadaşın keyifsiz görünüyor; onu selamlayıp hâlini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Hi, how is work?",
+        "tr": "Selam, iş nasıl?",
+        "context": "Bir arkadaşını samimice selamlayıp işini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Hello, how is your family?",
+        "tr": "Merhaba, ailen nasıl?",
+        "context": "Bir tanıdığını selamlayıp ailesini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Good evening, how are you?",
+        "tr": "İyi akşamlar, nasılsın?",
+        "context": "Akşam bir arkadaşınla karşılaşıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Hello, how are things?",
+        "tr": "Merhaba, işler nasıl?",
+        "context": "Bir tanıdığına genel olarak durumunu soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Hi, are you well?",
+        "tr": "Selam, iyi misin?",
+        "context": "Bir arkadaşını kısaca selamlayıp hâlini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Hello, how is school?",
+        "tr": "Merhaba, okul nasıl?",
+        "context": "Bir öğrenciye derslerinin nasıl gittiğini soruyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Look, my boy. There are several bottles of juice in this box.",
+    "tr": "Bak oğlum. Bu kolide birkaç şişe meyve suyu var.",
+    "context": "Koliyi örnek göstererek oğluna bir şey anlatmaya başlıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Look my boy",
+        "tr": "Bak oğlum.",
+        "context": "Anlatmadan önce oğlunun dikkatini çekiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Look emri dikkat çekmek için kullanılır, my boy ise sevecen bir hitaptır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Look",
+            "description": "bak, dikkat et"
+          },
+          {
+            "term": "my",
+            "description": "benim; yakınlık gösterir"
+          },
+          {
+            "term": "boy",
+            "description": "oğlum"
+          }
+        ]
+      },
+      {
+        "sentence": "There are several bottles of juice in this box",
+        "tr": "Bu kolide birkaç şişe meyve suyu var.",
+        "context": "Önündeki kolinin içinde ne olduğunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There are, şu anda bir yerde birden çok şeyin var olduğunu söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "bir şeyin var olduğunu anlatmaya başlar"
+          },
+          {
+            "term": "are",
+            "description": "çoğulla durum bildirir"
+          },
+          {
+            "term": "several",
+            "description": "birkaç"
+          },
+          {
+            "term": "bottles",
+            "description": "şişeler"
+          },
+          {
+            "term": "of",
+            "description": "-lık, kelimeleri bağlar"
+          },
+          {
+            "term": "juice",
+            "description": "meyve suyu"
+          },
+          {
+            "term": "in",
+            "description": "içinde"
+          },
+          {
+            "term": "this",
+            "description": "bu, yakındaki"
+          },
+          {
+            "term": "box",
+            "description": "koli, kutu"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are several books in this bag",
+        "tr": "Bu çantada birkaç kitap var.",
+        "context": "Yanındaki çantanın içindekileri anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There are several bottles of water in this box",
+        "tr": "Bu kutuda birkaç şişe su var.",
+        "context": "Bir kutunun içindekini gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Look, my boy, the cat is under the chair",
+        "tr": "Bak oğlum, kedi sandalyenin altında.",
+        "context": "Küçük bir çocuğa yakındaki bir şeyi gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There are several cups in the kitchen",
+        "tr": "Mutfakta birkaç bardak var.",
+        "context": "Mutfakta duran eşyaları anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "There are several apples in this bag",
+        "tr": "Bu çantada birkaç elma var.",
+        "context": "Bir çantanın içindekini gösteriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Look, my boy, your shoes are by the door",
+        "tr": "Bak oğlum, ayakkabıların kapının yanında.",
+        "context": "Bir çocuğa ayakkabılarının yerini hatırlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "There are several keys in this box",
+        "tr": "Bu kutuda birkaç anahtar var.",
+        "context": "Bir kutunun içindekini gösteriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Look, my boy, there are several birds in the tree",
+        "tr": "Bak oğlum, ağaçta birkaç kuş var.",
+        "context": "Bir çocuğa ağaçtaki kuşları gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "There are several pens in that box",
+        "tr": "O kutuda birkaç kalem var.",
+        "context": "Biraz uzaktaki bir kutunun içindekini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Look, my boy, this box is full of toys",
+        "tr": "Bak oğlum, bu kutu oyuncakla dolu.",
+        "context": "Bir çocuğa oyuncak dolu bir kutuyu gösteriyorsun."
+      }
+    ]
+  }
+}

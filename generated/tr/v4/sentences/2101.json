@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 2101,
+  "sentence": {
+    "en": "There are nineteen students in the class.",
+    "tr": "Sınıfta on dokuz öğrenci var.",
+    "context": "Birine sınıftaki öğrenci sayısını söyle.",
+    "sourceWord": "nineteen",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There are nineteen students in the class.",
+        "tr": "Sınıfta on dokuz öğrenci var.",
+        "context": "Bir sınıftaki öğrenci sayısını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "There are, birden çok şeyin bir yerde var olduğunu söyler: 'var'. Birden çok öğrenci olduğu için is değil are kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "are ile birlikte 'var' anlamı verir; tek başına çevrilmez."
+          },
+          {
+            "term": "are",
+            "description": "There ile birlikte 'var'; birden çok şey için."
+          },
+          {
+            "term": "nineteen",
+            "description": "on dokuz."
+          },
+          {
+            "term": "students",
+            "description": "öğrenciler; Türkçede sayıdan sonra çoğul eki gelmez, İngilizcede -s gelir."
+          },
+          {
+            "term": "in",
+            "description": "-de, içinde."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; belli sınıfı gösterir."
+          },
+          {
+            "term": "class",
+            "description": "sınıf."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There are ten students in the room.",
+        "tr": "Odada on öğrenci var.",
+        "context": "Bir yerdeki kişi sayısını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "There are nineteen books on the shelf.",
+        "tr": "Rafta on dokuz kitap var.",
+        "context": "Raftaki kitap sayısını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The class has nineteen students.",
+        "tr": "Sınıfın on dokuz öğrencisi var.",
+        "context": "Bir sınıfın mevcudunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "There are many students outside.",
+        "tr": "Dışarıda çok öğrenci var.",
+        "context": "Dışarıdaki kalabalığı anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Nineteen students passed the exam.",
+        "tr": "On dokuz öğrenci sınavı geçti.",
+        "context": "Bir sınavın sonucunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is one teacher in the class.",
+        "tr": "Sınıfta bir öğretmen var.",
+        "context": "Sınıfta tek bir öğretmen olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "How many students are in the class?",
+        "tr": "Sınıfta kaç öğrenci var?",
+        "context": "Bir sınıfın mevcudunu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "There are chairs for every student.",
+        "tr": "Her öğrenci için sandalye var.",
+        "context": "Herkese oturacak yer olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The students are in the class now.",
+        "tr": "Öğrenciler şu anda sınıfta.",
+        "context": "Öğrencilerin nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "There are nineteen names on the list.",
+        "tr": "Listede on dokuz isim var.",
+        "context": "Bir listedeki isim sayısını söylüyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 1762,
+  "sentence": {
+    "en": "She has a headache and is holding her head.",
+    "tr": "Başı ağrıyor ve başını tutuyor.",
+    "context": "Bir kadından söz ediyorsun; baş ağrısı var ve şu anda elleriyle başını tutuyor.",
+    "sourceWord": "head",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She has a headache",
+        "tr": "Başı ağrıyor",
+        "context": "Bir kadının başının ağrıdığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede ağrı, sahip olunan bir şey gibi anlatılır: she has a headache. Türkçede ise 'başı ağrıyor' deriz."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o (kadın için); erkek için he denir."
+          },
+          {
+            "term": "has",
+            "description": "var; burada 'çekiyor, yaşıyor' anlamında."
+          },
+          {
+            "term": "a",
+            "description": "bir; headache tek bir ağrı sayılır, Türkçede söylenmez."
+          },
+          {
+            "term": "headache",
+            "description": "baş ağrısı."
+          }
+        ]
+      },
+      {
+        "sentence": "and is holding her head.",
+        "tr": "ve başını tutuyor.",
+        "context": "Bir kadının şu anda başını tuttuğunu anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "Tutma şu anda sürdüğü için is holding kullanılır, Türkçedeki -yor eki gibi. and'den sonra she yeniden söylenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki durumu bağlar."
+          },
+          {
+            "term": "is",
+            "description": "holding ile birlikte şu an süren işi gösterir."
+          },
+          {
+            "term": "holding",
+            "description": "tutuyor."
+          },
+          {
+            "term": "her",
+            "description": "onun (kadın için); erkek için his denir."
+          },
+          {
+            "term": "head",
+            "description": "baş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She has a fever and is resting.",
+        "tr": "Ateşi var ve dinleniyor.",
+        "context": "Bir kadından söz ediyorsun; hasta."
+      },
+      {
+        "id": 2,
+        "en": "He has a toothache and is calling the dentist.",
+        "tr": "Dişi ağrıyor ve diş hekimini arıyor.",
+        "context": "Bir erkekten söz ediyorsun; şu an ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I have a headache today.",
+        "tr": "Bugün başım ağrıyor.",
+        "context": "Kendi hâlini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is holding her arm carefully.",
+        "tr": "Kolunu dikkatle tutuyor.",
+        "context": "Bir kadının şu anki hâlini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He is holding his head after the fall.",
+        "tr": "Düştükten sonra başını tutuyor.",
+        "context": "Bir erkekten söz ediyorsun; az önce düştü."
+      },
+      {
+        "id": 6,
+        "en": "The child has a stomachache and is crying.",
+        "tr": "Çocuğun karnı ağrıyor ve ağlıyor.",
+        "context": "Bir çocuğun şu anki hâlini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She is resting her head against the cool window.",
+        "tr": "Başını serin cama yaslıyor.",
+        "context": "Bir kadından söz ediyorsun; şu anki duruşunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He is holding his knee now.",
+        "tr": "Şimdi dizini tutuyor.",
+        "context": "Bir erkeğin şu anki hâlini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am holding my head because it hurts.",
+        "tr": "Başım ağrıdığı için başımı tutuyorum.",
+        "context": "Neden başını tuttuğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She is resting because she has a headache.",
+        "tr": "Başı ağrıdığı için dinleniyor.",
+        "context": "Bir kadının neden dinlendiğini açıklıyorsun."
+      }
+    ]
+  }
+}

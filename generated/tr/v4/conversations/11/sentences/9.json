@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "For example, in science fresh water means it is not salty.",
+    "tr": "Örneğin, bilimde tatlı su, tuzlu olmadığı anlamına gelir.",
+    "context": "Öğretmensin; erkek öğrenciye tatlı suyun bilimdeki anlamını bir örnekle açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "For example",
+        "tr": "Örneğin",
+        "context": "Fikrini açıklamak için bir örnek vermeye başlıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu, örnek vermeye giriş yapan bir ifadedir; kendi zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "For",
+            "description": "example ile birlikte örnek vermeye yarayan kalıbın parçası"
+          },
+          {
+            "term": "example",
+            "description": "örnek"
+          }
+        ]
+      },
+      {
+        "sentence": "in science fresh water means it is not salty",
+        "tr": "bilimde tatlı su, tuzlu olmadığı anlamına gelir",
+        "context": "Tatlı suyun bilim alanındaki anlamını tanımlıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, bilim alanındaki genel bir anlamı tanımlamak için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "in",
+            "description": "-da/-de; bir alanın içinde"
+          },
+          {
+            "term": "science",
+            "description": "bilim"
+          },
+          {
+            "term": "fresh",
+            "description": "tatlı, tuzsuz; bilimde suyu niteler"
+          },
+          {
+            "term": "water",
+            "description": "su"
+          },
+          {
+            "term": "means",
+            "description": "anlamına gelir, demektir"
+          },
+          {
+            "term": "it",
+            "description": "o; tatlı suyu gösterir"
+          },
+          {
+            "term": "is",
+            "description": "zamiri niteliğe bağlar"
+          },
+          {
+            "term": "not",
+            "description": "değil, olumsuzluk"
+          },
+          {
+            "term": "salty",
+            "description": "tuzlu"
+          }
+        ]
+      },
+      {
+        "sentence": "it is not salty",
+        "tr": "tuzlu olmadığı",
+        "context": "O suyun genel özelliğini anlatan kısmı söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, suyun tuzlu olmadığını genel bir özellik olarak anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "o; tatlı suyu gösterir"
+          },
+          {
+            "term": "is",
+            "description": "zamiri niteliğe bağlar"
+          },
+          {
+            "term": "not",
+            "description": "değil, olumsuzluk"
+          },
+          {
+            "term": "salty",
+            "description": "tuzlu"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "For example, in science ice means frozen water.",
+        "tr": "Örneğin, bilimde buz, donmuş su anlamına gelir.",
+        "context": "Basit bir bilim terimini tanımlıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "For example, fresh water means it has very little salt.",
+        "tr": "Örneğin, tatlı su, içinde çok az tuz olduğu anlamına gelir.",
+        "context": "Tatlı suyun ne demek olduğunu açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "In science, salt water means it contains salt.",
+        "tr": "Bilimde tuzlu su, içinde tuz olduğu anlamına gelir.",
+        "context": "Tatlı suyun tersini tanımlıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "For example, clean air means it is safe to breathe.",
+        "tr": "Örneğin, temiz hava, solunmasının güvenli olduğu anlamına gelir.",
+        "context": "Güvenlik kavramını doğadaki bir şeye bağlıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "In science, a solid means it keeps its shape.",
+        "tr": "Bilimde katı, şeklini koruduğu anlamına gelir.",
+        "context": "Maddenin hâllerinden birini açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "For example, a liquid means it can flow.",
+        "tr": "Örneğin, sıvı, akabildiği anlamına gelir.",
+        "context": "Maddelerle ilgili bir derste açıklama yapıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "In science, pure water means it has no extra substances.",
+        "tr": "Bilimde saf su, içinde fazladan madde olmadığı anlamına gelir.",
+        "context": "Saflığın bilimdeki anlamını açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "For example, cold water means it has a low temperature.",
+        "tr": "Örneğin, soğuk su, sıcaklığının düşük olduğu anlamına gelir.",
+        "context": "Sıcaklıkla ilgili bir niteliği tanımlıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "In science, clean water means it has no harmful pollution.",
+        "tr": "Bilimde temiz su, içinde zararlı kirlilik olmadığı anlamına gelir.",
+        "context": "Temizliğin bilimdeki anlamını açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "For example, safe water means people can drink it.",
+        "tr": "Örneğin, güvenli su, insanların onu içebileceği anlamına gelir.",
+        "context": "Suda güvenliğin ne demek olduğunu açıklıyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Yes. I was awake and I heard shouting outside.",
+    "ar": "نعم. كنت مستيقظة وسمعت صراخًا في الخارج.",
+    "context": "توضح أنها كانت مستيقظة عندما سمعت الصراخ."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes.",
+        "ar": "نعم.",
+        "context": "تؤكد أن الحدث وقع ليلًا. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة جواب قصيرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "نعم"
+          }
+        ]
+      },
+      {
+        "sentence": "I was awake and I heard shouting outside.",
+        "ar": "كنت مستيقظة وسمعت صراخًا في الخارج.",
+        "context": "تشرح كيف عرفت بالحدث.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم was وheard لوصف حالتها وما سمعته في الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "was",
+            "description": "كان في الماضي"
+          },
+          {
+            "term": "awake",
+            "description": "مستيقظة"
+          },
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "I",
+            "description": "ضمير المتكلم"
+          },
+          {
+            "term": "heard",
+            "description": "سمعت في الماضي"
+          },
+          {
+            "term": "shouting",
+            "description": "صراخ"
+          },
+          {
+            "term": "outside",
+            "description": "في الخارج"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes. I was awake and I heard noise outside.",
+        "ar": "نعم. كنت مستيقظة وسمعت ضوضاء في الخارج.",
+        "context": "تقال لتوضيح ما حدث أثناء اليقظة."
+      },
+      {
+        "id": 2,
+        "en": "I was in the kitchen and I heard a knock at the door.",
+        "ar": "أنا كنت في المطبخ وسمعت طرقًا على الباب.",
+        "context": "تحكي لزوجك كيف عرفت أن الجار جاء إلى البيت."
+      },
+      {
+        "id": 3,
+        "en": "Yes. I was at home and I heard the news on the radio.",
+        "ar": "نعم. أنا كنت في البيت وسمعت الخبر في المذياع.",
+        "context": "صديقك يسألك إن كنت عرفت بالخبر فتخبره أين سمعته."
+      },
+      {
+        "id": 4,
+        "en": "No. I was asleep and I heard nothing.",
+        "ar": "لا. أنا كنت نائمًا ولم أسمع شيئًا.",
+        "context": "أخوك يسألك عن صوت الرعد في الليل فتقول إنك لم تنتبه له."
+      },
+      {
+        "id": 5,
+        "en": "I was awake and I heard the baby crying.",
+        "ar": "أنا كنت مستيقظة وسمعت الطفل يبكي.",
+        "context": "الأم تخبر زوجها أن الرضيع بكى في الليل وهي لم تكن نائمة."
+      },
+      {
+        "id": 6,
+        "en": "Were you awake? Did you hear the dogs outside?",
+        "ar": "هل كنت مستيقظًا؟ هل سمعت الكلاب في الخارج؟",
+        "context": "تسأل أخاك في الصباح عن نباح الكلاب في الليل."
+      },
+      {
+        "id": 7,
+        "en": "He was awake and he heard voices upstairs.",
+        "ar": "هو كان مستيقظًا وسمع أصواتًا في الطابق العلوي.",
+        "context": "تحكي عن جدك الذي لم يكن نائمًا وسمع أصواتًا فوقه في الليل."
+      },
+      {
+        "id": 8,
+        "en": "Yes. I was in the garden and I heard the phone.",
+        "ar": "نعم. أنا كنت في الحديقة وسمعت الهاتف.",
+        "context": "تؤكد لزوجتك أنك سمعت رنين الهاتف وأنت في حديقة البيت."
+      },
+      {
+        "id": 9,
+        "en": "I was outside and I heard someone calling my name.",
+        "ar": "أنا كنت في الخارج وسمعت شخصًا ينادي اسمي.",
+        "context": "تحكي لصديقك ما حدث لك وأنت أمام البيت."
+      },
+      {
+        "id": 10,
+        "en": "We were awake and we heard rain on the roof.",
+        "ar": "نحن كنا مستيقظين وسمعنا المطر على السطح.",
+        "context": "تحكي أنت وأخوك لأمكما عن ليلة ممطرة لم تناما فيها."
+      }
+    ]
+  }
+}

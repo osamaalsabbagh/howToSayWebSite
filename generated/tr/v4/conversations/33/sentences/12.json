@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "This is one family.",
+    "tr": "Bu bir aile.",
+    "context": "Oğluna önündeki kolinin tek bir aileyi temsil ettiğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This is one family",
+        "tr": "Bu bir aile.",
+        "context": "Yakındaki koliyi tek bir aile olarak tanımlıyorsun; sayının bir olduğunu vurguluyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, yakındaki şeyin şu anki kimliğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu, yakındaki"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "one",
+            "description": "bir, tek"
+          },
+          {
+            "term": "family",
+            "description": "aile"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This is one room",
+        "tr": "Bu bir oda.",
+        "context": "Tek bir odayı gösterip sayının bir olduğunu vurguluyorsun."
+      },
+      {
+        "id": 2,
+        "en": "This is one big family",
+        "tr": "Bu büyük bir aile.",
+        "context": "Kalabalık bir aileyi tanıtıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "There is one cup on the table",
+        "tr": "Masada bir bardak var.",
+        "context": "Masadaki bardağın tek olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I have one older brother",
+        "tr": "Bir ağabeyim var.",
+        "context": "Ailendeki ağabeyini anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We are one family",
+        "tr": "Biz tek bir aileyiz.",
+        "context": "Birlikte olduğunuzu vurguluyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This is one house for the whole family",
+        "tr": "Bu bütün aile için tek bir ev.",
+        "context": "Herkesin birlikte yaşadığı evi anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She has one sister",
+        "tr": "Onun bir kız kardeşi var.",
+        "context": "Bir kadının kız kardeş sayısını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "One family lives in that house",
+        "tr": "O evde bir aile yaşıyor.",
+        "context": "Bir evde yaşayan ailenin sayısını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "These boxes belong to one family",
+        "tr": "Bu kutular tek bir aileye ait.",
+        "context": "Bütün kutuların aynı aileye ait olduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My family has one dog",
+        "tr": "Ailemin bir köpeği var.",
+        "context": "Ailendeki evcil hayvanı anlatıyorsun."
+      }
+    ]
+  }
+}

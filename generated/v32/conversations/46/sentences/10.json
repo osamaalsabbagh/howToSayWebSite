@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Yep. You can create custom drinks and save the settings. It is like having a barista at home.",
+    "ar": "نعم. يمكنك إنشاء مشروبات مخصصة وحفظ الإعدادات. إنها تشبه امتلاك صانعة قهوة في المنزل.",
+    "context": "يؤكد موافقته بطريقة ودّية وغير رسمية تدل على الارتياح والحماس، ثم يوضح أن الآلة تمنحه تجربة تشبه امتلاك صانعة قهوة في البيت."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yep.",
+        "ar": "نعم.",
+        "context": "تأكيد غير رسمي.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "كلمة جواب قصيرة لا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yep",
+            "description": "نعم بشكل ودي"
+          }
+        ]
+      },
+      {
+        "sentence": "You can create custom drinks and save the settings.",
+        "ar": "يمكنك إنشاء مشروبات مخصصة وحفظ الإعدادات.",
+        "context": "يشرح إمكانات الآلة.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can تعبر عن القدرة أو الإمكانية ولا تحمل زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "can",
+            "description": "يمكن أو تستطيع"
+          },
+          {
+            "term": "create",
+            "description": "تنشئ"
+          },
+          {
+            "term": "custom",
+            "description": "مخصصة"
+          },
+          {
+            "term": "drinks",
+            "description": "مشروبات"
+          },
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "save",
+            "description": "تحفظ"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لشيء محدد"
+          },
+          {
+            "term": "settings",
+            "description": "إعدادات"
+          }
+        ]
+      },
+      {
+        "sentence": "It is like having a barista at home.",
+        "ar": "إنها مثل امتلاك صانع قهوة في المنزل.",
+        "context": "يشبه الآلة بخدمة مقهى منزلية.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم is لوصف التشبيه الحالي."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "يشير إلى الشيء المذكور"
+          },
+          {
+            "term": "is",
+            "description": "صيغة تدل على حالة حالية"
+          },
+          {
+            "term": "like",
+            "description": "مثل أو يشبه"
+          },
+          {
+            "term": "having",
+            "description": "امتلاك أو وجود"
+          },
+          {
+            "term": "a",
+            "description": "أداة قبل اسم مفرد"
+          },
+          {
+            "term": "barista",
+            "description": "صانع قهوة"
+          },
+          {
+            "term": "at",
+            "description": "في أو عند"
+          },
+          {
+            "term": "home",
+            "description": "المنزل"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yep. You can create custom drinks and save the settings. It is like having a chef at home.",
+        "ar": "نعم. يمكنك إنشاء مشروبات مخصصة وحفظ الإعدادات. إنه مثل امتلاك طاه في المنزل.",
+        "context": "تقال عند شرح قدرات جهاز منزلي."
+      },
+      {
+        "id": 2,
+        "en": "Yep. I will be there at five.",
+        "ar": "نعم. أنا سأكون هناك في الخامسة.",
+        "context": "صديقك يسألك إن كنت ستأتي إلى المباراة، فتوافق بطريقة عفوية غير رسمية."
+      },
+      {
+        "id": 3,
+        "en": "You can save your favorite songs in the app.",
+        "ar": "يمكنك حفظ أغانيك المفضلة في التطبيق.",
+        "context": "تشرح لصديقك ميزة في تطبيق الموسيقى."
+      },
+      {
+        "id": 4,
+        "en": "You can create your own account in two minutes.",
+        "ar": "يمكنك إنشاء حسابك الخاص في دقيقتين.",
+        "context": "تشرح لأخيك أن التسجيل في الموقع سريع وسهل."
+      },
+      {
+        "id": 5,
+        "en": "It is like having a doctor at home.",
+        "ar": "إنه مثل امتلاك طبيب في المنزل.",
+        "context": "تمدح جهاز قياس الضغط الذي اشتريته لأبيك."
+      },
+      {
+        "id": 6,
+        "en": "Having a garden is like having a small farm.",
+        "ar": "امتلاك حديقة يشبه امتلاك مزرعة صغيرة.",
+        "context": "تتحدث عن الخضار التي تزرعها في حديقة بيتك."
+      },
+      {
+        "id": 7,
+        "en": "Living near the sea is like being on holiday every day.",
+        "ar": "العيش قرب البحر يشبه أن تكون في عطلة كل يوم.",
+        "context": "تصف لصديقك حياتك في بيتك الجديد على الساحل."
+      },
+      {
+        "id": 8,
+        "en": "Did you save the settings?",
+        "ar": "هل حفظت الإعدادات؟",
+        "context": "تسأل زميلك بعد أن غيّر إعدادات الطابعة."
+      },
+      {
+        "id": 9,
+        "en": "Can I order a custom cake for my son's birthday?",
+        "ar": "هل يمكنني طلب كعكة مخصصة لعيد ميلاد ابني؟",
+        "context": "تسأل صاحب محل الحلويات عن كعكة مصممة حسب طلبك."
+      },
+      {
+        "id": 10,
+        "en": "Yep. Just press this button.",
+        "ar": "نعم. فقط اضغط هذا الزر.",
+        "context": "صديقك يسأل إن كان تشغيل الجهاز سهلًا، فتوافق بطريقة عفوية غير رسمية وتريه الزر."
+      }
+    ]
+  }
+}

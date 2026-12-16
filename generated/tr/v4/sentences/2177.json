@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2177,
+  "sentence": {
+    "en": "Our teacher gave us homework.",
+    "tr": "Öğretmenimiz bize ödev verdi.",
+    "context": "Sınıfta olanı anlat.",
+    "sourceWord": "our",
+    "sourcePos": "det."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Our teacher gave us homework.",
+        "tr": "Öğretmenimiz bize ödev verdi.",
+        "context": "Öğretmenin öğrencilere ev ödevi verdiğini söyler.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "gave, give fiilinin geçmiş biçimidir. İngilizcede önce kime (us), sonra ne (homework) verildiği söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Our",
+            "description": "bizim."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen."
+          },
+          {
+            "term": "gave",
+            "description": "verdi; give fiilinin geçmişi."
+          },
+          {
+            "term": "us",
+            "description": "bize."
+          },
+          {
+            "term": "homework",
+            "description": "ev ödevi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Our teacher gave us homework.",
+        "tr": "Öğretmenimiz bize ödev verdi.",
+        "context": "Sınıfta olanı anlat."
+      },
+      {
+        "id": 2,
+        "en": "Our teacher gave us a test.",
+        "tr": "Öğretmenimiz bize sınav yaptı.",
+        "context": "Sınıfta olanı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The teacher gave the class homework.",
+        "tr": "Öğretmen sınıfa ödev verdi.",
+        "context": "Okulda olanı anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have homework tonight.",
+        "tr": "Bu akşam ödevimiz var.",
+        "context": "Yanındakilerle, bu akşam yapılacak ödevden söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did your teacher give you homework?",
+        "tr": "Öğretmeniniz size ödev verdi mi?",
+        "context": "Birkaç öğrenciye ödevlerini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Our teacher did not give us homework today.",
+        "tr": "Öğretmenimiz bugün bize ödev vermedi.",
+        "context": "Sınıfındaki günü anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She gave us clear instructions.",
+        "tr": "Bize açık talimatlar verdi.",
+        "context": "Bir kadının sana ve yanındakilere söylediklerini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I finished my homework after dinner.",
+        "tr": "Ödevimi akşam yemeğinden sonra bitirdim.",
+        "context": "Ödevini ne zaman yaptığını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The homework is due tomorrow.",
+        "tr": "Ödevin teslimi yarın.",
+        "context": "Ödevin son teslim gününü söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Our math teacher gave us homework.",
+        "tr": "Matematik öğretmenimiz bize ödev verdi.",
+        "context": "Bir derste olanı anlatıyorsun."
+      }
+    ]
+  }
+}

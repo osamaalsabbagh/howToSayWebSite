@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 1582,
+  "sentence": {
+    "en": "It is a fact that the earth moves around the sun.",
+    "tr": "Dünya'nın Güneş'in etrafında hareket ettiği bir gerçektir.",
+    "context": "Herkesin bildiği bir bilgiyi vurgula.",
+    "sourceWord": "fact",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It is a fact",
+        "tr": "bir gerçektir",
+        "context": "Bu bölüm, ardından gelen bilgiyi herkesin bildiği bir gerçek olarak sunar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "It is a fact that … bir giriştir: It burada bir şeyi göstermez, asıl bilgi that'ten sonra gelir. Türkçede 'bir gerçektir' sona gelir, İngilizcede başa."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "burada bir şeyi göstermez; cümleyi başlatır ve asıl bilgiyi sona bırakır. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "is",
+            "description": "-dir; tekil özneyle 'olmak'."
+          },
+          {
+            "term": "a",
+            "description": "bir."
+          },
+          {
+            "term": "fact",
+            "description": "gerçek; herkesin bildiği bilgi."
+          }
+        ]
+      },
+      {
+        "sentence": "that the earth moves around the sun",
+        "tr": "Dünya'nın Güneş'in etrafında hareket ettiği",
+        "context": "Bu bölüm, sözü edilen herkesçe bilinen gerçeğin kendisini söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Her zaman doğru olan bir bilgi olduğu için moves kullanılır; earth tekil olduğu için fiile -s eklenir. earth ve sun'dan önce the gelir, çünkü ikisi de tektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "-dığı; baştaki kısmı açıklayan bilgiye bağlar."
+          },
+          {
+            "term": "the",
+            "description": "earth'ten önce gelir; tek olan şeylerden önce kullanılır. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "earth",
+            "description": "Dünya; yaşadığımız gezegen."
+          },
+          {
+            "term": "moves",
+            "description": "hareket ediyor, dönüyor."
+          },
+          {
+            "term": "around",
+            "description": "etrafında, çevresinde."
+          },
+          {
+            "term": "the",
+            "description": "sun'dan önce gelir; Güneş tek olduğu için kullanılır. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "sun",
+            "description": "Güneş."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It is a fact that the earth moves around the sun.",
+        "tr": "Dünya'nın Güneş'in etrafında hareket ettiği bir gerçektir.",
+        "context": "Gezegenimizin Güneş çevresindeki hareketiyle ilgili bilimsel bir bilgiyi söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The earth moves around the sun.",
+        "tr": "Dünya Güneş'in etrafında hareket eder.",
+        "context": "Bilimsel bir bilgiyi doğrudan söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The sun gives light to the earth.",
+        "tr": "Güneş Dünya'ya ışık verir.",
+        "context": "Güneşle gezegenimiz arasındaki ilişkiyi anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The earth is the third planet from the sun.",
+        "tr": "Dünya, Güneş'e en yakın üçüncü gezegendir.",
+        "context": "Gezegenimizin Güneş sistemindeki sırasını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "People live on the earth.",
+        "tr": "İnsanlar Dünya'da yaşar.",
+        "context": "Gezegenimizi insanların yaşadığı yer olarak anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The fact that the road was closed explained why the bus was late.",
+        "tr": "Yolun kapalı olduğu gerçeği, otobüsün neden geç kaldığını açıkladı.",
+        "context": "Geçmişteki bir gecikmenin kesin nedenini anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The earth looks blue from space.",
+        "tr": "Dünya uzaydan mavi görünür.",
+        "context": "Gezegenimizin uzaktan görünüşünü anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The earth has many oceans.",
+        "tr": "Dünya'nın birçok okyanusu var.",
+        "context": "Gezegenimizin sularını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The earth gets heat from the sun.",
+        "tr": "Dünya ısısını Güneş'ten alır.",
+        "context": "Gezegenimizin ısı kaynağını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "It is a fact that the earth is not flat.",
+        "tr": "Dünya'nın düz olmadığı bir gerçektir.",
+        "context": "Gezegenimizin şekliyle ilgili bilimsel bir bilgiyi vurguluyorsun."
+      }
+    ]
+  }
+}

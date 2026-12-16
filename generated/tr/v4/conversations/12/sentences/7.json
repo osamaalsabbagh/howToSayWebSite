@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "I can see that your package has been shipped today, and it will arrive on Monday.",
+    "tr": "Paketinizin bugün kargoya verildiğini görüyorum, pazartesi günü ulaşacak.",
+    "context": "Müşteri temsilcisisin; ekranda paketin bugün gönderildiğini görüyor ve ne zaman varacağını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I can see that",
+        "tr": "Şunu görebiliyorum:",
+        "context": "Ekranında gördüğün bilgiyi aktarmaya hazırlanıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can ile kurulan bu yapı, konuşanın bilgiyi sistemde görebildiğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "can",
+            "description": "bilgiyi sistemde görebilmeyi anlatır"
+          },
+          {
+            "term": "see",
+            "description": "görmek, verilerde fark etmek"
+          },
+          {
+            "term": "that",
+            "description": "gördüğün bilgiyi başlatır (-diğini)"
+          }
+        ]
+      },
+      {
+        "sentence": "your package has been shipped today",
+        "tr": "paketiniz bugün kargoya verildi",
+        "context": "Paketin bugün gönderildiğini, bunun şu an önemli bir sonuç olduğunu söylüyorsun; gönderenden değil paketten bahsediyorsun.",
+        "grammar": {
+          "tense": "Yakın geçmiş zaman",
+          "tenseEn": "Present Perfect",
+          "reason": "Present Perfect, bugün yapılan ve sonucu şu an önemli olan gönderimi anlatır; edilgen yapı, gönderen kişiye değil pakete odaklanır."
+        },
+        "wordMeanings": [
+          {
+            "term": "your",
+            "description": "sizin"
+          },
+          {
+            "term": "package",
+            "description": "paket, koli"
+          },
+          {
+            "term": "has",
+            "description": "gönderimin tamamlandığını ve sonucunun şu an önemli olduğunu gösterir"
+          },
+          {
+            "term": "been",
+            "description": "paketin gönderilme işine uğradığını gösterir"
+          },
+          {
+            "term": "shipped",
+            "description": "kargoya verildi, gönderildi"
+          },
+          {
+            "term": "today",
+            "description": "bugün"
+          }
+        ]
+      },
+      {
+        "sentence": "and it will arrive on Monday",
+        "tr": "ve pazartesi günü ulaşacak",
+        "context": "Paketin ne zaman varacağını bildiren ek bilgiyi veriyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "Future Simple, will gelecekte beklenen varış zamanını anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve"
+          },
+          {
+            "term": "it",
+            "description": "paketi gösterir"
+          },
+          {
+            "term": "will",
+            "description": "gelecekle ilgili beklenti ya da bilgi bildirir"
+          },
+          {
+            "term": "arrive",
+            "description": "ulaşmak, varmak"
+          },
+          {
+            "term": "on",
+            "description": "belirli bir günle kullanılır"
+          },
+          {
+            "term": "Monday",
+            "description": "pazartesi"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I can see that your order has been confirmed today.",
+        "tr": "Siparişinizin bugün onaylandığını görüyorum.",
+        "context": "Sistemde müşterinin siparişinin durumuna bakıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Your package has been shipped, and it will arrive tomorrow.",
+        "tr": "Paketiniz kargoya verildi, yarın ulaşacak.",
+        "context": "Müşteriye gönderisinin durumunu bildiriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I can see that the payment has been received.",
+        "tr": "Ödemenin alındığını görüyorum.",
+        "context": "Sistemde bir ödemenin ulaştığını görüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The ticket has been booked, and it will arrive by email.",
+        "tr": "Bilet ayrıldı, e-postayla gelecek.",
+        "context": "Rezervasyonu bitirdin ve biletin nasıl geleceğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I can see that your address has been updated.",
+        "tr": "Adresinizin güncellendiğini görüyorum.",
+        "context": "Müşterinin bilgileri değiştirildi; sistemde bunu görüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The package has been delayed, and it will arrive on Friday.",
+        "tr": "Paket gecikti, cuma günü ulaşacak.",
+        "context": "Bir gönderinin geciktiğini açıklıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I can see that your request has been approved today.",
+        "tr": "Başvurunuzun bugün onaylandığını görüyorum.",
+        "context": "Birine yaptığı başvurunun sonucunu bildiriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The order has been prepared, and it will leave tonight.",
+        "tr": "Sipariş hazırlandı, bu gece yola çıkacak.",
+        "context": "Bir siparişin durumunu bildiriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I can see that the package has arrived at the office.",
+        "tr": "Paketin ofise ulaştığını görüyorum.",
+        "context": "Sistemde bir gönderinin nerede olduğuna bakıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Your file has been reviewed, and we will call you on Monday.",
+        "tr": "Dosyanız incelendi, sizi pazartesi günü arayacağız.",
+        "context": "Şirket adına konuşuyorsun; dosyanın sonucunu ve bir sonraki adımı bildiriyorsun."
+      }
+    ]
+  }
+}

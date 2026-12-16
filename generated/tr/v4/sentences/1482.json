@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 1482,
+  "sentence": {
+    "en": "Can you describe what he looks like?",
+    "tr": "Neye benzediğini tarif edebilir misin?",
+    "context": "Bir arkadaşına, tanıdığı bir erkeğin dış görünüşünü sor: yüzü, saçı, boyu.",
+    "sourceWord": "describe",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you describe",
+        "tr": "tarif edebilir misin",
+        "context": "Birinden bir kişiyi ya da şeyi anlatmasını isterken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can you ile başlayan soru, birinden bir şey yapmasını rica etmenin yaygın yoludur; ardından fiil yalın gelir: describe. İngilizcede soru Can ile başlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir misin; bir rica ya da yapabilme sorusu başlatır."
+          },
+          {
+            "term": "you",
+            "description": "sen; konuşulan kişi. Türkçede fiil ekinden anlaşılır ama İngilizcede söylenir."
+          },
+          {
+            "term": "describe",
+            "description": "tarif etmek; nasıl olduğunu anlatmak."
+          }
+        ]
+      },
+      {
+        "sentence": "what he looks like",
+        "tr": "neye benzediğini",
+        "context": "İstenen tarifin kişinin dış görünüşüyle ilgili olduğunu gösterir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "what he looks like 'neye benziyor, görünüşü nasıl' demektir; genel ve şu anki görünüş sorulduğu için looks kullanılır. Bu parça büyük sorunun içinde olduğu için sıra he looks olarak kalır, does gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "ne; burada like ile birlikte 'neye' anlamı verir."
+          },
+          {
+            "term": "he",
+            "description": "o; bir erkek ya da oğlan. Kadın için she kullanılır."
+          },
+          {
+            "term": "looks",
+            "description": "görünmek; dış görünüşü olmak."
+          },
+          {
+            "term": "like",
+            "description": "gibi; looks ile birlikte 'benzemek' anlamı verir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you describe what she looks like?",
+        "tr": "Neye benzediğini tarif edebilir misin?",
+        "context": "Bir arkadaşına, gördüğü kadının dış görünüşünü soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What does he look like?",
+        "tr": "Neye benziyor?",
+        "context": "Bir arkadaşına bir erkeğin dış görünüşünü doğrudan soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "He looks tall and friendly.",
+        "tr": "Uzun boylu ve cana yakın görünüyor.",
+        "context": "Bir erkeği görünüşüne göre anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please describe the man in the photo.",
+        "tr": "Lütfen fotoğraftaki adamı tarif et.",
+        "context": "Birinden bir resimdeki kişiyi anlatmasını istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can you describe your teacher?",
+        "tr": "Öğretmenini tarif edebilir misin?",
+        "context": "Bir arkadaşından tanıdığı birini anlatmasını istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can you describe the coat he was wearing when you saw him?",
+        "tr": "Onu gördüğünde giydiği paltoyu tarif edebilir misin?",
+        "context": "Bir arkadaşına, gördüğü bir erkeğin kıyafetini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He has short black hair.",
+        "tr": "Kısa siyah saçları var.",
+        "context": "Bir erkeğin görünüşünü anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you tell me what he looks like?",
+        "tr": "Bana neye benzediğini söyleyebilir misin?",
+        "context": "Bir arkadaşına bir erkeğin görünüşünü soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The child looks very happy.",
+        "tr": "Çocuk çok mutlu görünüyor.",
+        "context": "Bir çocuğun yüz ifadesini anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Describe what the building looks like.",
+        "tr": "Binanın neye benzediğini tarif et.",
+        "context": "Birinden bir yapının görünüşünü anlatmasını istiyorsun."
+      }
+    ]
+  }
+}

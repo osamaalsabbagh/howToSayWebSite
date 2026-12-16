@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 247,
+  "sentence": {
+    "en": "It is 11:30 p.m.",
+    "tr": "Saat 23:30.",
+    "context": "Şu an saatin kaç olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It is 11:30 p.m.",
+        "tr": "Saat 23:30.",
+        "context": "Şu an saatin kaç olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Saati söylerken İngilizce it is ile başlar; burada it bir şeyi değil, zamanı gösterir. p.m. öğleden sonrayı ve geceyi belirtir; Türkçede bunun yerine 24 saatlik düzenle 'saat 23:30' denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "zamanı söylerken başa gelir; Türkçede karşılığı yoktur, 'saat' gibi düşünülebilir."
+          },
+          {
+            "term": "is",
+            "description": "-dir, -dır; it ile gelen 'olmak' fiili."
+          },
+          {
+            "term": "11",
+            "description": "on bir; saati gösterir."
+          },
+          {
+            "term": "30",
+            "description": "otuz; dakikayı gösterir."
+          },
+          {
+            "term": "p",
+            "description": "p.m. kısaltmasının ilk harfi; öğleden sonra ve gece saatlerini gösterir."
+          },
+          {
+            "term": "m",
+            "description": "p.m. kısaltmasının ikinci harfi; p ile birlikte öğleden sonrayı ya da geceyi belirtir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It is 11:30 p.m.",
+        "tr": "Saat 23:30.",
+        "context": "Biri saati soruyor; ona söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "It is 7:00 a.m.",
+        "tr": "Saat sabah 7:00.",
+        "context": "Sabah erken biri saati soruyor."
+      },
+      {
+        "id": 3,
+        "en": "It is 5:30 p.m.",
+        "tr": "Saat akşam 5:30.",
+        "context": "Günün ikinci yarısında biri saati soruyor."
+      },
+      {
+        "id": 4,
+        "en": "It is noon.",
+        "tr": "Saat öğlen on iki.",
+        "context": "Günün tam ortasında saati söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "It is midnight.",
+        "tr": "Saat gece yarısı.",
+        "context": "Biri saati soruyor; gün yeni bitti."
+      },
+      {
+        "id": 6,
+        "en": "It is almost 11:30 p.m.",
+        "tr": "Saat neredeyse gece 11:30.",
+        "context": "Saat tam değil ama yaklaştı."
+      },
+      {
+        "id": 7,
+        "en": "It is exactly 11:30 p.m.",
+        "tr": "Saat tam gece 11:30.",
+        "context": "Saati dakikası dakikasına söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "It is 11:30 p.m. now.",
+        "tr": "Şu an saat gece 11:30.",
+        "context": "Geç olduğunu vurgulamak için saati söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The meeting is at 11:30 p.m.",
+        "tr": "Toplantı gece 11:30'da.",
+        "context": "Bir toplantının saatini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The bus leaves at 11:30 p.m.",
+        "tr": "Otobüs gece 11:30'da kalkıyor.",
+        "context": "Otobüsün hareket saatini söylüyorsun."
+      }
+    ]
+  }
+}

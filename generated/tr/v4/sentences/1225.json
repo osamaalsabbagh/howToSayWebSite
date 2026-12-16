@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1225,
+  "sentence": {
+    "en": "Is there public transportation nearby?",
+    "tr": "Yakınlarda toplu taşıma var mı?",
+    "context": "Amerika'da bulunduğun yerin yakınında otobüs, metro gibi toplu ulaşım olup olmadığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there public transportation nearby",
+        "tr": "Yakınlarda toplu taşıma var mı",
+        "context": "Bir yerin yakınında otobüs, metro gibi ulaşım olup olmadığını sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Is there, bir şeyin olup olmadığını sorar; Türkçedeki 'var mı?' gibi. İngilizcede soru Is ile başlar, Türkçede ise soru eki sonda gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "soruyu kuran fiil; there ile birlikte 'var mı' anlamı verir."
+          },
+          {
+            "term": "there",
+            "description": "Is ile birlikte 'var' anlamı verir; burada 'orada' demek değildir."
+          },
+          {
+            "term": "public",
+            "description": "toplu, herkese açık."
+          },
+          {
+            "term": "transportation",
+            "description": "ulaşım, taşıma; public transportation birlikte 'toplu taşıma' demektir."
+          },
+          {
+            "term": "nearby",
+            "description": "yakında, yakınlarda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there a bus stop nearby?",
+        "tr": "Yakınlarda otobüs durağı var mı?",
+        "context": "Otobüse binmek için durak arıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Is there a train station nearby?",
+        "tr": "Yakınlarda tren istasyonu var mı?",
+        "context": "Trene binmek için istasyon arıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Public transportation is close.",
+        "tr": "Toplu taşıma yakın.",
+        "context": "Soran birine ulaşımın uzak olmadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can I take public transportation there?",
+        "tr": "Oraya toplu taşımayla gidebilir miyim?",
+        "context": "Bir yere nasıl gideceğini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The subway is nearby.",
+        "tr": "Metro yakınlarda.",
+        "context": "Birine yakında hangi ulaşım olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "There is no public transportation here.",
+        "tr": "Burada toplu taşıma yok.",
+        "context": "Bulunduğun yerde otobüs ya da metro olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is transportation available at night?",
+        "tr": "Gece ulaşım var mı?",
+        "context": "Gece saatlerinde ulaşım olup olmadığını soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The bus runs every hour.",
+        "tr": "Otobüs saatte bir geçiyor.",
+        "context": "Otobüsün ne sıklıkla geldiğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I prefer public transportation.",
+        "tr": "Toplu taşımayı tercih ederim.",
+        "context": "Ulaşımda neyi seçtiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Which station has a lift down to the platform?",
+        "tr": "Hangi istasyonda perona inen asansör var?",
+        "context": "Perona asansörle inebileceğin bir istasyon arıyorsun."
+      }
+    ]
+  }
+}

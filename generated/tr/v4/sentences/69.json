@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 69,
+  "sentence": {
+    "en": "I think it tastes good.",
+    "tr": "Bence tadı güzel.",
+    "context": "Bir yiyeceğin tadını beğendiğini, iyi bulduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "tr": "Bence",
+        "context": "Kendi görüşünü söylemeye başlarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki görüşünü anlatırken think yalın hâliyle gelir. Türkçede 'Bence' tek kelimedir, İngilizcede ise I think denir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "think",
+            "description": "düşünmek; burada 'bence, sanırım' anlamında görüş bildirir."
+          }
+        ]
+      },
+      {
+        "sentence": "it tastes good",
+        "tr": "tadı güzel",
+        "context": "Yiyeceğin tadı hakkındaki görüşünü söyler.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "taste fiili bir şeyin tadının nasıl olduğunu anlatır; it tek bir şey olduğu için fiil -s alır: tastes. Türkçede 'tadı güzel' denir, İngilizcede ise 'güzel tat veriyor' der gibi söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "o; sözü edilen yiyecek ya da içecek."
+          },
+          {
+            "term": "tastes",
+            "description": "tadı … olmak; it ile kullanıldığı için sonuna -s gelir."
+          },
+          {
+            "term": "good",
+            "description": "güzel, iyi; burada lezzetli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it smells good.",
+        "tr": "Bence kokusu güzel.",
+        "context": "Mutfaktan gelen yemek kokusunu övüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She thinks the soup tastes good.",
+        "tr": "Ona göre çorbanın tadı güzel.",
+        "context": "Bir kadının çorba hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I think this tea tastes sweet.",
+        "tr": "Bence bu çayın tadı tatlı.",
+        "context": "Arkadaşının demlediği çayı tadıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He thinks the cake tastes fresh.",
+        "tr": "Ona göre pastanın tadı taze.",
+        "context": "Bir erkeğin pastanedeki tatlı hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I think the coffee tastes strong.",
+        "tr": "Bence kahvenin tadı sert.",
+        "context": "Kafede kahveni yudumluyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We think the sauce tastes spicy.",
+        "tr": "Bize göre sosun tadı acı.",
+        "context": "Arkadaşlarınla bir restoranda yemeği değerlendiriyorsunuz."
+      },
+      {
+        "id": 7,
+        "en": "I think it looks good.",
+        "tr": "Bence güzel görünüyor.",
+        "context": "Arkadaşının hazırladığı tabağa bakıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "They think the bread tastes better today.",
+        "tr": "Onlara göre ekmeğin tadı bugün daha güzel.",
+        "context": "Bir grup müşterinin fırın hakkındaki görüşünü aktarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My mother thinks the rice tastes perfect.",
+        "tr": "Anneme göre pilavın tadı mükemmel.",
+        "context": "Annenin kendi pişirdiği yemeği övdüğünü anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I think this juice tastes fresh.",
+        "tr": "Bence bu meyve suyunun tadı taze.",
+        "context": "Kahvaltıda yeni sıkılmış bir suyu tadıyorsun."
+      }
+    ]
+  }
+}

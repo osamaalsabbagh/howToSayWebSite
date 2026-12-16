@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "The man smiled and explained, \"I did. And today I am taking them to the beach.\"",
+    "tr": "Adam gülümsedi ve açıkladı: “Yaptım. Ve bugün onları plaja götürüyorum.”",
+    "context": "Fıkranın sonu: adamın beklenmedik cevabı."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The man smiled and explained",
+        "tr": "Adam gülümsedi ve açıkladı",
+        "context": "Adamın sakin cevabının başlangıcını anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "smiled ve explained kullanıldı, çünkü hikâyede tamamlanmış iki olaydır (basit geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Bilinen adamı gösteren kelime."
+          },
+          {
+            "term": "man",
+            "description": "Adam."
+          },
+          {
+            "term": "smiled",
+            "description": "Gülümsedi."
+          },
+          {
+            "term": "and",
+            "description": "Ve."
+          },
+          {
+            "term": "explained",
+            "description": "Açıkladı."
+          }
+        ]
+      },
+      {
+        "sentence": "I did.",
+        "tr": "Götürdüm.",
+        "context": "Penguenleri gerçekten hayvanat bahçesine götürdüğünü doğrulayan kısa cevap.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa cevapta önceki fiil tekrarlanmaz, yerine did kullanılır; anlamı bağlamdan çıkar."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Ben."
+          },
+          {
+            "term": "did",
+            "description": "Yaptım; söz edilen işi yaptım."
+          }
+        ]
+      },
+      {
+        "sentence": "And today I am taking them to the beach.",
+        "tr": "Bugün de onları plaja götürüyorum.",
+        "context": "Esprili tarafı gösterir: hayvanat bahçesinden sonra onları plaja götürüyor.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am taking, hikâyede bugün olan bir planı ya da eylemi anlatmak için kullanıldı (şimdiki zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "And",
+            "description": "Ve; cevabı öncekine bağlar."
+          },
+          {
+            "term": "today",
+            "description": "Bugün."
+          },
+          {
+            "term": "I",
+            "description": "Ben."
+          },
+          {
+            "term": "am",
+            "description": "Şimdiki durumda “ben” ile gelen -yim."
+          },
+          {
+            "term": "taking",
+            "description": "Götürüyorum."
+          },
+          {
+            "term": "them",
+            "description": "Onları; penguenleri gösterir."
+          },
+          {
+            "term": "to",
+            "description": "-e."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir yeri gösteren kelime."
+          },
+          {
+            "term": "beach",
+            "description": "Plaj, sahil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "A woman was walking home when the rain started.",
+        "tr": "Bir kadın eve yürüyordu ki yağmur başladı.",
+        "context": "Süren bir olayı başka bir olayın kestiği bir sahneye başlamak için söylenir."
+      },
+      {
+        "id": 2,
+        "en": "The woman smiled and explained the rules.",
+        "tr": "Kadın gülümseyip kuralları açıkladı.",
+        "context": "Nazik bir açıklamayı anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I did. And today I am visiting my aunt.",
+        "tr": "Yaptım. Bugün de teyzemi ziyaret ediyorum.",
+        "context": "Bir cevabın ardından günün planını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Today I am taking my kids to the park.",
+        "tr": "Bugün çocuklarımı parka götürüyorum.",
+        "context": "Günün planını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "He smiled and explained why he was late.",
+        "tr": "Gülümseyip neden geç kaldığını açıkladı.",
+        "context": "Gecikmesinin nedenini açıklayan bir adamı anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I did. And tomorrow I am cooking again.",
+        "tr": "Evet, yaptım. Yarın da yine yemek yapacağım.",
+        "context": "Cevabın ardından yarının planını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The man smiled and explained the way to us.",
+        "tr": "Adam gülümseyip bize yolu tarif etti.",
+        "context": "Yol tarifi alışını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Today we are taking the bus to the beach.",
+        "tr": "Bugün plaja otobüsle gidiyoruz.",
+        "context": "Bir gezi planını anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She smiled and explained how the machine works.",
+        "tr": "Gülümseyip makinenin nasıl çalıştığını açıkladı.",
+        "context": "Bir makinenin nasıl çalıştığını açıklayan bir kadını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I did my homework. And now I am playing outside.",
+        "tr": "Ödevimi yaptım. Şimdi de dışarıda oynuyorum.",
+        "context": "Bir işi bitirdikten sonra yaptığını anlatıyorsun."
+      }
+    ]
+  }
+}

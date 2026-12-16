@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "The bathroom is free, you can go in.",
+    "tr": "Banyo boş, girebilirsin.",
+    "context": "Erkek kardeşine yıkanma ve tuvalet odasının şu an kullanılmadığını söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The bathroom is free,",
+        "tr": "Banyo boş,",
+        "context": "Yıkanma odasının şu an kullanılabilir olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, banyonun şu anki durumunu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "evdeki bilinen banyoyu belirtir"
+          },
+          {
+            "term": "bathroom",
+            "description": "banyo, tuvaletin de olduğu yıkanma odası"
+          },
+          {
+            "term": "is",
+            "description": "olmak, -dir"
+          },
+          {
+            "term": "free",
+            "description": "boş, müsait"
+          }
+        ]
+      },
+      {
+        "sentence": "you can go in.",
+        "tr": "girebilirsin.",
+        "context": "Kardeşine içeri girebileceğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can yetenek ya da izin bildirir, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "sen"
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek"
+          },
+          {
+            "term": "go",
+            "description": "gitmek; burada girmek"
+          },
+          {
+            "term": "in",
+            "description": "içeri"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The room is free, you can go in.",
+        "tr": "Oda boş, girebilirsin.",
+        "context": "Birine odanın artık dolu olmadığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The bathroom is clean now.",
+        "tr": "Banyo şimdi temiz.",
+        "context": "Banyonun şu anki durumunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "You can go in after me.",
+        "tr": "Benden sonra girebilirsin.",
+        "context": "Bir yeri kullanma sırasını belirliyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The kitchen is free.",
+        "tr": "Mutfak boş.",
+        "context": "Birine mutfağın kullanıma hazır olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "You can use the bathroom.",
+        "tr": "Banyoyu kullanabilirsin.",
+        "context": "Birine doğrudan izin veriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The hall is free after seven.",
+        "tr": "Salon yediden sonra boş.",
+        "context": "Bir yerin ne zaman müsait olduğunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "You can come in now.",
+        "tr": "Şimdi içeri gelebilirsin.",
+        "context": "Birine tam şu anda içeri gelebileceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The office is free this morning.",
+        "tr": "Ofis bu sabah boş.",
+        "context": "Bir çalışma odasının müsait olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "You can go in quietly.",
+        "tr": "Sessizce girebilirsin.",
+        "context": "Birine içeri nasıl girmesi gerektiğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The bathroom is free for ten minutes.",
+        "tr": "Banyo on dakika boyunca boş.",
+        "context": "Banyonun ne kadar süre müsait olduğunu söylüyorsun."
+      }
+    ]
+  }
+}

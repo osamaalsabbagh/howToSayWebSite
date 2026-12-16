@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1014,
+  "sentence": {
+    "en": "I think I left my wallet.",
+    "tr": "Sanırım cüzdanımı bıraktım.",
+    "context": "Cüzdanın üstünde değil; onu yanına almayıp bıraktığını düşünüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "tr": "Sanırım",
+        "context": "Söyleyeceğin şeyden tam emin olmadığını göstermek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "think, şu anki bir düşünceyi ya da tahmini anlatır. İngilizcede I think cümlenin başına gelir; Türkçedeki sanırım gibi."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "think",
+            "description": "düşünmek, sanmak."
+          }
+        ]
+      },
+      {
+        "sentence": "I left my wallet",
+        "tr": "cüzdanımı bıraktım",
+        "context": "Cüzdanını yanına almayıp bir yerde bıraktığını düşündüğünü anlatır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "left, leave fiilinin geçmiş hâlidir; olay daha önce olup bittiği için kullanılır. Burada bir şeyi yanına almayıp bir yerde bırakmak demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "left",
+            "description": "bıraktım; leave'in geçmiş hâli, burada yanına almayıp bırakmak."
+          },
+          {
+            "term": "my",
+            "description": "benim."
+          },
+          {
+            "term": "wallet",
+            "description": "cüzdan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think I left my phone.",
+        "tr": "Sanırım telefonumu bıraktım.",
+        "context": "Telefonun cebinde değil; bir yerde kalmış olabilir."
+      },
+      {
+        "id": 2,
+        "en": "I think I left my keys.",
+        "tr": "Sanırım anahtarlarımı bıraktım.",
+        "context": "Kapının önündesin ama anahtarların yanında değil."
+      },
+      {
+        "id": 3,
+        "en": "I think I forgot my bag.",
+        "tr": "Sanırım çantamı unuttum.",
+        "context": "Çantan yanında değil ve endişeleniyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I left my wallet at home.",
+        "tr": "Cüzdanımı evde bıraktım.",
+        "context": "Ödeme yapacakken cüzdanının yanında olmadığını fark ettin."
+      },
+      {
+        "id": 5,
+        "en": "She thinks she left her coat.",
+        "tr": "Paltosunu bıraktığını sanıyor.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I think I lost my wallet.",
+        "tr": "Sanırım cüzdanımı kaybettim.",
+        "context": "Cüzdanını her yerde aradın ama bulamadın."
+      },
+      {
+        "id": 7,
+        "en": "I think I left it in the car.",
+        "tr": "Sanırım onu arabada bıraktım.",
+        "context": "Bir eşyandan söz ediyorsun; nerede olabileceğini düşünüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I think I left my ticket.",
+        "tr": "Sanırım biletimi bıraktım.",
+        "context": "Girişte biletini bulamıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think I left my book.",
+        "tr": "Sanırım kitabımı bıraktım.",
+        "context": "Kitabın çantanda değil."
+      },
+      {
+        "id": 10,
+        "en": "I think I left something behind.",
+        "tr": "Sanırım geride bir şey bıraktım.",
+        "context": "Bir yerden çıktın ve bir şeyi unutmuş gibi hissediyorsun."
+      }
+    ]
+  }
+}

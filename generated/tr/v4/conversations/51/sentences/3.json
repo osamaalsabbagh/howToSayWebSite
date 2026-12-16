@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Two hours! That is basically ten years when someone is starving.",
+    "tr": "İki saat! Açlıktan kıvranan biri için bu neredeyse on yıl demek.",
+    "context": "Karına abartmaya devam ediyorsun; aç biri için iki saatin çok uzun geldiğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Two hours!",
+        "tr": "İki saat!",
+        "context": "Bu sürenin sana çok uzun geldiğini haykırıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Fiilsiz bir ünlem ifadesidir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Two",
+            "description": "iki"
+          },
+          {
+            "term": "hours",
+            "description": "saatler"
+          }
+        ]
+      },
+      {
+        "sentence": "That is basically ten years when someone is starving.",
+        "tr": "Açlıktan kıvranan biri için bu neredeyse on yıl demek.",
+        "context": "Az önce söylenen süreyi komik bir abartıyla anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is benzetme için, is starving ise şu anki şiddetli açlık hâli için kullanılır (geniş ve şimdiki zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "o, bu (az önce söyleneni gösterir)"
+          },
+          {
+            "term": "is",
+            "description": "-dir (o ile)"
+          },
+          {
+            "term": "basically",
+            "description": "temelde, neredeyse"
+          },
+          {
+            "term": "ten",
+            "description": "on"
+          },
+          {
+            "term": "years",
+            "description": "yıllar"
+          },
+          {
+            "term": "when",
+            "description": "-ken, olduğunda"
+          },
+          {
+            "term": "someone",
+            "description": "biri, birisi"
+          },
+          {
+            "term": "is",
+            "description": "-dir (o ile)"
+          },
+          {
+            "term": "starving",
+            "description": "açlıktan kıvranan"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Two hours! That is basically ten years when someone is starving.",
+        "tr": "İki saat! Açlıktan kıvranan biri için bu neredeyse on yıl demek.",
+        "context": "Kısa bir süreyi komik bir şekilde çok uzunmuş gibi anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Five minutes! That is basically an hour when someone is waiting.",
+        "tr": "Beş dakika! Bekleyen biri için bu neredeyse bir saat demek.",
+        "context": "Doktorda sıranı bekliyorsun ve beklemenin uzunluğunu şakayla abartıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Three days! That is basically a month when someone is sick.",
+        "tr": "Üç gün! Hasta biri için bu neredeyse bir ay demek.",
+        "context": "Nezle yüzünden yatakta geçirdiğin üç günü abartarak anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "One hour! That is basically a whole day when someone is bored.",
+        "tr": "Bir saat! Sıkılan biri için bu neredeyse bütün bir gün demek.",
+        "context": "Bir saatlik sıkıcı bir dersi çok uzunmuş gibi abartarak anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Twenty minutes is basically forever when you are hungry.",
+        "tr": "Açken yirmi dakika neredeyse sonsuza kadar sürer.",
+        "context": "Arkadaşın yemeğin yirmi dakika sonra geleceğini söylüyor; bu süreyi bitmeyecekmiş gibi abartıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "One day without my phone? That is basically a month.",
+        "tr": "Telefonsuz bir gün mü? Bu neredeyse bir ay demek.",
+        "context": "Baban telefonunu bir günlüğüne bırakmanı istiyor; bunu abartarak karşılıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Thirty minutes! That is basically a lifetime when someone is in traffic.",
+        "tr": "Otuz dakika! Trafikteki biri için bu neredeyse bir ömür demek.",
+        "context": "Taksi şoförü olarak trafikte geçirdiğin yarım saati abartarak anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Six months! That is basically ten years for a small child.",
+        "tr": "Altı ay! Küçük bir çocuk için bu neredeyse on yıl demek.",
+        "context": "Küçük oğlunun doğum gününü ne kadar uzun beklediğini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Two days! That is basically a year when someone is far from home.",
+        "tr": "İki gün! Evinden uzak biri için bu neredeyse bir yıl demek.",
+        "context": "Yolculuktasın ve sadece iki gün sonra ailene olan özlemini abartarak anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Fifteen minutes! That is basically half a day when someone is cold.",
+        "tr": "On beş dakika! Üşüyen biri için bu neredeyse yarım gün demek.",
+        "context": "Yağmurda otobüs bekliyorsun ve çeyrek saati çok uzunmuş gibi abartıyorsun."
+      }
+    ]
+  }
+}

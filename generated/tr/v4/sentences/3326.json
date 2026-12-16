@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3326,
+  "sentence": {
+    "en": "I attended the meeting yesterday.",
+    "tr": "Toplantıya dün katıldım.",
+    "context": "Belirli bir toplantıda bulunduğunu söylüyorsun.",
+    "sourceWord": "attend",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I attended the meeting yesterday.",
+        "tr": "Toplantıya dün katıldım.",
+        "context": "Dün belirli bir toplantıda bulunduğunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "`attended`, katılma eyleminin geçmişte bittiğini gösterir. `yesterday` zamanı açıkça belirtir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "attended",
+            "description": "katıldım; bir etkinlikte geçmişte bulundum."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı; bir konuyu görüşmek için yapılan buluşma."
+          },
+          {
+            "term": "yesterday",
+            "description": "dün; bugünden önceki gün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I attended the meeting yesterday.",
+        "tr": "Toplantıya dün katıldım.",
+        "context": "Dünkü toplantıya katıldığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She attended the meeting yesterday.",
+        "tr": "Toplantıya dün katıldı.",
+        "context": "Bir kadının dünkü toplantıya katıldığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I attended the event yesterday.",
+        "tr": "Etkinliğe dün katıldım.",
+        "context": "Dün farklı bir etkinlikte bulunduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I did not attend the meeting yesterday.",
+        "tr": "Toplantıya dün katılmadım.",
+        "context": "Dünkü toplantıda bulunmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did you attend the meeting yesterday?",
+        "tr": "Toplantıya dün katıldın mı?",
+        "context": "Bir arkadaşına dünkü toplantıyı soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I attend the meeting every week.",
+        "tr": "Toplantıya her hafta katılırım.",
+        "context": "Her hafta tekrarlanan alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I will attend the meeting tomorrow.",
+        "tr": "Toplantıya yarın katılacağım.",
+        "context": "Yarınki toplantı için planını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I attended the online meeting yesterday.",
+        "tr": "Çevrim içi toplantıya dün katıldım.",
+        "context": "Dünkü toplantının internet üzerinden olduğunu belirtiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I attended the meeting yesterday because my manager asked me.",
+        "tr": "Müdürüm istediği için toplantıya dün katıldım.",
+        "context": "Dünkü toplantıya katılma nedenini açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I attended the meeting yesterday, but I left early.",
+        "tr": "Toplantıya dün katıldım, ama erken ayrıldım.",
+        "context": "Toplantıdan erken çıktığını da ekliyorsun."
+      }
+    ]
+  }
+}

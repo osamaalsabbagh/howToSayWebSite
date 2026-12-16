@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 305,
+  "sentence": {
+    "en": "What is the address?",
+    "tr": "Adres ne?",
+    "context": "Gideceğin yerin adresini sor; karşındakinin kendi adresini sormuyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the address?",
+        "tr": "Adres ne?",
+        "context": "Gideceğin yerin adresini sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede soru kelimesi (What) cümlenin başına gelir, ardından is gelir. Türkçede ise 'ne' genelde sondadır: Adres ne?"
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; bir bilgiyi sormak için kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "-dir; soruda adresi soru kelimesine bağlar, Türkçede söylenmez."
+          },
+          {
+            "term": "the",
+            "description": "Türkçede karşılığı yok; konuşulan belirli adresi gösterir."
+          },
+          {
+            "term": "address",
+            "description": "adres; bir yerin ya da kişinin bulunduğu yerin bilgisi."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the address?",
+        "tr": "Adres ne?",
+        "context": "Gideceğin yerin adresini soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What is the address of the delivery entrance?",
+        "tr": "Teslimat girişinin adresi ne?",
+        "context": "Yük getiren araçların gireceği kapının yerini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What is the hotel address?",
+        "tr": "Otelin adresi ne?",
+        "context": "Kalacağın oteli bulmak istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you give me the address?",
+        "tr": "Bana adresi verebilir misin?",
+        "context": "Bir arkadaşından gideceğiniz yerin adresini istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you know the address?",
+        "tr": "Adresi biliyor musun?",
+        "context": "Arkadaşına gideceğiniz yeri bilip bilmediğini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please write the address.",
+        "tr": "Lütfen adresi yaz.",
+        "context": "Arkadaşından adresi kâğıda geçirmesini istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What is the address of the restaurant?",
+        "tr": "Restoranın adresi ne?",
+        "context": "Akşam gideceğiniz restoranı bulmak istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I need the address.",
+        "tr": "Adrese ihtiyacım var.",
+        "context": "Bir yeri bulmak için hangi bilgiyi istediğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Is this the correct address?",
+        "tr": "Doğru adres bu mu?",
+        "context": "Elindeki adresin yanlış olabileceğinden şüpheleniyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The address is on this paper.",
+        "tr": "Adres bu kâğıtta.",
+        "context": "Birine adresin yazılı olduğu kâğıdı uzatıyorsun."
+      }
+    ]
+  }
+}

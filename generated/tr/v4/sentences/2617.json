@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 2617,
+  "sentence": {
+    "en": "The meeting lasted six hours.",
+    "tr": "Toplantı altı saat sürdü.",
+    "context": "Bir toplantının ne kadar uzun sürdüğünü söyle.",
+    "sourceWord": "six",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The meeting lasted six hours.",
+        "tr": "Toplantı altı saat sürdü.",
+        "context": "Geçmişteki bir toplantının ne kadar sürdüğünü anlatırken kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Toplantı geçmişte bitti; bu yüzden last fiili -ed alır: lasted. Last burada sürmek demektir ve süre fiilden sonra gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir toplantıyı gösterir; Türkçede karşılığı yok."
+          },
+          {
+            "term": "meeting",
+            "description": "toplantı."
+          },
+          {
+            "term": "lasted",
+            "description": "sürdü; last fiilinin geçmiş hâli."
+          },
+          {
+            "term": "six",
+            "description": "altı."
+          },
+          {
+            "term": "hours",
+            "description": "saatler; sayıdan sonra çoğul olur."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The meeting lasted six hours.",
+        "tr": "Toplantı altı saat sürdü.",
+        "context": "Uzun süren bir toplantıdan söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The class lasted two hours.",
+        "tr": "Ders iki saat sürdü.",
+        "context": "Bir dersin süresini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The movie lasted three hours.",
+        "tr": "Film üç saat sürdü.",
+        "context": "Bir filmin süresini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The meeting did not last six hours.",
+        "tr": "Toplantı altı saat sürmedi.",
+        "context": "Toplantının süresiyle ilgili yanlış bir bilgiyi düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did the meeting last six hours?",
+        "tr": "Toplantı altı saat sürdü mü?",
+        "context": "Toplantının süresini soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The workshop lasted all day.",
+        "tr": "Atölye bütün gün sürdü.",
+        "context": "Bir atölye çalışmasının süresini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Our call lasted only ten minutes.",
+        "tr": "Telefon görüşmemiz sadece on dakika sürdü.",
+        "context": "Biriyle yaptığın telefon görüşmesinin kısalığını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The meeting started at nine and lasted until three.",
+        "tr": "Toplantı dokuzda başladı ve üçe kadar sürdü.",
+        "context": "Toplantının başlangıç ve bitiş saatini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Six hours is a long time for a meeting.",
+        "tr": "Altı saat bir toplantı için uzun bir süre.",
+        "context": "Bir toplantının uzunluğu hakkında yorum yapıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The meeting ended after six hours.",
+        "tr": "Toplantı altı saat sonra bitti.",
+        "context": "Toplantının ne zaman bittiğini söylüyorsun."
+      }
+    ]
+  }
+}

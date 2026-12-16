@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 574,
+  "sentence": {
+    "en": "She is older than me.",
+    "tr": "O benden büyük.",
+    "context": "Bir kadından söz ediyorsun; yaşça senden büyük olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She is older than me.",
+        "tr": "O benden büyük.",
+        "context": "Bir kadının yaşça senden büyük olduğunu söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede iki şeyi karşılaştırırken kısa bir sıfatın sonuna -er eklenir: old → older. Türkçedeki '-den' ekinin yerine than kullanılır ve karşılaştırılan kişiden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın için kullanılır."
+          },
+          {
+            "term": "is",
+            "description": "tek bir kişiyi bir duruma bağlar; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "older",
+            "description": "yaşça daha büyük; old (yaşlı, yaşında) kelimesinin karşılaştırma hâli."
+          },
+          {
+            "term": "than",
+            "description": "-den, -dan; karşılaştırmada kıyaslanan kişiden ya da şeyden önce gelir."
+          },
+          {
+            "term": "me",
+            "description": "ben; than'den sonra 'benden' anlamı verir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He is older than me.",
+        "tr": "O benden büyük.",
+        "context": "Bir erkekten söz ediyorsun; senden önce doğdu."
+      },
+      {
+        "id": 2,
+        "en": "She is younger than me.",
+        "tr": "O benden küçük.",
+        "context": "Bir kadından söz ediyorsun; senden sonra doğdu."
+      },
+      {
+        "id": 3,
+        "en": "My brother is two years older than me.",
+        "tr": "Ağabeyim benden iki yaş büyük.",
+        "context": "Erkek kardeşinle aranızdaki yaş farkını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My sister is younger than me but much taller.",
+        "tr": "Kız kardeşim benden küçük ama çok daha uzun.",
+        "context": "Kız kardeşini yaş ve boy bakımından kendinle karşılaştırıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This car is older than mine.",
+        "tr": "Bu araba benimkinden eski.",
+        "context": "Önündeki bir arabayı kendi arabanla karşılaştırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She is taller than me even without her shoes.",
+        "tr": "O, ayakkabıları olmadan bile benden uzun.",
+        "context": "Bir kadının boyunu kendi boyunla karşılaştırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "He is stronger than me.",
+        "tr": "O benden güçlü.",
+        "context": "Bir erkeği güç bakımından kendinle karşılaştırıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "My mother is older than my father.",
+        "tr": "Annem babamdan büyük.",
+        "context": "Annenle babanın yaşlarını karşılaştırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "This house is older than that house.",
+        "tr": "Bu ev o evden eski.",
+        "context": "Önündeki evi uzaktaki başka bir evle karşılaştırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She is more experienced than me.",
+        "tr": "O benden daha deneyimli.",
+        "context": "Bir kadından söz ediyorsun; bu işi senden çok daha uzun süredir yapıyor."
+      }
+    ]
+  }
+}

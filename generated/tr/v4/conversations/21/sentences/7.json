@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "No problem. I will be waiting in the living room.",
+    "tr": "Sorun değil. Oturma odasında bekliyor olacağım.",
+    "context": "Kardeşine onun işi bittiğinde nerede bekleyeceğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No problem.",
+        "tr": "Sorun değil.",
+        "context": "Durumun kabul edilebilir olduğunu nazikçe söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Ayrı bir zamanı olan fiil içermeyen kısa, kalıp bir ifadedir."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "yok, değil; olumsuzluk"
+          },
+          {
+            "term": "problem",
+            "description": "sorun, problem"
+          }
+        ]
+      },
+      {
+        "sentence": "I will be waiting in the living room.",
+        "tr": "Oturma odasında bekliyor olacağım.",
+        "context": "Kardeşin banyodayken o süre boyunca nerede bekleyeceğini söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecekte süregelen zaman",
+          "tenseEn": "Future Continuous",
+          "reason": "will be + -ing, gelecekte bir süre devam edecek bir durumu anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "will",
+            "description": "gelecek zamanı gösterir"
+          },
+          {
+            "term": "be",
+            "description": "süren durumu anlatmak için will ile gelir"
+          },
+          {
+            "term": "waiting",
+            "description": "bekliyor"
+          },
+          {
+            "term": "in",
+            "description": "içinde, -de"
+          },
+          {
+            "term": "the",
+            "description": "iki tarafın bildiği yeri belirtir"
+          },
+          {
+            "term": "living",
+            "description": "oturma, günlük yaşam"
+          },
+          {
+            "term": "room",
+            "description": "oda"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No problem. I will be waiting outside.",
+        "tr": "Sorun değil. Dışarıda bekliyor olacağım.",
+        "context": "Gecikmeyi kabul edip nerede bekleyeceğini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "No problem. I will be sitting near the door.",
+        "tr": "Sorun değil. Kapının yanında oturuyor olacağım.",
+        "context": "Seni sonra kolayca bulsunlar diye nerede olacağını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "No problem. I will be reading in my room.",
+        "tr": "Sorun değil. Odamda kitap okuyor olacağım.",
+        "context": "Beklerken ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "No problem. I will be working at my desk.",
+        "tr": "Sorun değil. Masamda çalışıyor olacağım.",
+        "context": "Beklerken nerede olacağını haber veriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "No problem. I will be standing by the car.",
+        "tr": "Sorun değil. Arabanın yanında duruyor olacağım.",
+        "context": "Açık bir bekleme noktası belirliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "No problem. I will be staying in the hotel lobby.",
+        "tr": "Sorun değil. Otelin lobisinde kalıyor olacağım.",
+        "context": "Bir otelde birini bekleyeceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "No problem. I will be watching the bags.",
+        "tr": "Sorun değil. Çantalara göz kulak oluyor olacağım.",
+        "context": "Beklerken geçici bir sorumluluk üstleniyorsun."
+      },
+      {
+        "id": 8,
+        "en": "No problem. I will be waiting for your message.",
+        "tr": "Sorun değil. Mesajını bekliyor olacağım.",
+        "context": "Bir cevap ya da haber bekleyeceğini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "No problem. I will be resting on the sofa.",
+        "tr": "Sorun değil. Kanepede dinleniyor olacağım.",
+        "context": "Evde rahatça bekleyeceğini söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "No problem. I will be listening from the kitchen.",
+        "tr": "Sorun değil. Mutfaktan dinliyor olacağım.",
+        "context": "Başka bir odada olsan da yakında olacağını söylüyorsun."
+      }
+    ]
+  }
+}

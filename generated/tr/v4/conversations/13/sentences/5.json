@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "No, I do not. Without these keys, I cannot get into my apartment.",
+    "tr": "Hayır, yok. Bu anahtarlar olmadan daireme giremem.",
+    "context": "Yedeğin olmadığını söylüyor ve bu yüzden eve giremediğini açıklıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No, I do not.",
+        "tr": "Hayır, yok.",
+        "context": "'Başka kopyan yok mu?' sorusuna, sende olmadığını söyleyerek kısaca cevap veriyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, do not şu an have fiilini olumsuz yapar: konuşanın şu an başka kopyası yok."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "hayır"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "do",
+            "description": "geniş zamanda olumsuzlukla kullanılır"
+          },
+          {
+            "term": "not",
+            "description": "olumsuzluk"
+          }
+        ]
+      },
+      {
+        "sentence": "Without these keys, I cannot get into my apartment.",
+        "tr": "Bu anahtarlar olmadan daireme giremem.",
+        "context": "Anahtarlar olmayınca ne olacağını söylüyorsun: içeri girmen mümkün değil.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "cannot şu anki yapamama durumunu anlatır; bu bir yetenek yapısıdır, ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Without",
+            "description": "olmadan, -siz"
+          },
+          {
+            "term": "these",
+            "description": "bu, bahsedilen anahtarları gösterir"
+          },
+          {
+            "term": "keys",
+            "description": "girmek için gereken anahtarlar"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "cannot",
+            "description": "-emem, yapamam"
+          },
+          {
+            "term": "get",
+            "description": "burada girmek, ulaşmak"
+          },
+          {
+            "term": "into",
+            "description": "içine"
+          },
+          {
+            "term": "my",
+            "description": "benim"
+          },
+          {
+            "term": "apartment",
+            "description": "daire"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I do not have a spare key.",
+        "tr": "Hayır, yedek anahtarım yok.",
+        "context": "Başka bir çözümün olmadığını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Without my card, I cannot enter the building.",
+        "tr": "Kartım olmadan binaya giremem.",
+        "context": "Binaya giriş kartıyla giriliyor."
+      },
+      {
+        "id": 3,
+        "en": "Without the password, I cannot open the account.",
+        "tr": "Şifre olmadan hesabı açamam.",
+        "context": "Giriş yapamıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "No, I do not know the code.",
+        "tr": "Hayır, kodu bilmiyorum.",
+        "context": "Sana giriş kodu soruldu."
+      },
+      {
+        "id": 5,
+        "en": "Without a ticket, we cannot board the train.",
+        "tr": "Bilet olmadan trene binemeyiz.",
+        "context": "Sen ve arkadaşın yolculuk yapıyorsunuz."
+      },
+      {
+        "id": 6,
+        "en": "I cannot get into the room.",
+        "tr": "Odaya giremiyorum.",
+        "context": "Kapı kilitli."
+      },
+      {
+        "id": 7,
+        "en": "No, I do not have another copy.",
+        "tr": "Hayır, başka bir kopyam yok.",
+        "context": "Önemli bir belgenin kopyası kayboldu."
+      },
+      {
+        "id": 8,
+        "en": "Without these papers, I cannot finish the form.",
+        "tr": "Bu belgeler olmadan formu bitiremem.",
+        "context": "Elindeki evraklar eksik."
+      },
+      {
+        "id": 9,
+        "en": "I cannot get into my email.",
+        "tr": "E-postama giremiyorum.",
+        "context": "Hesabında bir sorun var."
+      },
+      {
+        "id": 10,
+        "en": "Without help, I cannot solve this problem.",
+        "tr": "Yardım olmadan bu sorunu çözemem.",
+        "context": "Desteğe ihtiyacın var."
+      }
+    ]
+  }
+}

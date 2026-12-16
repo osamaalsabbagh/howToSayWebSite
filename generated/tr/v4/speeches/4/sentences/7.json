@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is wrong. It should be:",
+    "tr": "Bu yanlış. Şöyle olmalı:",
+    "context": "Az önceki hatayı doğrudan düzeltip doğrusunu göstermeye hazırlanmak."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is wrong.",
+        "tr": "Bu yanlış.",
+        "context": "Az önceki cümle hakkında doğrudan bir yargı.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, şeyin şu anki durumunu, yani doğru olmadığını anlatır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Bu, o; az önce söylenen şeyi gösterir."
+          },
+          {
+            "term": "is",
+            "description": "Olmak; “-dir”."
+          },
+          {
+            "term": "wrong",
+            "description": "Yanlış."
+          }
+        ]
+      },
+      {
+        "sentence": "It should be",
+        "tr": "Şöyle olmalı",
+        "context": "Doğru söyleyişi göstermeye hazırlık.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "should, doğru olanı ya da tavsiyeyi gösteren bir kip fiilidir; ayrı bir zaman değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "O; burada doğru cümle."
+          },
+          {
+            "term": "should",
+            "description": "-meli, -malı."
+          },
+          {
+            "term": "be",
+            "description": "Olmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Even careful speakers make mistakes.",
+        "tr": "Dikkatli konuşanlar bile hata yapar.",
+        "context": "Hata yapma korkusunu hafifletmek için söylenir."
+      },
+      {
+        "id": 2,
+        "en": "That sign is wrong. It should say open.",
+        "tr": "Bu tabela yanlış. \"Açık\" yazması gerekir.",
+        "context": "Hatalı yazılmış bir tabelayı düzeltir."
+      },
+      {
+        "id": 3,
+        "en": "That total is wrong. It should be fifty.",
+        "tr": "Bu toplam yanlış. Elli olmalı.",
+        "context": "Bir hesaptaki sayıyı düzeltir."
+      },
+      {
+        "id": 4,
+        "en": "I think that is wrong. Let me check again.",
+        "tr": "Bence bu yanlış. Bir daha kontrol edeyim.",
+        "context": "Bir bilgiden şüphe edildiğinde söylenir."
+      },
+      {
+        "id": 5,
+        "en": "Your sentence is wrong. It should start with a capital letter.",
+        "tr": "Cümlen yanlış. Büyük harfle başlamalı.",
+        "context": "Yazılan bir cümleyi düzeltir."
+      },
+      {
+        "id": 6,
+        "en": "That day is wrong. It should be Friday.",
+        "tr": "Bu gün yanlış. Cuma olmalı.",
+        "context": "Bir programdaki günü düzeltir."
+      },
+      {
+        "id": 7,
+        "en": "That name is wrong. It should be Samir.",
+        "tr": "Bu isim yanlış. Samir olmalı.",
+        "context": "Bir listedeki ismi düzeltir."
+      },
+      {
+        "id": 8,
+        "en": "No, that is wrong. Try it again slowly.",
+        "tr": "Hayır, bu yanlış. Yavaşça tekrar dene.",
+        "context": "Hata yapana yeniden denemesini söyler."
+      },
+      {
+        "id": 9,
+        "en": "That price is wrong. It should be cheaper.",
+        "tr": "Bu fiyat yanlış. Daha ucuz olmalı.",
+        "context": "Yazılı bir fiyata itiraz eder."
+      },
+      {
+        "id": 10,
+        "en": "The map is wrong. It should show the river.",
+        "tr": "Harita yanlış. Nehri göstermesi gerekir.",
+        "context": "Bir haritadaki eksikliği düzeltir."
+      }
+    ]
+  }
+}

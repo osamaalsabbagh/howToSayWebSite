@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 190,
+  "sentence": {
+    "en": "I am leaving tomorrow.",
+    "tr": "Yarın ayrılıyorum.",
+    "context": "Kaldığın yerden yarın gideceğini söyle; planın belli."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am leaving tomorrow.",
+        "tr": "Yarın ayrılıyorum.",
+        "context": "Kaldığın bir yerden ne zaman gideceğini, belli olmuş bir plan olarak söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Şimdiki zaman",
+          "tenseEn": "Present Continuous",
+          "reason": "am leaving burada şu an olan bir işi değil, önceden ayarlanmış bir planı anlatır; Türkçede de 'ayrılıyorum' böyle kullanılır. tomorrow cümlenin sonuna gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "am",
+            "description": "I ile kullanılır; leaving ile birlikte '-yorum' anlamı verir."
+          },
+          {
+            "term": "leaving",
+            "description": "ayrılıyor, gidiyor; leave fiilinin -ing almış hâli."
+          },
+          {
+            "term": "tomorrow",
+            "description": "yarın; İngilizcede genelde cümlenin sonunda gelir."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am leaving tomorrow.",
+        "tr": "Yarın ayrılıyorum.",
+        "context": "Birine ne zaman gideceğini haber veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I am leaving tonight.",
+        "tr": "Bu gece ayrılıyorum.",
+        "context": "Kaldığın yerden gece gideceğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I am leaving next week.",
+        "tr": "Gelecek hafta ayrılıyorum.",
+        "context": "Planladığın gidişin hangi hafta olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I am leaving at six.",
+        "tr": "Saat altıda ayrılıyorum.",
+        "context": "Gidiş saatini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I am leaving after lunch.",
+        "tr": "Öğle yemeğinden sonra ayrılıyorum.",
+        "context": "Yaklaşık ne zaman gideceğini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I am leaving in the morning.",
+        "tr": "Sabah ayrılıyorum.",
+        "context": "Günün hangi vaktinde gideceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She is leaving tomorrow.",
+        "tr": "O yarın ayrılıyor.",
+        "context": "Bir kadından söz ediyorsun; gidişi belli oldu."
+      },
+      {
+        "id": 8,
+        "en": "We are leaving tomorrow.",
+        "tr": "Yarın ayrılıyoruz.",
+        "context": "Ailenle birlikte gideceğinizi söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I am leaving for Boston tomorrow.",
+        "tr": "Yarın Boston'a yola çıkıyorum.",
+        "context": "Gideceğin şehri de söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I am leaving work early tomorrow.",
+        "tr": "Yarın işten erken çıkıyorum.",
+        "context": "İş yerinden erken çıkacağını haber veriyorsun."
+      }
+    ]
+  }
+}

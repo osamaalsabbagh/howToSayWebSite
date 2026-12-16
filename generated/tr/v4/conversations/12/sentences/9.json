@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "Yes, we can send it to another address if you tell us today.",
+    "tr": "Evet, bugün bize bildirirseniz başka bir adrese gönderebiliriz.",
+    "context": "Şirket adına müşteriye cevap veriyorsun: adres değişikliği mümkün ama bir şartla."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes",
+        "tr": "Evet.",
+        "context": "Sorulan soruya doğrudan olumlu cevap veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir onay kelimesidir, zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "evet"
+          }
+        ]
+      },
+      {
+        "sentence": "we can send it to another address",
+        "tr": "başka bir adrese gönderebiliriz",
+        "context": "Şirket adına, paketi farklı bir adrese yollamanın mümkün olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can, paketi başka bir adrese gönderme imkânını ya da yeteneğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz (konuşan ve şirketi)"
+          },
+          {
+            "term": "can",
+            "description": "-ebilmek"
+          },
+          {
+            "term": "send",
+            "description": "göndermek"
+          },
+          {
+            "term": "it",
+            "description": "siparişi ya da paketi gösterir"
+          },
+          {
+            "term": "to",
+            "description": "-e, -a (gidilen yer)"
+          },
+          {
+            "term": "another",
+            "description": "başka, farklı"
+          },
+          {
+            "term": "address",
+            "description": "adres"
+          }
+        ]
+      },
+      {
+        "sentence": "if you tell us today",
+        "tr": "bugün bize bildirirseniz",
+        "context": "Bunun hangi şartla olacağını müşteriye söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, gerçek bir koşul cümlesinde bugün olması gerekeni belirtir."
+        },
+        "wordMeanings": [
+          {
+            "term": "if",
+            "description": "eğer"
+          },
+          {
+            "term": "you",
+            "description": "siz"
+          },
+          {
+            "term": "tell",
+            "description": "söylemek, bildirmek"
+          },
+          {
+            "term": "us",
+            "description": "bize (şirkete)"
+          },
+          {
+            "term": "today",
+            "description": "bugün"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, we can send it tomorrow if you confirm today.",
+        "tr": "Evet, bugün teyit ederseniz yarın gönderebiliriz.",
+        "context": "Şirket adına müşteriye gönderimin şartını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "We can deliver it to another address if you call us today.",
+        "tr": "Bugün bizi ararsanız başka bir adrese teslim edebiliriz.",
+        "context": "Şirket adına müşteriye, adres değişikliğini telefonla bildirme şartını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Yes, we can change the date if you ask now.",
+        "tr": "Evet, şimdi isterseniz tarihi değiştirebiliriz.",
+        "context": "Şirket adına, vakit geçmeden tarihin değiştirilebileceğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We can send the file to another email if you give it today.",
+        "tr": "Bugün verirseniz dosyayı başka bir e-posta adresine gönderebiliriz.",
+        "context": "Şirket adına, dosyanın başka bir adrese gidebileceğini söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Yes, we can update your order if you tell us now.",
+        "tr": "Evet, şimdi bize bildirirseniz siparişinizi güncelleyebiliriz.",
+        "context": "Şirket adına müşteriye siparişi değiştirme şartını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "We can call another number if you prefer.",
+        "tr": "İsterseniz başka bir numarayı arayabiliriz.",
+        "context": "Şirket adına müşteriye, tercih ederse başka numaradan ulaşabileceğinizi söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yes, we can send it to your office.",
+        "tr": "Evet, ofisinize gönderebiliriz.",
+        "context": "Şirket adına, paketin müşterinin iş yerine gidebileceğini söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We can change the address if the package has not left.",
+        "tr": "Paket yola çıkmadıysa adresi değiştirebiliriz.",
+        "context": "Şirket adına, değişikliğin gönderinin durumuna bağlı olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Yes, we can help if you send the details today.",
+        "tr": "Evet, ayrıntıları bugün gönderirseniz yardımcı olabiliriz.",
+        "context": "Şirket adına, işi bitirmek için bilgi istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We can send it again if you need another copy.",
+        "tr": "Başka bir kopyaya ihtiyacınız varsa tekrar gönderebiliriz.",
+        "context": "Şirket adına, bir belgeyi yeniden yollamayı teklif ediyorsun."
+      }
+    ]
+  }
+}

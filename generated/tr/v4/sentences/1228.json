@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 1228,
+  "sentence": {
+    "en": "Is there a particular day that works better for you? I do not want to disrupt your plans.",
+    "tr": "Senin için daha uygun olan belirli bir gün var mı? Planlarını bozmak istemiyorum.",
+    "context": "Randevu ayarlarken karşındakinin programına saygı gösterdiğini belli et."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there a particular day that works better for you",
+        "tr": "Senin için daha uygun olan belirli bir gün var mı",
+        "context": "Karşındakine hangi günün ona daha çok uyduğunu kibarca sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Is there, bir şeyin olup olmadığını sorar: 'var mı?'. Günü anlatan kısım (that works better for you) İngilizcede isimden sonra gelir, Türkçede önce."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "soruyu kurar; there ile birlikte 'var mı' anlamı verir."
+          },
+          {
+            "term": "there",
+            "description": "Is ile birlikte 'var mı' demektir; burada 'orada' anlamında değildir."
+          },
+          {
+            "term": "a",
+            "description": "bir; belli olmayan tek bir şeyi gösterir."
+          },
+          {
+            "term": "particular",
+            "description": "belirli, özel."
+          },
+          {
+            "term": "day",
+            "description": "gün."
+          },
+          {
+            "term": "that",
+            "description": "olan, ki; günü anlatan kısmı bağlar."
+          },
+          {
+            "term": "works",
+            "description": "uymak, uygun olmak; work for: birine uymak."
+          },
+          {
+            "term": "better",
+            "description": "daha iyi, daha uygun."
+          },
+          {
+            "term": "for",
+            "description": "için."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede söylenmesi gerekir."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not want to disrupt your plans",
+        "tr": "Planlarını bozmak istemiyorum",
+        "context": "Karşındakinin programına saygı gösterdiğini belli etmek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Olumsuzluk do not ile yapılır ve fiilden (want) önce gelir. Türkçede olumsuzluk fiilin içine eklenir: istemiyorum."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "do",
+            "description": "olumsuz cümle kurmaya yarayan yardımcı kelime; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk verir, Türkçedeki -me/-ma eki gibi."
+          },
+          {
+            "term": "want",
+            "description": "istemek."
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir; '-mak' eki gibi."
+          },
+          {
+            "term": "disrupt",
+            "description": "bozmak, aksatmak."
+          },
+          {
+            "term": "your",
+            "description": "senin."
+          },
+          {
+            "term": "plans",
+            "description": "planlar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What day works best for you?",
+        "tr": "Sana en çok hangi gün uyar?",
+        "context": "Buluşma için karşındakine en uygun günü soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I do not want to interrupt your plans.",
+        "tr": "Planlarını bölmek istemiyorum.",
+        "context": "Karşındakinin planlarını bölmek istemediğini söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Is Monday better for you?",
+        "tr": "Pazartesi senin için daha iyi mi?",
+        "context": "Buluşma için bir gün öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Choose a day that works for you.",
+        "tr": "Sana uyan bir gün seç.",
+        "context": "Günü seçme işini karşındakine bırakıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I can adjust my schedule.",
+        "tr": "Programımı ayarlayabilirim.",
+        "context": "Esnek olduğunu göstermek istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Your plans are important.",
+        "tr": "Planların önemli.",
+        "context": "Karşındakinin programına saygı gösteriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Let me know what day is best.",
+        "tr": "Hangi günün en iyi olduğunu bana haber ver.",
+        "context": "Bir arkadaşından uygun günü sonra bildirmesini istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I do not want to cause trouble.",
+        "tr": "Sorun çıkarmak istemiyorum.",
+        "context": "Önceden özür diler gibi konuşuyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Tuesday works better for me.",
+        "tr": "Salı benim için daha uygun.",
+        "context": "Sana hangi günün daha çok uyduğunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We can meet another day.",
+        "tr": "Başka bir gün buluşabiliriz.",
+        "context": "Buluşma gününü değiştirmeyi öneriyorsun."
+      }
+    ]
+  }
+}

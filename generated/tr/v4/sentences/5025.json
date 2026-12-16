@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 5025,
+  "sentence": {
+    "en": "This tool cuts wood.",
+    "tr": "Bu alet tahta keser.",
+    "context": "Elindeki bir iş aletinin genel olarak ne işe yaradığını anlatıyorsun; testere olup olmadığından söz etmiyorsun.",
+    "sourceWord": "tool",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This tool cuts wood.",
+        "tr": "Bu alet tahta keser.",
+        "context": "Elindeki bir iş aletinin genel olarak ne işe yaradığını anlatıyorsun; testere olup olmadığından söz etmiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Tool burada elle tutulan bir alettir. Cuts, genel bir bilgiyi anlatır; özne tekil olduğu için fiil -s alır. Wood sayılamayan bir isimdir; önüne a gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; elindeki ya da yakınındaki şeyi gösterir."
+          },
+          {
+            "term": "tool",
+            "description": "alet; elle kullanılan iş gereci."
+          },
+          {
+            "term": "cuts",
+            "description": "keser; cut (kesmek) sözcüğünün genel bilgiyi söyleyen biçimi; -s eki tekil özne içindir."
+          },
+          {
+            "term": "wood",
+            "description": "tahta, odun; burada malzeme olarak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This tool cuts wood.",
+        "tr": "Bu alet tahta keser.",
+        "context": "Elindeki bir iş aletinin genel olarak ne işe yaradığını anlatıyorsun; testere olup olmadığından söz etmiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The survey is a useful tool for planning because it reveals the residents' priorities.",
+        "tr": "Anket, sakinlerin önceliklerini ortaya çıkardığı için planlama açısından faydalı bir araç.",
+        "context": "Bir anketin karar vermeye nasıl yardımcı olduğunu anlatıyorsun; elle kullanılan bir alet değil."
+      },
+      {
+        "id": 3,
+        "en": "She keeps her tools in a box.",
+        "tr": "O, aletlerini bir kutuda tutuyor.",
+        "context": "Bir kadından söz ediyorsun; küçük iş aletlerini her zaman nerede sakladığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Please select the drawing tool from the menu.",
+        "tr": "Lütfen çizim aracını menüden seç.",
+        "context": "Bir arkadaşına bir çizim programında ne yapacağını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We have sharpened the gardening tools.",
+        "tr": "Bahçe aletlerini bileyledik.",
+        "context": "Bir grup olarak bahçe aletlerini hazırladığınızı bildiriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The microscope became an essential research tool.",
+        "tr": "Mikroskop, vazgeçilmez bir araştırma aracı oldu.",
+        "context": "Bir cihazın bilimde zamanla ne kadar önemli olduğunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The handbook provides tools for resolving disagreements.",
+        "tr": "El kitabı, anlaşmazlıkları çözmek için araçlar sunuyor.",
+        "context": "Bir kılavuzun tartışmaları çözmek için sunduğu yöntemleri anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The carpenter is cleaning the tools after work.",
+        "tr": "Marangoz, işten sonra aletleri temizliyor.",
+        "context": "Bir marangozun şu anda yaptığı toparlanma işini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The new tool will help compare large sets of data.",
+        "tr": "Yeni araç, büyük veri kümelerini karşılaştırmaya yardım edecek.",
+        "context": "Bir yazılımın ileride yapacağı işi anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The hammer was the only tool available.",
+        "tr": "Çekiç, elimizdeki tek aletti.",
+        "context": "Bir grup olarak geçmişte yeterli aletiniz olmadığını anlatıyorsun."
+      }
+    ]
+  }
+}

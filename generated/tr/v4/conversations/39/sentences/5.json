@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Please have a seat on that chair while I get a few for you to look at.",
+    "tr": "Ben size bakmanız için birkaç tane getirirken lütfen şu sandalyeye oturun.",
+    "context": "Müşteriyi, sen birkaç kedi getirene kadar uzaktaki bir sandalyede oturmaya davet ediyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please have a seat on that chair",
+        "tr": "Lütfen o sandalyeye oturun.",
+        "context": "Müşteriden kibarca uzaktaki sandalyede oturup beklemesini istiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please have a seat kibar bir istek kalıbıdır, zaman bildiren bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "lütfen, buyurun"
+          },
+          {
+            "term": "have",
+            "description": "almak; \"oturun\" ifadesinin parçası"
+          },
+          {
+            "term": "a",
+            "description": "belirsiz tekil isimden önce gelir"
+          },
+          {
+            "term": "seat",
+            "description": "oturacak yer"
+          },
+          {
+            "term": "on",
+            "description": "üstüne, -e"
+          },
+          {
+            "term": "that",
+            "description": "o, şu"
+          },
+          {
+            "term": "chair",
+            "description": "sandalye"
+          }
+        ]
+      },
+      {
+        "sentence": "while I get a few for you to look at",
+        "tr": "ben size bakmanız için birkaç tane getirirken.",
+        "context": "Müşteri beklerken senin ne yapacağını açıklıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "get burada while'dan sonra hemen olacak bir eylemi anlatır (geniş zaman); to look at amacı gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "while",
+            "description": "-irken, sırasında"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "get",
+            "description": "getirmek"
+          },
+          {
+            "term": "a",
+            "description": "\"birkaç\" anlamı veren ifadenin parçası"
+          },
+          {
+            "term": "few",
+            "description": "birkaç, az"
+          },
+          {
+            "term": "for",
+            "description": "için"
+          },
+          {
+            "term": "you",
+            "description": "size, sana"
+          },
+          {
+            "term": "to",
+            "description": "-mek için"
+          },
+          {
+            "term": "look",
+            "description": "bakmak"
+          },
+          {
+            "term": "at",
+            "description": "\"bakmak\" anlamını tamamlar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please have a seat here",
+        "tr": "Lütfen buraya oturun.",
+        "context": "Bekleyen bir müşteriyi ya da misafiri kibarca oturtuyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Have a seat on this chair",
+        "tr": "Bu sandalyeye oturun.",
+        "context": "Müşteriye yanındaki oturacak yeri gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please wait while I get the keys",
+        "tr": "Ben anahtarları getirirken lütfen bekleyin.",
+        "context": "Müşteriden kısa bir süre beklemesini istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I will get a few for you",
+        "tr": "Size birkaç tane getireceğim.",
+        "context": "Müşteriye seçenekler getirmeye hazırlanıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Look at these cats",
+        "tr": "Bu kedilere bakın.",
+        "context": "Müşteriye yanındaki hayvanları gösteriyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Please sit while I check",
+        "tr": "Ben kontrol ederken lütfen oturun.",
+        "context": "Bir dükkânda ya da büroda müşteriyle konuşuyorsun."
+      },
+      {
+        "id": 7,
+        "en": "That chair is comfortable",
+        "tr": "O sandalye rahat.",
+        "context": "Uzaktaki oturacak yeri tarif ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I have a few cats here",
+        "tr": "Burada birkaç kedim var.",
+        "context": "Az sayıda seçenek gösteriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please look at this one",
+        "tr": "Lütfen şuna bakın.",
+        "context": "Müşterinin dikkatini tek bir seçeneğe çekiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I will bring a few for you",
+        "tr": "Size birkaç tane getireceğim.",
+        "context": "Müşteriye hizmet ediyorsun; kendin gidip yanında getireceksin."
+      }
+    ]
+  }
+}

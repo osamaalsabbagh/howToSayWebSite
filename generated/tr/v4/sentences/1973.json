@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 1973,
+  "sentence": {
+    "en": "Can you read this map?",
+    "tr": "Bu haritayı okuyabilir misin?",
+    "context": "Bir arkadaşına, elindeki haritadan yolu anlayıp anlayamayacağını sor.",
+    "sourceWord": "map",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "2": "reed"
+      },
+      "en-GB": {
+        "2": "reed"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you read this map?",
+        "tr": "Bu haritayı okuyabilir misin?",
+        "context": "Bir arkadaşına, elindeki haritayı anlayıp anlayamadığını sorarken söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "can bir şeyi yapabilmeyi anlatır. Soruda Can başa gelir, sonra you ve fiil gelir; Türkçede ise soru eki fiilin sonuna gelir: okuyabilir misin?"
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir; yapabilmeyi sorar, soruda başa gelir."
+          },
+          {
+            "term": "you",
+            "description": "sen; burada bir arkadaş."
+          },
+          {
+            "term": "read",
+            "description": "okumak; burada haritadaki bilgiyi anlamak."
+          },
+          {
+            "term": "this",
+            "description": "bu; yakındaki, elindeki şey."
+          },
+          {
+            "term": "map",
+            "description": "harita."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you read this sign?",
+        "tr": "Bu tabelayı okuyabilir misin?",
+        "context": "Bir arkadaşına soruyorsun; yakında bir tabela var."
+      },
+      {
+        "id": 2,
+        "en": "Can you find the station?",
+        "tr": "İstasyonu bulabilir misin?",
+        "context": "Bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Can she use a map?",
+        "tr": "Harita kullanabilir mi?",
+        "context": "Bir kadın hakkında soru soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Can you read the address?",
+        "tr": "Adresi okuyabilir misin?",
+        "context": "Bir arkadaşına soruyorsun; adres net görünmüyor."
+      },
+      {
+        "id": 5,
+        "en": "Can they understand this route?",
+        "tr": "Bu güzergâhı anlayabilirler mi?",
+        "context": "Bir grup insan hakkında soru soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I can read the map.",
+        "tr": "Haritayı okuyabilirim.",
+        "context": "Bir arkadaşının sorusuna cevap veriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Can you help me with the map?",
+        "tr": "Haritada bana yardım edebilir misin?",
+        "context": "Bir arkadaşından yardım istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Can you see the road on the map?",
+        "tr": "Haritadaki yolu görebiliyor musun?",
+        "context": "Bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Can he follow the map?",
+        "tr": "Haritayı takip edebilir mi?",
+        "context": "Bir erkek hakkında soru soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Can you read maps well?",
+        "tr": "Haritaları iyi okuyabilir misin?",
+        "context": "Bir arkadaşına genel bir becerisini soruyorsun."
+      }
+    ]
+  }
+}

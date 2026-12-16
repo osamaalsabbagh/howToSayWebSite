@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 3514,
+  "sentence": {
+    "en": "Enter the number in the next cell.",
+    "tr": "Sayıyı bir sonraki hücreye gir.",
+    "context": "Bir arkadaşına bilgisayarda bir tablonun nasıl doldurulacağını gösteriyorsun.",
+    "sourceWord": "cell",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Enter the number in the next cell.",
+        "tr": "Sayıyı bir sonraki hücreye gir.",
+        "context": "Tabloda sıradaki kutuya sayı yazılması istenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu doğrudan bir yönergedir; İngilizcede emir cümlesi fiille başlar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Enter",
+            "description": "gir; bilgiyi ayrılan yere yaz."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir şeyi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "number",
+            "description": "sayı; rakamlarla gösterilen değer."
+          },
+          {
+            "term": "in",
+            "description": "içine; hedef yeri gösterir."
+          },
+          {
+            "term": "the",
+            "description": "Belirli hücreyi gösterir."
+          },
+          {
+            "term": "next",
+            "description": "bir sonraki; şimdikinden sonra gelen."
+          },
+          {
+            "term": "cell",
+            "description": "hücre; elektronik tablodaki kutu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Enter the number in the next cell.",
+        "tr": "Sayıyı bir sonraki hücreye gir.",
+        "context": "Bir arkadaşına tabloyu nasıl dolduracağını gösteriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Click the empty cell first.",
+        "tr": "Önce boş hücreye tıkla.",
+        "context": "Yazmadan önce seçilecek kutuyu gösteriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This cell contains the total.",
+        "tr": "Bu hücre toplamı içeriyor.",
+        "context": "Hesap sonucunun bulunduğu kutuyu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Copy the formula into each cell.",
+        "tr": "Formülü her hücreye kopyala.",
+        "context": "Aynı işlemi tüm kutulara uygulamasını istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The cell turned yellow after the change.",
+        "tr": "Değişiklikten sonra hücre sarıya döndü.",
+        "context": "Tablodaki bir kutunun renk değişimini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Do not leave this cell blank.",
+        "tr": "Bu hücreyi boş bırakma.",
+        "context": "Doldurulması gereken bir kutu için uyarıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The first cell has a date.",
+        "tr": "İlk hücrede bir tarih var.",
+        "context": "Tablonun ilk kutusundaki bilgiyi anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Move the name to another cell.",
+        "tr": "Adı başka bir hücreye taşı.",
+        "context": "Tablodaki yazının yerini değiştirmesini istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The cell is too small for the text.",
+        "tr": "Hücre metin için fazla küçük.",
+        "context": "Yazının kutuya sığmadığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Select the cell above the total.",
+        "tr": "Toplamın üstündeki hücreyi seç.",
+        "context": "Konumunu tarif ettiğin kutuyu seçmesini istiyorsun."
+      }
+    ]
+  }
+}

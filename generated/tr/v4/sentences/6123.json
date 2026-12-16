@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "id": 6123,
+  "sentence": {
+    "en": "The test proved that he was innocent.",
+    "tr": "Test, onun masum olduğunu kanıtladı.",
+    "context": "Laboratuvarda yapılmış bir incelemenin sonucunu anlatıyorsun; suçlanan bir erkekten söz ediyorsun.",
+    "sourceWord": "prove",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The test proved",
+        "tr": "Test kanıtladı",
+        "context": "Bir incelemenin sonucunun bir şeyi kesin olarak gösterdiğini söylüyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Proved, 'kanıtladı' demektir ve geçmişte bitmiş bir şeyi anlatır. İngilizcede özne (the test) fiilden önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Belirli bir testi gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "test",
+            "description": "test, sınama; bir şeyi kontrol etmek için yapılan inceleme."
+          },
+          {
+            "term": "proved",
+            "description": "kanıtladı; delille gösterdi."
+          }
+        ]
+      },
+      {
+        "sentence": "that he was innocent.",
+        "tr": "onun masum olduğunu.",
+        "context": "Kanıtlanan şeyi söylüyorsun: bir erkeğin suçsuz olduğunu.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "That, kanıtlanan şeyi cümleye bağlar; Türkçede bu iş '-diğini' ekiyle yapılır. Was, geçmişteki durumu söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "-diğini; kanıtlanan şeyi cümleye bağlar (that he was innocent: onun masum olduğunu)."
+          },
+          {
+            "term": "he",
+            "description": "o; bir erkek. Türkçede söylenmeyebilir ama İngilizcede özne söylenir."
+          },
+          {
+            "term": "was",
+            "description": "-idi; geçmişteki durumu söyler (cümlede 'olduğunu')."
+          },
+          {
+            "term": "innocent",
+            "description": "masum, suçsuz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The test proved that he was innocent.",
+        "tr": "Test, onun masum olduğunu kanıtladı.",
+        "context": "Laboratuvarda yapılmış bir incelemenin sonucunu anlatıyorsun; suçlanan bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The new method proves useful in small spaces where larger equipment cannot fit.",
+        "tr": "Yeni yöntem, daha büyük ekipmanın sığamadığı küçük alanlarda yararlı çıkıyor.",
+        "context": "Yeni bir yöntemin dar yerlerde işe yaradığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The journey proved more difficult than expected because several paths were blocked.",
+        "tr": "Yolculuk, birkaç yol kapalı olduğu için beklenenden zor çıktı.",
+        "context": "Bir yolculuğun sanıldığından zor geçtiğini anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have proved the result through a logical argument and checked each step with a colleague.",
+        "tr": "Sonucu mantıksal bir akıl yürütmeyle kanıtladık ve her adımı bir iş arkadaşımızla kontrol ettik.",
+        "context": "Kendi grubunun, bir sonucu ispatlamayı bitirdiğini bildiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The engineer is proving the reliability of the design through repeated trials.",
+        "tr": "Mühendis, tasarımın güvenilirliğini tekrarlanan denemelerle kanıtlıyor.",
+        "context": "Bir mühendisin şu anda tasarımının güvenilir olduğunu göstermeye uğraştığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The next experiment will prove whether the theory works under the conditions described in the proposal.",
+        "tr": "Sonraki deney, kuramın öneride tanımlanan koşullarda işleyip işlemediğini kanıtlayacak.",
+        "context": "Henüz yapılmamış bir deneyin, bir kuramın işe yarayıp yaramadığını göstereceğini söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The candidate has nothing left to prove after completing every task successfully.",
+        "tr": "Adayın, her görevi başarıyla tamamladıktan sonra kanıtlayacak bir şeyi kalmadı.",
+        "context": "Her işi başarıyla bitirmiş bir adaydan söz ediyorsun; artık göstermesi gereken bir şey yok."
+      },
+      {
+        "id": 8,
+        "en": "The documents proved her claim to ownership and ended the dispute.",
+        "tr": "Belgeler, onun mülkiyet iddiasını kanıtladı ve anlaşmazlığı sona erdirdi.",
+        "context": "Bir kadının bir şey üzerindeki sahiplik hakkını anlatıyorsun; belgeler onu destekledi."
+      },
+      {
+        "id": 9,
+        "en": "The repair proved a temporary solution when the fault returned a week later.",
+        "tr": "Arıza bir hafta sonra geri dönünce, onarımın geçici bir çözüm olduğu ortaya çıktı.",
+        "context": "Bir tamirin kalıcı olmadığının sonradan anlaşıldığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The team proved itself under pressure.",
+        "tr": "Takım, baskı altında kendini kanıtladı.",
+        "context": "Bir takımın zor bir anda ne kadar iyi olduğunu gösterdiğini anlatıyorsun."
+      }
+    ]
+  }
+}

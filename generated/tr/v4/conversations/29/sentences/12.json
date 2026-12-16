@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "Not a bad plan, unless she uses your phone's data and checks the blog too!",
+    "tr": "Fena bir plan değil, tabii karın senin telefonunun mobil verisini kullanıp blogu da kontrol etmezse!",
+    "context": "Arkadaşının fikrini şakayla karşılıyor, karısının yine de videoya ulaşabileceğini söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Not a bad plan",
+        "tr": "Fena bir plan değil",
+        "context": "Arkadaşının düşündüğü yolu hafifçe övüyorsun ama bir çekincen var.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Ayrı bir fiil içermeyen kısa bir niteleme ifadesidir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Not",
+            "description": "sonraki nitelemeyi olumsuz yapar"
+          },
+          {
+            "term": "a",
+            "description": "bir, belirsiz"
+          },
+          {
+            "term": "bad",
+            "description": "kötü"
+          },
+          {
+            "term": "plan",
+            "description": "plan"
+          }
+        ]
+      },
+      {
+        "sentence": "unless she uses your phone's data and checks the blog too!",
+        "tr": "tabii senin telefonunun mobil verisini kullanıp blogu da kontrol etmezse!",
+        "context": "Planı bozabilecek bir ihtimali şakayla ekliyorsun; arkadaşının karısından bahsediyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "unless'tan sonra gelecekteki bir ihtimal için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "unless",
+            "description": "-mezse, meğer ki"
+          },
+          {
+            "term": "she",
+            "description": "o, yani karısı"
+          },
+          {
+            "term": "uses",
+            "description": "kullanır"
+          },
+          {
+            "term": "your",
+            "description": "senin"
+          },
+          {
+            "term": "phone's",
+            "description": "telefonunun"
+          },
+          {
+            "term": "data",
+            "description": "telefondaki mobil internet"
+          },
+          {
+            "term": "and",
+            "description": "iki olası eylemi bağlar"
+          },
+          {
+            "term": "checks",
+            "description": "kontrol eder, bakar"
+          },
+          {
+            "term": "the",
+            "description": "bilinen blogu belirtir"
+          },
+          {
+            "term": "blog",
+            "description": "blog, paylaşım sitesi"
+          },
+          {
+            "term": "too",
+            "description": "de, da"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Not a bad idea, unless it costs too much.",
+        "tr": "Fena bir fikir değil, tabii çok pahalıya patlamazsa.",
+        "context": "Bir fikri bir şartla kabul ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Not a bad plan, unless she finds out.",
+        "tr": "Fena bir plan değil, tabii o öğrenmezse.",
+        "context": "Bir kadının bu işi fark etme tehlikesinden bahsediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She might use your phone's data.",
+        "tr": "Belki telefonunun mobil verisini kullanır.",
+        "context": "Bir kadının internete başka bir yoldan girebileceğini tahmin ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He checks the blog every day.",
+        "tr": "Her gün blogu kontrol ediyor.",
+        "context": "Bir erkeğin alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Unless the network works, we cannot watch it.",
+        "tr": "Şebeke çalışmazsa onu izleyemeyiz.",
+        "context": "İzlemenin internete bağlı olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Not a bad plan for tonight.",
+        "tr": "Bu gece için fena bir plan değil.",
+        "context": "Bu gece için düşünülen şeyi değerlendiriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Unless she asks again, stay quiet.",
+        "tr": "Tekrar sormazsa sessiz kal.",
+        "context": "Bir arkadaşına, bir kadınla tartışmaktan kaçınmasını öneriyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She uses my phone when the Wi-Fi is down.",
+        "tr": "Kablosuz internet çöktüğünde benim telefonumu kullanıyor.",
+        "context": "Bir kadının internet için başka bir yol bulduğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Not a bad joke, but it is risky.",
+        "tr": "Fena bir şaka değil ama riskli.",
+        "context": "Şaka gibi bir çözümü değerlendiriyorsun."
+      },
+      {
+        "id": 10,
+        "en": "She checks the video too.",
+        "tr": "Videoyu da kontrol ediyor.",
+        "context": "Bir kadının içeriği takip etmeye devam ettiğini anlatıyorsun."
+      }
+    ]
+  }
+}

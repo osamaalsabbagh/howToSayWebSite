@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "I think I know the answer. Is it water?",
+    "tr": "Sanırım cevabı biliyorum. Su mu?",
+    "context": "Öğrencisin; erkek öğretmenin sorusuna doğru olduğunu düşündüğün bir cevabı tahmin ederek veriyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think I know the answer.",
+        "tr": "Sanırım cevabı biliyorum.",
+        "context": "Sınıfta cevabı bildiğini düşündüğünü söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, konuşanın şu anki düşüncesini ve cevabı bildiğini anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "think",
+            "description": "sanmak, düşünmek"
+          },
+          {
+            "term": "I",
+            "description": "ben; bilen kişi de konuşan olduğu için tekrar gelir"
+          },
+          {
+            "term": "know",
+            "description": "bilmek"
+          },
+          {
+            "term": "the",
+            "description": "bağlamda bilinen belli cevabı gösterir"
+          },
+          {
+            "term": "answer",
+            "description": "cevap"
+          }
+        ]
+      },
+      {
+        "sentence": "Is it water?",
+        "tr": "Su mu?",
+        "context": "Tahmin ettiğin cevabın doğru olup olmadığını soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Present Simple, önerilen cevabın doğru olup olmadığını şu an kontrol etmek için kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "tahminin doğru olup olmadığını soran soruyu başlatır"
+          },
+          {
+            "term": "it",
+            "description": "o; olası cevabı gösterir"
+          },
+          {
+            "term": "water",
+            "description": "su"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think I know the answer. Is it fire?",
+        "tr": "Sanırım cevabı biliyorum. Ateş mi?",
+        "context": "Bir derste veya bilmecede tahminini söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I think I know the answer. Is it the library?",
+        "tr": "Sanırım cevabı biliyorum. Kütüphane mi?",
+        "context": "Bir yeri tahmin ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "I think I know the answer. Is it Friday?",
+        "tr": "Sanırım cevabı biliyorum. Cuma mı?",
+        "context": "Bir günü tahmin ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I think I know the answer. Is it number seven?",
+        "tr": "Sanırım cevabı biliyorum. Yedi numara mı?",
+        "context": "Bir sorudaki sayıyı tahmin ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I think I know the answer. Is it your brother?",
+        "tr": "Sanırım cevabı biliyorum. Erkek kardeşin mi?",
+        "context": "Bir arkadaşına bir kişiyi tahmin ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I think I know the answer. Is it the red button?",
+        "tr": "Sanırım cevabı biliyorum. Kırmızı düğme mi?",
+        "context": "Birkaç şey arasından birini seçiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I think I know the answer. Is it because of the rain?",
+        "tr": "Sanırım cevabı biliyorum. Yağmur yüzünden mi?",
+        "context": "Bir olayın sebebini tahmin ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I think I know the answer. Is it a triangle?",
+        "tr": "Sanırım cevabı biliyorum. Bir üçgen mi?",
+        "context": "Şekillerle ilgili bir derste tahminini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think I know the answer. Is it in the drawer?",
+        "tr": "Sanırım cevabı biliyorum. Çekmecede mi?",
+        "context": "Kaybolan bir eşyanın yerini tahmin ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I think I know the answer. Is it the first choice?",
+        "tr": "Sanırım cevabı biliyorum. İlk seçenek mi?",
+        "context": "Bir listeden bir cevap seçiyorsun."
+      }
+    ]
+  }
+}

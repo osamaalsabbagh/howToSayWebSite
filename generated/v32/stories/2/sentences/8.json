@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "The man smiled and explained, \"I did. And today I am taking them to the beach.\"",
+    "ar": "ابتسم الرجل وشرح: «لقد فعلت. واليوم آخذها إلى الشاطئ.»",
+    "context": "خاتمة النكتة بإجابة غير متوقعة."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The man smiled and explained",
+        "ar": "ابتسم الرجل وشرح",
+        "context": "تصف بداية جواب الرجل الهادئ.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "استُخدم smiled وexplained لأنهما حدثان مكتملان في القصة."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "أداة تعريف للرجل المعروف."
+          },
+          {
+            "term": "man",
+            "description": "الرجل."
+          },
+          {
+            "term": "smiled",
+            "description": "ابتسم."
+          },
+          {
+            "term": "and",
+            "description": "و."
+          },
+          {
+            "term": "explained",
+            "description": "شرح أو أوضح."
+          }
+        ]
+      },
+      {
+        "sentence": "I did.",
+        "ar": "لقد فعلت.",
+        "context": "إجابة قصيرة تؤكد أنه أخذهم إلى حديقة الحيوان فعلًا.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "هذه إجابة مختصرة تستخدم did بدل تكرار الفعل السابق، لذلك تُفهم من السياق."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "أنا."
+          },
+          {
+            "term": "did",
+            "description": "فعلت ذلك أو قمت بالأمر المذكور."
+          }
+        ]
+      },
+      {
+        "sentence": "And today I am taking them to the beach.",
+        "ar": "واليوم آخذها إلى الشاطئ.",
+        "context": "تُظهر المفارقة: بعد حديقة الحيوان يأخذهم إلى الشاطئ.",
+        "grammar": {
+          "tense": "المضارع المستمر",
+          "tenseEn": "Present Continuous",
+          "reason": "استُخدم am taking للتعبير عن خطة أو فعل يحدث اليوم في سياق القصة."
+        },
+        "wordMeanings": [
+          {
+            "term": "And",
+            "description": "و، تربط الإجابة بما قبلها."
+          },
+          {
+            "term": "today",
+            "description": "اليوم."
+          },
+          {
+            "term": "I",
+            "description": "أنا."
+          },
+          {
+            "term": "am",
+            "description": "صيغة تأتي مع أنا في الحاضر."
+          },
+          {
+            "term": "taking",
+            "description": "آخذ أو أنقل."
+          },
+          {
+            "term": "them",
+            "description": "هم أو إياهم، والمقصود البطاريق."
+          },
+          {
+            "term": "to",
+            "description": "إلى."
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف لمكان محدد."
+          },
+          {
+            "term": "beach",
+            "description": "الشاطئ."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "A woman was walking home when the rain started.",
+        "ar": "كانت امرأة تمشي إلى البيت عندما بدأ المطر.",
+        "context": "تقال لبدء مشهد فيه حدث قطع حدثًا مستمرًا."
+      },
+      {
+        "id": 2,
+        "en": "The woman smiled and explained the rules.",
+        "ar": "المرأة ابتسمت وشرحت القواعد.",
+        "context": "تقال عند وصف شرح لطيف."
+      },
+      {
+        "id": 3,
+        "en": "I did. And today I am visiting my aunt.",
+        "ar": "أنا فعلت. واليوم أنا أزور خالتي.",
+        "context": "تقال عند الإجابة ثم ذكر خطة اليوم."
+      },
+      {
+        "id": 4,
+        "en": "Today I am taking my kids to the park.",
+        "ar": "اليوم أنا آخذ أولادي إلى الحديقة.",
+        "context": "تقال عند ذكر خطة اليوم."
+      },
+      {
+        "id": 5,
+        "en": "He smiled and explained why he was late.",
+        "ar": "هو ابتسم وشرح سبب تأخره.",
+        "context": "تقال عند تبرير تأخر."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I did. And tomorrow I am cooking again.",
+        "ar": "نعم، أنا فعلت. وغدًا أنا سأطبخ مرة أخرى.",
+        "context": "تقال عند الإجابة ثم ذكر خطة الغد."
+      },
+      {
+        "id": 7,
+        "en": "The man smiled and explained the way to us.",
+        "ar": "الرجل ابتسم وشرح لنا الطريق.",
+        "context": "تقال عند السؤال عن الطريق."
+      },
+      {
+        "id": 8,
+        "en": "Today we are taking the bus to the beach.",
+        "ar": "اليوم نحن نأخذ الحافلة إلى الشاطئ.",
+        "context": "تقال عند ذكر خطة رحلة."
+      },
+      {
+        "id": 9,
+        "en": "She smiled and explained how the machine works.",
+        "ar": "هي ابتسمت وشرحت كيف تعمل الآلة.",
+        "context": "تقال عند شرح طريقة عمل."
+      },
+      {
+        "id": 10,
+        "en": "I did my homework. And now I am playing outside.",
+        "ar": "أنا أنجزت واجبي. والآن أنا ألعب في الخارج.",
+        "context": "تقال عند الانتقال من عمل إلى لعب."
+      }
+    ]
+  }
+}

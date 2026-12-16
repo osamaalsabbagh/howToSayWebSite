@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": 7102,
+  "sentence": {
+    "en": "We estimate that the trip will take three hours.",
+    "tr": "Yolculuğun üç saat alacağını tahmin ediyoruz.",
+    "context": "Bir grup adına, yolculuğun süresini kabaca hesaplayarak söylüyorsun.",
+    "sourceWord": "estimate",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "1": "estimayt"
+      },
+      "en-GB": {
+        "1": "estimayt"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We estimate",
+        "tr": "tahmin ediyoruz",
+        "context": "Bir grup adına kabaca bir hesap yaptığını söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Estimate, 'tahmin etmek' demektir: kabaca hesaplamak. İngilizcede yalın biçim, şu anki görüşü söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz; İngilizcede özne söylenir, Türkçede fiilin eki yeter."
+          },
+          {
+            "term": "estimate",
+            "description": "tahmin etmek; kabaca hesaplamak."
+          }
+        ]
+      },
+      {
+        "sentence": "that the trip will take three hours.",
+        "tr": "yolculuğun üç saat alacağını.",
+        "context": "Tahmin ettiğin şeyi, yani yolculuğun süresini söylüyorsun.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "'We estimate that' ardından tahmin edilen şey tam bir cümle gibi gelir. Will take, yolculuk henüz başlamadığı için ileriyi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "that",
+            "description": "Türkçede ayrı karşılığı yok; tahmin edilen şeyi bağlar ('alacağını' ekiyle söylenir)."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir yolculuğu gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "trip",
+            "description": "yolculuk; bir yerden bir yere gitme."
+          },
+          {
+            "term": "will",
+            "description": "-ecek; ileride olacak şeyi gösterir."
+          },
+          {
+            "term": "take",
+            "description": "almak; burada zaman almak, yani sürmek demektir."
+          },
+          {
+            "term": "three",
+            "description": "üç."
+          },
+          {
+            "term": "hours",
+            "description": "saat; Türkçede sayıdan sonra tekil söylenir (üç saat)."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "We estimate that the trip will take three hours.",
+        "tr": "Yolculuğun üç saat alacağını tahmin ediyoruz.",
+        "context": "Bir grup adına, yolculuğun süresini kabaca hesaplayarak söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "She estimated the distance by eye.",
+        "tr": "O, mesafeyi göz kararı tahmin etti.",
+        "context": "Bir kadından söz ediyorsun; hiçbir alet kullanmadan kabaca hesapladı."
+      },
+      {
+        "id": 3,
+        "en": "The software estimates the remaining download time.",
+        "tr": "Yazılım, kalan indirme süresini tahmin ediyor.",
+        "context": "Bir programın kendiliğinden kabaca bir süre hesapladığını anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "We have estimated the amount of paint needed.",
+        "tr": "Gereken boya miktarını tahmin ettik.",
+        "context": "Gerekli boyanın ne kadar olacağını kabaca hesaplamayı bitirdiğinizi bildiriyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The team is estimating the crowd size.",
+        "tr": "Ekip, kalabalığın büyüklüğünü tahmin ediyor.",
+        "context": "Bir ekibin şu anda orada kaç kişi olduğunu kabaca bulmaya çalıştığını anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The next survey will estimate the height of the trees.",
+        "tr": "Bir sonraki saha incelemesi, ağaçların boyunu tahmin edecek.",
+        "context": "Bir arazi çalışmasının ileride neyi kabaca hesaplayacağını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Please estimate the cost before choosing the materials.",
+        "tr": "Lütfen malzemeleri seçmeden önce maliyeti tahmin et.",
+        "context": "Bir arkadaşından malzemeleri seçmeden önce masrafı kabaca hesaplamasını istiyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The researchers estimated the age of the wooden object.",
+        "tr": "Araştırmacılar, ahşap nesnenin yaşını tahmin etti.",
+        "context": "Araştırmacıların bir eşyanın ne kadar eski olduğunu kabaca hesapladığını anlatıyorsun; bu geçmişte oldu."
+      },
+      {
+        "id": 9,
+        "en": "He estimated the weight of the parcel.",
+        "tr": "O, paketin ağırlığını tahmin etti.",
+        "context": "Bir erkekten söz ediyorsun; göndereceği paketin kaç kilo geleceğini kabaca söyledi."
+      },
+      {
+        "id": 10,
+        "en": "The model estimates energy use for each room.",
+        "tr": "Model, her oda için enerji kullanımını tahmin ediyor.",
+        "context": "Bir hesap modelinin odalar için kabaca enerji hesapladığını anlatıyorsun."
+      }
+    ]
+  }
+}

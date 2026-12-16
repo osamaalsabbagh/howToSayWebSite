@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Alright, let us go see it now. If you like it, I can reserve it for you before anyone else asks.",
+    "tr": "Tamam, hadi şimdi gidip görelim. Beğenirseniz, başka biri sormadan önce sizin için ayırtabilirim.",
+    "context": "Bir emlakçı olarak müşteriyi hemen daireye götürüyor ve beğenirse daireyi ona öncelikle ayırmayı teklif ediyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alright, let us go see it now.",
+        "tr": "Tamam, hadi şimdi gidip görelim.",
+        "context": "Müşteriye, ikinizin birlikte hemen daireyi gezmeye gitmesini öneriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "let us, birlikte bir şey yapmayı öneren bir kalıptır; ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alright",
+            "description": "tamam, peki"
+          },
+          {
+            "term": "let",
+            "description": "hadi; let us kalıbının parçası"
+          },
+          {
+            "term": "us",
+            "description": "bizi; let us ile -elim anlamı verir"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "see",
+            "description": "görmek"
+          },
+          {
+            "term": "it",
+            "description": "onu; burada daire"
+          },
+          {
+            "term": "now",
+            "description": "şimdi"
+          }
+        ]
+      },
+      {
+        "sentence": "If you like it, I can reserve it for you before anyone else asks.",
+        "tr": "Beğenirseniz, başka biri sormadan önce sizin için ayırtabilirim.",
+        "context": "Müşteriye, daireyi beğenmesi şartıyla onu başkasından önce ona ayırabileceğini söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu, can ile kurulan bir şart cümlesidir; şart olursa yapılabilecek şeyi anlatır, tek bir zaman olarak ele alınmaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "eğer, -se"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          },
+          {
+            "term": "like",
+            "description": "beğenmek"
+          },
+          {
+            "term": "it",
+            "description": "onu; burada daire"
+          },
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "can",
+            "description": "-ebilir"
+          },
+          {
+            "term": "reserve",
+            "description": "ayırtmak, rezerve etmek"
+          },
+          {
+            "term": "it",
+            "description": "onu; burada daire"
+          },
+          {
+            "term": "for",
+            "description": "için"
+          },
+          {
+            "term": "you",
+            "description": "sen/siz"
+          },
+          {
+            "term": "before",
+            "description": "önce"
+          },
+          {
+            "term": "anyone",
+            "description": "herhangi biri"
+          },
+          {
+            "term": "else",
+            "description": "başka"
+          },
+          {
+            "term": "asks",
+            "description": "sorar"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Alright, let us see the apartment now.",
+        "tr": "Tamam, hadi şimdi daireyi görelim.",
+        "context": "Gezmeye hemen başlamayı öneriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "If you like it, I can reserve it today.",
+        "tr": "Beğenirseniz bugün ayırtabilirim.",
+        "context": "Kabul ederse yer ayırmayı teklif ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Let us go see the kitchen first.",
+        "tr": "Hadi önce gidip mutfağı görelim.",
+        "context": "Gezmeye belli bir bölümle başlamayı öneriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I can reserve the room for you.",
+        "tr": "Odayı sizin için ayırtabilirim.",
+        "context": "Rezervasyonda yardım etmeyi teklif ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "If you like the balcony, we can continue.",
+        "tr": "Balkonu beğenirseniz devam edebiliriz.",
+        "context": "Sonraki adımı müşterinin memnun olmasına bağlıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Let us go upstairs now.",
+        "tr": "Hadi şimdi yukarı çıkalım.",
+        "context": "Gezerken müşteriyi yönlendiriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I can reserve it before another customer calls.",
+        "tr": "Başka bir müşteri aramadan önce ayırtabilirim.",
+        "context": "Rezervasyonda acele etmenin önemini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "If you like it, we can sign the papers.",
+        "tr": "Beğenirseniz evrakları imzalayabiliriz.",
+        "context": "Gezmeden sonraki adımı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Alright, let us check the bedroom.",
+        "tr": "Tamam, hadi yatak odasına bakalım.",
+        "context": "Dairenin başka bir bölümüne geçiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I can show it before anyone else arrives.",
+        "tr": "Başka biri gelmeden önce gösterebilirim.",
+        "context": "Müşteriye gezmede öncelik veriyorsun."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1088,
+  "sentence": {
+    "en": "What is your day like?",
+    "tr": "Günün nasıl geçer?",
+    "context": "Birine, gününün neye benzediğini ve gün içinde neler yaptığını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your day like",
+        "tr": "Günün nasıl geçer",
+        "context": "Birine sıradan bir gününün nasıl geçtiğini, gün içinde neler yaptığını sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "What … like? bir şeyin nasıl olduğunu sorar; Türkçedeki nasıl gibi düşün. Burada like 'sevmek' değil, 'gibi' anlamındadır."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; like ile birlikte 'nasıl' diye sorar."
+          },
+          {
+            "term": "is",
+            "description": "-dir; soruyu güne bağlar, Türkçede söylenmez."
+          },
+          {
+            "term": "your",
+            "description": "senin; günün karşındaki kişiye ait olduğunu gösterir."
+          },
+          {
+            "term": "day",
+            "description": "gün."
+          },
+          {
+            "term": "like",
+            "description": "gibi; burada 'sevmek' değil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your morning like?",
+        "tr": "Sabahın nasıl geçer?",
+        "context": "Bir arkadaşına sabah alışkanlıklarını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "What is your workday like?",
+        "tr": "İş günün nasıl geçer?",
+        "context": "Bir arkadaşına işteki sıradan bir gününü soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My day is busy.",
+        "tr": "Günüm yoğun.",
+        "context": "Biri sana gününü sordu."
+      },
+      {
+        "id": 4,
+        "en": "My day is quiet.",
+        "tr": "Günüm sakin.",
+        "context": "Biri sana gününü sordu; pek işin yok."
+      },
+      {
+        "id": 5,
+        "en": "What is school like?",
+        "tr": "Okul nasıl?",
+        "context": "Bir öğrenciye okulun nasıl bir yer olduğunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "What is your schedule like?",
+        "tr": "Programın nasıl?",
+        "context": "Bir arkadaşına ne kadar meşgul olduğunu soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What is a normal day at your new job like?",
+        "tr": "Yeni işinde sıradan bir gün nasıl geçer?",
+        "context": "İş değiştiren bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "What is your weekend like?",
+        "tr": "Hafta sonun nasıl geçer?",
+        "context": "Bir arkadaşına hafta sonu alışkanlıklarını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "My day starts early.",
+        "tr": "Günüm erken başlar.",
+        "context": "Her günkü alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "My day has many meetings.",
+        "tr": "Günümde çok toplantı var.",
+        "context": "İş gününü anlatıyorsun."
+      }
+    ]
+  }
+}

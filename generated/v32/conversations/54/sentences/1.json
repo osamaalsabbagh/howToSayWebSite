@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Do you remember when we were in middle school and used to rent DVDs from that video store for one dollar?",
+    "ar": "هل تتذكر عندما كنا في الإعدادية وكنا نستأجر أقراص DVD من محل الأفلام ذاك بدولار واحد؟",
+    "context": "يتحدث عن محل معيّن معروف للطرفين من ذكريات الماضي، وليس عن محل أفلام بشكل عام أو مكان مرئي حاليًا."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you remember",
+        "ar": "هل تتذكر؟",
+        "context": "يفتح حديثًا عن ذكرى قديمة.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "تستخدم Do you remember للسؤال عن ذاكرة حالية."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "أداة سؤال"
+          },
+          {
+            "term": "you",
+            "description": "ضمير المخاطب"
+          },
+          {
+            "term": "remember",
+            "description": "تتذكر"
+          }
+        ]
+      },
+      {
+        "sentence": "when we were in middle school",
+        "ar": "عندما كنا في المدرسة الإعدادية.",
+        "context": "يحدد زمن الذكرى.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تستخدم were لوصف مرحلة ماضية."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "عندما"
+          },
+          {
+            "term": "we",
+            "description": "نحن"
+          },
+          {
+            "term": "were",
+            "description": "كنا في الماضي"
+          },
+          {
+            "term": "in",
+            "description": "في"
+          },
+          {
+            "term": "middle",
+            "description": "إعدادية أو وسط"
+          },
+          {
+            "term": "school",
+            "description": "مدرسة"
+          }
+        ]
+      },
+      {
+        "sentence": "and used to rent DVDs from that video store for one dollar?",
+        "ar": "وكنا نستأجر أقراص فيديو من ذلك المحل بدولار واحد؟",
+        "context": "يصف عادة قديمة لم تعد قائمة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "used to تصف عادة في الماضي انتهت الآن."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "و"
+          },
+          {
+            "term": "used",
+            "description": "اعتاد"
+          },
+          {
+            "term": "to",
+            "description": "إلى أو لربط الفعل"
+          },
+          {
+            "term": "rent",
+            "description": "نستأجر"
+          },
+          {
+            "term": "DVDs",
+            "description": "أقراص فيديو"
+          },
+          {
+            "term": "from",
+            "description": "من"
+          },
+          {
+            "term": "that",
+            "description": "ذلك"
+          },
+          {
+            "term": "video",
+            "description": "فيديو"
+          },
+          {
+            "term": "store",
+            "description": "محل"
+          },
+          {
+            "term": "for",
+            "description": "مقابل أو لأجل"
+          },
+          {
+            "term": "one",
+            "description": "واحد"
+          },
+          {
+            "term": "dollar",
+            "description": "دولار"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you remember when we were in high school and used to rent games from that store for one dollar?",
+        "ar": "هل تتذكر عندما كنا في الثانوية وكنا نستأجر ألعابًا من ذلك المحل بدولار واحد؟",
+        "context": "تقال لاسترجاع ذكرى قديمة."
+      },
+      {
+        "id": 2,
+        "en": "Do you remember when we were children and used to play in the rain?",
+        "ar": "هل تتذكر عندما كنا أطفالًا وكنا نلعب تحت المطر؟",
+        "context": "تتحدث مع أخيك عن أيام طفولتكما."
+      },
+      {
+        "id": 3,
+        "en": "Do you remember when we lived in that small apartment?",
+        "ar": "هل تتذكرين عندما كنا نعيش في تلك الشقة الصغيرة؟",
+        "context": "زوج يذكّر زوجته بأول بيت سكنا فيه بعد الزواج."
+      },
+      {
+        "id": 4,
+        "en": "Do you remember when Grandpa used to tell us stories every night?",
+        "ar": "هل تتذكرين عندما كان جدنا يحكي لنا القصص كل ليلة؟",
+        "context": "تتحدث مع أختك عن ذكرى من طفولتكما مع جدكما."
+      },
+      {
+        "id": 5,
+        "en": "Do you remember when we used to walk to school together?",
+        "ar": "هل تتذكر عندما كنا نمشي إلى المدرسة معًا؟",
+        "context": "تلتقي بصديق قديم من أيام المدرسة بعد سنوات طويلة."
+      },
+      {
+        "id": 6,
+        "en": "Do you remember when we were in college and used to study all night?",
+        "ar": "هل تتذكر عندما كنا في الجامعة وكنا ندرس طوال الليل؟",
+        "context": "زميلان قديمان يتذكران أيام الامتحانات في الجامعة."
+      },
+      {
+        "id": 7,
+        "en": "Do you remember when this town had only one bakery?",
+        "ar": "هل تتذكر عندما كان في هذه البلدة مخبز واحد فقط؟",
+        "context": "رجل كبير في السن يتحدث مع جاره عن البلدة قبل سنوات طويلة."
+      },
+      {
+        "id": 8,
+        "en": "Do you remember when you used to hate vegetables?",
+        "ar": "هل تتذكر عندما كنت تكره الخضار؟",
+        "context": "أم تمازح ابنها الكبير وهو يأكل السلطة بسعادة."
+      },
+      {
+        "id": 9,
+        "en": "Do you remember when we used to fish at the lake every summer?",
+        "ar": "هل تتذكر عندما كنا نصطاد السمك في البحيرة كل صيف؟",
+        "context": "أب يتحدث مع ابنه الشاب عن عطلات الصيف القديمة."
+      },
+      {
+        "id": 10,
+        "en": "Do you remember when we missed the last bus and walked home?",
+        "ar": "هل تتذكر عندما فاتتنا الحافلة الأخيرة ومشينا إلى البيت؟",
+        "context": "صديقان يضحكان على ذكرى ليلة واحدة قديمة."
+      }
+    ]
+  }
+}

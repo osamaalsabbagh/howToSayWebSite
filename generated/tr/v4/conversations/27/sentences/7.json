@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "Not exactly. My father asked for a discount on his bill since he bought two bikes.",
+    "tr": "Tam olarak değil. Babam iki bisiklet aldığı için faturasında indirim istedi.",
+    "context": "Arkadaşının tahminini düzeltiyorsun: baban pazarlık etti, bu yüzden toplam daha düşüktü."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Not exactly.",
+        "tr": "Tam olarak değil.",
+        "context": "Az önceki bir tahmini tamamen reddetmeden düzeltiyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu kısa cevap ayrı bir fiil içermez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Not",
+            "description": "değil, olumsuzluk"
+          },
+          {
+            "term": "exactly",
+            "description": "tam olarak, kesin"
+          }
+        ]
+      },
+      {
+        "sentence": "My father asked for a discount on his bill",
+        "tr": "Babam faturasında indirim istedi",
+        "context": "Babanın fiyatı düşürmek için ne yaptığını anlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "asked alışveriş sırasında tamamlanmış geçmiş bir eylemi gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim"
+          },
+          {
+            "term": "father",
+            "description": "baba"
+          },
+          {
+            "term": "asked",
+            "description": "istedi, talep etti"
+          },
+          {
+            "term": "for",
+            "description": "asked ile bir şeyi istemeyi anlatır"
+          },
+          {
+            "term": "a",
+            "description": "bir"
+          },
+          {
+            "term": "discount",
+            "description": "indirim"
+          },
+          {
+            "term": "on",
+            "description": "üzerinde, -de"
+          },
+          {
+            "term": "his",
+            "description": "onun"
+          },
+          {
+            "term": "bill",
+            "description": "fatura"
+          }
+        ]
+      },
+      {
+        "sentence": "since he bought two bikes.",
+        "tr": "çünkü iki bisiklet aldı.",
+        "context": "Babanın indirim isteme sebebini söylüyorsun: birden fazla bisiklet aldı.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "bought geçmişte tamamlanmış bir alışverişi gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "since",
+            "description": "çünkü, -diği için"
+          },
+          {
+            "term": "he",
+            "description": "o, yani baba"
+          },
+          {
+            "term": "bought",
+            "description": "satın aldı"
+          },
+          {
+            "term": "two",
+            "description": "iki"
+          },
+          {
+            "term": "bikes",
+            "description": "bisikletler"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Not exactly. We got a discount.",
+        "tr": "Tam olarak değil. İndirim aldık.",
+        "context": "Arkadaşının tahmin ettiği tutarı düzeltiyorsun."
+      },
+      {
+        "id": 2,
+        "en": "My father asked for a lower price.",
+        "tr": "Babam daha düşük bir fiyat istedi.",
+        "context": "Babanın pazarlığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She asked for a discount on her bill.",
+        "tr": "Faturasında indirim istedi.",
+        "context": "Bir kadının faturasını düşürttüğünü anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "He bought two bikes yesterday.",
+        "tr": "Dün iki bisiklet aldı.",
+        "context": "Bir erkeğin kaç tane aldığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "We got a discount since we bought two bags.",
+        "tr": "İki çanta aldığımız için indirim aldık.",
+        "context": "İndirimin sebebini açıklıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Not exactly. The final price was lower.",
+        "tr": "Tam olarak değil. Son fiyat daha düşüktü.",
+        "context": "Tahminle gerçek arasında fark var."
+      },
+      {
+        "id": 7,
+        "en": "My mother asked for a discount.",
+        "tr": "Annem indirim istedi.",
+        "context": "Alışverişteki pazarlığı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He asked for help since the bike was heavy.",
+        "tr": "Bisiklet ağır olduğu için yardım istedi.",
+        "context": "Bir erkeğin yardım isteme sebebini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The seller gave us a discount on the bill.",
+        "tr": "Satıcı bize faturada indirim yaptı.",
+        "context": "Pazarlığın başarılı olduğunu anlatıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We bought two bikes and paid less.",
+        "tr": "İki bisiklet aldık ve daha az ödedik.",
+        "context": "İndirimin sonucunu özetliyorsun."
+      }
+    ]
+  }
+}

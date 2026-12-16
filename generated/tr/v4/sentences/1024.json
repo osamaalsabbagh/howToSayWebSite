@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 1024,
+  "sentence": {
+    "en": "I think it is going to rain.",
+    "tr": "Bence yağmur yağacak.",
+    "context": "Kararan bulutlara bakıp yağmurun yağmak üzere olduğunu tahmin et."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "tr": "Bence",
+        "context": "Bir tahmini kendi görüşün olarak söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "think burada şu anki bir düşünceyi anlatır. İngilizcede I gibi özne söylenmek zorundadır; Türkçede ise çoğu zaman düşer."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "think",
+            "description": "düşünmek, sanmak; I think birlikte bence anlamına yakındır."
+          }
+        ]
+      },
+      {
+        "sentence": "it is going to rain",
+        "tr": "yağmur yağacak",
+        "context": "Kararan bulutlar gibi işaretlere bakarak yağmuru tahmin eder.",
+        "grammar": {
+          "tense": "Gelecek zaman",
+          "tenseEn": "Future Simple",
+          "reason": "is going to, şu an görülen işaretlere dayanan bir tahmini anlatır. Hava için İngilizcede özne olarak it kullanılır; Türkçede bunun karşılığı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "hava için kullanılan özne; Türkçede söylenmez."
+          },
+          {
+            "term": "is",
+            "description": "going to kalıbının parçası; it ile kullanılır."
+          },
+          {
+            "term": "going",
+            "description": "going to kalıbının parçası; olacak bir şeyi gösterir."
+          },
+          {
+            "term": "to",
+            "description": "going to kalıbının parçası; fiilden önce gelir."
+          },
+          {
+            "term": "rain",
+            "description": "yağmur yağmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it is going to snow.",
+        "tr": "Bence kar yağacak.",
+        "context": "Soğuk ve kapalı havaya bakıp tahmin yürütüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I think it will rain before we reach the campsite.",
+        "tr": "Bence kamp alanına varmadan yağmur yağacak.",
+        "context": "Kamp alanına giderken yağmurun yolda başlayacağını tahmin ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "It is going to rain soon.",
+        "tr": "Birazdan yağmur yağacak.",
+        "context": "Gökyüzünde yağmur bulutları görüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "I think the weather will change.",
+        "tr": "Bence hava değişecek.",
+        "context": "Havada bir değişiklik bekliyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I think it is going to be cold.",
+        "tr": "Bence hava soğuk olacak.",
+        "context": "Dışarı çıkmadan önce havayla ilgili tahminini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "It looks like rain.",
+        "tr": "Yağmur yağacak gibi görünüyor.",
+        "context": "Gökyüzünde yağmur işaretleri görüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I think we need an umbrella.",
+        "tr": "Bence şemsiyeye ihtiyacımız var.",
+        "context": "Yağmurlu havada dışarı çıkmadan önce yanındakilere söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The sky is dark.",
+        "tr": "Gökyüzü karanlık.",
+        "context": "Gökyüzüne bakıyorsun ve yağmurun işaretini görüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I think it is going to be sunny.",
+        "tr": "Bence hava güneşli olacak.",
+        "context": "Güzel bir hava bekliyorsun."
+      },
+      {
+        "id": 10,
+        "en": "I think the storm is coming.",
+        "tr": "Bence fırtına geliyor.",
+        "context": "Havadaki değişikliklere bakıp tahmin yürütüyorsun."
+      }
+    ]
+  }
+}

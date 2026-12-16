@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 1322,
+  "sentence": {
+    "en": "The food tasted bad, so I did not finish it.",
+    "tr": "Yemeğin tadı kötüydü, bu yüzden bitirmedim.",
+    "context": "Yediğin bir yemekten şikâyet et.",
+    "sourceWord": "bad",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The food tasted bad",
+        "tr": "Yemeğin tadı kötüydü",
+        "context": "Yediğin yemeğin tadını beğenmediğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "tasted, taste fiilinin geçmiş hâlidir. İngilizcede yemek özne olur: The food tasted bad, yani 'yemek kötü tat verdi'."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir şeyi gösterir; yenen yemek. Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "food",
+            "description": "yemek."
+          },
+          {
+            "term": "tasted",
+            "description": "tadı … idi; taste fiilinin geçmiş hâli."
+          },
+          {
+            "term": "bad",
+            "description": "kötü."
+          }
+        ]
+      },
+      {
+        "sentence": "so I did not finish it.",
+        "tr": "bu yüzden bitirmedim",
+        "context": "Kötü tadın sonucunu, yani yemeği bitirmediğini söylemek için kullanılır.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "so 'bu yüzden' demektir ve sonucu bağlar. Olumsuzluk did not ile yapılır, fiil (finish) yalın kalır; it yemeğin yerini tutar."
+        },
+        "wordMeanings": [
+          {
+            "term": "so",
+            "description": "bu yüzden, o yüzden; sonucu bildirir."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "did",
+            "description": "geçmişte olumsuzluk için kullanılan yardımcı kelime; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil, -me; cümleyi olumsuz yapar."
+          },
+          {
+            "term": "finish",
+            "description": "bitirmek."
+          },
+          {
+            "term": "it",
+            "description": "onu; burada yemek. Türkçede çoğu zaman söylenmez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The soup tasted bad, so I did not eat it.",
+        "tr": "Çorbanın tadı kötüydü, bu yüzden içmedim.",
+        "context": "Beğenmediğin bir çorbadan söz ediyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The coffee was cold, so I did not finish it.",
+        "tr": "Kahve soğuktu, bu yüzden bitirmedim.",
+        "context": "İçtiğin kahveden şikâyet ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The meal tasted good, so I finished it.",
+        "tr": "Yemeğin tadı güzeldi, bu yüzden bitirdim.",
+        "context": "Beğendiğin bir yemekten söz ediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "The bread was old, so I did not buy it.",
+        "tr": "Ekmek bayattı, bu yüzden almadım.",
+        "context": "Satın almadığın bir ekmekten söz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The juice tasted strange.",
+        "tr": "Meyve suyunun tadı tuhaftı.",
+        "context": "İçtiğin meyve suyundan söz ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I did not finish my dinner.",
+        "tr": "Akşam yemeğimi bitirmedim.",
+        "context": "Akşam yemeğinde tabağında yemek kaldı."
+      },
+      {
+        "id": 7,
+        "en": "The food was too spicy, so she stopped eating.",
+        "tr": "Yemek fazla acıydı, bu yüzden yemeyi bıraktı.",
+        "context": "Bir kadından söz ediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The cake tasted sweet.",
+        "tr": "Pastanın tadı tatlıydı.",
+        "context": "Yediğin pastayı anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "He did not finish the drink.",
+        "tr": "İçeceği bitirmedi.",
+        "context": "Bir erkekten söz ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The food smelled bad, so we left it.",
+        "tr": "Yemek kötü kokuyordu, bu yüzden bıraktık.",
+        "context": "Kokusunu beğenmediğiniz bir yemekten söz ediyorsun."
+      }
+    ]
+  }
+}

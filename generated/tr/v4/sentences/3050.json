@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "id": 3050,
+  "sentence": {
+    "en": "She washed the car yesterday.",
+    "tr": "Arabayı dün yıkadı.",
+    "context": "Bir kadının dün ne yaptığını anlat.",
+    "sourceWord": "wash",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "She washed the car yesterday.",
+        "tr": "Arabayı dün yıkadı.",
+        "context": "Bir kadının dün arabayı suyla temizlediğini anlatırken söylenir.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "washed, yıkamanın geçmişte olup bittiğini gösterir; wash fiiline -ed eklenir. İngilizcede fiil nesneden önce gelir: washed the car."
+        },
+        "wordMeanings": [
+          {
+            "term": "She",
+            "description": "o; bir kadın ya da kız için. Türkçede o herkes için kullanılır."
+          },
+          {
+            "term": "washed",
+            "description": "yıkadı; wash fiilinin geçmiş hali."
+          },
+          {
+            "term": "the",
+            "description": "belli arabayı gösterir; Türkçede -yı ekiyle anlaşılır (arabayı)."
+          },
+          {
+            "term": "car",
+            "description": "araba."
+          },
+          {
+            "term": "yesterday",
+            "description": "dün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "She washed the car yesterday.",
+        "tr": "Arabayı dün yıkadı.",
+        "context": "Bir kadının dün ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "He washed the car yesterday.",
+        "tr": "Dün arabayı yıkadı.",
+        "context": "Bir erkeğin dün ne yaptığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "She washed the bike yesterday.",
+        "tr": "Dün bisikleti yıkadı.",
+        "context": "Bir kadının dün neyi yıkadığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She did not wash the car yesterday.",
+        "tr": "Dün arabayı yıkamadı.",
+        "context": "Bir kadının dün ne yapmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did she wash the car yesterday?",
+        "tr": "Dün arabayı yıkadı mı?",
+        "context": "Bir kadının dün ne yaptığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She washes the car every week.",
+        "tr": "Her hafta arabayı yıkar.",
+        "context": "Bir kadının alışkanlığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "She will wash the car tomorrow.",
+        "tr": "Yarın arabayı yıkayacak.",
+        "context": "Bir kadının ertesi günkü planını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She washed the car yesterday in the driveway.",
+        "tr": "Dün arabayı garaj yolunda yıkadı.",
+        "context": "Bir kadının arabayı nerede yıkadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "She washed the car yesterday because it was dirty.",
+        "tr": "Kirli olduğu için dün arabayı yıkadı.",
+        "context": "Bir kadının arabayı neden yıkadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "After she washed the car yesterday, it looked new.",
+        "tr": "Dün arabayı yıkadıktan sonra araba yeni gibi göründü.",
+        "context": "Bir kadının araba yıkamasının sonucunu anlatıyorsun."
+      }
+    ]
+  }
+}

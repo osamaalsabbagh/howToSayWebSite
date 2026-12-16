@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "Just me. I work across the street, so it is convenient.",
+    "tr": "Sadece ben. Karşı tarafta çalışıyorum, o yüzden uygun.",
+    "context": "Görevliye yalnız geleceğini ve iş yerinin yakınlığı sayesinde buranın sana elverişli olduğunu söylüyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Just me.",
+        "tr": "Sadece ben.",
+        "context": "Yanında başka kimsenin olmayacağını kısaca söylüyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu, kişinin yalnız olduğunu söyleyen kısa bir ifadedir; zamanı olan bir cümle değildir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Just",
+            "description": "sadece, yalnızca"
+          },
+          {
+            "term": "me",
+            "description": "ben, beni"
+          }
+        ]
+      },
+      {
+        "sentence": "I work across the street, so it is convenient.",
+        "tr": "Caddenin karşısında çalışıyorum, o yüzden uygun.",
+        "context": "İş yerinin bu binanın tam karşısında olduğunu, bu yüzden buraya gelmenin kolay olduğunu anlatıyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İş yeri ve buranın uygunluğu bugün geçerli bir gerçek olduğu için geniş zaman kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben"
+          },
+          {
+            "term": "work",
+            "description": "çalışmak"
+          },
+          {
+            "term": "across",
+            "description": "karşısında"
+          },
+          {
+            "term": "the",
+            "description": "belli olan caddeyi gösterir"
+          },
+          {
+            "term": "street",
+            "description": "cadde, sokak"
+          },
+          {
+            "term": "so",
+            "description": "o yüzden, bu yüzden"
+          },
+          {
+            "term": "it",
+            "description": "o; burada durumun kendisi"
+          },
+          {
+            "term": "is",
+            "description": "-dir, olmak"
+          },
+          {
+            "term": "convenient",
+            "description": "uygun, elverişli"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Just me. I live nearby, so it is easy.",
+        "tr": "Sadece ben. Yakınlarda oturuyorum, o yüzden kolay.",
+        "context": "Gelmenin neden kolay olduğunu açıklıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I work across the street.",
+        "tr": "Caddenin karşısında çalışıyorum.",
+        "context": "İş yerinin ne kadar yakın olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "It is convenient because I live close by.",
+        "tr": "Uygun, çünkü yakında oturuyorum.",
+        "context": "Buranın sana neden elverişli olduğunu açıklıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Just me. My friend cannot come today.",
+        "tr": "Sadece ben. Arkadaşım bugün gelemiyor.",
+        "context": "Başka biriyle gelmeyeceğini açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I study across the street, so this class is convenient.",
+        "tr": "Caddenin karşısında okuyorum, o yüzden bu ders uygun.",
+        "context": "Okulunun yakınlığını derse gelmenin kolaylığına bağlıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The gym is close, so it is convenient.",
+        "tr": "Spor salonu yakın, o yüzden uygun.",
+        "context": "Yerin avantajını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I work nearby, so I can come after work.",
+        "tr": "Yakınlarda çalışıyorum, o yüzden işten sonra gelebilirim.",
+        "context": "Mesaiden sonra gelebileceğini açıklıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Just me today.",
+        "tr": "Bugün sadece ben.",
+        "context": "Kaç kişi geleceği sorulunca kısaca cevap veriyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I live across the street from the school.",
+        "tr": "Okulun karşısında oturuyorum.",
+        "context": "Evinin yerini bilinen bir yere göre söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "It is convenient for my schedule.",
+        "tr": "Programıma uygun.",
+        "context": "Saatin sana uyduğunu söylüyorsun."
+      }
+    ]
+  }
+}

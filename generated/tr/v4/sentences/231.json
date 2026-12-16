@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 231,
+  "sentence": {
+    "en": "How much does this cost?",
+    "tr": "Bu ne kadar tutuyor?",
+    "context": "Elindeki bir şeyin fiyatını sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much does this cost?",
+        "tr": "Bu ne kadar tutuyor?",
+        "context": "Elindeki ya da gösterdiğin bir şeyin fiyatını sormak için söylenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Bir şeyin genel fiyatını sorar. this tek bir şey olduğu için soruyu does kurar; cost ise ek almaz."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "ne kadar sorusunun ilk parçası."
+          },
+          {
+            "term": "much",
+            "description": "çok; how much 'ne kadar' demektir ve fiyat sorar."
+          },
+          {
+            "term": "does",
+            "description": "soru yardımcı kelimesi; this gibi tek bir şeyle kullanılır, Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "this",
+            "description": "bu; yakındaki ya da elindeki şey."
+          },
+          {
+            "term": "cost",
+            "description": "tutmak, fiyatı olmak; does'tan sonra ek almaz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much does this cost?",
+        "tr": "Bu ne kadar tutuyor?",
+        "context": "Mağazada elindeki bir ürünün fiyatını soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "How much does that cost?",
+        "tr": "O ne kadar tutuyor?",
+        "context": "Uzakta duran, gösterdiğin bir şeyin fiyatını soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "How much does this shirt cost?",
+        "tr": "Bu gömlek ne kadar tutuyor?",
+        "context": "Giyim mağazasında elindeki gömleğin fiyatını soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "How much does this ticket cost?",
+        "tr": "Bu bilet ne kadar tutuyor?",
+        "context": "Gişede bir biletin fiyatını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "How much does this meal cost?",
+        "tr": "Bu yemek ne kadar tutuyor?",
+        "context": "Lokantada menüdeki bir yemeğin fiyatını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "How much does this bag cost?",
+        "tr": "Bu çanta ne kadar tutuyor?",
+        "context": "Bir mağazada elindeki çantanın fiyatını soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "This costs 20 dollars.",
+        "tr": "Bu 20 dolar tutuyor.",
+        "context": "Satıcısın; müşterinin elindeki ürünün fiyatını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Does this cost extra?",
+        "tr": "Bu ayrıca ücretli mi?",
+        "context": "Bir hizmetin fiyata dahil olup olmadığını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How much does this cost with tax?",
+        "tr": "Bu, vergi dahil ne kadar tutuyor?",
+        "context": "Kasada ödeyeceğin son fiyatı öğrenmek istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "How much does this cost after the discount?",
+        "tr": "Bu indirimden sonra ne kadar tutuyor?",
+        "context": "Mağazada indirim var; ürünün yeni fiyatını soruyorsun."
+      }
+    ]
+  }
+}

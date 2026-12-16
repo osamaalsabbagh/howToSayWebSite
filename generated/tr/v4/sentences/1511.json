@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": 1511,
+  "sentence": {
+    "en": "What would you like to drink? We have tea, coffee, and juice.",
+    "tr": "Ne içmek istersiniz? Çay, kahve ve meyve suyumuz var.",
+    "context": "Misafirine kibarca içecek ikram et ve seçenekleri say.",
+    "sourceWord": "drink",
+    "sourcePos": "v."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What would you like to drink?",
+        "tr": "Ne içmek istersiniz?",
+        "context": "Bir misafire kibarca ne içmek istediğini sorar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would you like kibar bir istek sorusudur; burada geçmiş anlamı yoktur. İngilizcede soru kelimesi What en başa gelir, ardından would ve kişi (you) gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne; bir seçimi sorar."
+          },
+          {
+            "term": "would",
+            "description": "soruyu kibar yapar; burada geçmiş anlamı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "siz ya da sen; konuşulan kişi. İngilizcede söylenmek zorundadır."
+          },
+          {
+            "term": "like",
+            "description": "istemek; would ile birlikte kibar bir istek anlatır."
+          },
+          {
+            "term": "to",
+            "description": "like'tan sonra gelen fiili bağlar; Türkçedeki -mek eki gibi düşünebilirsin."
+          },
+          {
+            "term": "drink",
+            "description": "içmek."
+          }
+        ]
+      },
+      {
+        "sentence": "We have tea, coffee, and juice.",
+        "tr": "Çay, kahve ve meyve suyumuz var.",
+        "context": "Sunulabilecek içecekleri sayar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Elde olanı söylemek için have kullanılır: We have, bizde var demektir. Türkçede var ile kurulur ama İngilizcede kişi (We) ve have gerekir; sayılan şeylerin sonuncusundan önce and gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "biz."
+          },
+          {
+            "term": "have",
+            "description": "var; sahip olmak."
+          },
+          {
+            "term": "tea",
+            "description": "çay."
+          },
+          {
+            "term": "coffee",
+            "description": "kahve."
+          },
+          {
+            "term": "and",
+            "description": "ve; listedeki son şeyi bağlar."
+          },
+          {
+            "term": "juice",
+            "description": "meyve suyu."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What would you like to eat? We have soup and salad.",
+        "tr": "Ne yemek istersiniz? Çorba ve salatamız var.",
+        "context": "Misafirine kibarca yemek seçeneklerini sunuyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Would you like a hot drink while we wait for the others?",
+        "tr": "Diğerlerini beklerken sıcak bir içecek ister misiniz?",
+        "context": "Misafirine kibarca bir ikramda bulunuyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "We have water and orange juice.",
+        "tr": "Su ve portakal suyumuz var.",
+        "context": "Hangi içeceklerin olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What do you want to drink?",
+        "tr": "Ne içmek istiyorsun?",
+        "context": "Bir arkadaşına daha rahat bir dille soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I would like a cup of tea.",
+        "tr": "Bir fincan çay isterim.",
+        "context": "Sana sunulan içeceklerden birini seçiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "She would like coffee, please.",
+        "tr": "O kahve ister, lütfen.",
+        "context": "Bir kadından söz ediyorsun; onun adına sipariş veriyorsun."
+      },
+      {
+        "id": 7,
+        "en": "We have cold drinks today.",
+        "tr": "Bugün soğuk içeceklerimiz var.",
+        "context": "Sunabileceğin içecekleri söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "We have apple juice if you would rather have a cold drink.",
+        "tr": "Soğuk bir içecek tercih ederseniz elma suyumuz var.",
+        "context": "Misafirine kibarca başka bir seçenek sunuyorsun; siz diye hitap ediyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please choose a drink.",
+        "tr": "Lütfen bir içecek seç.",
+        "context": "Bir arkadaşına içecekleri gösterip karar vermesini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "We have tea, but we do not have coffee.",
+        "tr": "Çayımız var ama kahvemiz yok.",
+        "context": "Hangi içeceklerin olup hangilerinin olmadığını söylüyorsun."
+      }
+    ]
+  }
+}

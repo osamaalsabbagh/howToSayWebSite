@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 87,
+  "sentence": {
+    "en": "This is nonsense and you know it.",
+    "tr": "Bu bir saçmalık ve sen de bunu biliyorsun.",
+    "context": "Bir iddiayı saçma bularak reddet; karşındakinin de bunun farkında olduğunu söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This is nonsense",
+        "tr": "Bu bir saçmalık",
+        "context": "Bir sözü ya da iddiayı saçma bulduğunu açıkça söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, bir şeyin şu anki durumunu anlatır ve This'i nonsense'e bağlar; Türkçede ek yeter ama İngilizcede is atlanmaz. nonsense sayılmayan bir kelimedir, önüne a gelmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; konuşulan söz ya da fikir."
+          },
+          {
+            "term": "is",
+            "description": "-dir; This'i nonsense'e bağlar."
+          },
+          {
+            "term": "nonsense",
+            "description": "saçmalık, anlamsız söz; önüne a gelmez."
+          }
+        ]
+      },
+      {
+        "sentence": "and you know it",
+        "tr": "ve sen de bunu biliyorsun",
+        "context": "Karşındakinin de gerçeği bildiğini vurgulamak için eklenir.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "know, bir şeyin bilindiği durumu anlatır; Türkçede 'biliyorsun' dense de İngilizcede knowing değil know kullanılır. İngilizcede fiil (know) nesneden (it) önce gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "ve; iki bölümü birbirine bağlar."
+          },
+          {
+            "term": "you",
+            "description": "sen; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "know",
+            "description": "bilmek; burada 'biliyorsun'."
+          },
+          {
+            "term": "it",
+            "description": "bunu; az önce saçma denen söz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This is wrong, and you know it.",
+        "tr": "Bu yanlış ve sen de bunu biliyorsun.",
+        "context": "Bir arkadaşını açık bir gerçekle yüzleştiriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That is not true, and you know it.",
+        "tr": "O doğru değil ve sen de bunu biliyorsun.",
+        "context": "Arkadaşının az önce söylediği sözü reddediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This idea is nonsense.",
+        "tr": "Bu fikir saçmalık.",
+        "context": "Mantıksız bir öneriyi reddediyorsun."
+      },
+      {
+        "id": 4,
+        "en": "You know this is unfair.",
+        "tr": "Bunun haksızlık olduğunu biliyorsun.",
+        "context": "Bir arkadaşının adaletsiz davranışına itiraz ediyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This answer makes no sense.",
+        "tr": "Bu cevabın hiçbir anlamı yok.",
+        "context": "Mantıksız bir cevabı kabul etmiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "He knows the plan is bad.",
+        "tr": "Planın kötü olduğunu biliyor.",
+        "context": "Bir erkekten söz ediyorsun; plandaki sorunun farkında."
+      },
+      {
+        "id": 7,
+        "en": "This excuse is nonsense.",
+        "tr": "Bu bahane saçmalık.",
+        "context": "İkna edici olmayan bir mazereti reddediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "You know it is not possible.",
+        "tr": "Bunun mümkün olmadığını biliyorsun.",
+        "context": "Bir arkadaşın olmayacak bir şey istiyor."
+      },
+      {
+        "id": 9,
+        "en": "This story is not believable.",
+        "tr": "Bu hikâye inandırıcı değil.",
+        "context": "Anlatılan bir olaydan şüpheleniyorsun."
+      },
+      {
+        "id": 10,
+        "en": "They know the price is too high.",
+        "tr": "Fiyatın çok yüksek olduğunu biliyorlar.",
+        "context": "Bir grup insan fiyattaki sorunun farkında."
+      }
+    ]
+  }
+}

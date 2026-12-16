@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "id": 6498,
+  "sentence": {
+    "en": "I read the book in translation.",
+    "tr": "Kitabı çevirisinden okudum.",
+    "context": "Bir kitabı nasıl okuduğunu anlatıyorsun: yazıldığı dilde değil.",
+    "sourceWord": "translation",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read the book in translation.",
+        "tr": "Kitabı çevirisinden okudum.",
+        "context": "Bir kitabı nasıl okuduğunu anlatıyorsun: yazıldığı dilde değil.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "Read geçmişte de aynı yazılır ama 'red' gibi okunur. In translation, 'çeviriden' demektir: kitap yazıldığı dilde değil, çevrilmiş hâliyle okundu."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; İngilizcede özne her zaman söylenir."
+          },
+          {
+            "term": "read",
+            "description": "okudum; geçmişte de aynı yazılır, ama 'red' gibi okunur."
+          },
+          {
+            "term": "the",
+            "description": "Belirli bir kitabı gösterir; Türkçede ayrı söylenmez."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          },
+          {
+            "term": "in",
+            "description": "içinde; in translation, 'çeviriden, çevrilmiş hâliyle' demektir."
+          },
+          {
+            "term": "translation",
+            "description": "çeviri; bir metnin başka dilde yazılmış hâli."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read the book in translation.",
+        "tr": "Kitabı çevirisinden okudum.",
+        "context": "Bir kitabı nasıl okuduğunu anlatıyorsun: yazıldığı dilde değil."
+      },
+      {
+        "id": 2,
+        "en": "We need an official translation of your certificate by Friday.",
+        "tr": "Sertifikanızın resmi bir çevirisine cuma gününe kadar ihtiyacımız var.",
+        "context": "Bir kurumda görevlisin; başvuran birine söylüyorsun ve siz diye hitap ediyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The translation keeps the humor of the original.",
+        "tr": "Çeviri, orijinalin mizahını koruyor.",
+        "context": "Bir çevirinin esprileri kaybetmediğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She compared two translations of the poem.",
+        "tr": "O, şiirin iki çevirisini karşılaştırdı.",
+        "context": "Bir kadından söz ediyorsun; bir şiirin iki çevirisini geçmişte inceledi."
+      },
+      {
+        "id": 5,
+        "en": "We have corrected an error in the translation.",
+        "tr": "Çevirideki bir hatayı düzelttik.",
+        "context": "Bir çevirideki yanlışı düzelttiğinizi söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The editor is reviewing the translation for accuracy.",
+        "tr": "Editör, çeviriyi doğruluk açısından gözden geçiriyor.",
+        "context": "Bir editörün şu anda yaptığı kontrolü anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The next edition will include an Arabic translation.",
+        "tr": "Sonraki baskı, Arapça bir çeviri içerecek.",
+        "context": "Bir kitabın sonraki basımında neler olacağını anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "A literal translation sounded unnatural.",
+        "tr": "Kelimesi kelimesine bir çeviri doğal gelmedi.",
+        "context": "Geçmişte bir çevirinin yapay kaldığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please send the original with the translation.",
+        "tr": "Lütfen orijinali çeviriyle birlikte gönder.",
+        "context": "Bir arkadaşından iki metni birlikte göndermesini istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The translation process involved several reviewers.",
+        "tr": "Çeviri sürecine birkaç inceleyici katıldı.",
+        "context": "Bir çevirinin hazırlanışında kimlerin yer aldığını anlatıyorsun."
+      }
+    ]
+  }
+}

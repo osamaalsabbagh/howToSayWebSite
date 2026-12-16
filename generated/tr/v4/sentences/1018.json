@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 1018,
+  "sentence": {
+    "en": "Can I use your restroom?",
+    "tr": "Tuvaletinizi kullanabilir miyim?",
+    "context": "Amerika'da bir dükkânda ya da restoranda, müşterilere açık tuvaleti kullanıp kullanamayacağını gündelik bir dille sor.",
+    "enSpeech": {
+      "en-US": {
+        "2": "yooz"
+      },
+      "en-GB": {
+        "2": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can I use your restroom",
+        "tr": "Tuvaletinizi kullanabilir miyim",
+        "context": "Bir dükkânda ya da restoranda tuvaleti kullanmak için izin istemek amacıyla söylenir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can I ile izin istenir; soru olduğu için Can, I'dan önce gelir. restroom, Amerika'da dükkân ya da restoran gibi yerlerdeki tuvalet için kullanılan kibar bir kelimedir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "-ebilir miyim; izin istemek için kullanılır."
+          },
+          {
+            "term": "I",
+            "description": "ben; İngilizcede söylenmesi gerekir."
+          },
+          {
+            "term": "use",
+            "description": "kullanmak."
+          },
+          {
+            "term": "your",
+            "description": "sizin; burada dükkânın ya da restoranın sahibi ve çalışanları."
+          },
+          {
+            "term": "restroom",
+            "description": "tuvalet; halka açık yerler için kibar kelime."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can I use your bathroom?",
+        "tr": "Banyonuzu kullanabilir miyim?",
+        "context": "Misafir olduğun bir evde ev sahibine kibarca soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Can I use the restroom?",
+        "tr": "Tuvaleti kullanabilir miyim?",
+        "context": "Halka açık bir yerde görevliye soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Where is your restroom?",
+        "tr": "Tuvaletiniz nerede?",
+        "context": "Bir restoranda çalışana kibarca soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "May I use the restroom?",
+        "tr": "Tuvaleti kullanmam mümkün mü?",
+        "context": "Resmî bir yerde çok kibarca izin istiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Can I use the restroom here?",
+        "tr": "Buradaki tuvaleti kullanabilir miyim?",
+        "context": "Bulunduğun yerdeki tuvaleti kullanmak için görevliden izin istiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Can my child use your restroom?",
+        "tr": "Çocuğum tuvaletinizi kullanabilir mi?",
+        "context": "Bir dükkânda çocuğun adına kibarca izin istiyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is the restroom open?",
+        "tr": "Tuvalet açık mı?",
+        "context": "Tuvaletin kapısı kapalı görünüyor."
+      },
+      {
+        "id": 8,
+        "en": "Can I wash my hands here?",
+        "tr": "Burada ellerimi yıkayabilir miyim?",
+        "context": "Yemekten önce lavaboyu kullanmak istiyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Do you have a restroom?",
+        "tr": "Tuvaletiniz var mı?",
+        "context": "Bir kafede çalışana kibarca soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Please show me the restroom.",
+        "tr": "Lütfen bana tuvaleti gösterin.",
+        "context": "Bir restoranda garsondan kibarca yardım istiyorsun."
+      }
+    ]
+  }
+}

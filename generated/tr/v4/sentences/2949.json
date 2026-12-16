@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "id": 2949,
+  "sentence": {
+    "en": "This is true.",
+    "tr": "Bu doğru.",
+    "context": "Önündeki bir bilgiyi göstererek gerçek olduğunu onayla.",
+    "sourceWord": "true",
+    "sourcePos": "adj."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This is true.",
+        "tr": "Bu doğru.",
+        "context": "Bir bilginin ya da sözün gerçeğe uygun olduğunu onaylarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, this ile true'yu birbirine bağlar ve şu anki bir durumu anlatır. Türkçede 'Bu doğru' yeter, İngilizcede ise is gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; yakındaki ya da az önce söylenen bilgiyi gösterir."
+          },
+          {
+            "term": "is",
+            "description": "this'i true'ya bağlar; Türkçede ayrı bir karşılığı yok."
+          },
+          {
+            "term": "true",
+            "description": "doğru; gerçeğe uygun, yalan olmayan."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This is true.",
+        "tr": "Bu doğru.",
+        "context": "Bir bilginin doğru olduğunu onaylıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The story is true, although some of the names have been changed.",
+        "tr": "Bazı isimler değiştirilmiş olsa da hikâye gerçek.",
+        "context": "Bir hikâyenin gerçek olaylara dayandığını açıklıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This is not true.",
+        "tr": "Bu doğru değil.",
+        "context": "Bir bilginin yanlış olduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is this true?",
+        "tr": "Bu doğru mu?",
+        "context": "Bir bilginin doğruluğunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "This was true yesterday.",
+        "tr": "Bu dün doğruydu.",
+        "context": "Bir bilginin önceden geçerli olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This might be true.",
+        "tr": "Bu doğru olabilir.",
+        "context": "Bir bilgiden emin olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "I know this is true.",
+        "tr": "Bunun doğru olduğunu biliyorum.",
+        "context": "Bir bilgiden emin olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This is true because I checked it.",
+        "tr": "Bu doğru çünkü kontrol ettim.",
+        "context": "Bir bilgiye neden güvendiğini açıklıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If this is true, we need to act.",
+        "tr": "Bu doğruysa harekete geçmemiz lazım.",
+        "context": "Yanındakilere bir bilginin sonucunu söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "This is true, but it is not the whole story.",
+        "tr": "Bu doğru ama işin tamamı bu değil.",
+        "context": "Bir bilgiyi onaylayıp eksik kalan yanına dikkat çekiyorsun."
+      }
+    ]
+  }
+}

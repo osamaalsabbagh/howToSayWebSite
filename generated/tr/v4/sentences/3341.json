@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": 3341,
+  "sentence": {
+    "en": "The average of the numbers is ten.",
+    "tr": "Sayıların ortalaması on.",
+    "context": "Birkaç sayıyı toplayıp kaç tane olduklarına böldün.",
+    "sourceWord": "average",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The average of the numbers is ten.",
+        "tr": "Sayıların ortalaması on.",
+        "context": "Bir sayı grubunun hesaplanan ortalamasının on olduğunu söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "`is`, hesaplanan değeri sonuçla bağlar. Bu, değişmeyen bir hesap sonucunu bildirir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belirli bir değeri gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "average",
+            "description": "ortalama; toplamın sayı adedine bölünmesiyle bulunan değer."
+          },
+          {
+            "term": "of",
+            "description": "iki şey arasındaki bağı kurar."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir grubu gösterir; Türkçede ayrı bir karşılığı yoktur."
+          },
+          {
+            "term": "numbers",
+            "description": "sayılar; hesaplamada kullanılan değerler."
+          },
+          {
+            "term": "is",
+            "description": "eşittir; sonucu değerle bağlar."
+          },
+          {
+            "term": "ten",
+            "description": "on; 10 sayısı."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The average of the numbers is ten.",
+        "tr": "Sayıların ortalaması on.",
+        "context": "Sayı grubunun hesaplanan sonucunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The average of the numbers is five.",
+        "tr": "Sayıların ortalaması beş.",
+        "context": "Aynı hesapta farklı bir sonuç veriyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The average of these numbers is ten.",
+        "tr": "Bu sayıların ortalaması on.",
+        "context": "Yakındaki belirli sayı grubunun sonucunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What is the average of the numbers?",
+        "tr": "Sayıların ortalaması kaç?",
+        "context": "Sayı grubunun ortalama değerini soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The average of the scores is ten.",
+        "tr": "Puanların ortalaması on.",
+        "context": "Bir puan grubunun ortalama değerini söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The average of the numbers was ten yesterday.",
+        "tr": "Sayıların ortalaması dün ondu.",
+        "context": "Dünkü sayı grubunun sonucunu anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The average of the numbers is not ten.",
+        "tr": "Sayıların ortalaması on değil.",
+        "context": "Verilen hesap sonucunu reddediyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The average of the numbers is ten after the correction.",
+        "tr": "Düzeltmeden sonra sayıların ortalaması on.",
+        "context": "Veriler düzeltildikten sonraki sonucu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "If the total is thirty, the average of three numbers is ten.",
+        "tr": "Toplam otuzsa üç sayının ortalaması ondur.",
+        "context": "Üç sayının ortalamasının nasıl bulunduğunu açıklıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The average of the numbers is ten, but the largest number is fifteen.",
+        "tr": "Sayıların ortalaması on, ama en büyük sayı on beş.",
+        "context": "Ortalama ile en büyük değeri karşılaştırıyorsun."
+      }
+    ]
+  }
+}

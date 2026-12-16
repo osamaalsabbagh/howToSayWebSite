@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 407,
+  "sentence": {
+    "en": "What is today's date?",
+    "tr": "Bugünün tarihi ne?",
+    "context": "Bir belgeye tarih yazacaksın; birine sor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is today's date?",
+        "tr": "Bugünün tarihi ne?",
+        "context": "Bugünün tarihini öğrenmek istediğinde, örneğin bir belgeye tarih yazarken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Soruda is, sorulan şeyden önce gelir. today's 'bugünün' demektir; sondaki 's sahiplik gösterir, Türkçedeki '-ün' eki gibi."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "ne."
+          },
+          {
+            "term": "is",
+            "description": "'olmak' fiili; soruda What'tan hemen sonra gelir."
+          },
+          {
+            "term": "today's",
+            "description": "bugünün; sondaki 's sahiplik gösterir."
+          },
+          {
+            "term": "date",
+            "description": "tarih."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is tomorrow's date?",
+        "tr": "Yarının tarihi ne?",
+        "context": "Bir dilekçeye yarının tarihini yazman gerekiyor."
+      },
+      {
+        "id": 2,
+        "en": "What is the date today?",
+        "tr": "Bugün tarih ne?",
+        "context": "Bir arkadaşına soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "What is the date of the meeting?",
+        "tr": "Toplantının tarihi ne?",
+        "context": "İş arkadaşına soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "What is the date on the form?",
+        "tr": "Formdaki tarih ne?",
+        "context": "Arkadaşın bir formu dolduruyor."
+      },
+      {
+        "id": 5,
+        "en": "What date is it now?",
+        "tr": "Şu an hangi tarihteyiz?",
+        "context": "Günleri karıştırdın."
+      },
+      {
+        "id": 6,
+        "en": "What is the deadline date?",
+        "tr": "Son teslim tarihi ne?",
+        "context": "Öğretmenine ödevin ne zamana kadar verileceğini soruyorsun."
+      },
+      {
+        "id": 7,
+        "en": "What is the travel date?",
+        "tr": "Yolculuk tarihi ne?",
+        "context": "Arkadaşın bilet alacak."
+      },
+      {
+        "id": 8,
+        "en": "What is the return date?",
+        "tr": "Dönüş tarihi ne?",
+        "context": "Arkadaşının tatil planını soruyorsun."
+      },
+      {
+        "id": 9,
+        "en": "What is the appointment date?",
+        "tr": "Randevu tarihi ne?",
+        "context": "Arkadaşın doktordan randevu aldı."
+      },
+      {
+        "id": 10,
+        "en": "What is the date of the party?",
+        "tr": "Partinin tarihi ne?",
+        "context": "Arkadaşın bir parti veriyor."
+      }
+    ]
+  }
+}

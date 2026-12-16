@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 3114,
+  "sentence": {
+    "en": "The window is open.",
+    "tr": "Pencere açık.",
+    "context": "Pencerenin durumunu söyle.",
+    "sourceWord": "window",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The window is open.",
+        "tr": "Pencere açık.",
+        "context": "Pencerenin şu anki durumunu, kapalı olmadığını söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, pencerenin şu anki durumunu anlatır. Türkçede 'Pencere açık.' yeter ama İngilizcede is gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Türkçede karşılığı yok; belli bir pencereyi gösterir."
+          },
+          {
+            "term": "window",
+            "description": "pencere."
+          },
+          {
+            "term": "is",
+            "description": "olmak fiili; window ile open'ı bağlar, Türkçede söylenmez."
+          },
+          {
+            "term": "open",
+            "description": "açık; kapalı değil."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The window is open.",
+        "tr": "Pencere açık.",
+        "context": "Bir pencerenin şu anki durumunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The kitchen window opens onto the courtyard.",
+        "tr": "Mutfak penceresi avluya açılıyor.",
+        "context": "Mutfaktaki pencerenin nereye baktığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The window frame is too damaged to hold the glass securely.",
+        "tr": "Pencere çerçevesi camı sağlam tutamayacak kadar hasarlı.",
+        "context": "Bir pencerenin bozuk olduğunu anlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is the window open?",
+        "tr": "Pencere açık mı?",
+        "context": "Bir pencerenin durumunu soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The window is not open.",
+        "tr": "Pencere açık değil.",
+        "context": "Bir pencerenin durumuyla ilgili bir düşünceyi düzeltiyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The windows are open.",
+        "tr": "Pencereler açık.",
+        "context": "Birden fazla pencerenin durumunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The window was open last night.",
+        "tr": "Dün gece pencere açıktı.",
+        "context": "Bir pencerenin geçmişteki durumunu anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The window will be open during the day.",
+        "tr": "Pencere gündüz açık olacak.",
+        "context": "Bir pencerenin ileride nasıl duracağını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Please leave the window open.",
+        "tr": "Lütfen pencereyi açık bırak.",
+        "context": "Karşındakinden pencereyi kapatmamasını istiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The room is cold because the window is open.",
+        "tr": "Pencere açık olduğu için oda soğuk.",
+        "context": "Odanın neden soğuk olduğunu açıklıyorsun."
+      }
+    ]
+  }
+}

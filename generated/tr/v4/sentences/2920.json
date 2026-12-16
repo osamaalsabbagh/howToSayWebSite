@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2920,
+  "sentence": {
+    "en": "Tomorrow is a holiday.",
+    "tr": "Yarın tatil.",
+    "context": "Ertesi günün resmî bir tatil günü olduğunu söyle.",
+    "sourceWord": "tomorrow",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Tomorrow is a holiday.",
+        "tr": "Yarın tatil.",
+        "context": "Ertesi günün iş ya da okul olmayan bir tatil günü olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, takvimde belli olan bir durumu anlatır; gün yarın olsa da is kullanılır. İngilizce 'a holiday' der; Türkçede 'bir' gerekmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Tomorrow",
+            "description": "yarın; burada cümlenin başında, hakkında konuşulan gün."
+          },
+          {
+            "term": "is",
+            "description": "yarını tatil sözüne bağlar; Türkçede çoğu zaman karşılığı söylenmez."
+          },
+          {
+            "term": "a",
+            "description": "bir; tatil günlerinden biri olduğunu gösterir, Türkçede çoğu zaman söylenmez."
+          },
+          {
+            "term": "holiday",
+            "description": "tatil; iş ya da okul olmayan gün."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Tomorrow is a holiday.",
+        "tr": "Yarın tatil.",
+        "context": "Ertesi günün tatil olduğunu haber veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Today is a holiday.",
+        "tr": "Bugün tatil.",
+        "context": "İçinde bulunduğun günün tatil olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Tomorrow is not a holiday.",
+        "tr": "Yarın tatil değil.",
+        "context": "Ertesi günle ilgili bir yanlışı düzeltiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is tomorrow a holiday?",
+        "tr": "Yarın tatil mi?",
+        "context": "Ertesi günün tatil olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Tomorrow is a national holiday.",
+        "tr": "Yarın ulusal tatil.",
+        "context": "Ertesi günün nasıl bir tatil olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Tomorrow is a holiday, so the office is closed.",
+        "tr": "Yarın tatil, o yüzden ofis kapalı.",
+        "context": "Tatilin bir sonucunu söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Yesterday was a holiday.",
+        "tr": "Dün tatildi.",
+        "context": "Bir önceki günün tatil olduğunu söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "I forgot tomorrow is a holiday.",
+        "tr": "Yarının tatil olduğunu unuttum.",
+        "context": "Ertesi günün tatil olduğunu aklından çıkardığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Because tomorrow is a holiday, we can sleep late.",
+        "tr": "Yarın tatil olduğu için geç saate kadar uyuyabiliriz.",
+        "context": "Yanındakilere tatilin bir faydasını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Check if tomorrow is a holiday.",
+        "tr": "Yarının tatil olup olmadığına bak.",
+        "context": "Bir arkadaşından ertesi günü kontrol etmesini istiyorsun."
+      }
+    ]
+  }
+}

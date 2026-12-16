@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 441,
+  "sentence": {
+    "en": "Sorry, we do not have any vacancies.",
+    "tr": "Üzgünüm, hiç boş odamız yok.",
+    "context": "Otel resepsiyonistisin; kapıdaki levhada da yazdığı gibi kiralık boş oda kalmadığını müşteriye kısaca özür dileyerek söyle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Üzgünüm",
+        "context": "Kötü bir haberi kibarca söylemeden önce kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorry kalıplaşmış bir özür sözüdür; zaman bildirmez ve cümlenin geri kalanından virgülle ayrılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "üzgünüm, kusura bakmayın; kötü bir haberden önce de söylenir."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not have any vacancies",
+        "tr": "hiç boş odamız yok",
+        "context": "Otelde hiç boş yer kalmadığını bildirirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Şu anki bir durumu olumsuz anlatmak için do not + have kullanılır; do'nun burada kendi anlamı yoktur. any olumsuz cümlede 'hiç' demektir."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "biz; burada otel adına konuşan çalışanlar."
+          },
+          {
+            "term": "do",
+            "description": "not ile olumsuz cümle kurar; kendi anlamı yoktur."
+          },
+          {
+            "term": "not",
+            "description": "değil; olumsuzluk bildirir."
+          },
+          {
+            "term": "have",
+            "description": "sahip olmak; burada 'var' anlamı verir (odamız yok)."
+          },
+          {
+            "term": "any",
+            "description": "hiç; olumsuz cümlede 'hiçbir' demektir."
+          },
+          {
+            "term": "vacancies",
+            "description": "boş odalar, boş yerler; otel dilinde kullanılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not have any vacancies.",
+        "tr": "Üzgünüm, hiç boş odamız yok.",
+        "context": "Resepsiyondasın; otelin dolu olduğunu müşteriye kibarca söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we are full tonight.",
+        "tr": "Üzgünüm, bu gece doluyuz.",
+        "context": "Resepsiyondasın; gelen müşteriye bu gecelik yer olmadığını söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, there are no vacancies.",
+        "tr": "Üzgünüm, boş oda yok.",
+        "context": "Otelde çalışıyorsun; yer olmadığını kısaca bildiriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we do not have a table.",
+        "tr": "Üzgünüm, boş masamız yok.",
+        "context": "Restoranda çalışıyorsun; müşteriye yer olmadığını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, we do not have any seats.",
+        "tr": "Üzgünüm, hiç boş yerimiz yok.",
+        "context": "Gişede çalışıyorsun; tüm koltukların dolu olduğunu söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, the hotel is full.",
+        "tr": "Üzgünüm, otel dolu.",
+        "context": "Resepsiyondasın; müşteriye yer olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, we cannot accept more guests.",
+        "tr": "Üzgünüm, daha fazla misafir kabul edemiyoruz.",
+        "context": "Otel tamamen doldu; yeni gelenlere kibarca söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, there is no room available.",
+        "tr": "Üzgünüm, müsait oda yok.",
+        "context": "Resepsiyondasın; verilecek oda kalmadığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, we do not have any rooms today.",
+        "tr": "Üzgünüm, bugün hiç odamız yok.",
+        "context": "Resepsiyondasın; bugün için yer kalmadığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, everything is booked.",
+        "tr": "Üzgünüm, her yer rezerve edildi.",
+        "context": "Bütün yerlerin önceden ayrıldığını bildiriyorsun."
+      }
+    ]
+  }
+}

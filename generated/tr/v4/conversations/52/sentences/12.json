@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "The doctor told me his cough is from an allergy to the dog.",
+    "tr": "Doktor bana, onun öksürüğünün köpeğe olan alerjisinden kaynaklandığını söyledi.",
+    "context": "Karına, oğlunuzun öksürüğünün sebebinin evdeki köpeğe alerjisi olduğunu anlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The doctor told me",
+        "tr": "Doktor bana söyledi",
+        "context": "Doktorun sana söylediklerini aktarmaya başlıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "told, söyleme işi önceki bir randevuda olduğu için kullanılır (geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli olanı gösterir"
+          },
+          {
+            "term": "doctor",
+            "description": "doktor"
+          },
+          {
+            "term": "told",
+            "description": "söyledi, anlattı"
+          },
+          {
+            "term": "me",
+            "description": "bana, beni"
+          }
+        ]
+      },
+      {
+        "sentence": "his cough is from an allergy to the dog.",
+        "tr": "öksürüğünün köpeğe karşı alerjiden olduğunu.",
+        "context": "Oğlunun şu anki öksürüğünün sebebini söylüyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, şu anki tıbbi sebebi anlatmak için kullanılır (geniş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "his",
+            "description": "onun (erkek için)"
+          },
+          {
+            "term": "cough",
+            "description": "öksürük"
+          },
+          {
+            "term": "is",
+            "description": "-dir (o ile)"
+          },
+          {
+            "term": "from",
+            "description": "-den, yüzünden"
+          },
+          {
+            "term": "an",
+            "description": "bir (sesli harfle başlayan isimden önce)"
+          },
+          {
+            "term": "allergy",
+            "description": "alerji"
+          },
+          {
+            "term": "to",
+            "description": "-e; burada: -e karşı"
+          },
+          {
+            "term": "the",
+            "description": "belli olanı gösterir"
+          },
+          {
+            "term": "dog",
+            "description": "köpek"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The doctor told me his cough is from an allergy to dust.",
+        "tr": "Doktor bana, öksürüğünün toza karşı alerjiden olduğunu söyledi.",
+        "context": "Oğlunun öksürüğüyle ilgili doktorun söylediği sebebi aktarıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The doctor told me her sneezing is from an allergy to flowers.",
+        "tr": "Doktor bana, hapşırmasının çiçeklere karşı alerjiden olduğunu söyledi.",
+        "context": "Eşine, doktorun kızınızın hapşırmasının nedeni hakkında söylediklerini aktarıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My mother told me her rash is from an allergy to peanuts.",
+        "tr": "Annem bana, cildindeki kızarıklığın yer fıstığı alerjisinden olduğunu söyledi.",
+        "context": "Arkadaşına, annenin elindeki kızarıklığın nedeni hakkında sana söylediğini aktarıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Is your cough from an allergy?",
+        "tr": "Öksürüğün alerjiden mi?",
+        "context": "Sürekli öksüren iş arkadaşına, bunun alerjiden olup olmadığını soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The nurse told me his fever is from a cold.",
+        "tr": "Hemşire bana, ateşinin soğuk algınlığından olduğunu söyledi.",
+        "context": "Eşine, kadın hemşirenin oğlunuzun ateşi hakkında söylediğini aktarıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The pharmacist told me his stomachache is from an allergy to milk.",
+        "tr": "Eczacı bana, karın ağrısının süt alerjisinden olduğunu söyledi.",
+        "context": "Eşine, eczacının oğlunuzun karın ağrısının nedeni hakkında söylediğini aktarıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The doctor told us the pain is from his old injury.",
+        "tr": "Doktor bize, ağrının eski sakatlığından olduğunu söyledi.",
+        "context": "Annene, doktorun eşinle sana babanın ağrısı hakkında söylediğini anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "She told me her headache is from the heat.",
+        "tr": "Bana baş ağrısının sıcaktan olduğunu söyledi.",
+        "context": "Arkadaşlarına, bir kadın iş arkadaşınızın baş ağrısını sıcağa bağladığını aktarıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Did the doctor tell you about his allergy?",
+        "tr": "Doktor sana onun alerjisinden bahsetti mi?",
+        "context": "Eşine, doktorun oğlunuzun alerjisinden ona bahsedip bahsetmediğini soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "His red eyes are from an allergy to grass.",
+        "tr": "Kırmızı gözleri çim alerjisinden.",
+        "context": "Öğretmene, oğlunun gözlerinin kızarıklığının çime karşı alerjiden olduğunu açıklıyorsun."
+      }
+    ]
+  }
+}

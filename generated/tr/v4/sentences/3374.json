@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 3374,
+  "sentence": {
+    "en": "Fasten your seat belt before the car moves.",
+    "tr": "Emniyet kemerini araba hareket etmeden önce bağla.",
+    "context": "Arabadaki birine, yola çıkmadan kemerini takıp kilitlemesini söylüyorsun; sadece eline almasını değil.",
+    "sourceWord": "belt",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Fasten your seat belt",
+        "tr": "Emniyet kemerini bağla",
+        "context": "Arabada doğrudan bir güvenlik talimatı veriyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Bu bir emirdir; eylemi doğrudan yapmasını istersin."
+        },
+        "wordMeanings": [
+          {
+            "term": "Fasten",
+            "description": "bağla; kilitleyip yerine sabitle."
+          },
+          {
+            "term": "your",
+            "description": "senin; konuşulan kişiye ait olduğunu gösterir."
+          },
+          {
+            "term": "seat",
+            "description": "koltuk; burada güvenlik kemeri kalıbının parçası."
+          },
+          {
+            "term": "belt",
+            "description": "kemer; yolcuyu sabitleyen güvenlik şeridi."
+          }
+        ]
+      },
+      {
+        "sentence": "before the car moves",
+        "tr": "araba hareket etmeden önce",
+        "context": "Kemerin hareket başlamadan bağlanacağını belirtiyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple in a Time Clause",
+          "reason": "`before` ile başlayan bölümde gelecek anlamı olsa da `moves` kullanılır."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "önce; başka bir olaydan daha erken."
+          },
+          {
+            "term": "the",
+            "description": "belirli bir şeyi gösterir."
+          },
+          {
+            "term": "car",
+            "description": "araba; motorlu kara taşıtı."
+          },
+          {
+            "term": "moves",
+            "description": "hareket eder; bulunduğu yerden ilerler."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Fasten your seat belt before the car moves.",
+        "tr": "Emniyet kemerini araba hareket etmeden önce bağla.",
+        "context": "Araç hareket etmeden güvenlik talimatı veriyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Fasten your seat belt before we leave.",
+        "tr": "Biz ayrılmadan önce emniyet kemerini bağla.",
+        "context": "Yola çıkmadan önce yolcuya sesleniyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Please fasten your seat belt.",
+        "tr": "Lütfen emniyet kemerinizi bağlayın.",
+        "context": "Tanımadığın bir yolcudan kibarca güvenlik önlemi istiyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do not unfasten your seat belt yet.",
+        "tr": "Emniyet kemerini henüz çözme.",
+        "context": "Yolcuya kemeri bağlı tutmasını söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Did you fasten your seat belt?",
+        "tr": "Emniyet kemerini bağladın mı?",
+        "context": "Bir arkadaşının güvenlik önlemini alıp almadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I fastened my seat belt before the taxi moved.",
+        "tr": "Taksi hareket etmeden önce emniyet kemerimi bağladım.",
+        "context": "Taksi yola çıkmadan yaptığın şeyi anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Everyone must fasten a seat belt in the car.",
+        "tr": "Arabada herkes emniyet kemerini bağlamak zorunda.",
+        "context": "Araçtaki genel güvenlik kuralını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Fasten your seat belt because the road is rough.",
+        "tr": "Yol bozuk olduğu için emniyet kemerini bağla.",
+        "context": "Yolcuya güvenlik talimatının nedenini söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The driver told us to fasten our seat belts.",
+        "tr": "Sürücü bize emniyet kemerlerimizi bağlamamızı söyledi.",
+        "context": "Sürücünün gruba verdiği talimatı aktarıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Fasten your seat belt before the bus starts moving.",
+        "tr": "Otobüs hareket etmeye başlamadan önce emniyet kemerini bağla.",
+        "context": "Otobüsteki yolcuya güvenlik talimatı veriyorsun."
+      }
+    ]
+  }
+}

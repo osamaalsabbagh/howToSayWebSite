@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "It has been raining since morning. Do you still want to go out?",
+    "tr": "Sabahtan beri yağmur yağıyor. Hâlâ dışarı çıkmak istiyor musun?",
+    "context": "Evdesiniz; yağmur sabah başladı ve hâlâ sürüyor, Lucas'a planından vazgeçip vazgeçmediğini soruyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It has been raining since morning.",
+        "tr": "Sabahtan beri yağmur yağıyor.",
+        "context": "Yağmurun sabah başlayıp şu ana kadar durmadan sürdüğünü söylüyorsun.",
+        "grammar": {
+          "tense": "Süregelen yakın geçmiş zaman",
+          "tenseEn": "Present Perfect Continuous",
+          "reason": "has been raining, geçmişte başlayıp konuşma anına kadar süren bir eylemi anlatır."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "hava durumunda kullanılan özne"
+          },
+          {
+            "term": "has",
+            "description": "geçmişte başlayıp süren anlamı kurmaya yardım eder"
+          },
+          {
+            "term": "been",
+            "description": "şu ana kadar süren yapının parçası"
+          },
+          {
+            "term": "raining",
+            "description": "yağmur yağıyor"
+          },
+          {
+            "term": "since",
+            "description": "-den beri"
+          },
+          {
+            "term": "morning",
+            "description": "sabah"
+          }
+        ]
+      },
+      {
+        "sentence": "Do you still want to go out?",
+        "tr": "Hâlâ dışarı çıkmak istiyor musun?",
+        "context": "Yağmura rağmen arkadaşının çıkma isteğinin sürüp sürmediğini soruyorsun.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Do you want şu anki isteği sorar; still isteğin sürdüğünü gösterir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "geniş zamanda soru kurar"
+          },
+          {
+            "term": "you",
+            "description": "sen, konuştuğun kişi"
+          },
+          {
+            "term": "still",
+            "description": "hâlâ"
+          },
+          {
+            "term": "want",
+            "description": "istemek"
+          },
+          {
+            "term": "to",
+            "description": "fiilden önce gelir, \"-mek\" anlamını kurar"
+          },
+          {
+            "term": "go",
+            "description": "gitmek"
+          },
+          {
+            "term": "out",
+            "description": "dışarı"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It has been snowing since morning.",
+        "tr": "Sabahtan beri kar yağıyor.",
+        "context": "Karın sabah başlayıp hâlâ sürdüğünü söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Do you still want to leave?",
+        "tr": "Hâlâ gitmek istiyor musun?",
+        "context": "Kararı değiştirebilecek bir durum çıktı; arkadaşına ayrılmak isteyip istemediğini soruyorsun."
+      },
+      {
+        "id": 3,
+        "en": "It has been raining all day.",
+        "tr": "Bütün gün yağmur yağıyor.",
+        "context": "Yağmurun uzun süredir durmadan yağdığını söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Do you want to go out in the rain?",
+        "tr": "Yağmurda dışarı çıkmak istiyor musun?",
+        "context": "Evden çıkmadan önce arkadaşına soruyorsun."
+      },
+      {
+        "id": 5,
+        "en": "I still want to go to the cafe.",
+        "tr": "Hâlâ kafeye gitmek istiyorum.",
+        "context": "Dışarı çıkmakta ısrar ediyorsun."
+      },
+      {
+        "id": 6,
+        "en": "It has been cold since morning.",
+        "tr": "Sabahtan beri hava soğuk.",
+        "context": "Soğuğun sabahtan bu yana sürdüğünü söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Do you still need an umbrella?",
+        "tr": "Hâlâ şemsiyeye ihtiyacın var mı?",
+        "context": "Yağmurda çıkmadan önce arkadaşına soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The rain has been falling since noon.",
+        "tr": "Öğleden beri yağmur yağıyor.",
+        "context": "Yağmurun öğleden bu yana durmadan yağdığını söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We can still go out together.",
+        "tr": "Yine de birlikte dışarı çıkabiliriz.",
+        "context": "Plandan vazgeçmediğinizi söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Do you still want to walk?",
+        "tr": "Hâlâ yürümek istiyor musun?",
+        "context": "Hava değişti; arkadaşına hâlâ yürüyüş isteyip istemediğini soruyorsun."
+      }
+    ]
+  }
+}

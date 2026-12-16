@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 592,
+  "sentence": {
+    "en": "Where do you live?",
+    "tr": "Nerede yaşıyorsun?",
+    "context": "Birine evinin hangi şehirde ya da semtte olduğunu sor.",
+    "enSpeech": {
+      "en-US": {
+        "3": "liv"
+      },
+      "en-GB": {
+        "3": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Where do you live?",
+        "tr": "Nerede yaşıyorsun?",
+        "context": "Birine evinin hangi şehirde ya da semtte olduğunu sormak için kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "Süren bir durumu sorarken do kullanılır ve you'dan önce gelir. Türkçede 'yaşıyorsun' denir ama İngilizcede live yalın kalır, sonuna bir şey eklenmez."
+        },
+        "wordMeanings": [
+          {
+            "term": "Where",
+            "description": "nerede."
+          },
+          {
+            "term": "do",
+            "description": "soru yapmak için kullanılır; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "you",
+            "description": "sen."
+          },
+          {
+            "term": "live",
+            "description": "yaşamak, oturmak."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Where does she live?",
+        "tr": "O nerede yaşıyor?",
+        "context": "Bir kadının evinin nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 2,
+        "en": "I live in Boston.",
+        "tr": "Boston'da yaşıyorum.",
+        "context": "Evinin hangi şehirde olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Where do your parents live?",
+        "tr": "Annenle baban nerede yaşıyor?",
+        "context": "Bir arkadaşına anne babasının evini soruyorsun."
+      },
+      {
+        "id": 4,
+        "en": "They live in America.",
+        "tr": "Amerika'da yaşıyorlar.",
+        "context": "Bir ailenin hangi ülkede oturduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Do you live here?",
+        "tr": "Burada yaşıyor musun?",
+        "context": "Bir arkadaşına bu mahallede oturup oturmadığını soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "My mother lives with us.",
+        "tr": "Annem bizimle yaşıyor.",
+        "context": "Ailenle aynı evde kimlerin kaldığını anlatıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Where do they live now?",
+        "tr": "Şimdi nerede yaşıyorlar?",
+        "context": "Taşınan bir ailenin yeni evini soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "He lives near the school.",
+        "tr": "O, okulun yakınında yaşıyor.",
+        "context": "Bir erkekten söz ediyorsun; evinin yerini anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "We live in a small house behind the old cinema.",
+        "tr": "Eski sinemanın arkasındaki küçük bir evde yaşıyoruz.",
+        "context": "Ailenle oturduğunuz evin yerini tarif ediyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Where do you live in this city?",
+        "tr": "Bu şehrin neresinde yaşıyorsun?",
+        "context": "Aynı şehirden olduğun birine hangi semtte oturduğunu soruyorsun."
+      }
+    ]
+  }
+}

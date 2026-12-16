@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "id": 2889,
+  "sentence": {
+    "en": "This book is new.",
+    "tr": "Bu kitap yeni.",
+    "context": "Elindeki kitabı tanıt.",
+    "sourceWord": "this",
+    "sourcePos": "det./pron."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This book is new.",
+        "tr": "Bu kitap yeni.",
+        "context": "Bu cümle, elindeki ya da yakındaki belli bir kitabın yeni olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, kitabın şu anki özelliğini anlatır. Türkçe 'yeni' der ve fiil kullanmaz; İngilizcede bir nitelik söylenirken is gerekir."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "bu; yakındaki tek bir şey."
+          },
+          {
+            "term": "book",
+            "description": "kitap."
+          },
+          {
+            "term": "is",
+            "description": "olmak; kitabı özelliğine bağlar."
+          },
+          {
+            "term": "new",
+            "description": "yeni."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This book is new.",
+        "tr": "Bu kitap yeni.",
+        "context": "Elindeki kitabın nasıl olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "That book is old.",
+        "tr": "O kitap eski.",
+        "context": "Uzakta duran bir kitabın nasıl olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "This book has a map inside the back cover.",
+        "tr": "Bu kitabın arka kapağının içinde bir harita var.",
+        "context": "Elindeki kitabın içinde ne olduğunu gösteriyorsun."
+      },
+      {
+        "id": 4,
+        "en": "This book is not new.",
+        "tr": "Bu kitap yeni değil.",
+        "context": "Elindeki kitap hakkında bir yanlışı düzeltiyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Is this book new?",
+        "tr": "Bu kitap yeni mi?",
+        "context": "Yakındaki bir kitabın nasıl olduğunu soruyorsun."
+      },
+      {
+        "id": 6,
+        "en": "This new book is interesting.",
+        "tr": "Bu yeni kitap ilginç.",
+        "context": "Elindeki yeni kitap hakkında düşünceni söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "The teacher gave me this new book.",
+        "tr": "Bu yeni kitabı bana öğretmen verdi.",
+        "context": "Elindeki kitabı nereden aldığını söylüyorsun."
+      },
+      {
+        "id": 8,
+        "en": "This book looks new.",
+        "tr": "Bu kitap yeni görünüyor.",
+        "context": "Bir kitabın görünüşünü anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "I bought this book yesterday.",
+        "tr": "Bu kitabı dün aldım.",
+        "context": "Elindeki kitabı ne zaman aldığını söylüyorsun."
+      },
+      {
+        "id": 10,
+        "en": "This book is new, so keep it clean.",
+        "tr": "Bu kitap yeni, o yüzden temiz tut.",
+        "context": "Birine bir kitaba özen göstermesini söylüyorsun."
+      }
+    ]
+  }
+}

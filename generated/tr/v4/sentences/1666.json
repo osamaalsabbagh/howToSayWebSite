@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 1666,
+  "sentence": {
+    "en": "My father is forty years old.",
+    "tr": "Babam kırk yaşında.",
+    "context": "Babanın yaşını söyle.",
+    "sourceWord": "forty",
+    "sourcePos": "number"
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My father is forty years old.",
+        "tr": "Babam kırk yaşında.",
+        "context": "Babanın kaç yaşında olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "İngilizcede yaş is ile söylenir; Türkçede 'kırk yaşında' demek yeter ama İngilizcede is olmadan cümle kurulmaz. Sayıdan sonra years old gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "benim; babanın sana ait olduğunu gösterir."
+          },
+          {
+            "term": "father",
+            "description": "baba."
+          },
+          {
+            "term": "is",
+            "description": "-dır; burada yaşı söylemeye yarar, Türkçede söylenmez."
+          },
+          {
+            "term": "forty",
+            "description": "kırk."
+          },
+          {
+            "term": "years",
+            "description": "yıl; burada yaş sayısını gösterir."
+          },
+          {
+            "term": "old",
+            "description": "yaşında; yaş söylerken years ile birlikte kullanılır."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My mother is forty years old.",
+        "tr": "Annem kırk yaşında.",
+        "context": "Annenin yaşını söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Forty guests stayed for dinner after the ceremony.",
+        "tr": "Törenden sonra kırk misafir akşam yemeğine kaldı.",
+        "context": "Törenden sonra kaç kişinin kaldığını anlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "My father works as a doctor.",
+        "tr": "Babam doktor olarak çalışıyor.",
+        "context": "Babanın mesleğini söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "She is forty now.",
+        "tr": "Şimdi kırk yaşında.",
+        "context": "Bir kadının yaşını kısaca söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "My uncle is forty five years old.",
+        "tr": "Amcam kırk beş yaşında.",
+        "context": "Amcanın yaşını söylüyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The man is forty years old.",
+        "tr": "Adam kırk yaşında.",
+        "context": "Bir adamın yaşını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "My father looks younger than forty.",
+        "tr": "Babam kırk yaşından genç görünüyor.",
+        "context": "Babanın göründüğü yaşı anlatıyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Forty years is a long time.",
+        "tr": "Kırk yıl uzun bir süre.",
+        "context": "Bir sürenin uzunluğunu anlatıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "How old is your father?",
+        "tr": "Baban kaç yaşında?",
+        "context": "Bir arkadaşına babasının yaşını soruyorsun."
+      },
+      {
+        "id": 10,
+        "en": "He turned forty last week.",
+        "tr": "Geçen hafta kırk yaşına girdi.",
+        "context": "Bir erkekten söz ediyorsun."
+      }
+    ]
+  }
+}

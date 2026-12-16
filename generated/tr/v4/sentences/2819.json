@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": 2819,
+  "sentence": {
+    "en": "The teacher is in the classroom.",
+    "tr": "Öğretmen sınıfta.",
+    "context": "Öğretmenin şu an nerede olduğunu söyle.",
+    "sourceWord": "teacher",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The teacher is in the classroom.",
+        "tr": "Öğretmen sınıfta.",
+        "context": "Öğretmenin okulda nerede olduğunu söylerken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "is, öğretmeni bulunduğu yere bağlar; Türkçede ayrı bir kelime gerekmez ama İngilizcede is mutlaka söylenir. in the classroom 'sınıfta' demektir; in, ismin önüne gelir."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "belli bir öğretmeni gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "teacher",
+            "description": "öğretmen; öğrencilere ders veren kişi."
+          },
+          {
+            "term": "is",
+            "description": "olmak fiili; burada öğretmeni bulunduğu yere bağlar."
+          },
+          {
+            "term": "in",
+            "description": "-de/-da; içinde."
+          },
+          {
+            "term": "the",
+            "description": "belli bir sınıfı gösterir; Türkçede karşılığı yoktur."
+          },
+          {
+            "term": "classroom",
+            "description": "sınıf, derslik; öğrencilerin ders gördüğü oda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The teacher is in the classroom.",
+        "tr": "Öğretmen sınıfta.",
+        "context": "Öğretmenin nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 2,
+        "en": "The students are in the classroom.",
+        "tr": "Öğrenciler sınıfta.",
+        "context": "Öğrencilerin nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 3,
+        "en": "The teacher is at the door.",
+        "tr": "Öğretmen kapıda.",
+        "context": "Öğretmenin tam olarak nerede durduğunu söylüyorsun."
+      },
+      {
+        "id": 4,
+        "en": "My teacher is in the office.",
+        "tr": "Öğretmenim ofiste.",
+        "context": "Kendi öğretmeninin nerede olduğunu söylüyorsun."
+      },
+      {
+        "id": 5,
+        "en": "The classroom is quiet.",
+        "tr": "Sınıf sessiz.",
+        "context": "Sınıfın o anki hâlini anlatıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "The teacher is not in the classroom.",
+        "tr": "Öğretmen sınıfta değil.",
+        "context": "Öğretmenin yerinde olmadığını söylüyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Is the teacher in the classroom?",
+        "tr": "Öğretmen sınıfta mı?",
+        "context": "Öğretmenin nerede olduğunu soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "The teacher is in the classroom with the students.",
+        "tr": "Öğretmen öğrencilerle birlikte sınıfta.",
+        "context": "Öğretmenin kimlerle birlikte olduğunu söylüyorsun."
+      },
+      {
+        "id": 9,
+        "en": "The new teacher is in the classroom.",
+        "tr": "Yeni öğretmen sınıfta.",
+        "context": "Hangi öğretmenin sınıfta olduğunu belirtiyorsun."
+      },
+      {
+        "id": 10,
+        "en": "The teacher is ready in the classroom.",
+        "tr": "Öğretmen sınıfta hazır.",
+        "context": "Öğretmenin hem yerini hem durumunu söylüyorsun."
+      }
+    ]
+  }
+}

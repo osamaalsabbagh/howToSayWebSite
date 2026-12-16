@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Really? You ate a sandwich two hours ago.",
+    "tr": "Gerçekten mi? İki saat önce sandviç yedin.",
+    "context": "Kocan açlıktan şikâyet ediyor; ona kısa süre önce yemek yediğini hatırlatıyorsun."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "tr": "Gerçekten mi?",
+        "context": "Kocanın abartısına şaşırıyorsun.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Kısa bir soru ifadesidir, ayrı bir zamanı yoktur."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "gerçekten"
+          }
+        ]
+      },
+      {
+        "sentence": "You ate a sandwich two hours ago.",
+        "tr": "İki saat önce bir sandviç yedin.",
+        "context": "Kocana yakın zamanda yemek yediğini hatırlatıyorsun.",
+        "grammar": {
+          "tense": "Basit geçmiş zaman",
+          "tenseEn": "Past Simple",
+          "reason": "ate, ago ile birlikte geçmişte bitmiş bir işi anlatır (geçmiş zaman)."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "sen"
+          },
+          {
+            "term": "ate",
+            "description": "yedin"
+          },
+          {
+            "term": "a",
+            "description": "bir (tekil isimden önce)"
+          },
+          {
+            "term": "sandwich",
+            "description": "sandviç"
+          },
+          {
+            "term": "two",
+            "description": "iki"
+          },
+          {
+            "term": "hours",
+            "description": "saatler"
+          },
+          {
+            "term": "ago",
+            "description": "önce"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? You ate breakfast two hours ago.",
+        "tr": "Gerçekten mi? Kahvaltını iki saat önce yedin.",
+        "context": "Açlıktan şikâyet eden birine sabah yemeğini yakın zamanda yediğini hatırlatıyorsun."
+      },
+      {
+        "id": 2,
+        "en": "Really? You called him ten minutes ago.",
+        "tr": "Gerçekten mi? Onu on dakika önce aradın.",
+        "context": "Arkadaşın erkek kardeşini yine aramak istiyor; ona kısa süre önce aradığını hatırlatıyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Really? You woke up an hour ago.",
+        "tr": "Gerçekten mi? Bir saat önce uyandın.",
+        "context": "Kardeşin yorgun olduğunu ve tekrar uyumak istediğini söylüyor; ona yeni uyandığını hatırlatıyorsun."
+      },
+      {
+        "id": 4,
+        "en": "Really? We had lunch an hour ago.",
+        "tr": "Gerçekten mi? Bir saat önce öğle yemeği yedik.",
+        "context": "Oğlun aile yemeğinden kısa süre sonra atıştırmalık istiyor; şaşırıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Really? He bought a new phone last month.",
+        "tr": "Gerçekten mi? Geçen ay yeni bir telefon aldı.",
+        "context": "İş arkadaşın, erkek kardeşinin yine yeni telefon istediğini söylüyor; şaşırıyorsun."
+      },
+      {
+        "id": 6,
+        "en": "Really? You drank two cups of coffee this morning.",
+        "tr": "Gerçekten mi? Bu sabah iki fincan kahve içtin.",
+        "context": "İş arkadaşın öğleden önce üçüncü kahvesini istiyor; ona şaşırıyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Did you really eat a pizza an hour ago?",
+        "tr": "Gerçekten bir saat önce pizza mı yedin?",
+        "context": "Arkadaşın çok aç olduğunu söylüyor; az önce yediği pizzayı şaşkınlıkla soruyorsun."
+      },
+      {
+        "id": 8,
+        "en": "Really? You washed the car three days ago.",
+        "tr": "Gerçekten mi? Arabayı üç gün önce yıkadın.",
+        "context": "Baban arabanın kirli olduğunu ve yine yıkamak istediğini söylüyor; şaşırıyorsun."
+      },
+      {
+        "id": 9,
+        "en": "Really? You took a break twenty minutes ago.",
+        "tr": "Gerçekten mi? Yirmi dakika önce mola verdiniz.",
+        "context": "Bir yönetici olarak, kısa süre önce mola vermiş bir çalışanın yine mola istemesine şaşırıyorsun."
+      },
+      {
+        "id": 10,
+        "en": "Really? The children had dinner an hour ago.",
+        "tr": "Gerçekten mi? Çocuklar bir saat önce akşam yemeği yedi.",
+        "context": "Arkadaşın çocuklarının yemek istediğini söylüyor; az önce yediklerini hatırlatıyorsun."
+      }
+    ]
+  }
+}

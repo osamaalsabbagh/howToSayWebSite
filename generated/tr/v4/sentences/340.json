@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 340,
+  "sentence": {
+    "en": "Sorry, I think I have the wrong number.",
+    "tr": "Pardon, sanırım yanlış numara.",
+    "context": "Telefonda beklemediğin biri açtı; yanlış kişiyi aradığını fark edip özür dile."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "tr": "Pardon",
+        "context": "Bir hata için özür dilemeye başlarken kullanılır.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorry tek başına bir özür sözüdür ve fiil taşımaz. Hatayı açıklamadan önce cümlenin başında söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "özür dilerim, pardon."
+          }
+        ]
+      },
+      {
+        "sentence": "I think",
+        "tr": "sanırım",
+        "context": "Söyleyeceğin şeyden tam emin olmadığını belirtirken kullanılır.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "think 'sanmak, düşünmek' demektir; I think ile kişisel bir tahmin bildirilir. Türkçede 'sanırım' tek kelimedir, İngilizcede ise özne I ayrıca söylenir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi."
+          },
+          {
+            "term": "think",
+            "description": "sanmak, düşünmek; burada bir tahmin."
+          }
+        ]
+      },
+      {
+        "sentence": "I have the wrong number",
+        "tr": "yanlış numara",
+        "context": "Aradığın numaranın yanlış olduğunu fark ettiğini açıklar.",
+        "grammar": {
+          "tense": "Geniş zaman",
+          "tenseEn": "Present Simple",
+          "reason": "have burada 'elinde olmak' demektir: elindeki numara yanlıştır. Türkçe kısaca 'yanlış numara' der; İngilizce ise tam cümle kurar ve özne I'ı yeniden söyler."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ben; konuşan kişi, burada ikinci kez söylenir."
+          },
+          {
+            "term": "have",
+            "description": "elinde olmak, sahip olmak."
+          },
+          {
+            "term": "the",
+            "description": "belli bir şeyi gösterir: burada aradığın o numara. Türkçede karşılığı yok."
+          },
+          {
+            "term": "wrong",
+            "description": "yanlış."
+          },
+          {
+            "term": "number",
+            "description": "numara; burada telefon numarası."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I called the wrong number.",
+        "tr": "Pardon, yanlış numarayı aradım.",
+        "context": "Telefonda yanlış kişiye ulaştığını fark ettin."
+      },
+      {
+        "id": 2,
+        "en": "I think I have the wrong address.",
+        "tr": "Sanırım elimdeki adres yanlış.",
+        "context": "Gittiğin yerin doğru olmadığından şüpheleniyorsun."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, I think this is the wrong room.",
+        "tr": "Pardon, sanırım burası yanlış oda.",
+        "context": "Yanlışlıkla başka bir odaya girdin."
+      },
+      {
+        "id": 4,
+        "en": "I think I dialed the wrong number.",
+        "tr": "Sanırım yanlış numarayı tuşladım.",
+        "context": "Neden yanlış kişiye ulaştığını açıklıyorsun."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, I made a mistake.",
+        "tr": "Pardon, bir hata yaptım.",
+        "context": "Genel bir yanlış için özür diliyorsun."
+      },
+      {
+        "id": 6,
+        "en": "I think this number is not correct.",
+        "tr": "Sanırım bu numara doğru değil.",
+        "context": "Bir telefon numarasını kontrol ediyorsun."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, I am looking for another person.",
+        "tr": "Pardon, başka birini arıyorum.",
+        "context": "Telefona beklemediğin biri çıktı."
+      },
+      {
+        "id": 8,
+        "en": "I have the wrong email address.",
+        "tr": "Elimdeki e-posta adresi yanlış.",
+        "context": "Gönderdiğin mesaj karşı tarafa ulaşmadı."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, this is not the office I need.",
+        "tr": "Pardon, ihtiyacım olan ofis burası değil.",
+        "context": "Yanlış bir ofise geldiğini fark ettin."
+      },
+      {
+        "id": 10,
+        "en": "I think there is a mistake in the number.",
+        "tr": "Sanırım numarada bir hata var.",
+        "context": "Bir numaranın yanlış yazıldığını fark ettin."
+      }
+    ]
+  }
+}
