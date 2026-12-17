@@ -125,7 +125,7 @@
                    target="_blank" rel="noopener"><img src="images/google-play-download-tr.png" alt="Uygulamayı Google Play'den indir"></a>
             </div>
             <div class="download-buttons stack">
-                <a id="btn-ios" href="https://apps.apple.com/app/apple-store/id6745604243"
+                <a id="btn-ios" href="https://apps.apple.com/app/apple-store/id6745604243?ppid=2cc46efd-694b-4792-a9a5-b5865a13a820"
                    target="_blank" rel="noopener"><img src="images/app-store-download-tr.svg" alt="Uygulamayı App Store'dan indir"></a>
             </div>
             <div class="downloadButtonsSeparator"></div>
@@ -148,7 +148,7 @@
     </div>
 </div>
 
-<script src="links-2026-12-11.js"></script>
+<script src="links-2026-12-17.js"></script>
 <script>
     (function(){
         function detectOS(){
@@ -171,7 +171,7 @@
 
         // The Play store page in Turkish.
         const playURL = linkUtils.buildPlayUrl(utm) + '&hl=tr';
-        const appleURL = linkUtils.buildAppleUrl(utm);
+        const appleURL = linkUtils.buildAppleUrl(utm, { ppid: linkUtils.APPLE_PPID_TR });
 
 
         linkUtils.updateStoreButtonLink(androidBtn, playURL, 'click_play_direct', utm);

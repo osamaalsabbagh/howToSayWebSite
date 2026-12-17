@@ -3,6 +3,9 @@
     // اختياري: نمط موحّد وخفيف للحملات
     const APPLE_BASE = 'https://apps.apple.com/app/apple-store/id6745604243';
     const APPLE_PROVIDER_TOKEN = '127823002';
+    // The Turkish Custom Product Page (approved by Apple 2026-12-17): Turkish pages add it so a Turkish visitor
+    // whose phone is in English sees the Turkish App Store page instead of the primary (Arabic) one.
+    const APPLE_PPID_TR = '2cc46efd-694b-4792-a9a5-b5865a13a820';
     const DOWNLOAD_PATH = '/download.html';
 
     function normalize(val){
@@ -59,9 +62,11 @@
     function buildAppleUrl(utm, opts){
         // وفق App Store Connect: استخدام pt / ct (+ mt=8 اختياري)
         // https://developer.apple.com/help/app-store-connect/view-app-analytics/manage-campaigns/
-        if (!opts) { opts = { providerToken: APPLE_PROVIDER_TOKEN, mt: 8 }; }
+        // opts.ppid: a Custom Product Page id (APPLE_PPID_TR on the Turkish pages).
+        opts = Object.assign({ providerToken: APPLE_PROVIDER_TOKEN, mt: 8 }, opts || {});
 
         const url = new URL(APPLE_BASE);
+        if (opts.ppid) url.searchParams.set('ppid', opts.ppid);
         if (opts.providerToken) url.searchParams.set('pt', opts.providerToken);
 
         // تمرير UTM كما هي (لأغراض GA4/تقارير أخرى)
@@ -115,6 +120,7 @@
         PLAY_BASE,
         APPLE_BASE,
         DOWNLOAD_PATH,
-        APPLE_PROVIDER_TOKEN
+        APPLE_PROVIDER_TOKEN,
+        APPLE_PPID_TR
     };
 })(window);

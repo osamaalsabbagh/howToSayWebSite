@@ -244,7 +244,7 @@
                 <a id="btn-play-direct" class="downloadButton" href="https://play.google.com/store/apps/details?id=com.howtosay.app&amp;hl=tr" target="_blank" rel="noopener">
                     <img src="images/google-play-download-tr.png" alt="Uygulamayı Google Play'den indir">
                 </a>
-                <a id="btn-appstore-direct" class="downloadButton" href="https://apps.apple.com/app/apple-store/id6745604243" target="_blank" rel="noopener">
+                <a id="btn-appstore-direct" class="downloadButton" href="https://apps.apple.com/app/apple-store/id6745604243?ppid=2cc46efd-694b-4792-a9a5-b5865a13a820" target="_blank" rel="noopener">
                     <img src="images/app-store-download-tr.svg" alt="Uygulamayı App Store'dan indir">
                 </a>
                 <a class="smart-link" id="smart-link" href="https://howtosay.app/download-tr.html">
@@ -409,7 +409,7 @@
 </footer>
 
 <!-- Tracking: preserve UTM for /download-tr.html + GA4 click events -->
-<script src="links-2026-12-11.js"></script>
+<script src="links-2026-12-17.js"></script>
 <script>
     (function () {
         const smartLink = document.getElementById("smart-link");
@@ -420,7 +420,7 @@
         const utm = linkUtils.getUtmParams();
         // The Play store page in Turkish.
         linkUtils.updateStoreButtonLink(playBtn, linkUtils.buildPlayUrl(utm) + '&hl=tr', 'click_play_direct', utm);
-        linkUtils.updateStoreButtonLink(appstoreBtn, linkUtils.buildAppleUrl(utm), 'click_appstore_direct', utm);
+        linkUtils.updateStoreButtonLink(appstoreBtn, linkUtils.buildAppleUrl(utm, { ppid: linkUtils.APPLE_PPID_TR }), 'click_appstore_direct', utm);
         // The Turkish smart download page.
         const downloadUrl = linkUtils.buildDownloadUrl('/download-tr.html');
         linkUtils.updateQrImageSrc(qrImg, downloadUrl, 'images/qr-code-tr.png');
