@@ -4,11 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Language detection (entry pages only; see README.md, "Languages"): a language picked in the
-         language links wins; otherwise Arabic browsers stay here, Turkish ones go to the -tr page and
-         all others to the -en page. Crawlers are never redirected; hreflang tells them about each page. -->
+         language links wins; otherwise Arabic browsers stay here, Turkish ones go to the -tr page, Spanish
+         ones to the -es page and all others to the -en page. Crawlers are never redirected; hreflang tells them about each page. -->
     <script>
         (function () {
-            var pages = {ar: '/', tr: '/index-tr.html', en: '/index-en.html'};
+            var pages = {ar: '/', tr: '/index-tr.html', es: '/index-es.html', en: '/index-en.html'};
             try {
                 if (/bot|crawl|spider|slurp|facebookexternalhit|whatsapp|preview|lighthouse|inspectiontool|mediapartners/i.test(navigator.userAgent || '')) return;
                 var lang = null;
@@ -18,7 +18,7 @@
                     if (document.referrer.indexOf(location.origin + '/') === 0) return;
                     // Only the first browser language counts: a phone set to English gets English.
                     var l = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
-                    lang = l.indexOf('ar') === 0 ? 'ar' : l.indexOf('tr') === 0 ? 'tr' : 'en';
+                    lang = l.indexOf('ar') === 0 ? 'ar' : l.indexOf('tr') === 0 ? 'tr' : l.indexOf('es') === 0 ? 'es' : 'en';
                 }
                 if (lang !== 'ar') location.replace(pages[lang] + location.search + location.hash);
             } catch (e) {}
@@ -231,6 +231,7 @@
     <link rel="stylesheet" href="lang-switch.css">
     <link rel="alternate" hreflang="ar" href="https://howtosay.app/">
     <link rel="alternate" hreflang="tr" href="https://howtosay.app/index-tr.html">
+    <link rel="alternate" hreflang="es" href="https://howtosay.app/index-es.html">
     <link rel="alternate" hreflang="en" href="https://howtosay.app/index-en.html">
     <link rel="alternate" hreflang="x-default" href="https://howtosay.app/">
 </head>
@@ -238,6 +239,7 @@
 <nav class="lang-switch" aria-label="Language / اللغة / Dil">
     <a href="/" hreflang="ar" lang="ar" data-lang="ar" aria-current="page">العربية</a>
     <a href="/index-tr.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
+    <a href="/index-es.html" hreflang="es" lang="es" data-lang="es">Español</a>
     <a href="/index-en.html" hreflang="en" lang="en" data-lang="en">English</a>
 </nav>
 <div class="firstRow">
@@ -409,7 +411,7 @@
             <li>ممارسة الإنجليزية عبر المحادثات، الخطابات، القصص، المناسبات والأماكن.</li>
             <li>إعدادات متقدمة لاختيار اللهجة والصوت المفضل مع إمكانية التحكم في عرض الاختصارات.</li>
             <li>قسم الأدوات التعليمية لتعلّم أي نص وممارسته بسهولة.</li>
-            <li>يدعم حاليًا اللغتين العربية والتركية، وهناك خطة لدعم لغات أخرى قريبًا.</li>
+            <li>يدعم حاليًا العربية والتركية والإسبانية، وهناك خطة لدعم لغات أخرى قريبًا.</li>
         </ul>
 
         <h2>الهدف من التطبيق:</h2>

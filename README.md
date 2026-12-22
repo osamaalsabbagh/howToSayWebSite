@@ -18,22 +18,22 @@ The command uses `constants/Constants.ts` as the version source and refuses to o
 
 ## Languages
 
-The site has three languages: Arabic (the default), Turkish and English. Page names:
+The site has four languages: Arabic (the default), Turkish, Spanish and English. Page names:
 
-| Group | Arabic | Turkish | English |
-|---|---|---|---|
-| index | `index.html` (served at `/`) | `index-tr.html` | `index-en.html` |
-| download | `download.html` | `download-tr.html` | `download-en.html` |
-| privacy-policy | `privacy-policy-ar.html` | `privacy-policy-tr.html` | `privacy-policy.html` |
-| terms-of-use | `terms-of-use-ar.html` | `terms-of-use-tr.html` | `terms-of-use.html` |
+| Group | Arabic | Turkish | Spanish | English |
+|---|---|---|---|---|
+| index | `index.html` (served at `/`) | `index-tr.html` | `index-es.html` | `index-en.html` |
+| download | `download.html` | `download-tr.html` | (none yet) | `download-en.html` |
+| privacy-policy | `privacy-policy-ar.html` | `privacy-policy-tr.html` | `privacy-policy-es.html` | `privacy-policy.html` |
+| terms-of-use | `terms-of-use-ar.html` | `terms-of-use-tr.html` | `terms-of-use-es.html` | `terms-of-use.html` |
 
 `advice.html` and `house.html` are separate pages and are not part of these groups.
 
 Every page that exists in more than one language shows language links at the top (`<nav class="lang-switch">`, styled by `lang-switch.css`) and lists its translations as `<link rel="alternate" hreflang>` in the head, with `x-default` pointing to the Arabic page. Each page also has a `<link rel="canonical">` with its own URL. Owner, 2026-12-12: a visitor who opens any page in a language that isn't theirs must be able to switch language from that page.
 
-Each language link has a `data-lang` attribute (`ar`, `tr`, `en`), and every page loads `lang-switch.js`, which saves the picked language in `localStorage` (`howtosay-lang`) when a language link is clicked.
+Each language link has a `data-lang` attribute (`ar`, `tr`, `es`, `en`), and every page loads `lang-switch.js`, which saves the picked language in `localStorage` (`howtosay-lang`) when a language link is clicked.
 
-The English pages are for English speakers who land on the site: HOW TO SAY teaches English to people who speak Arabic or Turkish, and the app is in Arabic and Turkish, so every English page says so near the top. English pages use the official English store badges (`images/google-play-download-en.png`, `images/app-store-download-en.svg`), the English QR (`images/qr-code-en.png`, pointing to `/download-en.html`) and the English link preview image (`images/ogImage2-en.png`). Turkish pages use `images/ogImage2-tr.png` and `twitter:site` `@HowToSayAppTr`. There are no English social channels, so the English home page links the Arabic main channels and says the posts are in Arabic. Every page's "home" link goes to the home page of the same language.
+The English pages are for English speakers who land on the site: HOW TO SAY teaches English to people who speak Arabic, Turkish or Spanish, and the app is in those languages, so every English page says so near the top. English pages use the official English store badges (`images/google-play-download-en.png`, `images/app-store-download-en.svg`), the English QR (`images/qr-code-en.png`, pointing to `/download-en.html`) and the English link preview image (`images/ogImage2-en.png`). Turkish pages use `images/ogImage2-tr.png` and `twitter:site` `@HowToSayAppTr`. The Spanish home page (2026-12-22) has no Spanish video, smart download page, QR, store badges, link preview image or social channels yet: it links the stores directly with the English badges (Play with `hl=es`, the App Store without a Custom Product Page) and uses `images/ogImage3-en.png`. There are no English social channels, so the English home page links the Arabic main channels and says the posts are in Arabic. Every page's "home" link goes to the home page of the same language.
 
 ### Language detection (owner, 2026-12-13)
 
@@ -41,9 +41,9 @@ Only the Arabic entry pages, `index.html` and `download.html`, detect the langua
 
 1. A language the visitor picked in the language links (`localStorage` `howtosay-lang`) always wins.
 2. Otherwise, a visitor who came from another page of this site (same-origin referrer) stays, so a language link still works when `localStorage` is blocked.
-3. Otherwise only the first browser language counts (`navigator.languages[0]`, or `navigator.language`): `ar*` keeps the Arabic page, `tr*` goes to the `-tr` page, and anything else goes to the `-en` page. Owner, 2026-12-13: someone whose phone is set to English can read English and should get English.
+3. Otherwise only the first browser language counts (`navigator.languages[0]`, or `navigator.language`): `ar*` keeps the Arabic page, `tr*` goes to the `-tr` page, `es*` goes to the `-es` page (home page only; there is no Spanish download page yet, so `download.html` sends `es*` to `-en`), and anything else goes to the `-en` page. Owner, 2026-12-13: someone whose phone is set to English can read English and should get English.
 4. Crawlers and link-preview bots (user agent matching bot, crawl, spider and similar) are never redirected; `hreflang` tells search engines about each language page.
 
-The redirect uses `location.replace` and keeps the query string (UTM parameters) and the hash. The `-tr` and `-en` pages never redirect.
+The redirect uses `location.replace` and keeps the query string (UTM parameters) and the hash. The `-tr`, `-es` and `-en` pages never redirect.
 
 When a new learner language is added, add its pages, add its link to the `lang-switch` nav and its `hreflang` line on every page of the same group, in the same order everywhere, and add it to the detection script in `index.html` and `download.html`.
