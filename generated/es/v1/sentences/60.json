@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 60,
+  "sentence": {
+    "en": "I am sorry, we are sold out.",
+    "es": "Lo siento, se nos ha agotado.",
+    "context": "Eres empleado de una tienda y hablas en nombre del negocio: se vendió todo ese producto. En inglés la disculpa se dice completa, empezando por «yo»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am sorry",
+        "es": "Lo siento",
+        "context": "Es una disculpa antes de una mala noticia.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«I am sorry» es la disculpa completa: literalmente «estoy apenado». Por eso lleva «am»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; quien pide disculpas."
+          },
+          {
+            "term": "am",
+            "description": "estoy; va con «I»."
+          },
+          {
+            "term": "sorry",
+            "description": "apenado; se usa para disculparse."
+          }
+        ]
+      },
+      {
+        "sentence": "we are sold out",
+        "es": "se nos ha agotado.",
+        "context": "Informa que el producto se acabó.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés el negocio habla como «we»: se dice que «estamos agotados» de un producto, con «are»."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "nosotros; la persona y el negocio."
+          },
+          {
+            "term": "are",
+            "description": "estamos; va con «we»."
+          },
+          {
+            "term": "sold",
+            "description": "vendido; con «out» significa agotado."
+          },
+          {
+            "term": "out",
+            "description": "parte de la expresión; indica que no queda nada."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am sorry, we are sold out.",
+        "es": "Lo siento, se nos ha agotado.",
+        "context": "Eres empleado de una tienda y hablas en nombre del negocio: se vendió todo ese producto. En inglés la disculpa se dice completa, empezando por «yo»."
+      },
+      {
+        "id": 2,
+        "en": "I am sorry, this size is sold out.",
+        "es": "Lo siento, esta talla está agotada.",
+        "context": "Atiendes una tienda y falta una medida de ropa."
+      },
+      {
+        "id": 3,
+        "en": "We are sold out of coffee.",
+        "es": "Se nos ha agotado el café.",
+        "context": "En tu negocio ya no queda ese producto."
+      },
+      {
+        "id": 4,
+        "en": "The blue bag is sold out.",
+        "es": "El bolso azul está agotado.",
+        "context": "No queda ese color a la venta."
+      },
+      {
+        "id": 5,
+        "en": "I am sorry, the room is not available.",
+        "es": "Lo siento, la habitación no está disponible.",
+        "context": "Trabajas en un hotel y no puedes reservar ese cuarto."
+      },
+      {
+        "id": 6,
+        "en": "We are out of bread.",
+        "es": "Nos quedamos sin pan.",
+        "context": "Informas que el pan se acabó."
+      },
+      {
+        "id": 7,
+        "en": "I am sorry, the last one is gone.",
+        "es": "Lo siento, el último ya no está.",
+        "context": "Otra persona se llevó lo que quedaba."
+      },
+      {
+        "id": 8,
+        "en": "The show is sold out tonight.",
+        "es": "El espectáculo está agotado esta noche.",
+        "context": "Ya no quedan entradas para la función."
+      },
+      {
+        "id": 9,
+        "en": "I am sorry, we do not have any more.",
+        "es": "Lo siento, no tenemos más.",
+        "context": "Un cliente quiere otro igual, pero no queda en tu tienda."
+      },
+      {
+        "id": 10,
+        "en": "The hotel is full tonight.",
+        "es": "El hotel está lleno esta noche.",
+        "context": "No quedan cuartos libres."
+      }
+    ]
+  }
+}

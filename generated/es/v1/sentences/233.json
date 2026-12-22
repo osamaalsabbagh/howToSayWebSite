@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 233,
+  "sentence": {
+    "en": "How much is it to go to Miami?",
+    "es": "¿Cuánto es para ir a Miami?",
+    "context": "En la estación, preguntas el precio del viaje."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much is it",
+        "es": "¿Cuánto es",
+        "context": "Es la parte que pregunta el precio.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«How much is it» pregunta el costo de algo. En inglés se necesita «it» como sujeto aunque en español no se diga."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cómo; con «much» pregunta por el precio."
+          },
+          {
+            "term": "much",
+            "description": "Mucho; con «how» significa «cuánto»."
+          },
+          {
+            "term": "is",
+            "description": "Verbo «ser»."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere al costo del viaje; en español no se dice."
+          }
+        ]
+      },
+      {
+        "sentence": "to go to Miami",
+        "es": "para ir a Miami?",
+        "context": "Completa la pregunta diciendo a qué viaje te refieres.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «it» se añade «to» con el verbo en forma base para decir de qué acción es el precio. El segundo «to» indica el destino."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "Para; une el precio con la acción."
+          },
+          {
+            "term": "go",
+            "description": "Ir, viajar."
+          },
+          {
+            "term": "to",
+            "description": "A; indica el destino."
+          },
+          {
+            "term": "Miami",
+            "description": "Miami, una ciudad."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much is it to go to Miami?",
+        "es": "¿Cuánto es para ir a Miami?",
+        "context": "En la estación, preguntas el precio del viaje."
+      },
+      {
+        "id": 2,
+        "en": "How much is it to go to Boston?",
+        "es": "¿Cuánto es para ir a Boston?",
+        "context": "En la estación, preguntas el precio de otro viaje."
+      },
+      {
+        "id": 3,
+        "en": "How much is it to go to the airport?",
+        "es": "¿Cuánto es para ir al aeropuerto?",
+        "context": "Preguntas el precio para llegar a tu vuelo."
+      },
+      {
+        "id": 4,
+        "en": "How much is it to go downtown?",
+        "es": "¿Cuánto es para ir al centro?",
+        "context": "Preguntas el precio para llegar a la zona principal de la ciudad."
+      },
+      {
+        "id": 5,
+        "en": "How much is it by taxi?",
+        "es": "¿Cuánto es en taxi?",
+        "context": "Preguntas el precio del viaje en ese transporte."
+      },
+      {
+        "id": 6,
+        "en": "How much is it by bus?",
+        "es": "¿Cuánto es en autobús?",
+        "context": "Preguntas el precio del viaje en transporte público."
+      },
+      {
+        "id": 7,
+        "en": "How much is a ticket to Miami?",
+        "es": "¿A cuánto está un boleto a Miami?",
+        "context": "En la taquilla, preguntas por el pasaje a esa ciudad."
+      },
+      {
+        "id": 8,
+        "en": "How much does it cost to go to Miami?",
+        "es": "¿Cuánto cuesta ir a Miami?",
+        "context": "Quieres saber lo que se gasta en ese viaje."
+      },
+      {
+        "id": 9,
+        "en": "How much is it to go there today?",
+        "es": "¿Cuánto es para ir allá hoy?",
+        "context": "Preguntas el precio de viajar a ese lugar este mismo día."
+      },
+      {
+        "id": 10,
+        "en": "How much is it to go there and back?",
+        "es": "¿Cuánto es para ir allá y volver?",
+        "context": "Quieres el precio del viaje completo, con regreso."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 238,
+  "sentence": {
+    "en": "I have a reservation.",
+    "es": "Tengo una reservación.",
+    "context": "Llegas a un hotel y dices que ya reservaste una habitación."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a reservation.",
+        "es": "Tengo una reservación.",
+        "context": "Se usa al llegar a un hotel o restaurante donde ya apartaste un lugar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Se usa «a» porque es una reserva entre muchas posibles. El sujeto «I» se dice siempre."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés siempre se dice."
+          },
+          {
+            "term": "have",
+            "description": "Tener."
+          },
+          {
+            "term": "a",
+            "description": "Una; va antes de una cosa en singular."
+          },
+          {
+            "term": "reservation",
+            "description": "Reservación, lugar apartado con anticipación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a reservation.",
+        "es": "Tengo una reservación.",
+        "context": "Llegas a un hotel y dices que ya reservaste una habitación."
+      },
+      {
+        "id": 2,
+        "en": "I have a hotel reservation.",
+        "es": "Tengo una reservación de hotel.",
+        "context": "Explicas qué apartaste al llegar a tu alojamiento."
+      },
+      {
+        "id": 3,
+        "en": "I have a dinner reservation.",
+        "es": "Tengo una reservación para la cena.",
+        "context": "Llegas a un restaurante por la noche."
+      },
+      {
+        "id": 4,
+        "en": "I have a reservation for two.",
+        "es": "Tengo una reservación para dos.",
+        "context": "Dices para cuántas personas apartaste."
+      },
+      {
+        "id": 5,
+        "en": "I have a reservation for tonight.",
+        "es": "Tengo una reservación para esta noche.",
+        "context": "Dices para cuándo apartaste."
+      },
+      {
+        "id": 6,
+        "en": "Do you have a reservation?",
+        "es": "¿Tiene una reservación?",
+        "context": "Eres recepcionista y atiendes a un cliente, de usted."
+      },
+      {
+        "id": 7,
+        "en": "We have a reservation.",
+        "es": "Tenemos una reservación.",
+        "context": "Llegas con otras personas a un restaurante."
+      },
+      {
+        "id": 8,
+        "en": "I do not have a reservation for the evening tour.",
+        "es": "No tengo una reservación para el recorrido de la noche.",
+        "context": "Quieres unirte a una visita guiada, después de la jornada de trabajo, sin haber apartado."
+      },
+      {
+        "id": 9,
+        "en": "I have a reservation under my name.",
+        "es": "Tengo una reservación a mi nombre.",
+        "context": "El empleado busca tu reserva por cómo te llamas."
+      },
+      {
+        "id": 10,
+        "en": "I have a reservation at seven.",
+        "es": "Tengo una reservación a las siete.",
+        "context": "Dices tu hora al llegar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 186,
+  "sentence": {
+    "en": "I have a question I want to ask you.",
+    "es": "Tengo una pregunta que quiero hacerte.",
+    "context": "Hablas con un amigo de forma directa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have a question",
+        "es": "Tengo una pregunta",
+        "context": "Se usa para avisar a alguien que quieres preguntarle algo.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "have expresa que tienes algo. A diferencia del español, hay que decir I antes del verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; la persona que habla."
+          },
+          {
+            "term": "have",
+            "description": "tengo."
+          },
+          {
+            "term": "a",
+            "description": "un, una; va antes de una cosa que se menciona por primera vez."
+          },
+          {
+            "term": "question",
+            "description": "pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "I want to ask you",
+        "es": "que quiero hacerte.",
+        "context": "Completa la idea diciendo que deseas preguntarle algo a la otra persona.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de want va to y el verbo: to ask. Para hacer una pregunta se usa ask, no make ni do."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; la persona que habla."
+          },
+          {
+            "term": "want",
+            "description": "quiero."
+          },
+          {
+            "term": "to",
+            "description": "Une want con la acción que sigue."
+          },
+          {
+            "term": "ask",
+            "description": "preguntar; con question equivale a hacer una pregunta."
+          },
+          {
+            "term": "you",
+            "description": "te; la persona con la que hablas. En inglés va después del verbo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have a question I want to ask you.",
+        "es": "Tengo una pregunta que quiero hacerte.",
+        "context": "Hablas con un amigo de forma directa."
+      },
+      {
+        "id": 2,
+        "en": "I have a question for you.",
+        "es": "Tengo una pregunta para ti.",
+        "context": "Le avisas a un amigo que quieres saber algo."
+      },
+      {
+        "id": 3,
+        "en": "I have something I want to ask you.",
+        "es": "Tengo algo que quiero preguntarte.",
+        "context": "Le avisas a un amigo que hay algo que deseas saber."
+      },
+      {
+        "id": 4,
+        "en": "I have a problem I want to discuss.",
+        "es": "Tengo un problema del que quiero hablar.",
+        "context": "Quieres contar una dificultad para buscar una solución."
+      },
+      {
+        "id": 5,
+        "en": "I have a question about the ticket.",
+        "es": "Tengo una pregunta sobre el boleto.",
+        "context": "Hay algo de tu pasaje que no entiendes."
+      },
+      {
+        "id": 6,
+        "en": "I want to ask you a question.",
+        "es": "Quiero hacerte una pregunta.",
+        "context": "Le hablas a un amigo de forma directa."
+      },
+      {
+        "id": 7,
+        "en": "I have a question about the hotel.",
+        "es": "Tengo una pregunta sobre el hotel.",
+        "context": "Hay algo de tu alojamiento que quieres saber."
+      },
+      {
+        "id": 8,
+        "en": "I have a quick question.",
+        "es": "Tengo una pregunta rápida.",
+        "context": "Avisas que no vas a quitar mucho tiempo."
+      },
+      {
+        "id": 9,
+        "en": "I have a question before we leave.",
+        "es": "Tengo una pregunta antes de que nos vayamos.",
+        "context": "El grupo está por salir y quieres saber algo primero."
+      },
+      {
+        "id": 10,
+        "en": "I have a question about this form.",
+        "es": "Tengo una pregunta sobre este formulario.",
+        "context": "No entiendes algo del papel que estás llenando."
+      }
+    ]
+  }
+}

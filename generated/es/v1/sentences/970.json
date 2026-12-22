@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 970,
+  "sentence": {
+    "en": "Excuse me, can I ask you a question?",
+    "es": "Disculpe, ¿puedo hacerle una pregunta?",
+    "context": "Detienes a un desconocido en la calle. En inglés usas la palabra de todos los días para «poder», no la fórmula de pedir permiso.",
+    "enSpeech": {
+      "en-US": {
+        "0": "excuze"
+      },
+      "en-GB": {
+        "0": "excuze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Excuse me",
+        "es": "Disculpe",
+        "context": "Sirve para llamar la atención de alguien con cortesía.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Excuse me se dice antes de interrumpir a alguien."
+        },
+        "wordMeanings": [
+          {
+            "term": "Excuse",
+            "description": "disculpar; junto con me forma la fórmula «disculpe»."
+          },
+          {
+            "term": "me",
+            "description": "me; a mí."
+          }
+        ]
+      },
+      {
+        "sentence": "can I ask you a question",
+        "es": "¿puedo hacerle una pregunta?",
+        "context": "Con esto pides permiso para preguntar algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can I sirve para pedir permiso. Para «hacer una pregunta», en inglés se dice ask a question, sin usar el verbo «hacer»."
+        },
+        "wordMeanings": [
+          {
+            "term": "can",
+            "description": "puedo; sirve para pedir permiso."
+          },
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "ask",
+            "description": "preguntar; con a question, «hacer una pregunta»."
+          },
+          {
+            "term": "you",
+            "description": "a usted o a ti; la persona a quien preguntas."
+          },
+          {
+            "term": "a",
+            "description": "una; se usa con una sola cosa cualquiera."
+          },
+          {
+            "term": "question",
+            "description": "pregunta."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Excuse me, can I ask you a question?",
+        "es": "Disculpe, ¿puedo hacerle una pregunta?",
+        "context": "Detienes a un desconocido en la calle. En inglés usas la palabra de todos los días para «poder», no la fórmula de pedir permiso."
+      },
+      {
+        "id": 2,
+        "en": "Excuse me, can I ask about the last bus home?",
+        "es": "Disculpe, ¿puedo preguntar por el último autobús a casa?",
+        "context": "Quieres saber cómo regresar y hablas con un desconocido."
+      },
+      {
+        "id": 3,
+        "en": "Excuse me, can I use this chair?",
+        "es": "Disculpe, ¿puedo usar esta silla?",
+        "context": "Quieres una silla de la mesa de un desconocido."
+      },
+      {
+        "id": 4,
+        "en": "Excuse me, can I ask your name?",
+        "es": "Disculpe, ¿puedo preguntarle su nombre?",
+        "context": "Anotas a un desconocido en una lista."
+      },
+      {
+        "id": 5,
+        "en": "Excuse me, can you help me?",
+        "es": "Disculpe, ¿puede ayudarme?",
+        "context": "Le pides apoyo a un desconocido."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, can I see the menu?",
+        "es": "Disculpe, ¿puedo ver el menú?",
+        "context": "Se lo pides a un mesero."
+      },
+      {
+        "id": 7,
+        "en": "Excuse me, can I talk to you?",
+        "es": "Disculpe, ¿puedo hablar con usted?",
+        "context": "Vas a empezar una conversación con un desconocido."
+      },
+      {
+        "id": 8,
+        "en": "Excuse me, can I open the window?",
+        "es": "Disculpe, ¿puedo abrir la ventana?",
+        "context": "Compartes un lugar con desconocidos y pides permiso."
+      },
+      {
+        "id": 9,
+        "en": "Excuse me, can I take this?",
+        "es": "Disculpe, ¿puedo llevarme esto?",
+        "context": "Antes de agarrar algo, se lo preguntas a un empleado."
+      },
+      {
+        "id": 10,
+        "en": "Excuse me, can I leave now?",
+        "es": "Disculpe, ¿puedo irme ahora?",
+        "context": "Pides permiso a un jefe para retirarte."
+      }
+    ]
+  }
+}

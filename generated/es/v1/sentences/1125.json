@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 1125,
+  "sentence": {
+    "en": "These textbooks are due today. I will have to return them within the day.",
+    "es": "Estos libros de texto vencen hoy. Tendré que devolverlos en el transcurso del día.",
+    "context": "Se acaba el plazo del préstamo de la escuela. En inglés, en la segunda frase no se habla del final: antes de «el día» se usa la palabra que significa «dentro de»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "These textbooks are due today",
+        "es": "Estos libros de texto vencen hoy.",
+        "context": "Se usa cuando se acaba el plazo para devolver libros prestados.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Due» indica que se cumple el plazo y va con «are» porque los libros son varios. «Textbooks» es una sola palabra."
+        },
+        "wordMeanings": [
+          {
+            "term": "These",
+            "description": "Estos, estas; cosas cercanas."
+          },
+          {
+            "term": "textbooks",
+            "description": "Libros de texto."
+          },
+          {
+            "term": "are",
+            "description": "Son o están; aquí forma «vencen» junto con «due»."
+          },
+          {
+            "term": "due",
+            "description": "Que vence; que se debe entregar en esa fecha."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          }
+        ]
+      },
+      {
+        "sentence": "I will have to return them within the day",
+        "es": "Tendré que devolverlos en el transcurso del día.",
+        "context": "Se usa para decir que entregarás algo antes de que termine el día.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«Will have to» une el futuro con la obligación. «Them» va después del verbo, no pegado a él como en «devolverlos»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "will",
+            "description": "Indica futuro."
+          },
+          {
+            "term": "have",
+            "description": "Tener; con «to» expresa obligación."
+          },
+          {
+            "term": "to",
+            "description": "Une «have» con la acción: tener que."
+          },
+          {
+            "term": "return",
+            "description": "Devolver."
+          },
+          {
+            "term": "them",
+            "description": "Los, las; las cosas ya mencionadas."
+          },
+          {
+            "term": "within",
+            "description": "Dentro de; antes de que se acabe ese tiempo."
+          },
+          {
+            "term": "the",
+            "description": "El; señala el día del que se habla."
+          },
+          {
+            "term": "day",
+            "description": "Día."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "These textbooks are due today. I will have to return them within the day.",
+        "es": "Estos libros de texto vencen hoy. Tendré que devolverlos en el transcurso del día.",
+        "context": "Se acaba el plazo del préstamo de la escuela. En inglés, en la segunda frase no se habla del final: antes de «el día» se usa la palabra que significa «dentro de»."
+      },
+      {
+        "id": 2,
+        "en": "I have to return the book tomorrow.",
+        "es": "Tengo que devolver el libro mañana.",
+        "context": "Cuentas tu obligación con un libro prestado."
+      },
+      {
+        "id": 3,
+        "en": "These books are due next week.",
+        "es": "Estos libros vencen la próxima semana.",
+        "context": "Hablas del plazo de unos préstamos que tienes a la vista."
+      },
+      {
+        "id": 4,
+        "en": "I will return the textbooks today.",
+        "es": "Devolveré los libros de texto hoy.",
+        "context": "Prometes entregar los libros de la escuela."
+      },
+      {
+        "id": 5,
+        "en": "The library books are due on Friday.",
+        "es": "Los libros de la biblioteca vencen el viernes.",
+        "context": "Avisas cuándo se acaba el plazo de unos préstamos."
+      },
+      {
+        "id": 6,
+        "en": "I need to return these papers today.",
+        "es": "Necesito devolver estos papeles hoy.",
+        "context": "Explicas que debes entregar unos documentos que tienes contigo."
+      },
+      {
+        "id": 7,
+        "en": "The assignment is due today.",
+        "es": "La tarea vence hoy.",
+        "context": "Le recuerdas a un compañero el plazo del trabajo."
+      },
+      {
+        "id": 8,
+        "en": "I will have to finish it by tonight.",
+        "es": "Tendré que terminarlo para esta noche.",
+        "context": "Hablas de un trabajo que te falta."
+      },
+      {
+        "id": 9,
+        "en": "Please return the books before class ends.",
+        "es": "Por favor, devuelvan los libros antes de que termine la clase.",
+        "context": "Eres maestro y hablas a todos tus alumnos."
+      },
+      {
+        "id": 10,
+        "en": "The borrowed materials are due today.",
+        "es": "Los materiales prestados vencen hoy.",
+        "context": "Informas sobre las cosas que se deben entregar."
+      }
+    ]
+  }
+}

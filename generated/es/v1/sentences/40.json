@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 40,
+  "sentence": {
+    "en": "I will call you when I leave.",
+    "es": "Te llamaré cuando me vaya.",
+    "context": "Le prometes a un amigo una llamada para el momento en que dejes el lugar donde estás."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I will call you",
+        "es": "Te llamaré",
+        "context": "Es la promesa de una llamada.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«Will» antes del verbo indica algo que harás después. «You» va al final, no antes como «te»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "will",
+            "description": "indica que la acción será después, como la terminación de «llamaré»."
+          },
+          {
+            "term": "call",
+            "description": "llamar por teléfono."
+          },
+          {
+            "term": "you",
+            "description": "te; la misma palabra sirve para tú, usted y ustedes."
+          }
+        ]
+      },
+      {
+        "sentence": "when I leave",
+        "es": "cuando me vaya.",
+        "context": "Dice en qué momento harás la llamada.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «when» el inglés usa el verbo en su forma simple, sin «will», aunque hable de más tarde."
+        },
+        "wordMeanings": [
+          {
+            "term": "when",
+            "description": "cuando; señala el momento."
+          },
+          {
+            "term": "I",
+            "description": "yo; en inglés hay que repetirlo."
+          },
+          {
+            "term": "leave",
+            "description": "irse, salir de un lugar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will call you when I leave.",
+        "es": "Te llamaré cuando me vaya.",
+        "context": "Le prometes a un amigo una llamada para el momento en que dejes el lugar donde estás."
+      },
+      {
+        "id": 2,
+        "en": "She will call me when she gets home.",
+        "es": "Ella me llamará cuando llegue a casa.",
+        "context": "Esperas la llamada de una mujer."
+      },
+      {
+        "id": 3,
+        "en": "We will start when the teacher comes.",
+        "es": "Empezaremos cuando el maestro venga.",
+        "context": "Tu grupo espera a un hombre que enseña para comenzar."
+      },
+      {
+        "id": 4,
+        "en": "I will tell you when I know.",
+        "es": "Te lo diré cuando lo sepa.",
+        "context": "Le prometes a un amigo darle un dato que te falta."
+      },
+      {
+        "id": 5,
+        "en": "He will pay when the food arrives.",
+        "es": "Él pagará cuando la comida llegue.",
+        "context": "Un hombre dará el dinero al recibir el pedido."
+      },
+      {
+        "id": 6,
+        "en": "I will visit you when I have time.",
+        "es": "Te visitaré cuando tenga tiempo.",
+        "context": "Le prometes a un amigo ir a verlo."
+      },
+      {
+        "id": 7,
+        "en": "They will leave when the rain stops.",
+        "es": "Ellos se irán cuando la lluvia pare.",
+        "context": "Un grupo espera a que mejore el clima."
+      },
+      {
+        "id": 8,
+        "en": "I will send the file when I finish.",
+        "es": "Enviaré el archivo cuando termine.",
+        "context": "Prometes mandar un documento al acabar tu tarea."
+      },
+      {
+        "id": 9,
+        "en": "My father will come when work ends.",
+        "es": "Mi padre vendrá cuando el trabajo acabe.",
+        "context": "Cuentas cuándo llegará tu padre."
+      },
+      {
+        "id": 10,
+        "en": "I will answer when I am ready.",
+        "es": "Responderé cuando esté listo.",
+        "context": "Dejas tu respuesta para el momento en que puedas darla."
+      }
+    ]
+  }
+}

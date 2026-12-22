@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 975,
+  "sentence": {
+    "en": "I would like a coffee, please.",
+    "es": "Me gustaría un café, por favor.",
+    "context": "Haces tu pedido con cortesía en una cafetería."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like a coffee",
+        "es": "Me gustaría un café",
+        "context": "Es una manera cortés de pedir una bebida.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "I would like es más cortés que I want. Se dice antes de lo que pides."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "would",
+            "description": "aquí forma, con like, un «me gustaría»."
+          },
+          {
+            "term": "like",
+            "description": "gustar; junto con would, «me gustaría»."
+          },
+          {
+            "term": "a",
+            "description": "un; se usa con una sola cosa."
+          },
+          {
+            "term": "coffee",
+            "description": "café."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "es": "por favor.",
+        "context": "Se añade para pedir con más amabilidad.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please al final hace el pedido más cortés."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "por favor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like a coffee, please.",
+        "es": "Me gustaría un café, por favor.",
+        "context": "Haces tu pedido con cortesía en una cafetería."
+      },
+      {
+        "id": 2,
+        "en": "I would like a sandwich, please.",
+        "es": "Me gustaría un sándwich, por favor.",
+        "context": "Pides comida sencilla en el mostrador."
+      },
+      {
+        "id": 3,
+        "en": "I would like some cold water, please.",
+        "es": "Me gustaría un poco de agua fría, por favor.",
+        "context": "Hace calor y pides una bebida."
+      },
+      {
+        "id": 4,
+        "en": "I would like the menu, please.",
+        "es": "Me gustaría el menú, por favor.",
+        "context": "Estás en un restaurante antes de pedir."
+      },
+      {
+        "id": 5,
+        "en": "I would like a quiet room, please.",
+        "es": "Me gustaría una habitación tranquila, por favor.",
+        "context": "En el hotel quieres un cuarto sin ruido."
+      },
+      {
+        "id": 6,
+        "en": "I would like a ticket, please.",
+        "es": "Me gustaría un boleto, por favor.",
+        "context": "Compras tu entrada en la taquilla."
+      },
+      {
+        "id": 7,
+        "en": "I would like a receipt, please.",
+        "es": "Me gustaría un recibo, por favor.",
+        "context": "Pagaste y quieres el comprobante."
+      },
+      {
+        "id": 8,
+        "en": "I would like a small coffee, please.",
+        "es": "Me gustaría un café pequeño, por favor.",
+        "context": "Indicas el tamaño de tu bebida."
+      },
+      {
+        "id": 9,
+        "en": "I would like a table, please.",
+        "es": "Me gustaría una mesa, por favor.",
+        "context": "Llegas a un restaurante."
+      },
+      {
+        "id": 10,
+        "en": "I would like this one, please.",
+        "es": "Me gustaría este, por favor.",
+        "context": "Señalas la cosa que quieres comprar."
+      }
+    ]
+  }
+}

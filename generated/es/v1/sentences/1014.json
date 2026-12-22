@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1014,
+  "sentence": {
+    "en": "I think I left my wallet.",
+    "es": "Creo que dejé mi billetera.",
+    "context": "No la llevas contigo y piensas que se quedó en algún lugar."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "es": "Creo que",
+        "context": "Esta parte muestra que no estás completamente seguro.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Think se usa así para decir lo que crees. El inglés no necesita una palabra para «que» aquí."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "think",
+            "description": "Creer; pensar que algo es así."
+          }
+        ]
+      },
+      {
+        "sentence": "I left my wallet",
+        "es": "dejé mi billetera.",
+        "context": "Esta parte cuenta lo que crees que ocurrió antes.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Left es la forma de leave para algo que ya ocurrió. My dice de quién es la billetera, y el pronombre I no se omite."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "left",
+            "description": "Dejé; olvidé en un lugar."
+          },
+          {
+            "term": "my",
+            "description": "Mi."
+          },
+          {
+            "term": "wallet",
+            "description": "Billetera."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think I left my wallet.",
+        "es": "Creo que dejé mi billetera.",
+        "context": "No la llevas contigo y piensas que se quedó en algún lugar."
+      },
+      {
+        "id": 2,
+        "en": "I think I left my keys.",
+        "es": "Creo que dejé mis llaves.",
+        "context": "No las encuentras y piensas que se quedaron en algún lugar."
+      },
+      {
+        "id": 3,
+        "en": "I think I forgot my bag.",
+        "es": "Creo que olvidé mi bolsa.",
+        "context": "No la llevas contigo y piensas que no te acordaste de ella."
+      },
+      {
+        "id": 4,
+        "en": "I left my wallet at home.",
+        "es": "Dejé mi billetera en casa.",
+        "context": "Explicas dónde se quedó."
+      },
+      {
+        "id": 5,
+        "en": "She thinks she left her coat.",
+        "es": "Ella cree que dejó su abrigo.",
+        "context": "Hablas de una mujer."
+      },
+      {
+        "id": 6,
+        "en": "I think I lost my wallet.",
+        "es": "Creo que perdí mi billetera.",
+        "context": "Temes no volver a encontrarla."
+      },
+      {
+        "id": 7,
+        "en": "I think I left it in the car.",
+        "es": "Creo que lo dejé en el auto.",
+        "context": "Recuerdas dónde puede estar una cosa."
+      },
+      {
+        "id": 8,
+        "en": "I think I left my ticket.",
+        "es": "Creo que dejé mi boleto.",
+        "context": "Vas a entrar y no llevas la entrada contigo."
+      },
+      {
+        "id": 9,
+        "en": "I think I left my book.",
+        "es": "Creo que dejé mi libro.",
+        "context": "No lo tienes y piensas que se quedó en algún lugar."
+      },
+      {
+        "id": 10,
+        "en": "I think I left something behind.",
+        "es": "Creo que dejé algo olvidado.",
+        "context": "Sientes que falta una de tus cosas."
+      }
+    ]
+  }
+}

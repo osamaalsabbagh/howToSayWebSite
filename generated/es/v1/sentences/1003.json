@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 1003,
+  "sentence": {
+    "en": "I am looking for a pharmacy.",
+    "es": "Estoy buscando una farmacia.",
+    "context": "Le explicas a alguien en la calle qué lugar buscas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am looking for a pharmacy",
+        "es": "Estoy buscando una farmacia.",
+        "context": "Sirve para explicar que buscas una farmacia.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "Am looking indica que la acción está pasando. En inglés «buscar» es look for, con dos palabras."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "am",
+            "description": "estoy; acompaña a I."
+          },
+          {
+            "term": "looking",
+            "description": "buscando, cuando va con for."
+          },
+          {
+            "term": "for",
+            "description": "completa look: look for es «buscar»."
+          },
+          {
+            "term": "a",
+            "description": "una; una cualquiera."
+          },
+          {
+            "term": "pharmacy",
+            "description": "farmacia."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am looking for a pharmacy.",
+        "es": "Estoy buscando una farmacia.",
+        "context": "Le explicas a alguien en la calle qué lugar buscas."
+      },
+      {
+        "id": 2,
+        "en": "I am looking for a restroom.",
+        "es": "Estoy buscando un baño.",
+        "context": "Le explicas a un empleado qué necesitas."
+      },
+      {
+        "id": 3,
+        "en": "I am looking for a grocery store.",
+        "es": "Estoy buscando una tienda de comestibles.",
+        "context": "Quieres comprar comida para la casa."
+      },
+      {
+        "id": 4,
+        "en": "I am looking for my phone.",
+        "es": "Estoy buscando mi teléfono.",
+        "context": "No sabes dónde lo dejaste."
+      },
+      {
+        "id": 5,
+        "en": "She is looking for a doctor.",
+        "es": "Ella está buscando un médico.",
+        "context": "Hablas de una mujer que necesita atención."
+      },
+      {
+        "id": 6,
+        "en": "We are looking for the station.",
+        "es": "Estamos buscando la estación.",
+        "context": "Viajas con otros y preguntas el camino."
+      },
+      {
+        "id": 7,
+        "en": "I am looking for medicine.",
+        "es": "Estoy buscando medicina.",
+        "context": "Te sientes mal y explicas qué necesitas."
+      },
+      {
+        "id": 8,
+        "en": "I am looking for a pharmacy open on Sunday afternoons.",
+        "es": "Estoy buscando una farmacia abierta los domingos por la tarde.",
+        "context": "Quieres saber dónde comprar en fin de semana."
+      },
+      {
+        "id": 9,
+        "en": "I am looking for a taxi.",
+        "es": "Estoy buscando un taxi.",
+        "context": "Necesitas transporte."
+      },
+      {
+        "id": 10,
+        "en": "I am looking for help.",
+        "es": "Estoy buscando ayuda.",
+        "context": "Necesitas apoyo y lo explicas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 248,
+  "sentence": {
+    "en": "It is a quarter past nine.",
+    "es": "Son las nueve y cuarto.",
+    "context": "Alguien te pregunta la hora."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It is a quarter past nine.",
+        "es": "Son las nueve y cuarto.",
+        "context": "Se usa para decir las nueve y quince.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés primero van los minutos y luego la hora: «a quarter past nine» es un cuarto pasadas las nueve."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "Sujeto de relleno para la hora; no se dice en español."
+          },
+          {
+            "term": "is",
+            "description": "Es o son."
+          },
+          {
+            "term": "a",
+            "description": "Un; va con «quarter»."
+          },
+          {
+            "term": "quarter",
+            "description": "Cuarto, quince minutos."
+          },
+          {
+            "term": "past",
+            "description": "Pasadas, después de; para los minutos tras la hora."
+          },
+          {
+            "term": "nine",
+            "description": "Nueve."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It is a quarter past nine.",
+        "es": "Son las nueve y cuarto.",
+        "context": "Alguien te pregunta la hora."
+      },
+      {
+        "id": 2,
+        "en": "It is a quarter past ten.",
+        "es": "Son las diez y cuarto.",
+        "context": "Son las 10:15."
+      },
+      {
+        "id": 3,
+        "en": "It is a quarter past seven.",
+        "es": "Son las siete y cuarto.",
+        "context": "Son las 7:15."
+      },
+      {
+        "id": 4,
+        "en": "It is half past nine.",
+        "es": "Son las nueve y media.",
+        "context": "Son las 9:30."
+      },
+      {
+        "id": 5,
+        "en": "It is a quarter to nine.",
+        "es": "Falta un cuarto para las nueve.",
+        "context": "Son las 8:45."
+      },
+      {
+        "id": 6,
+        "en": "It is nine fifteen.",
+        "es": "Son las nueve quince.",
+        "context": "Lees la hora como en un reloj digital."
+      },
+      {
+        "id": 7,
+        "en": "The meeting is at a quarter past nine.",
+        "es": "La reunión es a las nueve y cuarto.",
+        "context": "Informas el horario de un encuentro de trabajo."
+      },
+      {
+        "id": 8,
+        "en": "The bus leaves at a quarter past nine.",
+        "es": "El autobús sale a las nueve y cuarto.",
+        "context": "Informas el horario de partida de un transporte."
+      },
+      {
+        "id": 9,
+        "en": "Please come at a quarter past nine.",
+        "es": "Por favor, ven a las nueve y cuarto.",
+        "context": "Le pides a un amigo que llegue a esa hora."
+      },
+      {
+        "id": 10,
+        "en": "It is almost a quarter past nine.",
+        "es": "Son casi las nueve y cuarto.",
+        "context": "Faltan uno o dos minutos para esa hora."
+      }
+    ]
+  }
+}

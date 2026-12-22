@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": 1050,
+  "sentence": {
+    "en": "Hello! Today is my first day. I am really excited to get started.",
+    "es": "¡Hola! Hoy es mi primer día. Estoy realmente emocionado por empezar.",
+    "context": "Saludas a tus nuevos compañeros de trabajo con el saludo general, no el corto entre amigos. En inglés, «empezar» se dice aquí con el verbo que normalmente significa «conseguir»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "es": "¡Hola!",
+        "context": "Saludo general al llegar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Hello es el saludo general, para cualquier persona."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "Hola."
+          }
+        ]
+      },
+      {
+        "sentence": "Today is my first day",
+        "es": "Hoy es mi primer día.",
+        "context": "Así dices que acabas de empezar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Today is my first day sigue el orden sujeto, verbo y resto. My first day lleva my antes de first."
+        },
+        "wordMeanings": [
+          {
+            "term": "Today",
+            "description": "Hoy."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "my",
+            "description": "Mi."
+          },
+          {
+            "term": "first",
+            "description": "Primer."
+          },
+          {
+            "term": "day",
+            "description": "Día."
+          }
+        ]
+      },
+      {
+        "sentence": "I am really excited to get started",
+        "es": "Estoy realmente emocionado por empezar.",
+        "context": "Así muestras entusiasmo por comenzar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Excited va con to + verbo. Get started es una forma muy usada de decir «empezar»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; se usa solo con I."
+          },
+          {
+            "term": "really",
+            "description": "Realmente; refuerza lo que sigue."
+          },
+          {
+            "term": "excited",
+            "description": "Emocionado, entusiasmado."
+          },
+          {
+            "term": "to",
+            "description": "Va antes del verbo; aquí corresponde a «por»."
+          },
+          {
+            "term": "get",
+            "description": "Con started significa «empezar»."
+          },
+          {
+            "term": "started",
+            "description": "Con get significa «empezar»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello! Today is my first day. I am really excited to get started.",
+        "es": "¡Hola! Hoy es mi primer día. Estoy realmente emocionado por empezar.",
+        "context": "Saludas a tus nuevos compañeros de trabajo con el saludo general, no el corto entre amigos. En inglés, «empezar» se dice aquí con el verbo que normalmente significa «conseguir»."
+      },
+      {
+        "id": 2,
+        "en": "I am excited to start.",
+        "es": "Estoy emocionado por empezar.",
+        "context": "Muestras entusiasmo antes de una tarea."
+      },
+      {
+        "id": 3,
+        "en": "Today is my first day at work.",
+        "es": "Hoy es mi primer día en el trabajo.",
+        "context": "Explicas que acabas de entrar a una empresa."
+      },
+      {
+        "id": 4,
+        "en": "I am ready to get started.",
+        "es": "Estoy listo para empezar.",
+        "context": "Ya preparaste todo. En inglés, «empezar» se dice con la expresión que usa el verbo «conseguir»."
+      },
+      {
+        "id": 5,
+        "en": "Hello, I am new here.",
+        "es": "Hola, soy nuevo aquí.",
+        "context": "Te presentas con el saludo general."
+      },
+      {
+        "id": 6,
+        "en": "I am really happy to be here.",
+        "es": "Estoy realmente feliz de estar aquí.",
+        "context": "Muestras mucha alegría por el lugar."
+      },
+      {
+        "id": 7,
+        "en": "This is my first day.",
+        "es": "Este es mi primer día.",
+        "context": "Explicas por qué no tienes experiencia."
+      },
+      {
+        "id": 8,
+        "en": "I am excited to meet everyone.",
+        "es": "Estoy emocionado por conocer a todos.",
+        "context": "Llegas a un grupo nuevo."
+      },
+      {
+        "id": 9,
+        "en": "I am ready to learn.",
+        "es": "Estoy listo para aprender.",
+        "context": "Comienzas una clase."
+      },
+      {
+        "id": 10,
+        "en": "Today is an important day for me.",
+        "es": "Hoy es un día importante para mí.",
+        "context": "Vas a comenzar algo que te importa mucho."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1248,
+  "sentence": {
+    "en": "Please take a seat, the doctor will see you soon.",
+    "es": "Por favor, tome asiento, el médico lo verá pronto.",
+    "context": "En un consultorio, recibes con cortesía a un paciente."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please take a seat,",
+        "es": "Por favor, tome asiento,",
+        "context": "Esta parte invita con cortesía a sentarse en un lugar formal.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Take a seat» es una forma cortés de pedir a alguien que se siente."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "Por favor; suaviza la petición."
+          },
+          {
+            "term": "take",
+            "description": "Tomar; con «a seat» significa sentarse."
+          },
+          {
+            "term": "a",
+            "description": "Va antes de una cosa que se cuenta, en singular y sin precisar cuál; como «un/una»."
+          },
+          {
+            "term": "seat",
+            "description": "Asiento, lugar para sentarse."
+          }
+        ]
+      },
+      {
+        "sentence": "the doctor will see you soon.",
+        "es": "el médico lo verá pronto.",
+        "context": "Esta parte tranquiliza: el médico lo atenderá en poco tiempo.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "Se usa «will» antes de «see» para hablar de algo que pasará después."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "doctor",
+            "description": "Médico."
+          },
+          {
+            "term": "will",
+            "description": "Indica que algo pasará después."
+          },
+          {
+            "term": "see",
+            "description": "Ver; aquí, atender a un paciente."
+          },
+          {
+            "term": "you",
+            "description": "Lo, a usted; la persona con quien se habla."
+          },
+          {
+            "term": "soon",
+            "description": "Pronto."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please take a seat, the doctor will see you soon.",
+        "es": "Por favor, tome asiento, el médico lo verá pronto.",
+        "context": "En un consultorio, recibes con cortesía a un paciente."
+      },
+      {
+        "id": 2,
+        "en": "Please sit down, the teacher will come soon.",
+        "es": "Por favor, siéntate, el maestro vendrá pronto.",
+        "context": "Recibes a un compañero en el salón."
+      },
+      {
+        "id": 3,
+        "en": "The doctor will call you soon.",
+        "es": "El médico lo llamará pronto.",
+        "context": "Le hablas a un paciente que espera su turno, tratándolo de usted."
+      },
+      {
+        "id": 4,
+        "en": "Please wait here, she will see you soon.",
+        "es": "Por favor, espere aquí, ella lo verá pronto.",
+        "context": "Recibes a un visitante, tratándolo de usted, y hablas de una mujer."
+      },
+      {
+        "id": 5,
+        "en": "Please take a seat in the office.",
+        "es": "Por favor, tome asiento en la oficina.",
+        "context": "Invitas con cortesía a un visitante."
+      },
+      {
+        "id": 6,
+        "en": "The doctor will be here soon.",
+        "es": "El médico estará aquí pronto.",
+        "context": "Tranquilizas a alguien que espera."
+      },
+      {
+        "id": 7,
+        "en": "Please take a seat and wait.",
+        "es": "Por favor, tome asiento y espere.",
+        "context": "En una sala de espera atiendes a un desconocido."
+      },
+      {
+        "id": 8,
+        "en": "The nurse will help you soon.",
+        "es": "La enfermera lo ayudará pronto.",
+        "context": "En una clínica le hablas a un paciente, tratándolo de usted."
+      },
+      {
+        "id": 9,
+        "en": "Please come in and take the chair beside the doctor.",
+        "es": "Por favor, pase y ocupe la silla al lado del médico.",
+        "context": "Haces entrar a un paciente y le indicas su lugar."
+      },
+      {
+        "id": 10,
+        "en": "Please take a seat near the door.",
+        "es": "Por favor, tome asiento cerca de la puerta.",
+        "context": "Le indicas a un visitante dónde acomodarse."
+      }
+    ]
+  }
+}

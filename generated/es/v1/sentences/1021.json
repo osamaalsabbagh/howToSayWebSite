@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1021,
+  "sentence": {
+    "en": "I would like to buy a ticket, please.",
+    "es": "Me gustaría comprar un boleto, por favor.",
+    "context": "Estás en la taquilla."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to buy a ticket",
+        "es": "Me gustaría comprar un boleto,",
+        "context": "Se usa para pedir un boleto de forma amable.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "I would like es una forma cortés de pedir, más suave que I want. Después se usa to + verbo, y ticket lleva a delante."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "would",
+            "description": "Hace el pedido más amable; junto con like significa «me gustaría»."
+          },
+          {
+            "term": "like",
+            "description": "Gustar; aquí, querer con cortesía."
+          },
+          {
+            "term": "to",
+            "description": "Va antes del verbo; no se traduce solo."
+          },
+          {
+            "term": "buy",
+            "description": "Comprar."
+          },
+          {
+            "term": "a",
+            "description": "Un; uno cualquiera."
+          },
+          {
+            "term": "ticket",
+            "description": "Boleto."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "es": "por favor.",
+        "context": "Se añade para pedir con cortesía.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please hace el pedido más amable y puede ir al final de la frase."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "Por favor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to buy a ticket, please.",
+        "es": "Me gustaría comprar un boleto, por favor.",
+        "context": "Estás en la taquilla."
+      },
+      {
+        "id": 2,
+        "en": "I would like a bus ticket, please.",
+        "es": "Me gustaría un boleto de autobús, por favor.",
+        "context": "Estás en la estación de autobuses."
+      },
+      {
+        "id": 3,
+        "en": "I would like a train ticket, please.",
+        "es": "Me gustaría un boleto de tren, por favor.",
+        "context": "Estás en la estación del tren."
+      },
+      {
+        "id": 4,
+        "en": "Can I buy a ticket here?",
+        "es": "¿Puedo comprar un boleto aquí?",
+        "context": "Preguntas si ese es el lugar de venta."
+      },
+      {
+        "id": 5,
+        "en": "Where can I buy a ticket that includes the return journey?",
+        "es": "¿Dónde puedo comprar un boleto que incluya el viaje de regreso?",
+        "context": "Quieres ir y volver con la misma compra."
+      },
+      {
+        "id": 6,
+        "en": "I need a ticket for today.",
+        "es": "Necesito un boleto para hoy.",
+        "context": "Dices en qué fecha quieres viajar."
+      },
+      {
+        "id": 7,
+        "en": "I would like to pay for a ticket.",
+        "es": "Me gustaría pagar un boleto.",
+        "context": "Estás en la caja y quieres pagarlo."
+      },
+      {
+        "id": 8,
+        "en": "I would like a one-way ticket.",
+        "es": "Me gustaría un boleto de ida.",
+        "context": "Solo quieres ir, sin volver."
+      },
+      {
+        "id": 9,
+        "en": "I would like a return ticket.",
+        "es": "Me gustaría un boleto de ida y vuelta.",
+        "context": "Vas a ir y regresar."
+      },
+      {
+        "id": 10,
+        "en": "Could I buy a ticket, please?",
+        "es": "¿Podría comprar un boleto, por favor?",
+        "context": "Lo pides con mucho respeto en la taquilla."
+      }
+    ]
+  }
+}

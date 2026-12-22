@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 660,
+  "sentence": {
+    "en": "Excuse me, what did you say?",
+    "es": "Disculpe, ¿qué dijo?",
+    "context": "No alcanzaste a oír a un desconocido y quieres que lo repita.",
+    "enSpeech": {
+      "en-US": {
+        "0": "excuze"
+      },
+      "en-GB": {
+        "0": "excuze"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Excuse me,",
+        "es": "Disculpe,",
+        "context": "Se usa para llamar la atención con cortesía antes de preguntar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Excuse me» es una fórmula fija para pedir permiso o perdón antes de hablar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Excuse",
+            "description": "Disculpar, perdonar; aquí se usa para pedir algo con cortesía."
+          },
+          {
+            "term": "me",
+            "description": "Me; completa la fórmula."
+          }
+        ]
+      },
+      {
+        "sentence": "what did you say?",
+        "es": "¿qué dijo?",
+        "context": "Se usa para preguntar por algo que la otra persona acaba de decir.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Como ya se dijo, se usa «did» antes de «you», y «say» queda en su forma simple."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "Qué; pregunta por las palabras."
+          },
+          {
+            "term": "did",
+            "description": "Ayuda a hacer una pregunta sobre algo ya pasado; aquí no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Tú, usted o ustedes; en inglés es la misma palabra."
+          },
+          {
+            "term": "say",
+            "description": "Decir; va en su forma simple porque «did» ya marca el pasado."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Excuse me, what did you say?",
+        "es": "Disculpe, ¿qué dijo?",
+        "context": "No alcanzaste a oír a un desconocido y quieres que lo repita."
+      },
+      {
+        "id": 2,
+        "en": "What did she say?",
+        "es": "¿Qué dijo ella?",
+        "context": "Preguntas por las palabras de una mujer."
+      },
+      {
+        "id": 3,
+        "en": "I did not hear you.",
+        "es": "No te oí.",
+        "context": "Le explicas a un amigo por qué pides que repita."
+      },
+      {
+        "id": 4,
+        "en": "What did you say to him?",
+        "es": "¿Qué le dijiste a él?",
+        "context": "Le preguntas a un amigo qué le comentó a un hombre."
+      },
+      {
+        "id": 5,
+        "en": "Excuse me, I do not understand.",
+        "es": "Disculpe, no entiendo.",
+        "context": "No comprendes a un desconocido."
+      },
+      {
+        "id": 6,
+        "en": "Can you repeat what you said about the return journey?",
+        "es": "¿Puedes repetir lo que dijiste sobre el viaje de regreso?",
+        "context": "Le pides a un amigo que vuelva a hablar de la vuelta."
+      },
+      {
+        "id": 7,
+        "en": "What did he say about the hotel?",
+        "es": "¿Qué dijo él sobre el hotel?",
+        "context": "Preguntas por lo que comentó un hombre."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, what did you say?",
+        "es": "Perdón, ¿qué dijiste?",
+        "context": "No oíste bien a un amigo y te disculpas brevemente."
+      },
+      {
+        "id": 9,
+        "en": "What did you hear?",
+        "es": "¿Qué oíste?",
+        "context": "Le preguntas a un amigo qué escuchó."
+      },
+      {
+        "id": 10,
+        "en": "Please say that slowly.",
+        "es": "Por favor, di eso despacio.",
+        "context": "Le pides claridad a un amigo."
+      }
+    ]
+  }
+}

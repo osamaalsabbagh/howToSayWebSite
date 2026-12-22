@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1132,
+  "sentence": {
+    "en": "Homework is due tomorrow.",
+    "es": "La tarea se entrega mañana.",
+    "context": "Le recuerdas a un compañero el plazo del trabajo para la casa. En inglés la frase empieza directamente con la palabra para «tarea», sin nada antes, y dice que la tarea «vence»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Homework is due tomorrow",
+        "es": "La tarea se entrega mañana.",
+        "context": "Le recuerdas a un compañero el plazo del trabajo para la casa. En inglés la frase empieza directamente con la palabra para «tarea», sin nada antes, y dice que la tarea «vence».",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Homework» no se cuenta, así que aquí va sin «the» ni «a» y con «is». «Due» indica que se cumple el plazo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Homework",
+            "description": "Tarea para la casa."
+          },
+          {
+            "term": "is",
+            "description": "Es o está; aquí forma «vence» junto con «due»."
+          },
+          {
+            "term": "due",
+            "description": "Que vence; que se debe entregar en esa fecha."
+          },
+          {
+            "term": "tomorrow",
+            "description": "Mañana (el día siguiente)."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Homework is due tomorrow.",
+        "es": "La tarea se entrega mañana.",
+        "context": "Le recuerdas a un compañero el plazo del trabajo para la casa. En inglés la frase empieza directamente con la palabra para «tarea», sin nada antes, y dice que la tarea «vence»."
+      },
+      {
+        "id": 2,
+        "en": "The project is due next week.",
+        "es": "El proyecto se entrega la próxima semana.",
+        "context": "Le recuerdas a un compañero el plazo de un trabajo grande."
+      },
+      {
+        "id": 3,
+        "en": "Homework is due on Friday.",
+        "es": "La tarea se entrega el viernes.",
+        "context": "Avisas qué día vence el trabajo de casa."
+      },
+      {
+        "id": 4,
+        "en": "The paper is due today.",
+        "es": "El ensayo se entrega hoy.",
+        "context": "Recuerdas que un escrito concreto vence."
+      },
+      {
+        "id": 5,
+        "en": "Our homework is due after class.",
+        "es": "Nuestra tarea se entrega después de clase.",
+        "context": "Explicas cuándo deben presentar su trabajo tú y tus compañeros."
+      },
+      {
+        "id": 6,
+        "en": "The report is due tomorrow morning.",
+        "es": "El informe se entrega mañana por la mañana.",
+        "context": "Le avisas a un compañero la hora aproximada del plazo."
+      },
+      {
+        "id": 7,
+        "en": "Your work is due at noon.",
+        "es": "Tu trabajo se entrega al mediodía.",
+        "context": "Le dices a un compañero cuándo debe presentar lo que hizo."
+      },
+      {
+        "id": 8,
+        "en": "The form is due tomorrow.",
+        "es": "El formulario se entrega mañana.",
+        "context": "Recuerdas el plazo de un papel para llenar."
+      },
+      {
+        "id": 9,
+        "en": "The reading assignment is due tonight.",
+        "es": "La tarea de lectura se entrega esta noche.",
+        "context": "Recuerdas que un trabajo sobre un texto vence pronto."
+      },
+      {
+        "id": 10,
+        "en": "The final draft is due soon.",
+        "es": "El borrador final se entrega pronto.",
+        "context": "Avisas que la última versión de un escrito se acerca a su plazo."
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 52,
+  "sentence": {
+    "en": "I am good, and you?",
+    "es": "Estoy bien, ¿y tú?",
+    "context": "Un amigo te pregunta cómo estás y le devuelves la pregunta. En inglés respondes con la palabra que normalmente significa «bueno»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am good",
+        "es": "Estoy bien",
+        "context": "Responde cómo estás.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Am» sirve para decir cómo estás. «Good» significa normalmente «bueno», pero en esta respuesta es «bien»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "am",
+            "description": "estoy; va con «I»."
+          },
+          {
+            "term": "good",
+            "description": "bien; en buen estado."
+          }
+        ]
+      },
+      {
+        "sentence": "and you?",
+        "es": "¿y tú?",
+        "context": "Devuelve la pregunta a la otra persona.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Basta con «and you?» para preguntar lo mismo sin repetir el verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "y; une la respuesta con la pregunta."
+          },
+          {
+            "term": "you",
+            "description": "tú; sirve también para usted y ustedes."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am good, and you?",
+        "es": "Estoy bien, ¿y tú?",
+        "context": "Un amigo te pregunta cómo estás y le devuelves la pregunta. En inglés respondes con la palabra que normalmente significa «bueno»."
+      },
+      {
+        "id": 2,
+        "en": "I am well, and you?",
+        "es": "Estoy bien, ¿y usted?",
+        "context": "Contestas con cortesía el saludo de un desconocido."
+      },
+      {
+        "id": 3,
+        "en": "I am okay, and you?",
+        "es": "Estoy bien, ¿y tú?",
+        "context": "Das una respuesta sencilla, sin mucho entusiasmo, a un amigo."
+      },
+      {
+        "id": 4,
+        "en": "I am tired, and you?",
+        "es": "Estoy cansado, ¿y tú?",
+        "context": "Le cuentas tu estado a un amigo y le preguntas."
+      },
+      {
+        "id": 5,
+        "en": "We are good, and you?",
+        "es": "Estamos bien, ¿y tú?",
+        "context": "Respondes por tu grupo a un amigo."
+      },
+      {
+        "id": 6,
+        "en": "I feel good, and you?",
+        "es": "Me siento bien, ¿y tú?",
+        "context": "Cuentas cómo te sientes y preguntas a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "My family is good, and yours?",
+        "es": "Mi familia está bien, ¿y la tuya?",
+        "context": "Hablan de sus familias tú y un amigo."
+      },
+      {
+        "id": 8,
+        "en": "I am happy today, and you?",
+        "es": "Estoy feliz hoy, ¿y tú?",
+        "context": "Compartes tu alegría y preguntas a un amigo."
+      },
+      {
+        "id": 9,
+        "en": "Everything is good, and you?",
+        "es": "Todo está bien, ¿y tú?",
+        "context": "Contestas en general sobre cómo te va."
+      },
+      {
+        "id": 10,
+        "en": "I am better now, and you?",
+        "es": "Estoy mejor ahora, ¿y tú?",
+        "context": "Después de sentirte mal, respondes y preguntas a un amigo."
+      }
+    ]
+  }
+}

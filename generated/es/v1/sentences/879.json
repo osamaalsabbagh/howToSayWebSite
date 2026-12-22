@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 879,
+  "sentence": {
+    "en": "How do I use this?",
+    "es": "¿Cómo uso esto?",
+    "context": "Tienes un objeto en la mano y pides que te expliquen su manejo.",
+    "enSpeech": {
+      "en-US": {
+        "3": "yooz"
+      },
+      "en-GB": {
+        "3": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How do I use this?",
+        "es": "¿Cómo uso esto?",
+        "context": "Se usa para pedir que te expliquen cómo funciona un objeto.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En las preguntas se pone do antes de I. El inglés siempre dice el sujeto I, aunque el español lo omita."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "cómo."
+          },
+          {
+            "term": "do",
+            "description": "Sirve para formar la pregunta; no tiene traducción propia."
+          },
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "use",
+            "description": "usar."
+          },
+          {
+            "term": "this",
+            "description": "esto; una cosa que está cerca."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How do I use this?",
+        "es": "¿Cómo uso esto?",
+        "context": "Tienes un objeto en la mano y pides que te expliquen su manejo."
+      },
+      {
+        "id": 2,
+        "en": "How do I turn it on?",
+        "es": "¿Cómo lo enciendo?",
+        "context": "Quieres poner a funcionar un aparato."
+      },
+      {
+        "id": 3,
+        "en": "How do I use this phone?",
+        "es": "¿Cómo uso este teléfono?",
+        "context": "Pides ayuda con un celular que no conoces."
+      },
+      {
+        "id": 4,
+        "en": "How do you use this?",
+        "es": "¿Cómo usas esto?",
+        "context": "Le preguntas a un amigo cómo maneja él una cosa."
+      },
+      {
+        "id": 5,
+        "en": "Can you show me how to use the ticket scanner?",
+        "es": "¿Puede mostrarme cómo usar el escáner de boletos?",
+        "context": "Le pides a un empleado que te enseñe un aparato; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "How do I pay here?",
+        "es": "¿Cómo pago aquí?",
+        "context": "Quieres saber la forma de pagar en una tienda."
+      },
+      {
+        "id": 7,
+        "en": "How do I write this?",
+        "es": "¿Cómo escribo esto?",
+        "context": "Preguntas la forma de escribir algo."
+      },
+      {
+        "id": 8,
+        "en": "How do I fix this?",
+        "es": "¿Cómo arreglo esto?",
+        "context": "Algo se dañó y pides ayuda."
+      },
+      {
+        "id": 9,
+        "en": "How do I use the internet?",
+        "es": "¿Cómo uso el internet?",
+        "context": "Pides ayuda para navegar en la red."
+      },
+      {
+        "id": 10,
+        "en": "How do I find the station?",
+        "es": "¿Cómo encuentro la estación?",
+        "context": "Pides indicaciones en una ciudad nueva."
+      }
+    ]
+  }
+}

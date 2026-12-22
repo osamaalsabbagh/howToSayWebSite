@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 390,
+  "sentence": {
+    "en": "It is 8:45.",
+    "es": "Son las 8:45.",
+    "context": "Le dices la hora a alguien."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It is 8:45.",
+        "es": "Son las 8:45.",
+        "context": "Se usa para decir la hora.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para la hora se usa «it is». Primero se dicen las horas y luego los minutos: «eight forty-five»."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "Sujeto que se usa para la hora; no se traduce."
+          },
+          {
+            "term": "is",
+            "description": "Forma de «be»; en la hora es «son» o «es»."
+          },
+          {
+            "term": "8",
+            "description": "Las ocho."
+          },
+          {
+            "term": "45",
+            "description": "Cuarenta y cinco minutos."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It is 8:45.",
+        "es": "Son las 8:45.",
+        "context": "Le dices la hora a alguien."
+      },
+      {
+        "id": 2,
+        "en": "It is 10:30.",
+        "es": "Son las 10:30.",
+        "context": "Dices la hora."
+      },
+      {
+        "id": 3,
+        "en": "It is 7:45.",
+        "es": "Son las 7:45.",
+        "context": "Dices la hora."
+      },
+      {
+        "id": 4,
+        "en": "It is almost nine.",
+        "es": "Son casi las nueve.",
+        "context": "Dices una hora aproximada."
+      },
+      {
+        "id": 5,
+        "en": "It is quarter to nine.",
+        "es": "Falta un cuarto para las nueve.",
+        "context": "Dices la hora."
+      },
+      {
+        "id": 6,
+        "en": "It is 8:30 now.",
+        "es": "Son las 8:30 ahora.",
+        "context": "Alguien cree que es otra hora y la aclaras."
+      },
+      {
+        "id": 7,
+        "en": "It is 11:45.",
+        "es": "Son las 11:45.",
+        "context": "Dices la hora."
+      },
+      {
+        "id": 8,
+        "en": "It is 6:45 in the morning.",
+        "es": "Son las 6:45 de la mañana.",
+        "context": "Dices la hora y la parte del día."
+      },
+      {
+        "id": 9,
+        "en": "It is 8:45 at night.",
+        "es": "Son las 8:45 de la noche.",
+        "context": "Dices la hora y la parte del día."
+      },
+      {
+        "id": 10,
+        "en": "It is time to leave for the airport.",
+        "es": "Es hora de salir para el aeropuerto.",
+        "context": "Avisas que ya deben irse a tomar el avión."
+      }
+    ]
+  }
+}

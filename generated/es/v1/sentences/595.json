@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 595,
+  "sentence": {
+    "en": "Who sent this message?",
+    "es": "¿Quién envió este mensaje?",
+    "context": "Te llegó algo al teléfono y no sabes de quién es."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Who sent this message?",
+        "es": "¿Quién envió este mensaje?",
+        "context": "Sirve para preguntar quién mandó un mensaje.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Con «Who» como quien hace la acción no se usa «did». «sent» ya indica que pasó."
+        },
+        "wordMeanings": [
+          {
+            "term": "Who",
+            "description": "quién; pregunta por una persona."
+          },
+          {
+            "term": "sent",
+            "description": "envió; pasado de «send»."
+          },
+          {
+            "term": "this",
+            "description": "este; señala algo que está cerca."
+          },
+          {
+            "term": "message",
+            "description": "mensaje; casi siempre de teléfono o de internet."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Who sent this message?",
+        "es": "¿Quién envió este mensaje?",
+        "context": "Te llegó algo al teléfono y no sabes de quién es."
+      },
+      {
+        "id": 2,
+        "en": "Who sent this text?",
+        "es": "¿Quién envió este mensaje de texto?",
+        "context": "Preguntas por algo que llegó al teléfono."
+      },
+      {
+        "id": 3,
+        "en": "My brother sent this message.",
+        "es": "Mi hermano envió este mensaje.",
+        "context": "Explicas quién mandó lo que llegó."
+      },
+      {
+        "id": 4,
+        "en": "Who wrote this message?",
+        "es": "¿Quién escribió este mensaje?",
+        "context": "Quieres saber quién redactó unas líneas."
+      },
+      {
+        "id": 5,
+        "en": "She sent a message this morning.",
+        "es": "Ella envió un mensaje esta mañana.",
+        "context": "Cuentas algo que hizo una mujer hoy temprano."
+      },
+      {
+        "id": 6,
+        "en": "Who received this message?",
+        "es": "¿Quién recibió este mensaje?",
+        "context": "Quieres saber a quién le llegó."
+      },
+      {
+        "id": 7,
+        "en": "He sent me a message.",
+        "es": "Él me envió un mensaje.",
+        "context": "Cuentas que un hombre te escribió."
+      },
+      {
+        "id": 8,
+        "en": "Who sent this message to you?",
+        "es": "¿Quién te envió este mensaje?",
+        "context": "Le preguntas a un amigo de quién es lo que recibió."
+      },
+      {
+        "id": 9,
+        "en": "They sent a message to the teacher.",
+        "es": "Ellos le enviaron un mensaje al profesor.",
+        "context": "Cuentas que unas personas le escribieron a su maestro."
+      },
+      {
+        "id": 10,
+        "en": "Who deleted this message?",
+        "es": "¿Quién borró este mensaje?",
+        "context": "Ves que algo desapareció del chat."
+      }
+    ]
+  }
+}

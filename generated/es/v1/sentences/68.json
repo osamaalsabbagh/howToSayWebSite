@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 68,
+  "sentence": {
+    "en": "I think it is very good.",
+    "es": "Creo que es muy bueno.",
+    "context": "Das tu opinión positiva sobre una cosa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "es": "Creo",
+        "context": "Anuncia que vas a dar tu opinión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El verbo va en su forma simple y el «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "think",
+            "description": "pensar, creer."
+          }
+        ]
+      },
+      {
+        "sentence": "it is very good",
+        "es": "que es muy bueno.",
+        "context": "Dice cuál es tu opinión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El «que» puede omitirse en inglés, pero «it» no: toda frase necesita sujeto."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "eso, ello; la cosa de la que se habla. En español no se dice."
+          },
+          {
+            "term": "is",
+            "description": "es; sirve para «ser» y «estar»."
+          },
+          {
+            "term": "very",
+            "description": "muy; da más fuerza."
+          },
+          {
+            "term": "good",
+            "description": "bueno."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it is very good.",
+        "es": "Creo que es muy bueno.",
+        "context": "Das tu opinión positiva sobre una cosa."
+      },
+      {
+        "id": 2,
+        "en": "She thinks the plan is very useful.",
+        "es": "Ella cree que el plan es muy útil.",
+        "context": "Cuentas la opinión de una mujer."
+      },
+      {
+        "id": 3,
+        "en": "I think this food is good.",
+        "es": "Creo que esta comida está buena.",
+        "context": "Opinas sobre lo que tienes en el plato."
+      },
+      {
+        "id": 4,
+        "en": "He thinks the movie is very funny.",
+        "es": "Él cree que la película es muy graciosa.",
+        "context": "Cuentas qué opina un hombre de lo que vio."
+      },
+      {
+        "id": 5,
+        "en": "I think your answer is correct.",
+        "es": "Creo que tu respuesta es correcta.",
+        "context": "Opinas sobre lo que contestó un amigo."
+      },
+      {
+        "id": 6,
+        "en": "We think the room is too small.",
+        "es": "Creemos que la habitación es demasiado pequeña.",
+        "context": "Tu grupo comenta un cuarto."
+      },
+      {
+        "id": 7,
+        "en": "I think the price is fair.",
+        "es": "Creo que el precio es justo.",
+        "context": "Opinas sobre lo que cobran."
+      },
+      {
+        "id": 8,
+        "en": "They think the teacher is kind.",
+        "es": "Ellos creen que el maestro es amable.",
+        "context": "Cuentas qué piensa un grupo de un hombre que enseña."
+      },
+      {
+        "id": 9,
+        "en": "I think the weather is nice today.",
+        "es": "Creo que el clima está agradable hoy.",
+        "context": "Comentas cómo está el día."
+      },
+      {
+        "id": 10,
+        "en": "My father thinks it is very important.",
+        "es": "Mi padre cree que es muy importante.",
+        "context": "Cuentas cuánto valora tu padre una cosa."
+      }
+    ]
+  }
+}

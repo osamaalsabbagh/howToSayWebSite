@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 891,
+  "sentence": {
+    "en": "I made a mistake.",
+    "es": "Cometí un error.",
+    "context": "Reconoces que hiciste algo mal."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I made a mistake.",
+        "es": "Cometí un error.",
+        "context": "Se usa para reconocer que hiciste algo mal.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "made es el pasado de make. En inglés un error se hace con make, no con do, y lleva a delante."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "made",
+            "description": "cometí, hice; pasado de make."
+          },
+          {
+            "term": "a",
+            "description": "un; va delante de una cosa en singular."
+          },
+          {
+            "term": "mistake",
+            "description": "error, equivocación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I made a mistake.",
+        "es": "Cometí un error.",
+        "context": "Reconoces que hiciste algo mal."
+      },
+      {
+        "id": 2,
+        "en": "She made a mistake.",
+        "es": "Ella cometió un error.",
+        "context": "Cuentas que una mujer se equivocó."
+      },
+      {
+        "id": 3,
+        "en": "We made a mistake.",
+        "es": "Cometimos un error.",
+        "context": "Reconoces una falla de tu grupo."
+      },
+      {
+        "id": 4,
+        "en": "Did I make a mistake?",
+        "es": "¿Cometí un error?",
+        "context": "Preguntas si hiciste algo mal."
+      },
+      {
+        "id": 5,
+        "en": "I made a mistake in the report.",
+        "es": "Cometí un error en el informe.",
+        "context": "Explicas en qué documento te equivocaste."
+      },
+      {
+        "id": 6,
+        "en": "He made the same mistake.",
+        "es": "Él cometió el mismo error.",
+        "context": "Cuentas que un hombre repitió la falla de antes."
+      },
+      {
+        "id": 7,
+        "en": "I am sorry, I made a mistake.",
+        "es": "Lo siento, cometí un error.",
+        "context": "Pides disculpas por una equivocación."
+      },
+      {
+        "id": 8,
+        "en": "Everyone makes mistakes.",
+        "es": "Todos cometen errores.",
+        "context": "Consuelas a alguien que se equivocó."
+      },
+      {
+        "id": 9,
+        "en": "I made a mistake with the address.",
+        "es": "Cometí un error con la dirección.",
+        "context": "Explicas que fallaste en los datos de un lugar."
+      },
+      {
+        "id": 10,
+        "en": "Please fix the mistake.",
+        "es": "Por favor, corrige el error.",
+        "context": "Le pides a un compañero que arregle una falla."
+      }
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 160,
+  "sentence": {
+    "en": "About 300 kilometers.",
+    "es": "Unos 300 kilómetros.",
+    "context": "Te preguntan qué tan lejos queda una ciudad; calcula la distancia y responde brevemente."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "About 300 kilometers.",
+        "es": "Unos 300 kilómetros.",
+        "context": "Se usa para dar una distancia aproximada.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta corta sin verbo. «About» delante del número indica que no es exacto."
+        },
+        "wordMeanings": [
+          {
+            "term": "About",
+            "description": "unos, alrededor de; indica que la cifra no es exacta."
+          },
+          {
+            "term": "300",
+            "description": "trescientos."
+          },
+          {
+            "term": "kilometers",
+            "description": "kilómetros; lleva -s porque son varios."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "About 300 kilometers.",
+        "es": "Unos 300 kilómetros.",
+        "context": "Te preguntan qué tan lejos queda una ciudad; calcula la distancia y responde brevemente."
+      },
+      {
+        "id": 2,
+        "en": "It is about 300 kilometers.",
+        "es": "Son unos 300 kilómetros.",
+        "context": "Respondes con una oración completa sobre una distancia."
+      },
+      {
+        "id": 3,
+        "en": "The city is about 300 kilometers away.",
+        "es": "La ciudad está a unos 300 kilómetros.",
+        "context": "Describes lo lejos que queda un lugar."
+      },
+      {
+        "id": 4,
+        "en": "The drive is about 300 kilometers.",
+        "es": "El recorrido en auto es de unos 300 kilómetros.",
+        "context": "Calculas un trayecto para quien va a manejar."
+      },
+      {
+        "id": 5,
+        "en": "The airport is about 50 kilometers away.",
+        "es": "El aeropuerto está a unos 50 kilómetros.",
+        "context": "Alguien va a tomar un vuelo y pregunta por la distancia."
+      },
+      {
+        "id": 6,
+        "en": "The hotel is about two kilometers from here.",
+        "es": "El hotel está a unos dos kilómetros de aquí.",
+        "context": "Indicas que un alojamiento queda cerca."
+      },
+      {
+        "id": 7,
+        "en": "The station is about ten minutes away.",
+        "es": "La estación está a unos diez minutos.",
+        "context": "Calculas cuánto se tarda en llegar."
+      },
+      {
+        "id": 8,
+        "en": "It is about five kilometers to the beach.",
+        "es": "Hay unos cinco kilómetros hasta la playa.",
+        "context": "Alguien quiere ir al mar y pregunta."
+      },
+      {
+        "id": 9,
+        "en": "The border is about 300 kilometers north.",
+        "es": "La frontera está a unos 300 kilómetros al norte.",
+        "context": "Das dirección y distancia hasta el límite del país."
+      },
+      {
+        "id": 10,
+        "en": "The trip is about 300 kilometers by road.",
+        "es": "El viaje es de unos 300 kilómetros por carretera.",
+        "context": "Calculas un recorrido por tierra."
+      }
+    ]
+  }
+}

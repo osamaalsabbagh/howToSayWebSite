@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 170,
+  "sentence": {
+    "en": "Do you know what this says?",
+    "es": "¿Sabes qué dice esto?",
+    "context": "Tienes un papel que no puedes leer y le pides ayuda a un amigo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "es": "¿Sabes",
+        "context": "Introduce una pregunta sobre algo que quieres averiguar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar, el inglés empieza con «do», luego el sujeto y después el verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "abre la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "tú o usted; la persona a quien preguntas."
+          },
+          {
+            "term": "know",
+            "description": "saber."
+          }
+        ]
+      },
+      {
+        "sentence": "what this says",
+        "es": "qué dice esto?",
+        "context": "Indica el dato que quieres saber.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Dentro de otra pregunta el orden es el normal: sujeto y verbo, «this says». No se vuelve a usar «does»."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "qué; pregunta por el contenido."
+          },
+          {
+            "term": "this",
+            "description": "esto; el texto que tienes cerca."
+          },
+          {
+            "term": "says",
+            "description": "dice; lleva -s porque se habla de una sola cosa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know what this says?",
+        "es": "¿Sabes qué dice esto?",
+        "context": "Tienes un papel que no puedes leer y le pides ayuda a un amigo."
+      },
+      {
+        "id": 2,
+        "en": "Do you know what the label on this jar says?",
+        "es": "¿Sabes qué dice la etiqueta de este frasco?",
+        "context": "No puedes leer un envase y preguntas a un amigo."
+      },
+      {
+        "id": 3,
+        "en": "Do you know what this word says?",
+        "es": "¿Sabes qué dice esta palabra?",
+        "context": "Señalas a un amigo un término escrito."
+      },
+      {
+        "id": 4,
+        "en": "Do you know what the sign says?",
+        "es": "¿Sabes qué dice el letrero?",
+        "context": "Tú y un amigo ven un aviso en la calle."
+      },
+      {
+        "id": 5,
+        "en": "Do you know what the letter says?",
+        "es": "¿Sabes qué dice la carta?",
+        "context": "Llegó una carta y preguntas a un amigo."
+      },
+      {
+        "id": 6,
+        "en": "Do you know what this message says?",
+        "es": "¿Sabes qué dice este mensaje?",
+        "context": "Muestras a un amigo tu teléfono."
+      },
+      {
+        "id": 7,
+        "en": "Do you know what this note says?",
+        "es": "¿Sabes qué dice esta nota?",
+        "context": "Le muestras a un amigo un papelito escrito con mala letra."
+      },
+      {
+        "id": 8,
+        "en": "Do you know what this button does?",
+        "es": "¿Sabes qué hace este botón?",
+        "context": "No conoces la función de un aparato y preguntas a un amigo."
+      },
+      {
+        "id": 9,
+        "en": "Do you know what this paper says?",
+        "es": "¿Sabes qué dice este papel?",
+        "context": "Pides a un amigo que lea un documento."
+      },
+      {
+        "id": 10,
+        "en": "Do you know what this sentence means?",
+        "es": "¿Sabes qué significa esta oración?",
+        "context": "No entiendes una frase de un libro y preguntas a un amigo."
+      }
+    ]
+  }
+}

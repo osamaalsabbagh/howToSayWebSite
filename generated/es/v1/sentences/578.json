@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 578,
+  "sentence": {
+    "en": "This is the first time I have been here.",
+    "es": "Esta es la primera vez que estoy aquí.",
+    "context": "Visitas un lugar que no conocías. En inglés la segunda parte también es una frase completa, con la idea de «haber estado»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This is the first time",
+        "es": "Esta es la primera vez",
+        "context": "Indica que lo que pasa ahora nunca había pasado.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés necesita decir el sujeto «This» antes de «is». Antes de «first» se pone «the»."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "esta o esto; señala la experiencia de ahora."
+          },
+          {
+            "term": "is",
+            "description": "es; une «this» con lo que se dice de ello."
+          },
+          {
+            "term": "the",
+            "description": "la; señala algo concreto. En español corresponde a el/la/los/las."
+          },
+          {
+            "term": "first",
+            "description": "primera; que no hay otra antes."
+          },
+          {
+            "term": "time",
+            "description": "vez; una ocasión en que pasa algo."
+          }
+        ]
+      },
+      {
+        "sentence": "I have been here.",
+        "es": "que estoy aquí.",
+        "context": "Habla de estar en un lugar hasta ahora.",
+        "grammar": {
+          "tense": "Presente perfecto",
+          "tenseEn": "Present Perfect",
+          "reason": "Después de «the first time» el inglés usa «have been», aunque en español decimos «estoy». Es una experiencia que llega hasta ahora."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés el sujeto no se puede omitir."
+          },
+          {
+            "term": "have",
+            "description": "he; ayuda a hablar de algo que pasó hasta ahora."
+          },
+          {
+            "term": "been",
+            "description": "estado; forma de «be» que va después de «have»."
+          },
+          {
+            "term": "here",
+            "description": "aquí; en este lugar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This is the first time I have been here.",
+        "es": "Esta es la primera vez que estoy aquí.",
+        "context": "Visitas un lugar que no conocías. En inglés la segunda parte también es una frase completa, con la idea de «haber estado»."
+      },
+      {
+        "id": 2,
+        "en": "This is the first time she has been here.",
+        "es": "Esta es la primera vez que ella está aquí.",
+        "context": "Hablas de una mujer que visita este lugar."
+      },
+      {
+        "id": 3,
+        "en": "This is the first time we have met.",
+        "es": "Esta es la primera vez que nos vemos.",
+        "context": "Acabas de conocer a alguien en persona."
+      },
+      {
+        "id": 4,
+        "en": "This is the first time I have eaten here.",
+        "es": "Esta es la primera vez que como aquí.",
+        "context": "Pruebas la comida de un restaurante nuevo para ti."
+      },
+      {
+        "id": 5,
+        "en": "This is the first time he has traveled alone.",
+        "es": "Esta es la primera vez que él viaja solo.",
+        "context": "Hablas de un hombre y su viaje sin compañía."
+      },
+      {
+        "id": 6,
+        "en": "This is my first time here.",
+        "es": "Esta es mi primera vez aquí.",
+        "context": "Explicas brevemente que no conocías este lugar."
+      },
+      {
+        "id": 7,
+        "en": "I have never been here before.",
+        "es": "Nunca he estado aquí antes.",
+        "context": "Niegas haber visitado este lugar."
+      },
+      {
+        "id": 8,
+        "en": "This is the first time they have seen snow.",
+        "es": "Esta es la primera vez que ellos ven nieve.",
+        "context": "Hablas de varias personas que descubren la nieve."
+      },
+      {
+        "id": 9,
+        "en": "This is the first time I have spoken English here.",
+        "es": "Esta es la primera vez que hablo inglés aquí.",
+        "context": "Usas ese idioma en un lugar donde nunca lo habías hecho."
+      },
+      {
+        "id": 10,
+        "en": "This is the first time my mother has visited us.",
+        "es": "Esta es la primera vez que mi madre nos visita.",
+        "context": "Cuentas que tu mamá vino a verlos a ti y a tu familia."
+      }
+    ]
+  }
+}

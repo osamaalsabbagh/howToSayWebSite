@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 230,
+  "sentence": {
+    "en": "How much does it cost per day?",
+    "es": "¿Cuánto cuesta por día?",
+    "context": "Quieres alquilar una cosa; pregunta su precio diario."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much does it cost per day?",
+        "es": "¿Cuánto cuesta por día?",
+        "context": "Se usa para preguntar el precio diario de un servicio o un alquiler.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Como el sujeto es «it», la pregunta usa «does» después de «how much» y el verbo queda en forma base. «Per day» significa «por día»."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cómo; con «much» pregunta por el precio."
+          },
+          {
+            "term": "much",
+            "description": "Mucho; con «how» significa «cuánto»."
+          },
+          {
+            "term": "does",
+            "description": "Palabra de ayuda para preguntar con «he», «she» o «it»; no se traduce."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere a la cosa o servicio; en español normalmente no se dice."
+          },
+          {
+            "term": "cost",
+            "description": "Costar."
+          },
+          {
+            "term": "per",
+            "description": "Por cada; indica el precio de cada unidad."
+          },
+          {
+            "term": "day",
+            "description": "Día."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much does it cost per day?",
+        "es": "¿Cuánto cuesta por día?",
+        "context": "Quieres alquilar una cosa; pregunta su precio diario."
+      },
+      {
+        "id": 2,
+        "en": "How much does it cost per night?",
+        "es": "¿Cuánto cuesta por noche?",
+        "context": "En un hotel, preguntas el precio de dormir allí."
+      },
+      {
+        "id": 3,
+        "en": "How much does it cost per hour?",
+        "es": "¿Cuánto cuesta por hora?",
+        "context": "Preguntas la tarifa de un servicio según las horas."
+      },
+      {
+        "id": 4,
+        "en": "How much does it cost per week?",
+        "es": "¿Cuánto cuesta por semana?",
+        "context": "Quieres alquilar algo durante siete días."
+      },
+      {
+        "id": 5,
+        "en": "How much does the room cost per day?",
+        "es": "¿Cuánto cuesta la habitación por día?",
+        "context": "En un hotel, preguntas por el cuarto."
+      },
+      {
+        "id": 6,
+        "en": "How much does the car cost per day?",
+        "es": "¿Cuánto cuesta el auto por día?",
+        "context": "Estás alquilando un vehículo."
+      },
+      {
+        "id": 7,
+        "en": "It costs 30 dollars per day.",
+        "es": "Cuesta 30 dólares por día.",
+        "context": "Informas el precio diario de una cosa."
+      },
+      {
+        "id": 8,
+        "en": "Does it cost more per day?",
+        "es": "¿Cuesta más por día?",
+        "context": "Comparas dos precios diarios."
+      },
+      {
+        "id": 9,
+        "en": "How much does parking cost per day?",
+        "es": "¿Cuánto cuesta el estacionamiento por día?",
+        "context": "Quieres dejar el auto y preguntas la tarifa."
+      },
+      {
+        "id": 10,
+        "en": "How much does internet cost per day?",
+        "es": "¿Cuánto cuesta el internet por día?",
+        "context": "Preguntas el precio diario de la conexión en tu hotel."
+      }
+    ]
+  }
+}

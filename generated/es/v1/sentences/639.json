@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 639,
+  "sentence": {
+    "en": "Sorry, we do not have any.",
+    "es": "Perdón, no tenemos ninguno.",
+    "context": "Trabajas en una tienda y un cliente pide varios artículos que no hay."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry,",
+        "es": "Perdón,",
+        "context": "Se usa para disculparse antes de dar una mala noticia.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una disculpa de una sola palabra. No necesita sujeto ni verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "Perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not have any.",
+        "es": "no tenemos ninguno.",
+        "context": "Se usa para decir que no queda nada de lo que piden.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar se pone «do not» antes de «have». Como ya hay «not», al final va «any» y no una segunda palabra negativa."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; en inglés no se puede omitir."
+          },
+          {
+            "term": "do",
+            "description": "Ayuda a formar la negación; aquí no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "have",
+            "description": "Tener."
+          },
+          {
+            "term": "any",
+            "description": "Ninguno; se usa en frases negativas para «nada de eso»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not have any.",
+        "es": "Perdón, no tenemos ninguno.",
+        "context": "Trabajas en una tienda y un cliente pide varios artículos que no hay."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we do not have tickets.",
+        "es": "Perdón, no tenemos boletos.",
+        "context": "Trabajas en la taquilla y ya se vendió todo."
+      },
+      {
+        "id": 3,
+        "en": "We do not have any water.",
+        "es": "No tenemos agua.",
+        "context": "Informas a un cliente que se terminó."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we are full.",
+        "es": "Perdón, estamos llenos.",
+        "context": "No queda lugar en tu restaurante."
+      },
+      {
+        "id": 5,
+        "en": "I do not have any.",
+        "es": "No tengo ninguno.",
+        "context": "Te piden algo que tú no tienes."
+      },
+      {
+        "id": 6,
+        "en": "They do not have any coffee.",
+        "es": "Ellos no tienen café.",
+        "context": "Informas lo que falta en otro lugar."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, we do not sell that.",
+        "es": "Perdón, no vendemos eso.",
+        "context": "Un cliente pide un producto que tu tienda no ofrece."
+      },
+      {
+        "id": 8,
+        "en": "We do not have any vacancies.",
+        "es": "No tenemos vacantes.",
+        "context": "Trabajas en un hotel sin cuartos libres."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, I do not know.",
+        "es": "Perdón, no sé.",
+        "context": "Te preguntan algo y desconoces la respuesta."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, we do not have that size.",
+        "es": "Perdón, no tenemos esa talla.",
+        "context": "En una tienda de ropa, hablas con un cliente."
+      }
+    ]
+  }
+}

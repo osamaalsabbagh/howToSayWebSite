@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 587,
+  "sentence": {
+    "en": "What is your name?",
+    "es": "¿Cuál es tu nombre?",
+    "context": "Se lo preguntas a alguien que acabas de conocer."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is your name?",
+        "es": "¿Cuál es tu nombre?",
+        "context": "Sirve para preguntar cómo se llama alguien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés usa «What» donde en español decimos «cuál». El posesivo «your» va antes de «name»."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "cuál; pide información."
+          },
+          {
+            "term": "is",
+            "description": "es; forma de «be» con una sola cosa."
+          },
+          {
+            "term": "your",
+            "description": "tu o su; el inglés usa «your» para tú, usted y ustedes."
+          },
+          {
+            "term": "name",
+            "description": "nombre."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is your name?",
+        "es": "¿Cuál es tu nombre?",
+        "context": "Se lo preguntas a alguien que acabas de conocer."
+      },
+      {
+        "id": 2,
+        "en": "What is her name?",
+        "es": "¿Cuál es su nombre?",
+        "context": "Preguntas cómo se llama una mujer."
+      },
+      {
+        "id": 3,
+        "en": "What is his name?",
+        "es": "¿Cuál es su nombre?",
+        "context": "Preguntas cómo se llama un hombre."
+      },
+      {
+        "id": 4,
+        "en": "Her name is Sarah.",
+        "es": "Su nombre es Sarah.",
+        "context": "Dices cómo se llama una mujer."
+      },
+      {
+        "id": 5,
+        "en": "His name is David.",
+        "es": "Su nombre es David.",
+        "context": "Dices cómo se llama un hombre."
+      },
+      {
+        "id": 6,
+        "en": "What is your full name as it appears on your passport?",
+        "es": "¿Cuál es su nombre completo tal como aparece en su pasaporte?",
+        "context": "Trabajas en un aeropuerto y tratas de usted a un viajero."
+      },
+      {
+        "id": 7,
+        "en": "My name is on the list.",
+        "es": "Mi nombre está en la lista.",
+        "context": "Dices que te anotaron."
+      },
+      {
+        "id": 8,
+        "en": "What is the name of this place?",
+        "es": "¿Cuál es el nombre de este lugar?",
+        "context": "Preguntas cómo se llama el sitio donde estás."
+      },
+      {
+        "id": 9,
+        "en": "Your name is beautiful.",
+        "es": "Tu nombre es hermoso.",
+        "context": "Le haces un cumplido a un nuevo amigo."
+      },
+      {
+        "id": 10,
+        "en": "Please tell me the name of the person collecting you.",
+        "es": "Por favor, dígame el nombre de la persona que lo va a recoger.",
+        "context": "Tratas de usted a un cliente y quieres saber quién vendrá por él."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 458,
+  "sentence": {
+    "en": "He likes juice, but he does not like milk.",
+    "es": "A él le gusta el jugo, pero no le gusta la leche.",
+    "context": "Hablas de las bebidas que prefiere un niño."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "He likes juice",
+        "es": "A él le gusta el jugo",
+        "context": "Se usa para contar qué bebida prefiere un niño.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con he, el verbo lleva -s: likes. Juice va sin the porque es el jugo en general."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "Él; en inglés siempre se dice."
+          },
+          {
+            "term": "likes",
+            "description": "Le gusta; like con -s. En inglés la persona va primero: he likes."
+          },
+          {
+            "term": "juice",
+            "description": "Jugo."
+          }
+        ]
+      },
+      {
+        "sentence": "but he does not like milk",
+        "es": "pero no le gusta la leche.",
+        "context": "Se usa para añadir algo que a esa persona no le agrada.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar con he se usa does not y el verbo sin -s: like. Milk va sin the porque es la leche en general."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "Pero."
+          },
+          {
+            "term": "he",
+            "description": "Él."
+          },
+          {
+            "term": "does",
+            "description": "Ayuda a negar con he, she o it; no tiene significado propio."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "like",
+            "description": "Gustar; sin -s después de does."
+          },
+          {
+            "term": "milk",
+            "description": "Leche."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "He likes juice, but he does not like milk.",
+        "es": "A él le gusta el jugo, pero no le gusta la leche.",
+        "context": "Hablas de las bebidas que prefiere un niño."
+      },
+      {
+        "id": 2,
+        "en": "She likes fish but she does not like meat.",
+        "es": "A ella le gusta el pescado, pero no le gusta la carne.",
+        "context": "Hablas de los gustos de comida de una mujer."
+      },
+      {
+        "id": 3,
+        "en": "I like juice.",
+        "es": "Me gusta el jugo.",
+        "context": "Cuentas una bebida que disfrutas."
+      },
+      {
+        "id": 4,
+        "en": "He does not like milk.",
+        "es": "A él no le gusta la leche.",
+        "context": "Hablas de una bebida que un niño rechaza."
+      },
+      {
+        "id": 5,
+        "en": "They like water but they do not like soda.",
+        "es": "A ellos les gusta el agua, pero no les gusta el refresco.",
+        "context": "Hablas de las bebidas de unas personas."
+      },
+      {
+        "id": 6,
+        "en": "My brother likes orange juice.",
+        "es": "A mi hermano le gusta el jugo de naranja.",
+        "context": "Cuentas el gusto de alguien de tu familia."
+      },
+      {
+        "id": 7,
+        "en": "She does not like cold milk.",
+        "es": "A ella no le gusta la leche fría.",
+        "context": "Hablas de cómo una mujer toma sus bebidas."
+      },
+      {
+        "id": 8,
+        "en": "We like this restaurant but we do not like the music.",
+        "es": "Nos gusta este restaurante, pero no nos gusta la música.",
+        "context": "Tu grupo opina sobre el local."
+      },
+      {
+        "id": 9,
+        "en": "He likes breakfast early.",
+        "es": "A él le gusta desayunar temprano.",
+        "context": "Cuentas a qué hora prefiere comer un hombre."
+      },
+      {
+        "id": 10,
+        "en": "I do not like sweet juice.",
+        "es": "No me gusta el jugo dulce.",
+        "context": "Explicas qué bebida no disfrutas."
+      }
+    ]
+  }
+}

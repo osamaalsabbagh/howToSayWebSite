@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 553,
+  "sentence": {
+    "en": "I am fine, and you?",
+    "es": "Estoy bien, ¿y usted?",
+    "context": "Un señor que no conoces mucho te pregunta cómo estás."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am fine,",
+        "es": "Estoy bien,",
+        "context": "La primera parte contesta cómo estás.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Fine» es una respuesta común para decir que estás bien. Siempre se dice «I am»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; la persona que habla."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; va con I."
+          },
+          {
+            "term": "fine",
+            "description": "Bien."
+          }
+        ]
+      },
+      {
+        "sentence": "and you?",
+        "es": "¿y usted?",
+        "context": "La segunda parte devuelve la pregunta a la otra persona.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para devolver la pregunta basta «and you?». «You» sirve tanto para tú como para usted."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "Y; une la respuesta con la nueva pregunta."
+          },
+          {
+            "term": "you",
+            "description": "Usted o tú; la persona con quien hablas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am fine, and you?",
+        "es": "Estoy bien, ¿y usted?",
+        "context": "Un señor que no conoces mucho te pregunta cómo estás."
+      },
+      {
+        "id": 2,
+        "en": "I am fine, and how is your family?",
+        "es": "Estoy bien, ¿y cómo está su familia?",
+        "context": "Contestas a un señor y preguntas por los suyos; lo tratas de usted."
+      },
+      {
+        "id": 3,
+        "en": "How are you after your first week at work?",
+        "es": "¿Cómo estás después de tu primera semana en el trabajo?",
+        "context": "Le preguntas a un amigo por su nuevo empleo."
+      },
+      {
+        "id": 4,
+        "en": "She is fine today.",
+        "es": "Ella está bien hoy.",
+        "context": "Cuentas el estado de una mujer."
+      },
+      {
+        "id": 5,
+        "en": "We are fine.",
+        "es": "Estamos bien.",
+        "context": "Contestas por ti y tu familia."
+      },
+      {
+        "id": 6,
+        "en": "I am not fine.",
+        "es": "No estoy bien.",
+        "context": "Avisas que tu estado no es bueno."
+      },
+      {
+        "id": 7,
+        "en": "And how are things at home?",
+        "es": "¿Y cómo van las cosas en casa?",
+        "context": "Sigues la charla con un amigo preguntando por su hogar."
+      },
+      {
+        "id": 8,
+        "en": "I feel fine now.",
+        "es": "Me siento bien ahora.",
+        "context": "Cuentas que tu estado mejoró."
+      },
+      {
+        "id": 9,
+        "en": "He is fine after the medicine.",
+        "es": "Él está bien después de la medicina.",
+        "context": "Cuentas que un hombre mejoró."
+      },
+      {
+        "id": 10,
+        "en": "I am fine this morning.",
+        "es": "Estoy bien esta mañana.",
+        "context": "Dices cómo te encuentras al empezar el día."
+      }
+    ]
+  }
+}

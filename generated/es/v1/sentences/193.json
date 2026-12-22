@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 193,
+  "sentence": {
+    "en": "I wish I had one.",
+    "es": "Ojalá tuviera uno.",
+    "context": "Ves un objeto que tiene otra persona y te gustaría tener algo así."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I wish",
+        "es": "Ojalá",
+        "context": "Se usa para expresar el deseo de algo que no tienes.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "I wish expresa un deseo sobre algo que no es así. En español basta «ojalá», pero en inglés se dice I antes de wish."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; la persona que habla."
+          },
+          {
+            "term": "wish",
+            "description": "desear; con I wish equivale a «ojalá»."
+          }
+        ]
+      },
+      {
+        "sentence": "I had one",
+        "es": "tuviera uno.",
+        "context": "Completa el deseo diciendo lo que te gustaría tener.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Después de I wish se usa had, la forma pasada de have, aunque se habla del presente: algo que no tienes."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; hay que decirlo de nuevo antes de had."
+          },
+          {
+            "term": "had",
+            "description": "tuviera; aquí habla de algo que ahora no tienes."
+          },
+          {
+            "term": "one",
+            "description": "uno; reemplaza el nombre de la cosa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I wish I had one.",
+        "es": "Ojalá tuviera uno.",
+        "context": "Ves un objeto que tiene otra persona y te gustaría tener algo así."
+      },
+      {
+        "id": 2,
+        "en": "I wish I had a car.",
+        "es": "Ojalá tuviera un auto.",
+        "context": "Vas a pie a todas partes y te gustaría manejar."
+      },
+      {
+        "id": 3,
+        "en": "I wish I had more time.",
+        "es": "Ojalá tuviera más tiempo.",
+        "context": "Sientes que no te alcanzan las horas."
+      },
+      {
+        "id": 4,
+        "en": "I wish I had enough money.",
+        "es": "Ojalá tuviera suficiente dinero.",
+        "context": "Quieres comprar algo y no te alcanza."
+      },
+      {
+        "id": 5,
+        "en": "I wish I had a ticket.",
+        "es": "Ojalá tuviera un boleto.",
+        "context": "No puedes entrar o viajar porque te falta la entrada o el pasaje."
+      },
+      {
+        "id": 6,
+        "en": "I wish I had your address.",
+        "es": "Ojalá tuviera tu dirección.",
+        "context": "Quieres enviarle algo a un amigo y no sabes dónde vive."
+      },
+      {
+        "id": 7,
+        "en": "I wish I had a map.",
+        "es": "Ojalá tuviera un mapa.",
+        "context": "Estás perdido y no sabes por dónde ir."
+      },
+      {
+        "id": 8,
+        "en": "I wish I had a phone.",
+        "es": "Ojalá tuviera un teléfono.",
+        "context": "Necesitas llamar y no tienes con qué."
+      },
+      {
+        "id": 9,
+        "en": "I wish I had a room.",
+        "es": "Ojalá tuviera una habitación.",
+        "context": "No tienes dónde quedarte a dormir."
+      },
+      {
+        "id": 10,
+        "en": "I wish I had a friend here.",
+        "es": "Ojalá tuviera un amigo aquí.",
+        "context": "Te sientes solo en el lugar donde estás."
+      }
+    ]
+  }
+}

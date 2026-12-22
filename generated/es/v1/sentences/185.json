@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 185,
+  "sentence": {
+    "en": "I would like to make a reservation.",
+    "es": "Me gustaría hacer una reservación.",
+    "context": "Llamas a un hotel y explicas con cortesía lo que deseas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to make a reservation.",
+        "es": "Me gustaría hacer una reservación.",
+        "context": "Se usa para pedir con cortesía que te aparten una mesa, una habitación o un lugar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "I would like to es una forma cortés de pedir algo. Con reservation se usa make, no do, aunque en español los dos son «hacer»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; la persona que habla."
+          },
+          {
+            "term": "would",
+            "description": "Forma con like la expresión cortés «me gustaría»."
+          },
+          {
+            "term": "like",
+            "description": "gustar; con would significa «me gustaría»."
+          },
+          {
+            "term": "to",
+            "description": "Une «me gustaría» con la acción que sigue."
+          },
+          {
+            "term": "make",
+            "description": "hacer; se usa con reservation."
+          },
+          {
+            "term": "a",
+            "description": "un, una; va antes de una cosa que se menciona por primera vez."
+          },
+          {
+            "term": "reservation",
+            "description": "reservación, reserva; apartar un lugar por adelantado."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to make a reservation.",
+        "es": "Me gustaría hacer una reservación.",
+        "context": "Llamas a un hotel y explicas con cortesía lo que deseas."
+      },
+      {
+        "id": 2,
+        "en": "I would like to make a dinner reservation.",
+        "es": "Me gustaría hacer una reservación para cenar.",
+        "context": "Llamas a un restaurante por la comida de la noche."
+      },
+      {
+        "id": 3,
+        "en": "I would like to make a hotel reservation.",
+        "es": "Me gustaría hacer una reservación de hotel.",
+        "context": "Explicas con cortesía que necesitas alojamiento."
+      },
+      {
+        "id": 4,
+        "en": "I would like to make a reservation for two.",
+        "es": "Me gustaría hacer una reservación para dos.",
+        "context": "Vas a ir con otra persona y lo dices con cortesía."
+      },
+      {
+        "id": 5,
+        "en": "I would like to make a reservation for tonight.",
+        "es": "Me gustaría hacer una reservación para esta noche.",
+        "context": "Llamas para pedir un lugar el mismo día."
+      },
+      {
+        "id": 6,
+        "en": "I would like to reserve a table.",
+        "es": "Me gustaría reservar una mesa.",
+        "context": "Llamas con cortesía a un restaurante."
+      },
+      {
+        "id": 7,
+        "en": "I would like to reserve a room.",
+        "es": "Me gustaría reservar una habitación.",
+        "context": "Hablas con la recepción de un hotel."
+      },
+      {
+        "id": 8,
+        "en": "I would like to make a reservation online.",
+        "es": "Me gustaría hacer una reservación en línea.",
+        "context": "Quieres apartar un lugar por internet."
+      },
+      {
+        "id": 9,
+        "en": "I would like to make a reservation for Friday.",
+        "es": "Me gustaría hacer una reservación para el viernes.",
+        "context": "Pides con cortesía un lugar para un día de la semana."
+      },
+      {
+        "id": 10,
+        "en": "I would like to change my reservation.",
+        "es": "Me gustaría cambiar mi reservación.",
+        "context": "Ya tienes un lugar apartado y quieres modificarlo."
+      }
+    ]
+  }
+}

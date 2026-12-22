@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "id": 200,
+  "sentence": {
+    "en": "They arrived yesterday.",
+    "es": "Ellos llegaron ayer.",
+    "context": "Hablas del viaje de unas personas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "They arrived yesterday.",
+        "es": "Ellos llegaron ayer.",
+        "context": "Se usa para contar que unas personas llegaron el día anterior.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "arrived es la forma pasada de arrive; con -ed habla de algo terminado. They no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "They",
+            "description": "ellos, ellas."
+          },
+          {
+            "term": "arrived",
+            "description": "llegaron."
+          },
+          {
+            "term": "yesterday",
+            "description": "ayer."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "They arrived yesterday.",
+        "es": "Ellos llegaron ayer.",
+        "context": "Hablas del viaje de unas personas."
+      },
+      {
+        "id": 2,
+        "en": "They arrived this morning.",
+        "es": "Ellos llegaron esta mañana.",
+        "context": "Cuentas cuándo vinieron unas personas."
+      },
+      {
+        "id": 3,
+        "en": "They arrived last night.",
+        "es": "Ellos llegaron anoche.",
+        "context": "Cuentas cuándo vinieron unas personas."
+      },
+      {
+        "id": 4,
+        "en": "They arrived at noon.",
+        "es": "Ellos llegaron al mediodía.",
+        "context": "Dices a qué hora vinieron unas personas."
+      },
+      {
+        "id": 5,
+        "en": "They arrived at the hotel.",
+        "es": "Ellos llegaron al hotel.",
+        "context": "Confirmas que un grupo ya está en su alojamiento."
+      },
+      {
+        "id": 6,
+        "en": "They arrived in Boston yesterday.",
+        "es": "Ellos llegaron a Boston ayer.",
+        "context": "Hablas del viaje de unas personas a una ciudad."
+      },
+      {
+        "id": 7,
+        "en": "She arrived yesterday.",
+        "es": "Ella llegó ayer.",
+        "context": "Hablas del viaje de una mujer."
+      },
+      {
+        "id": 8,
+        "en": "He arrived yesterday.",
+        "es": "Él llegó ayer.",
+        "context": "Hablas del viaje de un hombre."
+      },
+      {
+        "id": 9,
+        "en": "We arrived yesterday.",
+        "es": "Nosotros llegamos ayer.",
+        "context": "Cuentas cuándo vino tu grupo."
+      },
+      {
+        "id": 10,
+        "en": "The guests arrived yesterday.",
+        "es": "Los invitados llegaron ayer.",
+        "context": "Hablas de las personas que esperabas en casa."
+      }
+    ]
+  }
+}

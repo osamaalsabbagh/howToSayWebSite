@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 571,
+  "sentence": {
+    "en": "No, this is the first time.",
+    "es": "No, esta es la primera vez.",
+    "context": "Te preguntan si esto ya te había pasado antes."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No,",
+        "es": "No,",
+        "context": "Sirve para negar algo antes de explicar que es la primera vez.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«No» es una respuesta corta. Va seguida de una coma antes de la explicación."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "no; sirve para negar una pregunta o una idea."
+          }
+        ]
+      },
+      {
+        "sentence": "this is the first time.",
+        "es": "esta es la primera vez.",
+        "context": "Sirve para decir que algo nunca había pasado antes.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés el sujeto no se omite, por eso se dice «this». «is» sirve para lo que en español es «ser» o «estar»."
+        },
+        "wordMeanings": [
+          {
+            "term": "this",
+            "description": "esta o esto; señala la situación de ahora."
+          },
+          {
+            "term": "is",
+            "description": "es; une «this» con lo que se dice de ello."
+          },
+          {
+            "term": "the",
+            "description": "la; señala algo concreto o ya conocido. En español corresponde a el/la/los/las."
+          },
+          {
+            "term": "first",
+            "description": "primera; que no hay otra antes."
+          },
+          {
+            "term": "time",
+            "description": "vez; una ocasión en que pasa algo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, this is the first time.",
+        "es": "No, esta es la primera vez.",
+        "context": "Te preguntan si esto ya te había pasado antes."
+      },
+      {
+        "id": 2,
+        "en": "No, this is the first lesson.",
+        "es": "No, esta es la primera lección.",
+        "context": "Alguien cree que hubo otras lecciones antes y lo corriges."
+      },
+      {
+        "id": 3,
+        "en": "This is the first time for me.",
+        "es": "Esta es la primera vez para mí.",
+        "context": "Pruebas algo que nunca habías hecho."
+      },
+      {
+        "id": 4,
+        "en": "No, this is our first meeting.",
+        "es": "No, esta es nuestra primera reunión.",
+        "context": "Alguien cree que tú y otras personas se habían reunido antes."
+      },
+      {
+        "id": 5,
+        "en": "This is the first day.",
+        "es": "Este es el primer día.",
+        "context": "Hablas del comienzo de un curso o un trabajo."
+      },
+      {
+        "id": 6,
+        "en": "No, it is my first time.",
+        "es": "No, es mi primera vez.",
+        "context": "Te preguntan si ya habías hecho algo y lo niegas."
+      },
+      {
+        "id": 7,
+        "en": "This is the first question.",
+        "es": "Esta es la primera pregunta.",
+        "context": "Vas a empezar una serie de preguntas."
+      },
+      {
+        "id": 8,
+        "en": "No, this is the first trip.",
+        "es": "No, este es el primer viaje.",
+        "context": "Aclaras que antes no hubo ningún otro viaje."
+      },
+      {
+        "id": 9,
+        "en": "This is the first month.",
+        "es": "Este es el primer mes.",
+        "context": "Hablas del comienzo de un período largo."
+      },
+      {
+        "id": 10,
+        "en": "No, this is the first class.",
+        "es": "No, esta es la primera clase.",
+        "context": "Aclaras que antes no hubo ninguna otra clase."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 48,
+  "sentence": {
+    "en": "I am cleaning my room.",
+    "es": "Estoy limpiando mi cuarto.",
+    "context": "Alguien te llama y le cuentas qué te tiene ocupado."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am cleaning my room.",
+        "es": "Estoy limpiando mi cuarto.",
+        "context": "Se usa para contar lo que haces en este momento.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "«Am» con un verbo terminado en «-ing» indica algo que está pasando, como «estoy limpiando»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "am",
+            "description": "estoy; va con «I» y acompaña la acción."
+          },
+          {
+            "term": "cleaning",
+            "description": "limpiando."
+          },
+          {
+            "term": "my",
+            "description": "mi; algo que es de quien habla."
+          },
+          {
+            "term": "room",
+            "description": "cuarto, habitación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am cleaning my room.",
+        "es": "Estoy limpiando mi cuarto.",
+        "context": "Alguien te llama y le cuentas qué te tiene ocupado."
+      },
+      {
+        "id": 2,
+        "en": "She is cleaning her desk.",
+        "es": "Ella está limpiando su escritorio.",
+        "context": "Cuentas lo que hace una mujer en este momento."
+      },
+      {
+        "id": 3,
+        "en": "We are cleaning the house.",
+        "es": "Estamos limpiando la casa.",
+        "context": "Tú y tu familia hacen la limpieza juntos."
+      },
+      {
+        "id": 4,
+        "en": "He is washing his car.",
+        "es": "Él está lavando su auto.",
+        "context": "Cuentas lo que hace un hombre en este momento."
+      },
+      {
+        "id": 5,
+        "en": "I am organizing my books.",
+        "es": "Estoy organizando mis libros.",
+        "context": "Alguien te llama mientras pones orden en tus libros."
+      },
+      {
+        "id": 6,
+        "en": "They are painting the room.",
+        "es": "Ellos están pintando la habitación.",
+        "context": "Un grupo trabaja con pintura en un cuarto."
+      },
+      {
+        "id": 7,
+        "en": "I am making my bed.",
+        "es": "Estoy haciendo mi cama.",
+        "context": "Arreglas las sábanas en este momento."
+      },
+      {
+        "id": 8,
+        "en": "My brother is cleaning the bathroom.",
+        "es": "Mi hermano está limpiando el baño.",
+        "context": "Cuentas la tarea que hace tu hermano."
+      },
+      {
+        "id": 9,
+        "en": "I am fixing my room today.",
+        "es": "Estoy arreglando mi cuarto hoy.",
+        "context": "Cuentas tu tarea del día."
+      },
+      {
+        "id": 10,
+        "en": "The children are cleaning their toys.",
+        "es": "Los niños están limpiando sus juguetes.",
+        "context": "Ves a unos niños quitar la suciedad de sus juguetes."
+      }
+    ]
+  }
+}

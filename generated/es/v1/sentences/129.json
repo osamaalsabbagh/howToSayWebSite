@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 129,
+  "sentence": {
+    "en": "The book is under the table.",
+    "es": "El libro está bajo la mesa.",
+    "context": "Alguien busca un libro; dile dónde está."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The book is under the table.",
+        "es": "El libro está bajo la mesa.",
+        "context": "Se usa para decir dónde está un objeto concreto.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Is» sirve para decir dónde está algo (en español, «está»). «Under» indica que una cosa queda debajo de otra."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "el; señala algo concreto o ya conocido."
+          },
+          {
+            "term": "book",
+            "description": "libro."
+          },
+          {
+            "term": "is",
+            "description": "está; aquí indica el lugar del libro."
+          },
+          {
+            "term": "under",
+            "description": "bajo, debajo de; indica que algo tiene otra cosa encima."
+          },
+          {
+            "term": "the",
+            "description": "la; señala una mesa concreta."
+          },
+          {
+            "term": "table",
+            "description": "mesa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The book is under the table.",
+        "es": "El libro está bajo la mesa.",
+        "context": "Alguien busca un libro; dile dónde está."
+      },
+      {
+        "id": 2,
+        "en": "The cat is under the bed.",
+        "es": "El gato está debajo de la cama.",
+        "context": "Buscas a tu gato y lo ves escondido."
+      },
+      {
+        "id": 3,
+        "en": "My shoes are under the table.",
+        "es": "Mis zapatos están debajo de la mesa.",
+        "context": "Dices dónde dejaste tu calzado."
+      },
+      {
+        "id": 4,
+        "en": "The keys are under the book.",
+        "es": "Las llaves están debajo del libro.",
+        "context": "El libro tapa lo que alguien busca."
+      },
+      {
+        "id": 5,
+        "en": "The child is under the blanket.",
+        "es": "El niño está debajo de la manta.",
+        "context": "Un niño pequeño se cubrió por completo."
+      },
+      {
+        "id": 6,
+        "en": "The box is under the desk.",
+        "es": "La caja está debajo del escritorio.",
+        "context": "Dices dónde quedó una caja."
+      },
+      {
+        "id": 7,
+        "en": "The pen is under the paper.",
+        "es": "El bolígrafo está debajo del papel.",
+        "context": "Una hoja tapa lo que alguien busca para escribir."
+      },
+      {
+        "id": 8,
+        "en": "The dog is under the table.",
+        "es": "El perro está debajo de la mesa.",
+        "context": "Ves a un perro durante la comida."
+      },
+      {
+        "id": 9,
+        "en": "The money is under the plate.",
+        "es": "El dinero está debajo del plato.",
+        "context": "Indicas dónde quedaron unos billetes."
+      },
+      {
+        "id": 10,
+        "en": "The toy is under the sofa.",
+        "es": "El juguete está debajo del sofá.",
+        "context": "Encuentras lo que un niño había perdido."
+      }
+    ]
+  }
+}

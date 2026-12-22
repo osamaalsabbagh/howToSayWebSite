@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1255,
+  "sentence": {
+    "en": "I cannot eat any more, I am full.",
+    "es": "No puedo comer más, estoy lleno.",
+    "context": "Te ofrecen otro plato y lo rechazas con educación."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I cannot eat any more",
+        "es": "No puedo comer más",
+        "context": "Rechazas que te sirvan otra porción.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«cannot» es la forma negativa de «can» y va antes del verbo. «any more» indica que ya no cabe nada adicional."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés el sujeto no se omite."
+          },
+          {
+            "term": "cannot",
+            "description": "no puedo."
+          },
+          {
+            "term": "eat",
+            "description": "comer."
+          },
+          {
+            "term": "any",
+            "description": "nada; en frases negativas acompaña a «more»."
+          },
+          {
+            "term": "more",
+            "description": "más."
+          }
+        ]
+      },
+      {
+        "sentence": "I am full",
+        "es": "estoy lleno.",
+        "context": "Das la razón por la que no quieres más.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para decir cómo te sientes se usa «am» con «I». Aquí «full» es estar satisfecho de comida."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés el sujeto no se omite."
+          },
+          {
+            "term": "am",
+            "description": "estoy; forma de «be» que acompaña a «I»."
+          },
+          {
+            "term": "full",
+            "description": "lleno; sin hambre."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I cannot eat any more, I am full.",
+        "es": "No puedo comer más, estoy lleno.",
+        "context": "Te ofrecen otro plato y lo rechazas con educación."
+      },
+      {
+        "id": 2,
+        "en": "I cannot eat another bite.",
+        "es": "No puedo comer otro bocado.",
+        "context": "Ya no te cabe absolutamente nada."
+      },
+      {
+        "id": 3,
+        "en": "No more food for me.",
+        "es": "No más comida para mí.",
+        "context": "Rechazas la comida de forma informal."
+      },
+      {
+        "id": 4,
+        "en": "I have had enough.",
+        "es": "He comido suficiente.",
+        "context": "Ya comiste todo lo que querías."
+      },
+      {
+        "id": 5,
+        "en": "The meal was very filling.",
+        "es": "La comida me llenó mucho.",
+        "context": "Comentas que lo servido quita mucho el hambre."
+      },
+      {
+        "id": 6,
+        "en": "I do not need dessert.",
+        "es": "No necesito postre.",
+        "context": "Rechazas lo dulce del final."
+      },
+      {
+        "id": 7,
+        "en": "I am too full to eat.",
+        "es": "Estoy demasiado lleno para comer.",
+        "context": "Ya no puedes probar nada."
+      },
+      {
+        "id": 8,
+        "en": "Thank you, but I am full after that meal.",
+        "es": "Gracias, pero estoy lleno después de esa comida.",
+        "context": "Rechazas con educación otra porción."
+      },
+      {
+        "id": 9,
+        "en": "I ate too much.",
+        "es": "Comí demasiado.",
+        "context": "Lo dices después de una comida grande."
+      },
+      {
+        "id": 10,
+        "en": "I cannot finish this plate.",
+        "es": "No puedo terminar este plato.",
+        "context": "Todavía queda comida y ya no quieres más."
+      }
+    ]
+  }
+}

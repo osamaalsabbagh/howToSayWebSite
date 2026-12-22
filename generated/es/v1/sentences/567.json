@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 567,
+  "sentence": {
+    "en": "My name is John Smith.",
+    "es": "Mi nombre es John Smith.",
+    "context": "Te presentas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "My name is John Smith.",
+        "es": "Mi nombre es John Smith.",
+        "context": "Se usa para presentarse y decir el nombre completo.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Se usa «is» porque se habla de una sola cosa, el nombre. «My» indica que es mío."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "Mi; lo que es mío."
+          },
+          {
+            "term": "name",
+            "description": "Nombre."
+          },
+          {
+            "term": "is",
+            "description": "Es; va con una sola cosa o persona."
+          },
+          {
+            "term": "John",
+            "description": "John, un nombre de hombre."
+          },
+          {
+            "term": "Smith",
+            "description": "Smith, un apellido."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "My name is John Smith.",
+        "es": "Mi nombre es John Smith.",
+        "context": "Te presentas."
+      },
+      {
+        "id": 2,
+        "en": "His name is John Smith.",
+        "es": "Su nombre es John Smith.",
+        "context": "Dices cómo se llama un hombre."
+      },
+      {
+        "id": 3,
+        "en": "Her name is Anna Brown.",
+        "es": "Su nombre es Anna Brown.",
+        "context": "Dices cómo se llama una mujer."
+      },
+      {
+        "id": 4,
+        "en": "My first name is John.",
+        "es": "Mi primer nombre es John.",
+        "context": "Aclaras cuál es tu nombre de pila."
+      },
+      {
+        "id": 5,
+        "en": "My last name is Smith.",
+        "es": "Mi apellido es Smith.",
+        "context": "Aclaras el nombre de tu familia."
+      },
+      {
+        "id": 6,
+        "en": "Your name is on the list.",
+        "es": "Tu nombre está en la lista.",
+        "context": "Le avisas a un amigo que está anotado."
+      },
+      {
+        "id": 7,
+        "en": "The name is easy.",
+        "es": "El nombre es fácil.",
+        "context": "Opinas sobre un nombre que acaban de decir."
+      },
+      {
+        "id": 8,
+        "en": "My name is David.",
+        "es": "Mi nombre es David.",
+        "context": "Te presentas sin decir el apellido."
+      },
+      {
+        "id": 9,
+        "en": "What name is your reservation under?",
+        "es": "¿A qué nombre está su reservación?",
+        "context": "Atiendes a un cliente al que tratas de usted."
+      },
+      {
+        "id": 10,
+        "en": "My name is on the card.",
+        "es": "Mi nombre está en la tarjeta.",
+        "context": "Señalas dónde aparece escrito."
+      }
+    ]
+  }
+}

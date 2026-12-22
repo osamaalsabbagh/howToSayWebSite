@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 703,
+  "sentence": {
+    "en": "I am a teacher.",
+    "es": "Soy maestro.",
+    "context": "Te presentas y dices a qué te dedicas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am a teacher.",
+        "es": "Soy maestro.",
+        "context": "Se usa para decir a qué te dedicas.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Ante un oficio en singular el inglés pone «a», aunque en español decimos «soy maestro»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Soy; une «I» con lo que eres."
+          },
+          {
+            "term": "a",
+            "description": "Va antes de un oficio en singular; en español suele omitirse."
+          },
+          {
+            "term": "teacher",
+            "description": "Maestro, profesor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am a teacher.",
+        "es": "Soy maestro.",
+        "context": "Te presentas y dices a qué te dedicas."
+      },
+      {
+        "id": 2,
+        "en": "She is a teacher.",
+        "es": "Ella es maestra.",
+        "context": "Cuentas el oficio de una mujer."
+      },
+      {
+        "id": 3,
+        "en": "Are you a teacher?",
+        "es": "¿Eres maestro?",
+        "context": "En una fiesta, le preguntas a un chico de tu edad a qué se dedica."
+      },
+      {
+        "id": 4,
+        "en": "My father is a teacher.",
+        "es": "Mi padre es maestro.",
+        "context": "Cuentas el oficio de tu papá."
+      },
+      {
+        "id": 5,
+        "en": "I am not a teacher.",
+        "es": "No soy maestro.",
+        "context": "Aclaras que no tienes ese oficio."
+      },
+      {
+        "id": 6,
+        "en": "We are teachers.",
+        "es": "Somos maestros.",
+        "context": "Hablas por varios colegas."
+      },
+      {
+        "id": 7,
+        "en": "He is an English teacher.",
+        "es": "Él es maestro de inglés.",
+        "context": "Dices qué materia enseña un hombre."
+      },
+      {
+        "id": 8,
+        "en": "I work as a teacher.",
+        "es": "Trabajo como maestro.",
+        "context": "Explicas tu empleo de otra forma."
+      },
+      {
+        "id": 9,
+        "en": "My teacher is kind.",
+        "es": "Mi maestro es amable.",
+        "context": "Describes a tu profesor."
+      },
+      {
+        "id": 10,
+        "en": "The teacher is here.",
+        "es": "El maestro está aquí.",
+        "context": "Avisas que el profesor llegó."
+      }
+    ]
+  }
+}
