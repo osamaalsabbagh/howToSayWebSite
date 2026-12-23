@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "I think I know the answer. Is it water?",
+    "es": "Creo que sé la respuesta. ¿Es agua?",
+    "context": "Eres alumno y propones a tu maestro una respuesta que crees correcta."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think I know the answer.",
+        "es": "Creo que sé la respuesta.",
+        "context": "Primero dices que crees saber la solución, antes de proponerla.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés el sujeto «I» se repite delante de cada verbo, aunque en español se omite. Después de «I think» no hace falta una palabra para «que»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "think",
+            "description": "Creer, pensar."
+          },
+          {
+            "term": "I",
+            "description": "Yo otra vez: cada verbo en inglés necesita su sujeto."
+          },
+          {
+            "term": "know",
+            "description": "Saber."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto: la respuesta de esa pregunta."
+          },
+          {
+            "term": "answer",
+            "description": "Respuesta, solución."
+          }
+        ]
+      },
+      {
+        "sentence": "Is it water?",
+        "es": "¿Es agua?",
+        "context": "Con esto propones tu respuesta y preguntas si es correcta.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la pregunta, «is» pasa delante de «it». El inglés necesita «it» como sujeto, aunque en español no se diga nada."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Es; va al principio para hacer la pregunta."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere a la respuesta que se está adivinando."
+          },
+          {
+            "term": "water",
+            "description": "Agua."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think I know the answer. Is it water?",
+        "es": "Creo que sé la respuesta. ¿Es agua?",
+        "context": "Eres alumno y propones a tu maestro una respuesta que crees correcta."
+      },
+      {
+        "id": 2,
+        "en": "I think I know the answer. Is it the library?",
+        "es": "Creo que sé la respuesta. ¿Es la biblioteca?",
+        "context": "Adivinas un lugar en un juego de preguntas."
+      },
+      {
+        "id": 3,
+        "en": "I think I know the answer. Is it Friday?",
+        "es": "Creo que sé la respuesta. ¿Es el viernes?",
+        "context": "Adivinas qué día es el que se busca."
+      },
+      {
+        "id": 4,
+        "en": "I think I know the answer. Is it number seven?",
+        "es": "Creo que sé la respuesta. ¿Es el número siete?",
+        "context": "Propones un número como solución de un problema."
+      },
+      {
+        "id": 5,
+        "en": "I think I know the answer. Is it your brother?",
+        "es": "Creo que sé la respuesta. ¿Es tu hermano?",
+        "context": "Juegas a adivinar de qué persona habla tu amigo."
+      },
+      {
+        "id": 6,
+        "en": "I think I know the answer. Is it the red button?",
+        "es": "Creo que sé la respuesta. ¿Es el botón rojo?",
+        "context": "Eliges una cosa entre varias y preguntas si es esa."
+      },
+      {
+        "id": 7,
+        "en": "I think I know the answer. Is it because of the rain?",
+        "es": "Creo que sé la respuesta. ¿Es por la lluvia?",
+        "context": "Adivinas la causa de un problema."
+      },
+      {
+        "id": 8,
+        "en": "I think I know the answer. Is it a triangle?",
+        "es": "Creo que sé la respuesta. ¿Es un triángulo?",
+        "context": "En clase, adivinas de qué figura se trata."
+      },
+      {
+        "id": 9,
+        "en": "I think I know the answer. Is it in the drawer?",
+        "es": "Creo que sé la respuesta. ¿Está en el cajón?",
+        "context": "Adivinas dónde está una cosa perdida."
+      },
+      {
+        "id": 10,
+        "en": "I think I know the answer. Is it the first choice?",
+        "es": "Creo que sé la respuesta. ¿Es la primera opción?",
+        "context": "Escoges una respuesta de una lista."
+      }
+    ]
+  }
+}

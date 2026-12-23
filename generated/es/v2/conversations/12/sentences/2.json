@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hello! Sure, I can answer your question now.",
+    "es": "¡Hola! Claro, puedo responder su pregunta ahora.",
+    "context": "Eres empleado de atención al cliente; tratas al cliente de usted. Aceptas con una palabra corta que expresa seguridad. En inglés, esa palabra de aceptación es la misma que significa «seguro»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "es": "Hola",
+        "context": "Se devuelve el saludo al cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es un saludo corto y general."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "Hola; saludo al contestar."
+          }
+        ]
+      },
+      {
+        "sentence": "Sure",
+        "es": "Claro",
+        "context": "Se acepta ayudar antes de seguir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sure» es una respuesta corta para aceptar con seguridad."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "Claro, por supuesto."
+          }
+        ]
+      },
+      {
+        "sentence": "I can answer your question now",
+        "es": "puedo responder su pregunta ahora.",
+        "context": "Dice que se está listo para contestar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «can», el verbo va sin «to». «Now» va normalmente al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "can",
+            "description": "Puedo."
+          },
+          {
+            "term": "answer",
+            "description": "Responder, contestar."
+          },
+          {
+            "term": "your",
+            "description": "Su o tu: de la persona a quien se habla."
+          },
+          {
+            "term": "question",
+            "description": "Pregunta."
+          },
+          {
+            "term": "now",
+            "description": "Ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello! Sure, I can answer your question now.",
+        "es": "¡Hola! Claro, puedo responder su pregunta ahora.",
+        "context": "Eres empleado de atención al cliente; tratas al cliente de usted. Aceptas con una palabra corta que expresa seguridad. En inglés, esa palabra de aceptación es la misma que significa «seguro»."
+      },
+      {
+        "id": 2,
+        "en": "Sure, I can answer that now.",
+        "es": "Claro, puedo responder eso ahora.",
+        "context": "Aceptas contestar enseguida lo que te preguntan."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I can check your account now.",
+        "es": "Hola, puedo revisar su cuenta ahora.",
+        "context": "Atiendes a un cliente y abres sus datos; lo tratas de usted."
+      },
+      {
+        "id": 4,
+        "en": "Sure, I can explain the details now.",
+        "es": "Claro, puedo explicar los detalles ahora.",
+        "context": "Ofreces una explicación en este momento."
+      },
+      {
+        "id": 5,
+        "en": "Sure, I can call you now.",
+        "es": "Claro, puedo llamarlo ahora.",
+        "context": "Ofreces una llamada a un señor; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "Hello, I can answer your message now.",
+        "es": "Hola, puedo responder su mensaje ahora.",
+        "context": "En un chat de ayuda, tratas al cliente de usted."
+      },
+      {
+        "id": 7,
+        "en": "Sure, I can give you the number now.",
+        "es": "Claro, puedo darle el número ahora.",
+        "context": "Vas a dar un dato a un cliente; lo tratas de usted."
+      },
+      {
+        "id": 8,
+        "en": "Sure, I can show you the order now.",
+        "es": "Claro, puedo mostrarle el pedido ahora.",
+        "context": "Enseñas a un cliente los datos de su compra; lo tratas de usted."
+      },
+      {
+        "id": 9,
+        "en": "Hello, I can update your address now.",
+        "es": "Hola, puedo actualizar su dirección ahora.",
+        "context": "Vas a cambiar los datos de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 10,
+        "en": "Sure, I can send the answer now.",
+        "es": "Claro, puedo enviar la respuesta ahora.",
+        "context": "Aceptas mandar una contestación rápida."
+      }
+    ]
+  }
+}

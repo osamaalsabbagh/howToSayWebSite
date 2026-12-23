@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Sure, I will display them on the screen.",
+    "es": "Claro, las mostraré en la pantalla.",
+    "context": "Eres agente y aceptas lo que te pide el cliente. No repites de qué hablan. En inglés, el verbo es el de «exhibir», no el común de «enseñar»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sure",
+        "es": "Claro",
+        "context": "El agente acepta lo que pide el cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sure» sola dice que sí con gusto."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "Claro; con gusto."
+          }
+        ]
+      },
+      {
+        "sentence": "I will display them on the screen",
+        "es": "las mostraré en la pantalla",
+        "context": "Dice que pondrá las fotos en la pantalla.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«will» + verbo dice lo que harás enseguida. «display» es exhibir algo para que se vea. «them» son las fotos."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "will",
+            "description": "Indica el futuro."
+          },
+          {
+            "term": "display",
+            "description": "Mostrar; exhibir."
+          },
+          {
+            "term": "them",
+            "description": "Las; aquí, las fotos."
+          },
+          {
+            "term": "on",
+            "description": "En."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "screen",
+            "description": "Pantalla."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sure, I will display them on the screen.",
+        "es": "Claro, las mostraré en la pantalla.",
+        "context": "Eres agente y aceptas lo que te pide el cliente. No repites de qué hablan. En inglés, el verbo es el de «exhibir», no el común de «enseñar»."
+      },
+      {
+        "id": 2,
+        "en": "Sure, I will open the file on the screen.",
+        "es": "Claro, abriré el archivo en la pantalla.",
+        "context": "Eres agente y le respondes a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "Sure, I will show you the photos.",
+        "es": "Claro, le mostraré las fotos.",
+        "context": "Eres agente y le respondes a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "Sure, I will explain it in a minute.",
+        "es": "Claro, lo explicaré en un minuto.",
+        "context": "Le respondes a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Sure, I will print them for you.",
+        "es": "Claro, se las imprimiré.",
+        "context": "Eres agente y le respondes a un cliente que pidió unas fotos."
+      },
+      {
+        "id": 6,
+        "en": "Sure, I will put the map on the screen.",
+        "es": "Claro, pondré el mapa en la pantalla.",
+        "context": "Eres agente y le respondes a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Sure, I will call the owner.",
+        "es": "Claro, llamaré al dueño.",
+        "context": "Eres agente y le respondes a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "Sure, I will check the schedule.",
+        "es": "Claro, revisaré el horario.",
+        "context": "Le respondes a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "Sure, I will display the details here.",
+        "es": "Claro, mostraré los detalles aquí.",
+        "context": "Eres agente; en inglés usas el verbo de «exhibir», no el de «enseñar»."
+      },
+      {
+        "id": 10,
+        "en": "Sure, I will answer your question.",
+        "es": "Claro, responderé su pregunta.",
+        "context": "Le respondes a un cliente."
+      }
+    ]
+  }
+}

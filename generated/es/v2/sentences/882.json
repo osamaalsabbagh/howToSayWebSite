@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 882,
+  "sentence": {
+    "en": "I would like to use the internet.",
+    "es": "Me gustaría usar el internet.",
+    "context": "En un hotel, le dices con cortesía al recepcionista lo que deseas.",
+    "enSpeech": {
+      "en-US": {
+        "4": "yooz"
+      },
+      "en-GB": {
+        "4": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I would like to use the internet.",
+        "es": "Me gustaría usar el internet.",
+        "context": "Se usa en un hotel para pedir conexión a la red con cortesía.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "would like es más amable que want y va seguido de to. the va delante de internet."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "would",
+            "description": "Con like forma una petición amable, como gustaría."
+          },
+          {
+            "term": "like",
+            "description": "gustar; con would expresa un deseo."
+          },
+          {
+            "term": "to",
+            "description": "Va delante del verbo después de would like; no se traduce."
+          },
+          {
+            "term": "use",
+            "description": "usar."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto; en español corresponde a el."
+          },
+          {
+            "term": "internet",
+            "description": "internet, la red."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I would like to use the internet.",
+        "es": "Me gustaría usar el internet.",
+        "context": "En un hotel, le dices con cortesía al recepcionista lo que deseas."
+      },
+      {
+        "id": 2,
+        "en": "I would like to use the computer.",
+        "es": "Me gustaría usar la computadora.",
+        "context": "Pides con cortesía un equipo."
+      },
+      {
+        "id": 3,
+        "en": "Can I use the internet?",
+        "es": "¿Puedo usar el internet?",
+        "context": "Pides permiso para navegar en la red."
+      },
+      {
+        "id": 4,
+        "en": "I need to use the internet.",
+        "es": "Necesito usar el internet.",
+        "context": "Dices que te hace falta conectarte."
+      },
+      {
+        "id": 5,
+        "en": "I would like to check my email.",
+        "es": "Me gustaría revisar mi correo electrónico.",
+        "context": "Explicas con cortesía para qué quieres conectarte."
+      },
+      {
+        "id": 6,
+        "en": "Where can I use the internet?",
+        "es": "¿Dónde puedo usar el internet?",
+        "context": "Buscas un lugar con conexión."
+      },
+      {
+        "id": 7,
+        "en": "I would like to use the internet to check my flight status.",
+        "es": "Me gustaría usar el internet para revisar el estado de mi vuelo.",
+        "context": "Pides conexión para ver cómo va tu avión."
+      },
+      {
+        "id": 8,
+        "en": "Is the internet free?",
+        "es": "¿Es gratis el internet?",
+        "context": "Quieres saber si hay que pagar la conexión."
+      },
+      {
+        "id": 9,
+        "en": "I would like to connect to the internet.",
+        "es": "Me gustaría conectarme al internet.",
+        "context": "Pides con cortesía tener conexión."
+      },
+      {
+        "id": 10,
+        "en": "I would like to use the internet now.",
+        "es": "Me gustaría usar el internet ahora.",
+        "context": "Dices que quieres conectarte en este momento."
+      }
+    ]
+  }
+}

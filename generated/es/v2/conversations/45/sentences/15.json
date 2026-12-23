@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Good idea. Are there cows on your uncle's farm?",
+    "es": "Buena idea. ¿Hay vacas en la granja de tu tío?",
+    "context": "La propuesta de un amigo te parece bien y quieres saber si están los animales que necesitan."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "es": "Buena idea.",
+        "context": "Aprueba una propuesta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Esta respuesta corta omite «that is a». El adjetivo va antes del nombre."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "buena."
+          },
+          {
+            "term": "idea",
+            "description": "idea."
+          }
+        ]
+      },
+      {
+        "sentence": "Are there cows on your uncle's farm?",
+        "es": "¿Hay vacas en la granja de tu tío?",
+        "context": "Comprueba si en ese lugar están los animales.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Are there…?» pregunta si existen varias cosas. «Uncle's» significa «del tío»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "son, están; con «there» forma «hay» para varias cosas."
+          },
+          {
+            "term": "there",
+            "description": "allí; en «are there» forma «¿hay?»."
+          },
+          {
+            "term": "cows",
+            "description": "vacas."
+          },
+          {
+            "term": "on",
+            "description": "en; con granjas se usa «on»."
+          },
+          {
+            "term": "your",
+            "description": "tu."
+          },
+          {
+            "term": "uncle's",
+            "description": "del tío; «'s» indica de quién es."
+          },
+          {
+            "term": "farm",
+            "description": "granja."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. Are there cows on your uncle's farm?",
+        "es": "Buena idea. ¿Hay vacas en la granja de tu tío?",
+        "context": "La propuesta de un amigo te parece bien y quieres saber si están los animales que necesitan."
+      },
+      {
+        "id": 2,
+        "en": "Are there buses to the airport?",
+        "es": "¿Hay autobuses al aeropuerto?",
+        "context": "Preguntas en el hotel cómo llegar."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. Let us ask him.",
+        "es": "Buena idea. Preguntémosle.",
+        "context": "Un amigo sugiere consultar a un guardia, un hombre."
+      },
+      {
+        "id": 4,
+        "en": "Is there a bank on this street?",
+        "es": "¿Hay un banco en esta calle?",
+        "context": "Le preguntas a alguien que pasa; necesitas sacar dinero."
+      },
+      {
+        "id": 5,
+        "en": "That is not a good idea.",
+        "es": "Esa no es una buena idea.",
+        "context": "Un amigo quiere nadar en el mar durante una tormenta."
+      },
+      {
+        "id": 6,
+        "en": "Are there fish in this river?",
+        "es": "¿Hay peces en este río?",
+        "context": "Preparas tu caña y le preguntas a un habitante del pueblo."
+      },
+      {
+        "id": 7,
+        "en": "There are no horses on my grandfather's farm.",
+        "es": "No hay caballos en la granja de mi abuelo.",
+        "context": "Tu amigo quiere montar en la próxima visita."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. I will bring some water.",
+        "es": "Buena idea. Llevaré un poco de agua.",
+        "context": "Un amigo propone caminar por la montaña."
+      },
+      {
+        "id": 9,
+        "en": "Are there any eggs in the fridge?",
+        "es": "¿Hay huevos en el refrigerador?",
+        "context": "Quieres preparar el desayuno y le preguntas a tu mamá."
+      },
+      {
+        "id": 10,
+        "en": "Is there a pool at your hotel?",
+        "es": "¿Hay una piscina en tu hotel?",
+        "context": "Le preguntas a un amigo dónde se hospeda."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "Good idea. I need some cash for the tickets, too.",
+    "es": "Buena idea. Yo necesito algo de efectivo para los boletos también.",
+    "context": "Te parece bien ir al banco, porque a ti también te hace falta dinero."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "es": "Buena idea.",
+        "context": "Se usa para aprobar una propuesta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "No hace falta verbo: «Good idea» ya muestra que te gusta. «Good» va antes de «idea»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Bueno o buena."
+          },
+          {
+            "term": "idea",
+            "description": "Idea."
+          }
+        ]
+      },
+      {
+        "sentence": "I need some cash for the tickets, too.",
+        "es": "Yo necesito algo de efectivo para los boletos también.",
+        "context": "Se añade para decir que a ti también te falta dinero para las entradas.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«too» al final significa «también». «for» indica para qué es el dinero."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "need",
+            "description": "Necesitar."
+          },
+          {
+            "term": "some",
+            "description": "Algo de, un poco de."
+          },
+          {
+            "term": "cash",
+            "description": "Efectivo, dinero en billetes y monedas."
+          },
+          {
+            "term": "for",
+            "description": "Para."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "tickets",
+            "description": "Boletos, entradas."
+          },
+          {
+            "term": "too",
+            "description": "También."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. I need some cash for the tickets, too.",
+        "es": "Buena idea. Yo necesito algo de efectivo para los boletos también.",
+        "context": "Te parece bien ir al banco, porque a ti también te hace falta dinero."
+      },
+      {
+        "id": 2,
+        "en": "Good idea. I need a ticket, too.",
+        "es": "Buena idea. Yo necesito un boleto también.",
+        "context": "Apruebas la idea y a ti te falta una entrada."
+      },
+      {
+        "id": 3,
+        "en": "Good idea. I need some help, too.",
+        "es": "Buena idea. Yo necesito algo de ayuda también.",
+        "context": "Apruebas la idea y dices que te falta apoyo."
+      },
+      {
+        "id": 4,
+        "en": "Good idea. I need some cash for lunch, too.",
+        "es": "Buena idea. Yo necesito algo de efectivo para el almuerzo también.",
+        "context": "Apruebas la idea porque quieres dinero para comer."
+      },
+      {
+        "id": 5,
+        "en": "Good idea. I need my bag, too.",
+        "es": "Buena idea. Yo necesito mi bolsa también.",
+        "context": "Apruebas la idea y recuerdas algo tuyo."
+      },
+      {
+        "id": 6,
+        "en": "Good idea. I need some water, too.",
+        "es": "Buena idea. Yo necesito algo de agua también.",
+        "context": "Apruebas la idea porque tienes sed."
+      },
+      {
+        "id": 7,
+        "en": "Good idea. I need a break, too.",
+        "es": "Buena idea. Yo necesito un descanso también.",
+        "context": "Apruebas la idea porque estás cansada."
+      },
+      {
+        "id": 8,
+        "en": "Good idea. I need some coins for the bus, too.",
+        "es": "Buena idea. Yo necesito algunas monedas para el autobús también.",
+        "context": "Apruebas la idea porque te faltan monedas."
+      },
+      {
+        "id": 9,
+        "en": "Good idea. I need a notebook, too.",
+        "es": "Buena idea. Yo necesito un cuaderno también.",
+        "context": "Apruebas la idea y recuerdas algo para escribir."
+      },
+      {
+        "id": 10,
+        "en": "Good idea. I need some food for the trip, too.",
+        "es": "Buena idea. Yo necesito algo de comida para el viaje también.",
+        "context": "Apruebas la idea y piensas en el camino."
+      }
+    ]
+  }
+}

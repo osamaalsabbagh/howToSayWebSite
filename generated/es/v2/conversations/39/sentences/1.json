@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi there, do you sell cats here?",
+    "es": "Hola, ¿venden gatos aquí?",
+    "context": "Entras a una tienda de mascotas y saludas de forma amistosa e informal. En inglés, el saludo corto lleva pegada una palabrita que suele señalar un lugar lejano, pero la pregunta sigue hablando de «aquí»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi there",
+        "es": "Hola",
+        "context": "El cliente saluda de forma amistosa al entrar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Hi there» es un saludo amistoso e informal; «there» no señala ningún lugar aquí."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "Hola; saludo corto y amistoso."
+          },
+          {
+            "term": "there",
+            "description": "Completa a «Hi»; aquí no significa «allí»."
+          }
+        ]
+      },
+      {
+        "sentence": "do you sell cats here",
+        "es": "¿venden gatos aquí?",
+        "context": "Pregunta si en la tienda venden gatos.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar en el presente, el inglés pone «do» delante de «you». «you» sirve aquí para toda la tienda."
+        },
+        "wordMeanings": [
+          {
+            "term": "do",
+            "description": "Ayuda a hacer la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Ustedes; en inglés es la misma palabra para tú, usted y ustedes."
+          },
+          {
+            "term": "sell",
+            "description": "Venden."
+          },
+          {
+            "term": "cats",
+            "description": "Gatos."
+          },
+          {
+            "term": "here",
+            "description": "Aquí."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi there, do you sell cats here?",
+        "es": "Hola, ¿venden gatos aquí?",
+        "context": "Entras a una tienda de mascotas y saludas de forma amistosa e informal. En inglés, el saludo corto lleva pegada una palabrita que suele señalar un lugar lejano, pero la pregunta sigue hablando de «aquí»."
+      },
+      {
+        "id": 2,
+        "en": "Do you sell pet food here",
+        "es": "¿Venden comida para mascotas aquí?",
+        "context": "Le preguntas a un empleado de una tienda."
+      },
+      {
+        "id": 3,
+        "en": "Hi there, is this shop open",
+        "es": "Hola, ¿esta tienda está abierta?",
+        "context": "Entras a una tienda y saludas de forma amistosa."
+      },
+      {
+        "id": 4,
+        "en": "Do you sell cards here",
+        "es": "¿Venden tarjetas aquí?",
+        "context": "Le preguntas a un empleado de una tienda."
+      },
+      {
+        "id": 5,
+        "en": "Do you sell dogs here",
+        "es": "¿Venden perros aquí?",
+        "context": "Le preguntas a un empleado de una tienda de mascotas."
+      },
+      {
+        "id": 6,
+        "en": "Hi there, I need help",
+        "es": "Hola, necesito ayuda.",
+        "context": "Entras a una tienda y saludas de forma amistosa."
+      },
+      {
+        "id": 7,
+        "en": "Do you sell this breed",
+        "es": "¿Venden esta raza?",
+        "context": "Le preguntas a un empleado de una tienda de mascotas."
+      },
+      {
+        "id": 8,
+        "en": "Do you work here",
+        "es": "¿Usted trabaja aquí?",
+        "context": "Le preguntas a un señor en una tienda."
+      },
+      {
+        "id": 9,
+        "en": "Hi there, can I ask a question",
+        "es": "Hola, ¿puedo hacer una pregunta?",
+        "context": "Entras a una tienda y saludas de forma amistosa."
+      },
+      {
+        "id": 10,
+        "en": "Do you sell small cats",
+        "es": "¿Venden gatos pequeños?",
+        "context": "Le preguntas a un empleado de una tienda de mascotas."
+      }
+    ]
+  }
+}

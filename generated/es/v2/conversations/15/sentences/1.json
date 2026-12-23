@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Look over there! That man's arm is stuck in the train door.",
+    "es": "¡Mira allá! El brazo de ese hombre está atascado en la puerta del tren.",
+    "context": "Estás en el andén con un amigo y señalas algo que pasa un poco lejos."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Look over there!",
+        "es": "¡Mira allá!",
+        "context": "Llama la atención sobre algo que está un poco lejos.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una orden: empieza con el verbo sin sujeto. «Over there» señala un lugar lejano."
+        },
+        "wordMeanings": [
+          {
+            "term": "Look",
+            "description": "Mira."
+          },
+          {
+            "term": "over",
+            "description": "Parte de «over there»: allá, al otro lado."
+          },
+          {
+            "term": "there",
+            "description": "Allí, allá."
+          }
+        ]
+      },
+      {
+        "sentence": "That man's arm is stuck in the train door.",
+        "es": "El brazo de ese hombre está atascado en la puerta del tren.",
+        "context": "Describe el problema que se ve.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "La posesión se marca con «'s» y va delante: «that man's arm». «Train» va delante de «door» y la describe."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Ese."
+          },
+          {
+            "term": "man's",
+            "description": "Del hombre; la «'s» indica a quién pertenece."
+          },
+          {
+            "term": "arm",
+            "description": "Brazo."
+          },
+          {
+            "term": "is",
+            "description": "Está."
+          },
+          {
+            "term": "stuck",
+            "description": "Atascado, atrapado."
+          },
+          {
+            "term": "in",
+            "description": "En."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto: la puerta que se ve."
+          },
+          {
+            "term": "train",
+            "description": "Del tren."
+          },
+          {
+            "term": "door",
+            "description": "Puerta."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Look over there! That man's arm is stuck in the train door.",
+        "es": "¡Mira allá! El brazo de ese hombre está atascado en la puerta del tren.",
+        "context": "Estás en el andén con un amigo y señalas algo que pasa un poco lejos."
+      },
+      {
+        "id": 2,
+        "en": "I hope he can move quickly.",
+        "es": "Espero que él pueda moverse rápido.",
+        "context": "Te preocupa un hombre."
+      },
+      {
+        "id": 3,
+        "en": "There are many people near the door.",
+        "es": "Hay muchas personas cerca de la puerta.",
+        "context": "Ves que la gente se junta en un lugar."
+      },
+      {
+        "id": 4,
+        "en": "They are trying to help the man.",
+        "es": "Ellos están tratando de ayudar al hombre.",
+        "context": "Ves a unas personas auxiliando a alguien."
+      },
+      {
+        "id": 5,
+        "en": "What time will the bus arrive?",
+        "es": "¿A qué hora llegará el autobús?",
+        "context": "Preguntas por el horario de un transporte."
+      },
+      {
+        "id": 6,
+        "en": "It should arrive around seven.",
+        "es": "Debería llegar alrededor de las siete.",
+        "context": "Das una hora aproximada para un autobús."
+      },
+      {
+        "id": 7,
+        "en": "Let us wait here.",
+        "es": "Esperemos aquí.",
+        "context": "Propones a un amigo quedarse en este sitio."
+      },
+      {
+        "id": 8,
+        "en": "This place is perfect.",
+        "es": "Este lugar es perfecto.",
+        "context": "Te gusta el sitio donde están."
+      },
+      {
+        "id": 9,
+        "en": "The next train arrives soon.",
+        "es": "El próximo tren llega pronto.",
+        "context": "Informas sobre el siguiente viaje."
+      },
+      {
+        "id": 10,
+        "en": "We can get on quickly from here.",
+        "es": "Podemos subir rápido desde aquí.",
+        "context": "Explicas la ventaja de estar en este punto."
+      }
+    ]
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 16,
+  "sentence": {
+    "en": "That is the cafe. We have arrived. Let us go in, sit by the window, and warm up.",
+    "es": "Ese es el café. Hemos llegado. Entremos, sentémonos junto a la ventana y entremos en calor.",
+    "context": "Le muestras a tu amiga el lugar adonde iban y le propones qué hacer."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is the cafe.",
+        "es": "Ese es el café.",
+        "context": "Se usa para señalar el lugar al que iban.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«That» señala algo que está un poco lejos, y «is» une ese señalamiento con el nombre del lugar."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Ese; señala algo que se ve a cierta distancia."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "the",
+            "description": "El; señala un café concreto y conocido."
+          },
+          {
+            "term": "cafe",
+            "description": "Café, cafetería."
+          }
+        ]
+      },
+      {
+        "sentence": "We have arrived.",
+        "es": "Hemos llegado.",
+        "context": "Se usa para anunciar que ya están en el destino.",
+        "grammar": {
+          "tense": "Presente perfecto",
+          "tenseEn": "Present Perfect",
+          "reason": "«Have arrived» cuenta algo que acaba de ocurrir y cuyo resultado se nota: ya están allí."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "Nosotros."
+          },
+          {
+            "term": "have",
+            "description": "Hemos; ayuda a contar algo recién ocurrido."
+          },
+          {
+            "term": "arrived",
+            "description": "Llegado."
+          }
+        ]
+      },
+      {
+        "sentence": "Let us go in, sit by the window, and warm up.",
+        "es": "Entremos, sentémonos junto a la ventana y entremos en calor.",
+        "context": "Se usa para proponer qué hacer al llegar a un lugar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Un solo «let us» sirve para las tres acciones: «go in», «sit» y «warm up»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "Con «us» forma una propuesta para hacer algo juntos."
+          },
+          {
+            "term": "us",
+            "description": "Nosotros; con «let» equivale a proponer «hagamos»."
+          },
+          {
+            "term": "go",
+            "description": "Ir; con «in» significa entrar."
+          },
+          {
+            "term": "in",
+            "description": "Adentro, hacia el interior."
+          },
+          {
+            "term": "sit",
+            "description": "Sentarse."
+          },
+          {
+            "term": "by",
+            "description": "Junto a, al lado de."
+          },
+          {
+            "term": "the",
+            "description": "La; señala una ventana concreta."
+          },
+          {
+            "term": "window",
+            "description": "Ventana."
+          },
+          {
+            "term": "and",
+            "description": "Y; une la última acción."
+          },
+          {
+            "term": "warm",
+            "description": "Calentarse; con «up» significa entrar en calor."
+          },
+          {
+            "term": "up",
+            "description": "Completa a «warm» con la idea de entrar en calor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is the cafe. We have arrived. Let us go in, sit by the window, and warm up.",
+        "es": "Ese es el café. Hemos llegado. Entremos, sentémonos junto a la ventana y entremos en calor.",
+        "context": "Le muestras a tu amiga el lugar adonde iban y le propones qué hacer."
+      },
+      {
+        "id": 2,
+        "en": "Let us go in and warm up.",
+        "es": "Entremos y entremos en calor.",
+        "context": "Propones refugiarse del frío."
+      },
+      {
+        "id": 3,
+        "en": "We have arrived at the cafe.",
+        "es": "Hemos llegado al café.",
+        "context": "Anuncias que terminó el camino."
+      },
+      {
+        "id": 4,
+        "en": "Let us sit by the window.",
+        "es": "Sentémonos junto a la ventana.",
+        "context": "Propones dónde sentarse."
+      },
+      {
+        "id": 5,
+        "en": "That is the bridge near the cafe.",
+        "es": "Ese es el puente que está cerca del café.",
+        "context": "Le señalas a un amigo un punto de referencia."
+      },
+      {
+        "id": 6,
+        "en": "Come in and warm up.",
+        "es": "Pasa y entra en calor.",
+        "context": "Invitas a un amigo que viene del frío."
+      },
+      {
+        "id": 7,
+        "en": "We can sit inside by the window.",
+        "es": "Podemos sentarnos adentro, junto a la ventana.",
+        "context": "Propones un lugar agradable."
+      },
+      {
+        "id": 8,
+        "en": "That is the place I told you about.",
+        "es": "Ese es el lugar del que te hablé.",
+        "context": "Le muestras a un amigo un sitio que mencionaste."
+      },
+      {
+        "id": 9,
+        "en": "We have finally arrived.",
+        "es": "Por fin hemos llegado.",
+        "context": "Tú y un amigo terminan un camino que se hizo largo."
+      },
+      {
+        "id": 10,
+        "en": "Let us order a hot drink and warm up.",
+        "es": "Pidamos una bebida caliente y entremos en calor.",
+        "context": "Propones algo para quitarse el frío."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "Dad, are you paying with your card again?",
+    "es": "Papá, ¿estás pagando con tu tarjeta otra vez?",
+    "context": "Eres el hijo y ves a tu papá en la caja."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Dad",
+        "es": "Papá",
+        "context": "El hijo llama a su papá en la caja.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Se llama a la persona al principio y se pone una coma."
+        },
+        "wordMeanings": [
+          {
+            "term": "Dad",
+            "description": "Papá."
+          }
+        ]
+      },
+      {
+        "sentence": "are you paying with your card again",
+        "es": "¿estás pagando con tu tarjeta otra vez?",
+        "context": "Pregunta si su papá vuelve a pagar con tarjeta.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "Para preguntar por lo que pasa ahora, el inglés pone «are» delante de «you» + verbo con -ing. «again» va al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "are",
+            "description": "Estás; con «you» se usa «are»."
+          },
+          {
+            "term": "you",
+            "description": "Tú."
+          },
+          {
+            "term": "paying",
+            "description": "Pagando."
+          },
+          {
+            "term": "with",
+            "description": "Con."
+          },
+          {
+            "term": "your",
+            "description": "Tu."
+          },
+          {
+            "term": "card",
+            "description": "Tarjeta."
+          },
+          {
+            "term": "again",
+            "description": "Otra vez."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Dad, are you paying with your card again?",
+        "es": "Papá, ¿estás pagando con tu tarjeta otra vez?",
+        "context": "Eres el hijo y ves a tu papá en la caja."
+      },
+      {
+        "id": 2,
+        "en": "Are you using your card again",
+        "es": "¿Estás usando tu tarjeta otra vez?",
+        "context": "Le preguntas a tu papá en la caja."
+      },
+      {
+        "id": 3,
+        "en": "Dad, are we leaving now",
+        "es": "Papá, ¿nos estamos yendo ahora?",
+        "context": "Le preguntas a tu papá."
+      },
+      {
+        "id": 4,
+        "en": "She is paying with her card",
+        "es": "Ella está pagando con su tarjeta.",
+        "context": "Hablas de una mujer en la caja."
+      },
+      {
+        "id": 5,
+        "en": "Are they paying today",
+        "es": "¿Ellos están pagando hoy?",
+        "context": "Preguntas por unas personas."
+      },
+      {
+        "id": 6,
+        "en": "Are you buying coffee again",
+        "es": "¿Estás comprando café otra vez?",
+        "context": "Le preguntas a tu papá."
+      },
+      {
+        "id": 7,
+        "en": "I am paying with my phone",
+        "es": "Estoy pagando con mi teléfono.",
+        "context": "Estás en la caja y le cuentas a alguien cómo pagas."
+      },
+      {
+        "id": 8,
+        "en": "Dad, do you have your card",
+        "es": "Papá, ¿tienes tu tarjeta?",
+        "context": "Le preguntas a tu papá."
+      },
+      {
+        "id": 9,
+        "en": "Are you waiting here again",
+        "es": "¿Estás esperando aquí otra vez?",
+        "context": "Le preguntas a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "We are paying at the counter",
+        "es": "Estamos pagando en el mostrador.",
+        "context": "Le cuentas a alguien dónde están tú y tu familia."
+      }
+    ]
+  }
+}

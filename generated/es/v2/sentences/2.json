@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Can you translate this for me?",
+    "es": "¿Puedes traducir esto para mí?",
+    "context": "Le pides ayuda a un amigo de forma directa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you translate this for me?",
+        "es": "¿Puedes traducir esto para mí?",
+        "context": "Se usa para pedirle a alguien que traduzca algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para preguntar, can va antes de you. El verbo translate no cambia después de can."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Poder; al inicio forma un pedido."
+          },
+          {
+            "term": "you",
+            "description": "Tú o usted; la persona a quien le hablas."
+          },
+          {
+            "term": "translate",
+            "description": "Traducir; pasar de un idioma a otro."
+          },
+          {
+            "term": "this",
+            "description": "Esto; algo que está cerca."
+          },
+          {
+            "term": "for",
+            "description": "Para; indica a quién beneficia la acción."
+          },
+          {
+            "term": "me",
+            "description": "Mí; la persona que habla."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you translate this for me?",
+        "es": "¿Puedes traducir esto para mí?",
+        "context": "Le pides ayuda a un amigo de forma directa."
+      },
+      {
+        "id": 2,
+        "en": "Can you translate the warning on this bottle for me?",
+        "es": "¿Puedes traducir la advertencia de esta botella para mí?",
+        "context": "Una botella trae un aviso en otro idioma y pides apoyo a un amigo."
+      },
+      {
+        "id": 3,
+        "en": "Can you write this for me?",
+        "es": "¿Puedes escribir esto para mí?",
+        "context": "Le pides a un amigo que anote algo por ti."
+      },
+      {
+        "id": 4,
+        "en": "Can you check this for me?",
+        "es": "¿Puedes revisar esto para mí?",
+        "context": "Quieres que un compañero compruebe algo."
+      },
+      {
+        "id": 5,
+        "en": "Can you send this to me?",
+        "es": "¿Puedes enviarme esto?",
+        "context": "Le pides a un amigo que te mande algo."
+      },
+      {
+        "id": 6,
+        "en": "Can you read this for me?",
+        "es": "¿Puedes leer esto para mí?",
+        "context": "No ves bien un texto y pides apoyo a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "Can you open this for me?",
+        "es": "¿Puedes abrir esto para mí?",
+        "context": "No logras abrir algo y se lo pides a un amigo."
+      },
+      {
+        "id": 8,
+        "en": "Can you fix this for me?",
+        "es": "¿Puedes arreglar esto para mí?",
+        "context": "Algo se dañó y pides apoyo a un amigo."
+      },
+      {
+        "id": 9,
+        "en": "Can you bring this to me?",
+        "es": "¿Puedes traerme esto?",
+        "context": "Le pides a un amigo que te acerque una cosa."
+      },
+      {
+        "id": 10,
+        "en": "Can you show this to me?",
+        "es": "¿Puedes mostrarme esto?",
+        "context": "Quieres que un amigo te deje ver algo."
+      }
+    ]
+  }
+}

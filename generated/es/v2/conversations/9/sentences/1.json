@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good morning! Do you have fresh apples today?",
+    "es": "¡Buenos días! ¿Tiene manzanas frescas hoy?",
+    "context": "Eres cliente en un mercado y saludas a un vendedor, de usted."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good morning!",
+        "es": "¡Buenos días!",
+        "context": "Un cliente saluda al vendedor del mercado.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Good morning» es el saludo de la mañana; en inglés va en singular."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Buena."
+          },
+          {
+            "term": "morning",
+            "description": "Mañana."
+          }
+        ]
+      },
+      {
+        "sentence": "Do you have fresh apples today?",
+        "es": "¿Tiene manzanas frescas hoy?",
+        "context": "Pregunta si hay manzanas frescas ese día.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar en el presente, el inglés pone «Do» delante de «you». «fresh» va antes del nombre."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "Ayuda a hacer la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés es la misma palabra para tú y usted."
+          },
+          {
+            "term": "have",
+            "description": "Tiene."
+          },
+          {
+            "term": "fresh",
+            "description": "Frescas."
+          },
+          {
+            "term": "apples",
+            "description": "Manzanas."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good morning! Do you have fresh apples today?",
+        "es": "¡Buenos días! ¿Tiene manzanas frescas hoy?",
+        "context": "Eres cliente en un mercado y saludas a un vendedor, de usted."
+      },
+      {
+        "id": 2,
+        "en": "Good morning! Do you have fresh bread?",
+        "es": "¡Buenos días! ¿Tiene pan fresco?",
+        "context": "Saludas a un vendedor por la mañana."
+      },
+      {
+        "id": 3,
+        "en": "Do you have red apples today?",
+        "es": "¿Tiene manzanas rojas hoy?",
+        "context": "Le preguntas a un vendedor."
+      },
+      {
+        "id": 4,
+        "en": "Do you have fresh fruit this morning?",
+        "es": "¿Tiene fruta fresca esta mañana?",
+        "context": "Le preguntas a un vendedor."
+      },
+      {
+        "id": 5,
+        "en": "Good morning! Are these apples fresh?",
+        "es": "¡Buenos días! ¿Estas manzanas están frescas?",
+        "context": "Saludas a un vendedor y señalas unas frutas."
+      },
+      {
+        "id": 6,
+        "en": "Do you have fresh apples for sale?",
+        "es": "¿Tiene manzanas frescas a la venta?",
+        "context": "Le preguntas a un vendedor."
+      },
+      {
+        "id": 7,
+        "en": "Do you have any green apples today?",
+        "es": "¿Tiene algunas manzanas verdes hoy?",
+        "context": "Le preguntas a un vendedor."
+      },
+      {
+        "id": 8,
+        "en": "Good morning! I need fresh apples.",
+        "es": "¡Buenos días! Necesito manzanas frescas.",
+        "context": "Saludas a un vendedor por la mañana."
+      },
+      {
+        "id": 9,
+        "en": "Do you have fresh vegetables today?",
+        "es": "¿Tiene verduras frescas hoy?",
+        "context": "Le preguntas a un vendedor."
+      },
+      {
+        "id": 10,
+        "en": "Do you have apples from the local farm?",
+        "es": "¿Tiene manzanas de la granja local?",
+        "context": "Le preguntas a un vendedor."
+      }
+    ]
+  }
+}

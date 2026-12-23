@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Dad, what does capital city mean?",
+    "es": "Papá, ¿qué significa «ciudad capital»?",
+    "context": "Vas con tu padre y le preguntas por una expresión que oíste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Dad",
+        "es": "Papá",
+        "context": "Se usa para llamar al padre antes de preguntarle algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Se llama a la persona y se pone una coma antes de la pregunta."
+        },
+        "wordMeanings": [
+          {
+            "term": "Dad",
+            "description": "`Dad`: papá."
+          }
+        ]
+      },
+      {
+        "sentence": "what does capital city mean",
+        "es": "¿qué significa «ciudad capital»?",
+        "context": "Se usa para pedir el significado de una expresión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «what» va «does» y luego la expresión; «mean» queda al final. «Capital» va antes de «city»."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "`what`: qué."
+          },
+          {
+            "term": "does",
+            "description": "`does`: ayuda a formar la pregunta; no se traduce."
+          },
+          {
+            "term": "capital",
+            "description": "`capital`: capital."
+          },
+          {
+            "term": "city",
+            "description": "`city`: ciudad."
+          },
+          {
+            "term": "mean",
+            "description": "`mean`: significar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Dad, what does capital city mean?",
+        "es": "Papá, ¿qué significa «ciudad capital»?",
+        "context": "Vas con tu padre y le preguntas por una expresión que oíste."
+      },
+      {
+        "id": 2,
+        "en": "Dad, what does this sign mean",
+        "es": "Papá, ¿qué significa este letrero?",
+        "context": "Vas con tu padre y ves un aviso."
+      },
+      {
+        "id": 3,
+        "en": "What does capital mean",
+        "es": "¿Qué significa «capital»?",
+        "context": "Preguntas por una palabra que oíste."
+      },
+      {
+        "id": 4,
+        "en": "What does main city mean",
+        "es": "¿Qué significa «ciudad principal»?",
+        "context": "Preguntas por una expresión que leíste."
+      },
+      {
+        "id": 5,
+        "en": "Mom, what does government mean",
+        "es": "Mamá, ¿qué significa «gobierno»?",
+        "context": "Preguntas a tu madre por una palabra."
+      },
+      {
+        "id": 6,
+        "en": "What does this sentence mean",
+        "es": "¿Qué significa esta oración?",
+        "context": "Preguntas a tu maestro por lo que leen."
+      },
+      {
+        "id": 7,
+        "en": "What does country mean",
+        "es": "¿Qué significa «país»?",
+        "context": "Pides que te expliquen una palabra."
+      },
+      {
+        "id": 8,
+        "en": "Dad, what does downtown mean",
+        "es": "Papá, ¿qué significa «centro de la ciudad»?",
+        "context": "Preguntas a tu padre por una expresión."
+      },
+      {
+        "id": 9,
+        "en": "What does old school mean",
+        "es": "¿Qué significa «escuela antigua»?",
+        "context": "Preguntas por una expresión que no entiendes."
+      },
+      {
+        "id": 10,
+        "en": "What does this name mean",
+        "es": "¿Qué significa este nombre?",
+        "context": "Preguntas por el sentido de un nombre."
+      }
+    ]
+  }
+}

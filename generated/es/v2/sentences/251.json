@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 251,
+  "sentence": {
+    "en": "Sorry, we only accept cash.",
+    "es": "Perdón, solo aceptamos efectivo.",
+    "context": "Eres cajero y le explicas al cliente la única forma de pago."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "es": "Perdón",
+        "context": "Prepara la explicación con una disculpa.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sorry» suaviza algo que puede molestar al cliente."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "Perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "we only accept cash",
+        "es": "solo aceptamos efectivo.",
+        "context": "Explica la única forma de pago.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Only» va antes del verbo para limitar la opción."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; en inglés siempre se dice."
+          },
+          {
+            "term": "only",
+            "description": "Solo, únicamente."
+          },
+          {
+            "term": "accept",
+            "description": "Aceptar."
+          },
+          {
+            "term": "cash",
+            "description": "Efectivo, dinero en billetes y monedas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we only accept cash.",
+        "es": "Perdón, solo aceptamos efectivo.",
+        "context": "Eres cajero y le explicas al cliente la única forma de pago."
+      },
+      {
+        "id": 2,
+        "en": "We only accept cash.",
+        "es": "Solo aceptamos efectivo.",
+        "context": "Explicas la regla de pago sin disculparte."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, cash only at this ticket window.",
+        "es": "Perdón, solo efectivo en esta taquilla.",
+        "context": "Vendes boletos en una ventanilla."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we only accept cash today.",
+        "es": "Perdón, solo aceptamos efectivo hoy.",
+        "context": "Hay un problema temporal con los pagos."
+      },
+      {
+        "id": 5,
+        "en": "This place only accepts cash.",
+        "es": "Este lugar solo acepta efectivo.",
+        "context": "Le explicas a un amigo la regla de un negocio."
+      },
+      {
+        "id": 6,
+        "en": "Do you only accept cash?",
+        "es": "¿Solo aceptan efectivo?",
+        "context": "Quieres confirmar cómo se paga."
+      },
+      {
+        "id": 7,
+        "en": "They only accept cash here.",
+        "es": "Ellos solo aceptan efectivo aquí.",
+        "context": "Le avisas a un amigo antes de pagar."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, we do not accept cards.",
+        "es": "Perdón, no aceptamos tarjetas.",
+        "context": "Rechazas un pago con tarjeta."
+      },
+      {
+        "id": 9,
+        "en": "Please pay in cash.",
+        "es": "Por favor, pague en efectivo.",
+        "context": "Instrucción de pago a un cliente, de usted."
+      },
+      {
+        "id": 10,
+        "en": "We accept cash and checks only.",
+        "es": "Solo aceptamos efectivo y cheques.",
+        "context": "Explicas las dos únicas formas de pago."
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "That boy just pushed me! I am angry now!",
+    "es": "¡Ese niño me acaba de empujar! ¡Estoy enojado ahora!",
+    "context": "Eres un niño y le cuentas a tu papá lo que te hizo otro niño hace un instante. En inglés se usa la palabra que solo sirve para un niño varón."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That boy just pushed me!",
+        "es": "¡Ese niño me acaba de empujar!",
+        "context": "Se usa para contar lo que un niño te hizo hace un instante.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«just» antes del verbo indica que acaba de pasar. «pushed» es la forma de algo ya ocurrido de «push»."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Ese o esa; señala algo que no está tan cerca."
+          },
+          {
+            "term": "boy",
+            "description": "Niño; solo para un varón."
+          },
+          {
+            "term": "just",
+            "description": "Acaba de; indica que pasó hace un momento."
+          },
+          {
+            "term": "pushed",
+            "description": "Empujó; forma de «push» para algo ya ocurrido."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          }
+        ]
+      },
+      {
+        "sentence": "I am angry now!",
+        "es": "¡Estoy enojado ahora!",
+        "context": "Se usa para decir que estás molesto en este momento.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para decir cómo te sientes se usa «am» con «I». «now» indica el momento actual."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés no se omite y siempre va con mayúscula."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; forma de «be» que va con «I»."
+          },
+          {
+            "term": "angry",
+            "description": "Enojado."
+          },
+          {
+            "term": "now",
+            "description": "Ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That boy just pushed me! I am angry now!",
+        "es": "¡Ese niño me acaba de empujar! ¡Estoy enojado ahora!",
+        "context": "Eres un niño y le cuentas a tu papá lo que te hizo otro niño hace un instante. En inglés se usa la palabra que solo sirve para un niño varón."
+      },
+      {
+        "id": 2,
+        "en": "That girl just pushed me!",
+        "es": "¡Esa niña me acaba de empujar!",
+        "context": "Cuentas lo que te hizo una niña."
+      },
+      {
+        "id": 3,
+        "en": "That man just stepped on my foot!",
+        "es": "¡Ese hombre me acaba de pisar el pie!",
+        "context": "Cuentas lo que te hizo un señor."
+      },
+      {
+        "id": 4,
+        "en": "That boy just took my ice cream!",
+        "es": "¡Ese niño me acaba de quitar el helado!",
+        "context": "Cuentas que un niño se llevó tu postre."
+      },
+      {
+        "id": 5,
+        "en": "I am angry because he pushed me.",
+        "es": "Estoy enojado porque él me empujó.",
+        "context": "Explicas el motivo de tu enojo con un niño."
+      },
+      {
+        "id": 6,
+        "en": "That boy just pushed my little sister!",
+        "es": "¡Ese niño acaba de empujar a mi hermanita!",
+        "context": "Cuentas lo que un niño le hizo a tu hermana."
+      },
+      {
+        "id": 7,
+        "en": "I am angry now, and I want to go home!",
+        "es": "¡Estoy enojado ahora y quiero irme a casa!",
+        "context": "Dices que quieres marcharte de ese lugar."
+      },
+      {
+        "id": 8,
+        "en": "Dad, that boy just pushed me in line!",
+        "es": "¡Papá, ese niño me acaba de empujar en la fila!",
+        "context": "Le cuentas a tu papá lo que pasó esperando."
+      },
+      {
+        "id": 9,
+        "en": "That boy just pushed me, and I fell down!",
+        "es": "¡Ese niño me acaba de empujar y me caí!",
+        "context": "Cuentas que un empujón te tiró al suelo."
+      },
+      {
+        "id": 10,
+        "en": "I am not angry now, but he must say sorry.",
+        "es": "No estoy enojado ahora, pero él debe pedir perdón.",
+        "context": "Explicas que te calmaste, pero esperas una disculpa."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is wrong. It should be:",
+    "es": "Eso está mal. Debería ser:",
+    "context": "Corriges el error que acabas de citar y vas a mostrar la forma correcta."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is wrong.",
+        "es": "Eso está mal",
+        "context": "Juzga directamente lo que se acaba de decir.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«is» sirve para ser y estar; aquí es «está mal». «That» señala lo que se acaba de decir."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Eso; lo que se acaba de mencionar."
+          },
+          {
+            "term": "is",
+            "description": "Es o está."
+          },
+          {
+            "term": "wrong",
+            "description": "Mal; incorrecto."
+          }
+        ]
+      },
+      {
+        "sentence": "It should be",
+        "es": "Debería ser:",
+        "context": "Prepara la forma correcta que viene a continuación.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«should» dice lo que es correcto o recomendable, y después el verbo va sin cambios: «be». El inglés necesita el sujeto «it»."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "Se refiere a la cosa de la que se habla; en español no se suele decir."
+          },
+          {
+            "term": "should",
+            "description": "Debería; indica lo que es correcto."
+          },
+          {
+            "term": "be",
+            "description": "Ser o estar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is wrong. It should be:",
+        "es": "Eso está mal. Debería ser:",
+        "context": "Corriges el error que acabas de citar y vas a mostrar la forma correcta."
+      },
+      {
+        "id": 2,
+        "en": "That sign is wrong. It should say open.",
+        "es": "Ese letrero está mal. Debería decir «abierto».",
+        "context": "Corriges un cartel mal escrito."
+      },
+      {
+        "id": 3,
+        "en": "That total is wrong. It should be fifty.",
+        "es": "Ese total está mal. Debería ser cincuenta.",
+        "context": "Corriges una cifra en una cuenta."
+      },
+      {
+        "id": 4,
+        "en": "I think that is wrong. Let me check again.",
+        "es": "Creo que eso está mal. Déjame revisar otra vez.",
+        "context": "Dudas de un dato que te da un amigo."
+      },
+      {
+        "id": 5,
+        "en": "Your sentence is wrong. It should start with a capital letter.",
+        "es": "Tu oración está mal. Debería empezar con mayúscula.",
+        "context": "Corriges lo que escribió un amigo."
+      },
+      {
+        "id": 6,
+        "en": "That day is wrong. It should be Friday.",
+        "es": "Ese día está mal. Debería ser viernes.",
+        "context": "Corriges una fecha en un calendario."
+      },
+      {
+        "id": 7,
+        "en": "That name is wrong. It should be Samir.",
+        "es": "Ese nombre está mal. Debería ser Samir.",
+        "context": "Corriges un dato en una lista."
+      },
+      {
+        "id": 8,
+        "en": "No, that is wrong. Try it again slowly.",
+        "es": "No, eso está mal. Inténtalo de nuevo despacio.",
+        "context": "Le pides a un amigo que repita."
+      },
+      {
+        "id": 9,
+        "en": "That price is wrong. It should be cheaper.",
+        "es": "Ese precio está mal. Debería ser más barato.",
+        "context": "Reclamas por un costo escrito."
+      },
+      {
+        "id": 10,
+        "en": "The map is wrong. It should show the river.",
+        "es": "El mapa está mal. Debería mostrar el río.",
+        "context": "Señalas que falta algo en un plano."
+      }
+    ]
+  }
+}

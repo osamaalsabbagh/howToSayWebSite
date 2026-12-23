@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "A signal that tells the algorithm: This is valuable. Let more people see it. And show me more like this.",
+    "es": "Una señal que le dice al algoritmo: Esto es valioso. Deja que más personas lo vean. Y muéstrame más como esto.",
+    "context": "Explicas cómo una red social entiende lo que haces."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "A signal that tells the algorithm",
+        "es": "Una señal que le dice al algoritmo",
+        "context": "Presenta la reacción como un mensaje para el sistema.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«that tells» explica qué hace la señal; «tells» lleva «s» porque la señal es una sola. «the» señala el algoritmo ya conocido."
+        },
+        "wordMeanings": [
+          {
+            "term": "A",
+            "description": "Una; una cosa sin precisar."
+          },
+          {
+            "term": "signal",
+            "description": "Señal; aviso que comunica algo."
+          },
+          {
+            "term": "that",
+            "description": "Que; se refiere a la señal."
+          },
+          {
+            "term": "tells",
+            "description": "Dice; comunica."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "algorithm",
+            "description": "Algoritmo; las reglas que deciden qué te muestra la aplicación."
+          }
+        ]
+      },
+      {
+        "sentence": "This is valuable.",
+        "es": "Esto es valioso",
+        "context": "Es el primer mensaje que entiende el sistema.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«This» señala lo que tienes delante. «is» sirve para ser y estar; aquí es «es»."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "Esto; la cosa que se señala."
+          },
+          {
+            "term": "is",
+            "description": "Es; describe cómo es algo."
+          },
+          {
+            "term": "valuable",
+            "description": "Valioso; que vale mucho."
+          }
+        ]
+      },
+      {
+        "sentence": "Let more people see it.",
+        "es": "Deja que más personas lo vean",
+        "context": "Pide que el contenido llegue a más gente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Let» es permitir, y después van la persona y el verbo sin «to»: «let people see»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "Deja; permite."
+          },
+          {
+            "term": "more",
+            "description": "Más; una cantidad mayor."
+          },
+          {
+            "term": "people",
+            "description": "Personas; gente."
+          },
+          {
+            "term": "see",
+            "description": "Vean; miren."
+          },
+          {
+            "term": "it",
+            "description": "Lo; la cosa de la que se habla."
+          }
+        ]
+      },
+      {
+        "sentence": "And show me more like this.",
+        "es": "Y muéstrame más como esto.",
+        "context": "Pide recibir contenido parecido.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es un pedido directo: el verbo va primero y «me» después. «like» aquí significa «como», no «gustar»."
+        },
+        "wordMeanings": [
+          {
+            "term": "And",
+            "description": "Y; añade otro pedido."
+          },
+          {
+            "term": "show",
+            "description": "Muestra; haz ver."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          },
+          {
+            "term": "more",
+            "description": "Más; una cantidad mayor."
+          },
+          {
+            "term": "like",
+            "description": "Como; parecido a."
+          },
+          {
+            "term": "this",
+            "description": "Esto; la cosa que se señala."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "A signal that tells the algorithm: This is valuable. Let more people see it. And show me more like this.",
+        "es": "Una señal que le dice al algoritmo: Esto es valioso. Deja que más personas lo vean. Y muéstrame más como esto.",
+        "context": "Explicas cómo una red social entiende lo que haces."
+      },
+      {
+        "id": 2,
+        "en": "The algorithm learns from what you watch.",
+        "es": "El algoritmo aprende de lo que miras.",
+        "context": "Le explicas a un amigo de dónde saca datos el sistema."
+      },
+      {
+        "id": 3,
+        "en": "This video is valuable, so more people should see it.",
+        "es": "Este video es valioso, así que más personas deberían verlo.",
+        "context": "Opinas sobre un buen contenido."
+      },
+      {
+        "id": 4,
+        "en": "Please show me more videos like this.",
+        "es": "Por favor, muéstrame más videos como este.",
+        "context": "Le pides a un amigo contenido parecido."
+      },
+      {
+        "id": 5,
+        "en": "The algorithm decides which posts you see first.",
+        "es": "El algoritmo decide qué publicaciones ves primero.",
+        "context": "Le explicas a un amigo el orden en que aparecen."
+      },
+      {
+        "id": 6,
+        "en": "Good content deserves to be seen by more people.",
+        "es": "El buen contenido merece ser visto por más personas.",
+        "context": "Defiendes la difusión de lo que vale."
+      },
+      {
+        "id": 7,
+        "en": "I want my feed to show me more useful things.",
+        "es": "Quiero que mi página de inicio me muestre más cosas útiles.",
+        "context": "Expresas tu deseo sobre lo que aparece en tu aplicación."
+      },
+      {
+        "id": 8,
+        "en": "Your choices tell the algorithm what is valuable to you.",
+        "es": "Tus decisiones le dicen al algoritmo lo que es valioso para ti.",
+        "context": "Le explicas a un amigo que él influye en lo que ve."
+      },
+      {
+        "id": 9,
+        "en": "Let more people see this beautiful photo.",
+        "es": "Deja que más personas vean esta foto hermosa.",
+        "context": "Invitas a un amigo a difundir una imagen."
+      },
+      {
+        "id": 10,
+        "en": "The app shows me more cooking videos now.",
+        "es": "La aplicación me muestra más videos de cocina ahora.",
+        "context": "Notas un cambio en lo que te aparece."
+      }
+    ]
+  }
+}

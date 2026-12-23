@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Good morning. If you want to see this apartment, we usually arrange a viewing in advance because the key is with the owner.",
+    "es": "Buenos días. Si usted quiere ver este apartamento, usualmente organizamos una visita por adelantado porque la llave está con el dueño.",
+    "context": "Trabajas en una oficina de bienes raíces y le explicas a un cliente por qué hay que planear la visita. En inglés, la visita para conocer una vivienda tiene un nombre que viene del verbo «ver»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good morning.",
+        "es": "Buenos días.",
+        "context": "El agente saluda al cliente por la mañana.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Good morning» es el saludo de la mañana; en inglés va en singular."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Buena."
+          },
+          {
+            "term": "morning",
+            "description": "Mañana."
+          }
+        ]
+      },
+      {
+        "sentence": "If you want to see this apartment",
+        "es": "Si usted quiere ver este apartamento",
+        "context": "Pone la condición: si el cliente quiere verlo.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«want to» + verbo dice lo que quieres hacer. Después de «If», el verbo va en forma simple."
+        },
+        "wordMeanings": [
+          {
+            "term": "If",
+            "description": "Si."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés hay que decirlo."
+          },
+          {
+            "term": "want",
+            "description": "Quiere."
+          },
+          {
+            "term": "to",
+            "description": "Delante de un verbo; corresponde al infinitivo español."
+          },
+          {
+            "term": "see",
+            "description": "Ver."
+          },
+          {
+            "term": "this",
+            "description": "Este."
+          },
+          {
+            "term": "apartment",
+            "description": "Apartamento."
+          }
+        ]
+      },
+      {
+        "sentence": "we usually arrange a viewing in advance",
+        "es": "usualmente organizamos una visita por adelantado",
+        "context": "Explica lo que la oficina hace casi siempre.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para algo que se hace casi siempre, el inglés usa el verbo en su forma simple; «usually» va antes del verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; aquí, la oficina. En inglés hay que decirlo."
+          },
+          {
+            "term": "usually",
+            "description": "Usualmente; casi siempre."
+          },
+          {
+            "term": "arrange",
+            "description": "Organizamos."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "viewing",
+            "description": "Visita para ver una vivienda."
+          },
+          {
+            "term": "in",
+            "description": "Por; con «advance» forma por adelantado."
+          },
+          {
+            "term": "advance",
+            "description": "Adelanto; con «in» forma por adelantado."
+          }
+        ]
+      },
+      {
+        "sentence": "because the key is with the owner.",
+        "es": "porque la llave está con el dueño.",
+        "context": "Da la razón: el dueño tiene la llave.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«is with» dice dónde o con quién está algo."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "Porque."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "key",
+            "description": "Llave."
+          },
+          {
+            "term": "is",
+            "description": "Está."
+          },
+          {
+            "term": "with",
+            "description": "Con."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "owner",
+            "description": "Dueño."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good morning. If you want to see this apartment, we usually arrange a viewing in advance because the key is with the owner.",
+        "es": "Buenos días. Si usted quiere ver este apartamento, usualmente organizamos una visita por adelantado porque la llave está con el dueño.",
+        "context": "Trabajas en una oficina de bienes raíces y le explicas a un cliente por qué hay que planear la visita. En inglés, la visita para conocer una vivienda tiene un nombre que viene del verbo «ver»."
+      },
+      {
+        "id": 2,
+        "en": "We usually arrange a viewing in advance.",
+        "es": "Usualmente organizamos una visita por adelantado.",
+        "context": "Eres agente y explicas cómo trabaja tu oficina."
+      },
+      {
+        "id": 3,
+        "en": "The key is with the owner today.",
+        "es": "La llave está con el dueño hoy.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "If you want to rent it, we need your information.",
+        "es": "Si usted quiere alquilarlo, necesitamos su información.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "We usually call the owner before a viewing.",
+        "es": "Usualmente llamamos al dueño antes de una visita.",
+        "context": "Eres agente y explicas cómo trabaja tu oficina."
+      },
+      {
+        "id": 6,
+        "en": "If you want to see this room, come tomorrow.",
+        "es": "Si usted quiere ver esta habitación, venga mañana.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "We arrange viewings in advance because the owner is busy.",
+        "es": "Organizamos las visitas por adelantado porque el dueño está ocupado.",
+        "context": "Eres agente y explicas cómo trabaja tu oficina."
+      },
+      {
+        "id": 8,
+        "en": "The key is with our manager.",
+        "es": "La llave está con nuestro gerente.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "If you want to see it, we can check the schedule.",
+        "es": "Si usted quiere verlo, podemos revisar el horario.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "We usually need one day to arrange a viewing.",
+        "es": "Usualmente necesitamos un día para organizar una visita.",
+        "context": "Eres agente y explicas cómo trabaja tu oficina."
+      }
+    ]
+  }
+}

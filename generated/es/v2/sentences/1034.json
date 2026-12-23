@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1034,
+  "sentence": {
+    "en": "I forgot my password.",
+    "es": "Olvidé mi contraseña.",
+    "context": "Explicas por qué no puedes entrar en tu cuenta."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I forgot my password",
+        "es": "Olvidé mi contraseña.",
+        "context": "Se usa cuando no recuerdas la clave para entrar.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Forgot es la forma de forget para algo que ya pasó. Se necesita I, y la contraseña lleva my."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "forgot",
+            "description": "Olvidé."
+          },
+          {
+            "term": "my",
+            "description": "Mi."
+          },
+          {
+            "term": "password",
+            "description": "Contraseña."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I forgot my password.",
+        "es": "Olvidé mi contraseña.",
+        "context": "Explicas por qué no puedes entrar en tu cuenta."
+      },
+      {
+        "id": 2,
+        "en": "I forgot my email password.",
+        "es": "Olvidé la contraseña de mi correo.",
+        "context": "No puedes abrir tu correo."
+      },
+      {
+        "id": 3,
+        "en": "Can I reset my password?",
+        "es": "¿Puedo restablecer mi contraseña?",
+        "context": "Pides una solución para volver a entrar."
+      },
+      {
+        "id": 4,
+        "en": "I cannot log in.",
+        "es": "No puedo iniciar sesión.",
+        "context": "La cuenta no te deja entrar."
+      },
+      {
+        "id": 5,
+        "en": "My password is not working.",
+        "es": "Mi contraseña no está funcionando.",
+        "context": "El sistema rechaza la clave."
+      },
+      {
+        "id": 6,
+        "en": "I need a new password.",
+        "es": "Necesito una contraseña nueva.",
+        "context": "Quieres cambiar la clave de tu cuenta."
+      },
+      {
+        "id": 7,
+        "en": "I forgot my account number.",
+        "es": "Olvidé mi número de cuenta.",
+        "context": "No recuerdas un dato del banco."
+      },
+      {
+        "id": 8,
+        "en": "She forgot her password.",
+        "es": "Ella olvidó su contraseña.",
+        "context": "Hablas de una mujer."
+      },
+      {
+        "id": 9,
+        "en": "Please help me reset my password.",
+        "es": "Por favor, ayúdeme a restablecer mi contraseña.",
+        "context": "Hablas con atención al cliente, de usted."
+      },
+      {
+        "id": 10,
+        "en": "I forgot the code.",
+        "es": "Olvidé el código.",
+        "context": "No recuerdas los números para entrar."
+      }
+    ]
+  }
+}

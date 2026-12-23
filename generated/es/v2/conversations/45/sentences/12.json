@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": 12,
+  "sentence": {
+    "en": "The teacher said he would give twenty extra points to anyone who films a full day in the life of a cow.",
+    "es": "El maestro dijo que daría veinte puntos extra a cualquiera que filme un día completo en la vida de una vaca.",
+    "context": "Le repites a un amigo lo que prometió el maestro en clase. En inglés, «completo» se dice aquí con la misma palabra que «lleno»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The teacher said",
+        "es": "El maestro dijo",
+        "context": "Sirve para repetir lo que alguien dijo antes.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Said» es el pasado de «say». Después se puede omitir «that», aunque en español el «que» es obligatorio."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "el."
+          },
+          {
+            "term": "teacher",
+            "description": "maestro, profesor."
+          },
+          {
+            "term": "said",
+            "description": "dijo."
+          }
+        ]
+      },
+      {
+        "sentence": "he would give twenty extra points to anyone",
+        "es": "que daría veinte puntos extra a cualquiera",
+        "context": "Cuenta la promesa que se hizo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Al repetir lo que alguien dijo en el pasado, «will» cambia a «would». El pronombre «he» es obligatorio."
+        },
+        "wordMeanings": [
+          {
+            "term": "he",
+            "description": "él."
+          },
+          {
+            "term": "would",
+            "description": "equivale a la terminación «-ría»: «would give» es «daría»."
+          },
+          {
+            "term": "give",
+            "description": "dar."
+          },
+          {
+            "term": "twenty",
+            "description": "veinte."
+          },
+          {
+            "term": "extra",
+            "description": "extra, adicionales."
+          },
+          {
+            "term": "points",
+            "description": "puntos."
+          },
+          {
+            "term": "to",
+            "description": "a; indica quién recibe."
+          },
+          {
+            "term": "anyone",
+            "description": "cualquier persona."
+          }
+        ]
+      },
+      {
+        "sentence": "who films a full day in the life of a cow.",
+        "es": "que filme un día completo en la vida de una vaca.",
+        "context": "Dice qué hay que hacer para ganar los puntos.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Who» se usa para personas. «Films» lleva -s porque «anyone» cuenta como una sola persona."
+        },
+        "wordMeanings": [
+          {
+            "term": "who",
+            "description": "que, quien; se usa para personas."
+          },
+          {
+            "term": "films",
+            "description": "filme, grabe en video."
+          },
+          {
+            "term": "a",
+            "description": "un."
+          },
+          {
+            "term": "full",
+            "description": "completo; también significa lleno."
+          },
+          {
+            "term": "day",
+            "description": "día."
+          },
+          {
+            "term": "in",
+            "description": "en."
+          },
+          {
+            "term": "the",
+            "description": "la; aquí «life» está definida por lo que sigue."
+          },
+          {
+            "term": "life",
+            "description": "vida."
+          },
+          {
+            "term": "of",
+            "description": "de."
+          },
+          {
+            "term": "a",
+            "description": "una."
+          },
+          {
+            "term": "cow",
+            "description": "vaca."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The teacher said he would give twenty extra points to anyone who films a full day in the life of a cow.",
+        "es": "El maestro dijo que daría veinte puntos extra a cualquiera que filme un día completo en la vida de una vaca.",
+        "context": "Le repites a un amigo lo que prometió el maestro en clase. En inglés, «completo» se dice aquí con la misma palabra que «lleno»."
+      },
+      {
+        "id": 2,
+        "en": "My mother said she would make pizza tonight.",
+        "es": "Mi madre dijo que haría pizza esta noche.",
+        "context": "Les cuentas a tus hermanos lo que prometió."
+      },
+      {
+        "id": 3,
+        "en": "The manager said he would give a prize to anyone who comes early.",
+        "es": "El gerente dijo que daría un premio a cualquiera que llegue temprano.",
+        "context": "Les repites a tus compañeros una promesa del jefe, un hombre."
+      },
+      {
+        "id": 4,
+        "en": "She said she would call me after work.",
+        "es": "Ella dijo que me llamaría después del trabajo.",
+        "context": "Le cuentas a tu hermano lo que dijo una amiga."
+      },
+      {
+        "id": 5,
+        "en": "Anyone who finishes early can go home.",
+        "es": "Cualquiera que termine temprano puede irse a casa.",
+        "context": "Un maestro explica una regla durante el examen."
+      },
+      {
+        "id": 6,
+        "en": "The teacher said he would not give extra points.",
+        "es": "El maestro dijo que no daría puntos extra.",
+        "context": "Le cuentas a un amigo la respuesta del profesor."
+      },
+      {
+        "id": 7,
+        "en": "My uncle said he would pay for anyone who wants to come.",
+        "es": "Mi tío dijo que pagaría por cualquiera que quiera venir.",
+        "context": "Les cuentas a tus amigos una oferta para el viaje."
+      },
+      {
+        "id": 8,
+        "en": "Did the coach say he would let us play?",
+        "es": "¿Dijo el entrenador que nos dejaría jugar?",
+        "context": "Le preguntas a un compañero después de la práctica."
+      },
+      {
+        "id": 9,
+        "en": "He filmed his son's first day at school.",
+        "es": "Él filmó el primer día de su hijo en la escuela.",
+        "context": "Cuentas que un vecino grabó a su niño."
+      },
+      {
+        "id": 10,
+        "en": "They said they would help anyone who gets lost.",
+        "es": "Ellos dijeron que ayudarían a cualquiera que se pierda.",
+        "context": "Repites lo que prometieron los organizadores de una caminata."
+      }
+    ]
+  }
+}

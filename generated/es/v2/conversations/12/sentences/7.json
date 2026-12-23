@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "I can see that your package has been shipped today, and it will arrive on Monday.",
+    "es": "Puedo ver que su paquete ha sido enviado hoy, y llegará el lunes.",
+    "context": "Eres empleado de atención al cliente y miras la información en la pantalla; tratas al cliente de usted. En inglés, «ha sido enviado» se dice también con «haber», y con el verbo que usan las tiendas para los envíos, relacionado con «barco». Antes de «llegará» va la palabra corta para una cosa ya nombrada, sin repetir «paquete»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I can see that",
+        "es": "Puedo ver que",
+        "context": "Anuncia la información que aparece en la pantalla.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «can», el verbo va sin «to». «That» introduce lo que se ve."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "can",
+            "description": "Puedo."
+          },
+          {
+            "term": "see",
+            "description": "Ver."
+          },
+          {
+            "term": "that",
+            "description": "Que; introduce la información."
+          }
+        ]
+      },
+      {
+        "sentence": "your package has been shipped today",
+        "es": "su paquete ha sido enviado hoy",
+        "context": "Informa de que el envío ya salió.",
+        "grammar": {
+          "tense": "Presente perfecto",
+          "tenseEn": "Present Perfect",
+          "reason": "«Has been shipped» une «has» y «been» con el verbo: el envío ya está hecho y lo importante es el paquete, no quién lo mandó."
+        },
+        "wordMeanings": [
+          {
+            "term": "your",
+            "description": "Su o tu."
+          },
+          {
+            "term": "package",
+            "description": "Paquete."
+          },
+          {
+            "term": "has",
+            "description": "Ha; muestra que algo ya pasó y cuenta ahora."
+          },
+          {
+            "term": "been",
+            "description": "Sido; acompaña a «has»."
+          },
+          {
+            "term": "shipped",
+            "description": "Enviado."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          }
+        ]
+      },
+      {
+        "sentence": "and it will arrive on Monday",
+        "es": "y llegará el lunes.",
+        "context": "Añade cuándo se espera el paquete.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«Will» habla de lo que pasará. Con los días se usa «on», y se escriben con mayúscula: «Monday»."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere al paquete; el inglés necesita el sujeto."
+          },
+          {
+            "term": "will",
+            "description": "Indica que algo pasará después."
+          },
+          {
+            "term": "arrive",
+            "description": "Llegar."
+          },
+          {
+            "term": "on",
+            "description": "Se usa delante de un día; es como «el»."
+          },
+          {
+            "term": "Monday",
+            "description": "Lunes."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I can see that your package has been shipped today, and it will arrive on Monday.",
+        "es": "Puedo ver que su paquete ha sido enviado hoy, y llegará el lunes.",
+        "context": "Eres empleado de atención al cliente y miras la información en la pantalla; tratas al cliente de usted. En inglés, «ha sido enviado» se dice también con «haber», y con el verbo que usan las tiendas para los envíos, relacionado con «barco». Antes de «llegará» va la palabra corta para una cosa ya nombrada, sin repetir «paquete»."
+      },
+      {
+        "id": 2,
+        "en": "Your package has been shipped, and it will arrive tomorrow.",
+        "es": "Su paquete ha sido enviado, y llegará mañana.",
+        "context": "Informas a un cliente sobre su envío; lo tratas de usted."
+      },
+      {
+        "id": 3,
+        "en": "I can see that the payment has been received.",
+        "es": "Puedo ver que el pago ha sido recibido.",
+        "context": "Confirmas a un cliente que el dinero llegó."
+      },
+      {
+        "id": 4,
+        "en": "The ticket has been booked, and it will arrive by email.",
+        "es": "El boleto ha sido reservado, y llegará por correo electrónico.",
+        "context": "Informas después de hacer una reserva."
+      },
+      {
+        "id": 5,
+        "en": "I can see that your address has been updated.",
+        "es": "Puedo ver que su dirección ha sido actualizada.",
+        "context": "Confirmas a un cliente un cambio de datos; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "The package has been delayed, and it will arrive on Friday.",
+        "es": "El paquete se ha retrasado, y llegará el viernes.",
+        "context": "Explicas que un envío va con demora."
+      },
+      {
+        "id": 7,
+        "en": "I can see that your request has been approved today.",
+        "es": "Puedo ver que su solicitud ha sido aprobada hoy.",
+        "context": "Das a una persona el resultado de su petición; la tratas de usted."
+      },
+      {
+        "id": 8,
+        "en": "The order has been prepared, and it will leave tonight.",
+        "es": "El pedido ha sido preparado, y saldrá esta noche.",
+        "context": "Informas sobre el estado de una compra."
+      },
+      {
+        "id": 9,
+        "en": "I can see that the package has arrived at the office.",
+        "es": "Puedo ver que el paquete ha llegado a la oficina.",
+        "context": "Revisas dónde está un envío."
+      },
+      {
+        "id": 10,
+        "en": "Your file has been reviewed, and we will call you on Monday.",
+        "es": "Su expediente ha sido revisado, y lo llamaremos el lunes.",
+        "context": "Informas a un señor y le dices lo que sigue; lo tratas de usted."
+      }
+    ]
+  }
+}

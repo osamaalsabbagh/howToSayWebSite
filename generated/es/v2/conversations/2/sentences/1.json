@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good afternoon! Are you waiting for the flight to New York too?",
+    "es": "¡Buenas tardes! ¿Está esperando el vuelo a Nueva York también?",
+    "context": "En el aeropuerto, le hablas a un señor que no conoces. En inglés, la palabra para «también» va al final de la pregunta."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good afternoon!",
+        "es": "¡Buenas tardes!",
+        "context": "Un viajero saluda con respeto a un desconocido en el aeropuerto.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Good afternoon» es el saludo de la tarde; en inglés va en singular, no «tardes»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Buena."
+          },
+          {
+            "term": "afternoon",
+            "description": "Tarde."
+          }
+        ]
+      },
+      {
+        "sentence": "Are you waiting for the flight to New York too?",
+        "es": "¿Está esperando el vuelo a Nueva York también?",
+        "context": "Le pregunta si los dos esperan el mismo vuelo.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "Para preguntar por algo que pasa ahora, el inglés pone «Are» delante de «you» + verbo con -ing. Se espera «for» algo, y «too» va al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "Está; con «you» se usa «are»."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés es la misma palabra para tú y usted."
+          },
+          {
+            "term": "waiting",
+            "description": "Esperando."
+          },
+          {
+            "term": "for",
+            "description": "Con «waiting» forma esperar algo; no se traduce aparte."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "flight",
+            "description": "Vuelo."
+          },
+          {
+            "term": "to",
+            "description": "A; hacia."
+          },
+          {
+            "term": "New",
+            "description": "Nueva; parte del nombre."
+          },
+          {
+            "term": "York",
+            "description": "York; parte del nombre."
+          },
+          {
+            "term": "too",
+            "description": "También; va al final."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good afternoon! Are you waiting for the flight to New York too?",
+        "es": "¡Buenas tardes! ¿Está esperando el vuelo a Nueva York también?",
+        "context": "En el aeropuerto, le hablas a un señor que no conoces. En inglés, la palabra para «también» va al final de la pregunta."
+      },
+      {
+        "id": 2,
+        "en": "Are you waiting for the flight to New York too?",
+        "es": "¿Está esperando el vuelo a Nueva York también?",
+        "context": "Le preguntas a un señor que no conoces en el aeropuerto."
+      },
+      {
+        "id": 3,
+        "en": "Good evening! Are you waiting for the flight to Paris too?",
+        "es": "¡Buenas noches! ¿Está esperando el vuelo a París también?",
+        "context": "Saludas a un señor en el aeropuerto al caer la tarde."
+      },
+      {
+        "id": 4,
+        "en": "Good afternoon! Are you waiting for this gate too?",
+        "es": "¡Buenas tardes! ¿Está esperando en esta puerta también?",
+        "context": "Le hablas a una señora junto a la puerta de embarque."
+      },
+      {
+        "id": 5,
+        "en": "Good afternoon! Are you waiting for the delayed flight too?",
+        "es": "¡Buenas tardes! ¿Está esperando el vuelo retrasado también?",
+        "context": "Le hablas a un señor en el aeropuerto."
+      },
+      {
+        "id": 6,
+        "en": "Excuse me, are you waiting for the flight to New York too?",
+        "es": "Disculpe, ¿está esperando el vuelo a Nueva York también?",
+        "context": "Llamas la atención de una señora en el aeropuerto."
+      },
+      {
+        "id": 7,
+        "en": "Good afternoon! Are you waiting for the same flight too?",
+        "es": "¡Buenas tardes! ¿Está esperando el mismo vuelo también?",
+        "context": "Le hablas a un señor en el aeropuerto."
+      },
+      {
+        "id": 8,
+        "en": "Are you waiting for the bus to New York too?",
+        "es": "¿Está esperando el autobús a Nueva York también?",
+        "context": "Le hablas a un señor en la estación."
+      },
+      {
+        "id": 9,
+        "en": "Good afternoon! Are you waiting for your flight too?",
+        "es": "¡Buenas tardes! ¿Está esperando su vuelo también?",
+        "context": "Le hablas a una señora en el aeropuerto."
+      },
+      {
+        "id": 10,
+        "en": "Good afternoon! Are you waiting for the flight to New York with me?",
+        "es": "¡Buenas tardes! ¿Está esperando el vuelo a Nueva York conmigo?",
+        "context": "Le hablas a un señor en el aeropuerto."
+      }
+    ]
+  }
+}

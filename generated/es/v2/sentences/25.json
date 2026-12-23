@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 25,
+  "sentence": {
+    "en": "I do not know how to use it.",
+    "es": "No sé cómo usarlo.",
+    "context": "Tienes un aparato en la mano y confiesas que no entiendes su funcionamiento.",
+    "enSpeech": {
+      "en-US": {
+        "6": "yooz"
+      },
+      "en-GB": {
+        "6": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I do not know",
+        "es": "No sé",
+        "context": "Abre la frase para admitir que ignoras algo.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar, el inglés pone «do not» antes del verbo. El «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "do",
+            "description": "palabra de apoyo para negar; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "no; niega la acción."
+          },
+          {
+            "term": "know",
+            "description": "saber; tener conocimiento."
+          }
+        ]
+      },
+      {
+        "sentence": "how to use it",
+        "es": "cómo usarlo.",
+        "context": "Explica qué es lo que ignoras.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «how» viene «to» y el verbo para decir la manera de hacer algo. La cosa («it») va después, separada del verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "cómo; la manera de hacer algo."
+          },
+          {
+            "term": "to",
+            "description": "va antes del verbo y lo une con «how»."
+          },
+          {
+            "term": "use",
+            "description": "usar, utilizar."
+          },
+          {
+            "term": "it",
+            "description": "lo; una cosa que ya se conoce por la situación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I do not know how to use it.",
+        "es": "No sé cómo usarlo.",
+        "context": "Tienes un aparato en la mano y confiesas que no entiendes su funcionamiento."
+      },
+      {
+        "id": 2,
+        "en": "I do not know how to fix it.",
+        "es": "No sé cómo arreglarlo.",
+        "context": "Algo está roto y no sabes repararlo."
+      },
+      {
+        "id": 3,
+        "en": "She does not know how to drive.",
+        "es": "Ella no sabe manejar.",
+        "context": "Hablas de una mujer que nunca aprendió a conducir."
+      },
+      {
+        "id": 4,
+        "en": "We do not know how to start.",
+        "es": "No sabemos cómo empezar.",
+        "context": "Tu grupo duda ante el comienzo de una tarea."
+      },
+      {
+        "id": 5,
+        "en": "He does not know how to cook rice.",
+        "es": "Él no sabe cómo cocinar arroz.",
+        "context": "Hablas de un hombre con poca práctica en la cocina."
+      },
+      {
+        "id": 6,
+        "en": "I do not know how to adjust this chair.",
+        "es": "No sé cómo ajustar esta silla.",
+        "context": "La silla te queda muy alta y quieres corregirla."
+      },
+      {
+        "id": 7,
+        "en": "They do not know how to get there.",
+        "es": "Ellos no saben cómo llegar allí.",
+        "context": "Un grupo desconoce el camino a ese lugar."
+      },
+      {
+        "id": 8,
+        "en": "I do not know how to change the password.",
+        "es": "No sé cómo cambiar la contraseña.",
+        "context": "Quieres una clave nueva para tu cuenta."
+      },
+      {
+        "id": 9,
+        "en": "My father does not know how to use this phone.",
+        "es": "Mi padre no sabe cómo usar este teléfono.",
+        "context": "A tu padre le cuesta manejar el aparato."
+      },
+      {
+        "id": 10,
+        "en": "I do not know how to explain it.",
+        "es": "No sé cómo explicarlo.",
+        "context": "No encuentras la forma de aclarar una cosa."
+      }
+    ]
+  }
+}

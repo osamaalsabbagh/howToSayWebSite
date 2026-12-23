@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "I did not tell you when we went because you had an exam.",
+    "es": "No te lo dije cuando fuimos porque tenías un examen.",
+    "context": "Le explicas a tu amigo por qué le ocultaste esa salida a la función. En inglés no se dice «lo»: después de la persona viene directamente «cuando»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I did not tell you when we went",
+        "es": "No te lo dije cuando fuimos",
+        "context": "Explica lo que no hiciste en aquel momento.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Para negar en pasado se usa «did not» y el verbo sin cambiar: «tell». «Went» ya está en pasado. No se añade «it»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "did",
+            "description": "auxiliar del pasado para negar; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "no."
+          },
+          {
+            "term": "tell",
+            "description": "decir, contar."
+          },
+          {
+            "term": "you",
+            "description": "te; va después del verbo."
+          },
+          {
+            "term": "when",
+            "description": "cuando."
+          },
+          {
+            "term": "we",
+            "description": "nosotros."
+          },
+          {
+            "term": "went",
+            "description": "fuimos; pasado de «go»."
+          }
+        ]
+      },
+      {
+        "sentence": "because you had an exam.",
+        "es": "porque tenías un examen.",
+        "context": "Da el motivo.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Had» es el pasado de «have». «An» se usa en lugar de «a» porque «exam» empieza con vocal."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "porque."
+          },
+          {
+            "term": "you",
+            "description": "tú."
+          },
+          {
+            "term": "had",
+            "description": "tenías; pasado de «have»."
+          },
+          {
+            "term": "an",
+            "description": "un; la forma de «a» antes de vocal."
+          },
+          {
+            "term": "exam",
+            "description": "examen."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I did not tell you when we went because you had an exam.",
+        "es": "No te lo dije cuando fuimos porque tenías un examen.",
+        "context": "Le explicas a tu amigo por qué le ocultaste esa salida a la función. En inglés no se dice «lo»: después de la persona viene directamente «cuando»."
+      },
+      {
+        "id": 2,
+        "en": "I did not wake you because you were tired.",
+        "es": "No te desperté porque estabas cansado.",
+        "context": "Le explicas a tu hermano por qué lo dejaste dormir."
+      },
+      {
+        "id": 3,
+        "en": "She did not come because she had a fever.",
+        "es": "Ella no vino porque tenía fiebre.",
+        "context": "Explicas la falta de una compañera."
+      },
+      {
+        "id": 4,
+        "en": "We did not wait for you because it was late.",
+        "es": "No te esperamos porque era tarde.",
+        "context": "Te disculpas con un amigo; el grupo volvió sin él."
+      },
+      {
+        "id": 5,
+        "en": "Why did you not tell me when you left?",
+        "es": "¿Por qué no me lo dijiste cuando te fuiste?",
+        "context": "Le reclamas a un amigo que salió sin avisar."
+      },
+      {
+        "id": 6,
+        "en": "I did not buy it because it was too expensive.",
+        "es": "No lo compré porque era demasiado caro.",
+        "context": "Explicas a tu esposa por qué vuelves sin el abrigo."
+      },
+      {
+        "id": 7,
+        "en": "He did not tell his boss when he was sick.",
+        "es": "Él no se lo dijo a su jefe cuando estaba enfermo.",
+        "context": "Hablas de un compañero que siguió trabajando."
+      },
+      {
+        "id": 8,
+        "en": "I did not tell you because I wanted to surprise you.",
+        "es": "No te lo dije porque quería sorprenderte.",
+        "context": "Explicas a tu mamá por qué escondiste un regalo."
+      },
+      {
+        "id": 9,
+        "en": "They did not go out because it was raining.",
+        "es": "Ellos no salieron porque estaba lloviendo.",
+        "context": "Explicas por qué tus hijos se quedaron en casa."
+      },
+      {
+        "id": 10,
+        "en": "I did not tell my mother when I failed the test.",
+        "es": "No se lo dije a mi madre cuando reprobé el examen.",
+        "context": "Le confiesas a un amigo que ocultaste una mala nota."
+      }
+    ]
+  }
+}

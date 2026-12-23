@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "You never told me you went to that show!",
+    "es": "¡Nunca me dijiste que fuiste a ese espectáculo!",
+    "context": "Acabas de enterarte de que tu amigo estuvo en esa función."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You never told me",
+        "es": "¡Nunca me dijiste",
+        "context": "Muestra sorpresa porque no lo sabías.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Never» niega sin usar «did not», y el verbo va en pasado: «told». La persona va después: «told me»."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "tú."
+          },
+          {
+            "term": "never",
+            "description": "nunca."
+          },
+          {
+            "term": "told",
+            "description": "dijiste, contaste; pasado de «tell»."
+          },
+          {
+            "term": "me",
+            "description": "me; va después del verbo."
+          }
+        ]
+      },
+      {
+        "sentence": "you went to that show!",
+        "es": "que fuiste a ese espectáculo!",
+        "context": "Indica lo que no sabías.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Went» es el pasado irregular de «go». No hace falta una palabra como «que»."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "tú."
+          },
+          {
+            "term": "went",
+            "description": "fuiste; pasado de «go»."
+          },
+          {
+            "term": "to",
+            "description": "a."
+          },
+          {
+            "term": "that",
+            "description": "ese."
+          },
+          {
+            "term": "show",
+            "description": "espectáculo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You never told me you went to that show!",
+        "es": "¡Nunca me dijiste que fuiste a ese espectáculo!",
+        "context": "Acabas de enterarte de que tu amigo estuvo en esa función."
+      },
+      {
+        "id": 2,
+        "en": "You never told me you had a sister!",
+        "es": "¡Nunca me dijiste que tenías una hermana!",
+        "context": "Tu amigo te presenta a su hermana por primera vez."
+      },
+      {
+        "id": 3,
+        "en": "You never told me about your new job.",
+        "es": "Nunca me contaste de tu nuevo trabajo.",
+        "context": "Le reclamas con cariño a un amigo; te enteraste por otros."
+      },
+      {
+        "id": 4,
+        "en": "He never told me he moved.",
+        "es": "Él nunca me dijo que se mudó.",
+        "context": "Fuiste a visitar a un amigo y la casa estaba vacía."
+      },
+      {
+        "id": 5,
+        "en": "Why did you never tell me?",
+        "es": "¿Por qué nunca me lo dijiste?",
+        "context": "Le reclamas a tu hermano un secreto."
+      },
+      {
+        "id": 6,
+        "en": "You never told me you could swim!",
+        "es": "¡Nunca me dijiste que sabías nadar!",
+        "context": "Ves a tu amigo nadar muy bien en el mar."
+      },
+      {
+        "id": 7,
+        "en": "She never told her parents about the accident.",
+        "es": "Ella nunca les contó a sus padres sobre el accidente.",
+        "context": "Hablas de tu amiga, que ocultó algo leve."
+      },
+      {
+        "id": 8,
+        "en": "You never told me you visited Paris!",
+        "es": "¡Nunca me dijiste que visitaste París!",
+        "context": "Ves fotos de tu amigo en esa ciudad."
+      },
+      {
+        "id": 9,
+        "en": "Nobody told me the class was canceled.",
+        "es": "Nadie me dijo que la clase se había cancelado.",
+        "context": "Un estudiante se queja al hallar el salón vacío."
+      },
+      {
+        "id": 10,
+        "en": "I never told you I lost my phone.",
+        "es": "Nunca te dije que perdí mi teléfono.",
+        "context": "Explicas a un amigo por qué no respondiste en toda la semana."
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 250,
+  "sentence": {
+    "en": "Sorry, we do not accept credit cards.",
+    "es": "Perdón, no aceptamos tarjetas de crédito.",
+    "context": "Eres cajero y un cliente quiere pagar así. En inglés se usa aquí el verbo «aceptar», no «tomar»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "es": "Perdón",
+        "context": "Prepara una noticia que puede no gustar al cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sorry» se usa para disculparse antes de decir algo desfavorable."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "Perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not accept credit cards",
+        "es": "no aceptamos tarjetas de crédito.",
+        "context": "Explica la regla del negocio.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar con «we» se pone «do not» antes del verbo. Habla de una regla que se cumple siempre."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; en inglés siempre se dice."
+          },
+          {
+            "term": "do",
+            "description": "Palabra de ayuda para negar; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "accept",
+            "description": "Aceptar."
+          },
+          {
+            "term": "credit",
+            "description": "Crédito; describe el tipo de tarjeta."
+          },
+          {
+            "term": "cards",
+            "description": "Tarjetas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not accept credit cards.",
+        "es": "Perdón, no aceptamos tarjetas de crédito.",
+        "context": "Eres cajero y un cliente quiere pagar así. En inglés se usa aquí el verbo «aceptar», no «tomar»."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we do not accept debit cards.",
+        "es": "Perdón, no aceptamos tarjetas de débito.",
+        "context": "Eres cajero y rechazas otra clase de tarjeta."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, we do not accept checks.",
+        "es": "Perdón, no aceptamos cheques.",
+        "context": "Eres cajero y explicas la regla."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we do not accept payments in foreign currency.",
+        "es": "Perdón, no aceptamos pagos en moneda extranjera.",
+        "context": "Un cliente quiere pagar con dinero de otro país."
+      },
+      {
+        "id": 5,
+        "en": "We do not accept credit cards here.",
+        "es": "No aceptamos tarjetas de crédito aquí.",
+        "context": "Explicas la regla de tu local."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, the card machine is not working.",
+        "es": "Perdón, el lector de tarjetas no está funcionando.",
+        "context": "El aparato de cobro falló."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, cash only.",
+        "es": "Perdón, solo efectivo.",
+        "context": "Respondes en muy pocas palabras en tu tienda."
+      },
+      {
+        "id": 8,
+        "en": "We accept cash, but not credit cards.",
+        "es": "Aceptamos efectivo, pero no tarjetas de crédito.",
+        "context": "Explicas qué se puede usar para pagar y qué no."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, we cannot take credit cards today.",
+        "es": "Perdón, no podemos aceptar tarjetas de crédito hoy.",
+        "context": "Hay un problema temporal. En inglés se usa aquí el verbo «tomar»."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, we do not accept cards for small payments.",
+        "es": "Perdón, no aceptamos tarjetas para pagos pequeños.",
+        "context": "El cliente compra algo muy barato."
+      }
+    ]
+  }
+}

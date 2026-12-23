@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "I agree. I feel the same way.",
+    "es": "Estoy de acuerdo. Me siento de la misma manera.",
+    "context": "Le dices a tu amigo que compartes lo que siente."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I agree.",
+        "es": "Estoy de acuerdo.",
+        "context": "Se dice para mostrar que se piensa igual.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Agree» ya es un verbo que significa «estar de acuerdo», así que no lleva «am» delante."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "agree",
+            "description": "Estar de acuerdo."
+          }
+        ]
+      },
+      {
+        "sentence": "I feel the same way.",
+        "es": "Me siento de la misma manera.",
+        "context": "Se expresa que se comparte el mismo sentimiento.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con «feel» no se añade «me». «The same way» va después del verbo y siempre lleva «the»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "feel",
+            "description": "Sentir, sentirse."
+          },
+          {
+            "term": "the",
+            "description": "La; siempre acompaña a «same»."
+          },
+          {
+            "term": "same",
+            "description": "Misma, igual."
+          },
+          {
+            "term": "way",
+            "description": "Manera, forma."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I agree. I feel the same way.",
+        "es": "Estoy de acuerdo. Me siento de la misma manera.",
+        "context": "Le dices a tu amigo que compartes lo que siente."
+      },
+      {
+        "id": 2,
+        "en": "I agree. I think the plan is good.",
+        "es": "Estoy de acuerdo. Pienso que el plan es bueno.",
+        "context": "Aceptas una propuesta."
+      },
+      {
+        "id": 3,
+        "en": "I feel the same way about quiet mornings.",
+        "es": "Siento lo mismo sobre las mañanas tranquilas.",
+        "context": "Compartes un gusto por un momento del día."
+      },
+      {
+        "id": 4,
+        "en": "I agree with you about the price.",
+        "es": "Estoy de acuerdo contigo sobre el precio.",
+        "context": "Le das la razón a un amigo sobre lo que cuesta algo."
+      },
+      {
+        "id": 5,
+        "en": "I feel the same way when I visit the beach.",
+        "es": "Me siento de la misma manera cuando visito la playa.",
+        "context": "Relacionas un sentimiento con tus visitas al mar."
+      },
+      {
+        "id": 6,
+        "en": "I agree. This room is peaceful.",
+        "es": "Estoy de acuerdo. Este cuarto es apacible.",
+        "context": "Confirmas cómo alguien describió un cuarto."
+      },
+      {
+        "id": 7,
+        "en": "I feel the same way after a long walk.",
+        "es": "Me siento de la misma manera después de una caminata larga.",
+        "context": "Compartes lo que se siente tras caminar mucho."
+      },
+      {
+        "id": 8,
+        "en": "I agree. We need more time here.",
+        "es": "Estoy de acuerdo. Necesitamos más tiempo aquí.",
+        "context": "Coincides en que conviene quedarse más."
+      },
+      {
+        "id": 9,
+        "en": "I feel the same way about simple days.",
+        "es": "Siento lo mismo sobre los días sencillos.",
+        "context": "Compartes el aprecio por una vida calmada."
+      },
+      {
+        "id": 10,
+        "en": "I agree. It feels better here.",
+        "es": "Estoy de acuerdo. Se siente mejor aquí.",
+        "context": "Confirmas que este sitio resulta más agradable."
+      }
+    ]
+  }
+}

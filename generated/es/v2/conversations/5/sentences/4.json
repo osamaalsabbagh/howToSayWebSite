@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "It has one bedroom, a small kitchen, and a balcony.",
+    "es": "Tiene un dormitorio, una cocina pequeña y un balcón.",
+    "context": "Le describes un apartamento a un cliente. Del dormitorio se dice el número."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It has one bedroom, a small kitchen, and a balcony.",
+        "es": "Tiene un dormitorio, una cocina pequeña y un balcón.",
+        "context": "El agente describe el apartamento.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«has» es «have» con una cosa como sujeto. El inglés dice el sujeto «It» aunque en español no se diga."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "Se refiere al apartamento; el inglés siempre pone sujeto, y para una cosa usa «it»."
+          },
+          {
+            "term": "has",
+            "description": "Tiene."
+          },
+          {
+            "term": "one",
+            "description": "Un; el número uno."
+          },
+          {
+            "term": "bedroom",
+            "description": "Dormitorio."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "small",
+            "description": "Pequeña."
+          },
+          {
+            "term": "kitchen",
+            "description": "Cocina."
+          },
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "a",
+            "description": "Un."
+          },
+          {
+            "term": "balcony",
+            "description": "Balcón."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It has one bedroom, a small kitchen, and a balcony.",
+        "es": "Tiene un dormitorio, una cocina pequeña y un balcón.",
+        "context": "Le describes un apartamento a un cliente. Del dormitorio se dice el número."
+      },
+      {
+        "id": 2,
+        "en": "The apartment has a balcony.",
+        "es": "El apartamento tiene un balcón.",
+        "context": "Describes un apartamento."
+      },
+      {
+        "id": 3,
+        "en": "It has one bathroom and a small living room.",
+        "es": "Tiene un baño y una sala pequeña.",
+        "context": "Describes un apartamento; del baño dices el número."
+      },
+      {
+        "id": 4,
+        "en": "It has a nice view.",
+        "es": "Tiene una vista bonita.",
+        "context": "Describes un apartamento."
+      },
+      {
+        "id": 5,
+        "en": "The house has three bedrooms.",
+        "es": "La casa tiene tres dormitorios.",
+        "context": "Describes una casa."
+      },
+      {
+        "id": 6,
+        "en": "It has a small kitchen but a big balcony.",
+        "es": "Tiene una cocina pequeña pero un balcón grande.",
+        "context": "Describes un apartamento."
+      },
+      {
+        "id": 7,
+        "en": "It has everything I need.",
+        "es": "Tiene todo lo que necesito.",
+        "context": "Hablas de un apartamento que te gusta."
+      },
+      {
+        "id": 8,
+        "en": "The room has one window.",
+        "es": "La habitación tiene una ventana.",
+        "context": "Describes un cuarto; dices el número."
+      },
+      {
+        "id": 9,
+        "en": "It has a bedroom near the balcony.",
+        "es": "Tiene un dormitorio cerca del balcón.",
+        "context": "Describes un apartamento."
+      },
+      {
+        "id": 10,
+        "en": "It has a small kitchen for simple meals.",
+        "es": "Tiene una cocina pequeña para comidas sencillas.",
+        "context": "Describes un apartamento."
+      }
+    ]
+  }
+}

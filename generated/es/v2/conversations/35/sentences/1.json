@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Oh no, the bus just left!",
+    "es": "¡Oh, no, el autobús acaba de irse!",
+    "context": "Llegas a la parada con un amigo y ves que el autobús ya no está."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh no",
+        "es": "¡Oh, no",
+        "context": "Se usa al ver que algo malo acaba de pasar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una exclamación de sorpresa y disgusto, muy parecida en los dos idiomas."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "`Oh`: oh; expresa sorpresa."
+          },
+          {
+            "term": "no",
+            "description": "`no`: no."
+          }
+        ]
+      },
+      {
+        "sentence": "the bus just left",
+        "es": "el autobús acaba de irse!",
+        "context": "Se usa para avisar que el transporte salió hace un instante.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Just» antes del verbo en pasado indica que pasó hace muy poco: «acaba de»."
+        },
+        "wordMeanings": [
+          {
+            "term": "the",
+            "description": "`the`: señala algo concreto; aquí, «el»."
+          },
+          {
+            "term": "bus",
+            "description": "`bus`: autobús."
+          },
+          {
+            "term": "just",
+            "description": "`just`: acaba de; hace un momento."
+          },
+          {
+            "term": "left",
+            "description": "`left`: se fue; pasado de «leave»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Oh no, the bus just left!",
+        "es": "¡Oh, no, el autobús acaba de irse!",
+        "context": "Llegas a la parada con un amigo y ves que el autobús ya no está."
+      },
+      {
+        "id": 2,
+        "en": "The meeting just started",
+        "es": "La reunión acaba de empezar",
+        "context": "Avisas a un compañero que ya comenzaron."
+      },
+      {
+        "id": 3,
+        "en": "She just called me",
+        "es": "Ella acaba de llamarme",
+        "context": "Cuentas que una mujer te llamó hace un momento."
+      },
+      {
+        "id": 4,
+        "en": "Oh no, I left my keys at home",
+        "es": "¡Oh, no, dejé mis llaves en casa!",
+        "context": "Llegas a la puerta del trabajo y faltan las llaves."
+      },
+      {
+        "id": 5,
+        "en": "The shop just closed",
+        "es": "La tienda acaba de cerrar",
+        "context": "Llegas justo cuando ya no dejan entrar."
+      },
+      {
+        "id": 6,
+        "en": "He just arrived",
+        "es": "Él acaba de llegar",
+        "context": "Avisas que un hombre entró hace un momento."
+      },
+      {
+        "id": 7,
+        "en": "Oh no, the coffee spilled",
+        "es": "¡Oh, no, el café se derramó!",
+        "context": "La taza se cayó sobre la mesa."
+      },
+      {
+        "id": 8,
+        "en": "The class just ended",
+        "es": "La clase acaba de terminar",
+        "context": "Cuentas que los alumnos salen en este momento."
+      },
+      {
+        "id": 9,
+        "en": "They just left the office",
+        "es": "Ellos acaban de salir de la oficina",
+        "context": "Buscan a unas personas que ya no están."
+      },
+      {
+        "id": 10,
+        "en": "Oh no, we missed the bus",
+        "es": "¡Oh, no, perdimos el autobús!",
+        "context": "Tú y un amigo llegan tarde a la parada."
+      }
+    ]
+  }
+}

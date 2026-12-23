@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "That is a great question. The answer depends on context.",
+    "es": "Esa es una gran pregunta. La respuesta depende del contexto.",
+    "context": "Eres maestro: te encantó lo que preguntó un alumno. En inglés, «contexto» va sin ninguna palabra como «el» delante."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is a great question.",
+        "es": "Esa es una gran pregunta.",
+        "context": "Elogias la pregunta antes de responderla.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés un nombre contable en singular necesita «a» delante, y el adjetivo «great» va antes de «question»."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Esa; señala la pregunta que se acaba de hacer."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "a",
+            "description": "Una; va delante de un nombre singular."
+          },
+          {
+            "term": "great",
+            "description": "Gran, excelente."
+          },
+          {
+            "term": "question",
+            "description": "Pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "The answer depends on context.",
+        "es": "La respuesta depende del contexto.",
+        "context": "Explicas que no hay una sola respuesta.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El verbo «depends» lleva s porque el sujeto es una sola cosa. Se usa «on» (no «of») y «context» va sin «the» porque se habla en general."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Señala algo concreto: la respuesta a esa pregunta."
+          },
+          {
+            "term": "answer",
+            "description": "Respuesta."
+          },
+          {
+            "term": "depends",
+            "description": "Depende, cambia según otra cosa."
+          },
+          {
+            "term": "on",
+            "description": "Va con «depends»: depender de."
+          },
+          {
+            "term": "context",
+            "description": "Contexto, la situación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is a great question. The answer depends on context.",
+        "es": "Esa es una gran pregunta. La respuesta depende del contexto.",
+        "context": "Eres maestro: te encantó lo que preguntó un alumno. En inglés, «contexto» va sin ninguna palabra como «el» delante."
+      },
+      {
+        "id": 2,
+        "en": "That is an important question. The answer depends on the rules.",
+        "es": "Esa es una pregunta importante. La respuesta depende de las reglas.",
+        "context": "Las normas deciden lo que hay que contestar."
+      },
+      {
+        "id": 3,
+        "en": "That is a useful question. The answer depends on your goal.",
+        "es": "Esa es una pregunta útil. La respuesta depende de tu objetivo.",
+        "context": "Le dices a alguien que todo cambia según lo que quiera lograr."
+      },
+      {
+        "id": 4,
+        "en": "That is a great question. The price depends on the size.",
+        "es": "Esa es una gran pregunta. El precio depende del tamaño.",
+        "context": "Explicas a un cliente por qué cambia lo que cuesta."
+      },
+      {
+        "id": 5,
+        "en": "That is a fair question. The time depends on traffic.",
+        "es": "Esa es una pregunta razonable. El tiempo depende del tráfico.",
+        "context": "Te preguntan cuánto tardarás en llegar."
+      },
+      {
+        "id": 6,
+        "en": "That is a smart question. The meaning depends on context.",
+        "es": "Esa es una pregunta inteligente. El significado depende del contexto.",
+        "context": "Explicas que una palabra puede cambiar según su uso."
+      },
+      {
+        "id": 7,
+        "en": "That is a hard question. The answer depends on the details.",
+        "es": "Esa es una pregunta difícil. La respuesta depende de los detalles.",
+        "context": "Necesitas más información antes de contestar."
+      },
+      {
+        "id": 8,
+        "en": "That is a clear question. The answer depends on the example.",
+        "es": "Esa es una pregunta clara. La respuesta depende del ejemplo.",
+        "context": "En una lección, necesitas un caso concreto para responder."
+      },
+      {
+        "id": 9,
+        "en": "That is a great question. The choice depends on your needs.",
+        "es": "Esa es una gran pregunta. La elección depende de tus necesidades.",
+        "context": "Ayudas a alguien a escoger lo que le conviene."
+      },
+      {
+        "id": 10,
+        "en": "That is a good question. The result depends on practice.",
+        "es": "Esa es una buena pregunta. El resultado depende de la práctica.",
+        "context": "Hablas de cómo mejorar entrenando."
+      }
+    ]
+  }
+}

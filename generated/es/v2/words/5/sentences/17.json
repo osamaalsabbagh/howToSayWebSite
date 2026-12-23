@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 17,
+  "sentence": {
+    "en": "How about Sam? Have you talked to him?",
+    "es": "¿Qué hay de Sam? ¿Has hablado con él?",
+    "context": "Quieres saber si tu amigo ya se comunicó con Sam. En inglés la primera pregunta empieza con «cómo», no con «qué»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How about Sam?",
+        "es": "¿Qué hay de Sam?",
+        "context": "Sirve para pasar a hablar de otra persona.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«How about» seguido de un nombre pregunta por esa persona. No lleva verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cómo; con «about» forma «¿qué hay de...?»."
+          },
+          {
+            "term": "about",
+            "description": "Acerca de; completa la expresión."
+          },
+          {
+            "term": "Sam",
+            "description": "Nombre de la persona de quien se pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "Have you talked to him?",
+        "es": "¿Has hablado con él?",
+        "context": "Pregunta si ya hubo comunicación hasta este momento.",
+        "grammar": {
+          "tense": "Presente perfecto",
+          "tenseEn": "Present Perfect",
+          "reason": "«Have you talked» pregunta si algo pasó en cualquier momento hasta ahora. En la pregunta, «have» va antes de «you»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Have",
+            "description": "Has; ayuda a formar la pregunta."
+          },
+          {
+            "term": "you",
+            "description": "Tú."
+          },
+          {
+            "term": "talked",
+            "description": "Hablado."
+          },
+          {
+            "term": "to",
+            "description": "Con; con «talk» indica a quién se habla."
+          },
+          {
+            "term": "him",
+            "description": "Él."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How about Sam? Have you talked to him?",
+        "es": "¿Qué hay de Sam? ¿Has hablado con él?",
+        "context": "Quieres saber si tu amigo ya se comunicó con Sam. En inglés la primera pregunta empieza con «cómo», no con «qué»."
+      },
+      {
+        "id": 2,
+        "en": "How about Nora? Have you seen her?",
+        "es": "¿Qué hay de Nora? ¿La has visto?",
+        "context": "Le preguntas a un amigo por una conocida."
+      },
+      {
+        "id": 3,
+        "en": "Have you talked to the teacher?",
+        "es": "¿Has hablado con el maestro?",
+        "context": "Preguntas a un amigo por una charla importante."
+      },
+      {
+        "id": 4,
+        "en": "Have you sent him a message?",
+        "es": "¿Le has enviado un mensaje a él?",
+        "context": "Quieres saber si tu amigo le escribió a un hombre."
+      },
+      {
+        "id": 5,
+        "en": "How about your brother?",
+        "es": "¿Y qué hay de tu hermano?",
+        "context": "Pasas a preguntar por otro familiar de tu amigo."
+      },
+      {
+        "id": 6,
+        "en": "Have they talked to Sam?",
+        "es": "¿Han hablado ellos con Sam?",
+        "context": "Preguntas si un grupo ya se comunicó con él."
+      },
+      {
+        "id": 7,
+        "en": "How about the manager? Have you informed him?",
+        "es": "¿Qué hay del gerente? ¿Le has informado?",
+        "context": "Revisas con un compañero una tarea pendiente."
+      },
+      {
+        "id": 8,
+        "en": "Have you talked to her today?",
+        "es": "¿Has hablado con ella hoy?",
+        "context": "Le preguntas a un amigo por una mujer."
+      },
+      {
+        "id": 9,
+        "en": "How about your friend? Have you checked on him?",
+        "es": "¿Qué hay de tu amigo? ¿Has visto cómo está él?",
+        "context": "Te preocupa un compañero de la persona con quien hablas."
+      },
+      {
+        "id": 10,
+        "en": "Have you asked him about the meeting?",
+        "es": "¿Le has preguntado a él sobre la reunión?",
+        "context": "Quieres saber si tu amigo ya obtuvo la información."
+      }
+    ]
+  }
+}

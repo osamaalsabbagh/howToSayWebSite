@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hello, I am calling to ask about my order.",
+    "es": "Hola, estoy llamando para preguntar por mi pedido.",
+    "context": "Eres cliente y hablas por teléfono con el servicio de atención. Es un saludo general."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "es": "Hola",
+        "context": "Saludo para empezar la llamada.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es un saludo corto que sirve para cualquier persona."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "Hola; saludo al empezar una llamada o conversación."
+          }
+        ]
+      },
+      {
+        "sentence": "I am calling to ask about my order",
+        "es": "estoy llamando para preguntar por mi pedido.",
+        "context": "Explica el motivo de la llamada.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "«Am calling» dice lo que haces en este momento. «To ask» indica para qué llamas: «to» ya vale por «para» y no se añade «for»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; acompaña a «calling»."
+          },
+          {
+            "term": "calling",
+            "description": "Llamando por teléfono."
+          },
+          {
+            "term": "to",
+            "description": "Va delante del verbo; aquí es como «para»."
+          },
+          {
+            "term": "ask",
+            "description": "Preguntar."
+          },
+          {
+            "term": "about",
+            "description": "Sobre, acerca de."
+          },
+          {
+            "term": "my",
+            "description": "Mi."
+          },
+          {
+            "term": "order",
+            "description": "Pedido, encargo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello, I am calling to ask about my order.",
+        "es": "Hola, estoy llamando para preguntar por mi pedido.",
+        "context": "Eres cliente y hablas por teléfono con el servicio de atención. Es un saludo general."
+      },
+      {
+        "id": 2,
+        "en": "Hello, I am calling to ask about my bill.",
+        "es": "Hola, estoy llamando para preguntar por mi factura.",
+        "context": "Llamas para consultar lo que te están cobrando."
+      },
+      {
+        "id": 3,
+        "en": "Hello, I am calling to ask about my appointment.",
+        "es": "Hola, estoy llamando para preguntar por mi cita.",
+        "context": "Quieres confirmar una hora que reservaste."
+      },
+      {
+        "id": 4,
+        "en": "Hello, I am calling to check my order.",
+        "es": "Hola, estoy llamando para revisar mi pedido.",
+        "context": "Quieres ver cómo va algo que encargaste."
+      },
+      {
+        "id": 5,
+        "en": "Hello, I am calling to ask about delivery.",
+        "es": "Hola, estoy llamando para preguntar sobre la entrega.",
+        "context": "Llamas para informarte del reparto a domicilio."
+      },
+      {
+        "id": 6,
+        "en": "Hello, I am calling to ask about the price.",
+        "es": "Hola, estoy llamando para preguntar sobre el precio.",
+        "context": "Quieres saber cuánto cuesta algo concreto."
+      },
+      {
+        "id": 7,
+        "en": "Hello, I am calling to ask about the course.",
+        "es": "Hola, estoy llamando para preguntar sobre el curso.",
+        "context": "Llamas a un centro donde dan clases."
+      },
+      {
+        "id": 8,
+        "en": "Hello, I am calling to ask about my package.",
+        "es": "Hola, estoy llamando para preguntar por mi paquete.",
+        "context": "Quieres saber de un envío tuyo."
+      },
+      {
+        "id": 9,
+        "en": "Hello, I am calling to ask about the address.",
+        "es": "Hola, estoy llamando para preguntar sobre la dirección.",
+        "context": "Quieres confirmar la ubicación de un lugar."
+      },
+      {
+        "id": 10,
+        "en": "Hello, I am calling to ask about my account.",
+        "es": "Hola, estoy llamando para preguntar por mi cuenta.",
+        "context": "Hablas con el servicio de apoyo sobre tu registro de usuario."
+      }
+    ]
+  }
+}

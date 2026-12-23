@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 62,
+  "sentence": {
+    "en": "I am very busy. I do not have time now.",
+    "es": "Estoy muy ocupado. No tengo tiempo ahora.",
+    "context": "Alguien te pide un momento y le explicas tu situación."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am very busy.",
+        "es": "Estoy muy ocupado.",
+        "context": "Explica tu situación antes de decir que no puedes.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Very» va antes de «busy», como «muy» antes de «ocupado». El «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "am",
+            "description": "estoy; va con «I»."
+          },
+          {
+            "term": "very",
+            "description": "muy; da más fuerza."
+          },
+          {
+            "term": "busy",
+            "description": "ocupado."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not have time now.",
+        "es": "No tengo tiempo ahora.",
+        "context": "Añade la consecuencia: no puedes atender.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con «have» la negación necesita «do not» delante. «Now» va al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; hay que repetirlo en la segunda frase."
+          },
+          {
+            "term": "do",
+            "description": "palabra de apoyo para negar; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "no; niega la acción."
+          },
+          {
+            "term": "have",
+            "description": "tener."
+          },
+          {
+            "term": "time",
+            "description": "tiempo disponible."
+          },
+          {
+            "term": "now",
+            "description": "ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am very busy. I do not have time now.",
+        "es": "Estoy muy ocupado. No tengo tiempo ahora.",
+        "context": "Alguien te pide un momento y le explicas tu situación."
+      },
+      {
+        "id": 2,
+        "en": "She is very busy today.",
+        "es": "Ella está muy ocupada hoy.",
+        "context": "Una mujer tiene un día lleno."
+      },
+      {
+        "id": 3,
+        "en": "I do not have time to cook before work.",
+        "es": "No tengo tiempo para cocinar antes del trabajo.",
+        "context": "Cuentas que no puedes preparar comida temprano."
+      },
+      {
+        "id": 4,
+        "en": "He does not have time now.",
+        "es": "Él no tiene tiempo ahora.",
+        "context": "Un hombre no puede atender en este momento."
+      },
+      {
+        "id": 5,
+        "en": "We are busy this morning.",
+        "es": "Estamos ocupados esta mañana.",
+        "context": "Tu grupo no puede atender a primera hora."
+      },
+      {
+        "id": 6,
+        "en": "They do not have time for a meeting.",
+        "es": "Ellos no tienen tiempo para una reunión.",
+        "context": "Un grupo no puede juntarse."
+      },
+      {
+        "id": 7,
+        "en": "I am too busy to talk.",
+        "es": "Estoy demasiado ocupado para hablar.",
+        "context": "Tus tareas no te dejan conversar."
+      },
+      {
+        "id": 8,
+        "en": "My manager is very busy.",
+        "es": "Mi gerente está muy ocupado.",
+        "context": "Es difícil ver al hombre que dirige tu trabajo."
+      },
+      {
+        "id": 9,
+        "en": "I do not have time to wait.",
+        "es": "No tengo tiempo para esperar.",
+        "context": "Tienes que irte pronto."
+      },
+      {
+        "id": 10,
+        "en": "The doctor is busy now.",
+        "es": "El médico está ocupado ahora.",
+        "context": "Piden esperar porque el doctor atiende otra cosa."
+      }
+    ]
+  }
+}

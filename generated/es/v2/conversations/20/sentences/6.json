@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That sounds great. Let us go there tomorrow.",
+    "es": "Eso suena genial. Vayamos ahí mañana.",
+    "context": "Aceptas con entusiasmo la idea de un amigo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That sounds great.",
+        "es": "Eso suena genial.",
+        "context": "Se dice para mostrar entusiasmo por una idea.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con una sola cosa como «That», el verbo lleva «s»: «sounds». Después va la opinión."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Eso; la idea que se acaba de proponer."
+          },
+          {
+            "term": "sounds",
+            "description": "Suena."
+          },
+          {
+            "term": "great",
+            "description": "Genial, muy bueno."
+          }
+        ]
+      },
+      {
+        "sentence": "Let us go there tomorrow.",
+        "es": "Vayamos ahí mañana.",
+        "context": "Se propone ir juntos al día siguiente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Con «Let us» y un verbo se propone hacer algo juntos; equivale a «vayamos»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "Con «us», sirve para proponer algo."
+          },
+          {
+            "term": "us",
+            "description": "Nos; incluye a quien habla."
+          },
+          {
+            "term": "go",
+            "description": "Ir."
+          },
+          {
+            "term": "there",
+            "description": "Ahí, allá."
+          },
+          {
+            "term": "tomorrow",
+            "description": "Mañana."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That sounds great. Let us go there tomorrow.",
+        "es": "Eso suena genial. Vayamos ahí mañana.",
+        "context": "Aceptas con entusiasmo la idea de un amigo."
+      },
+      {
+        "id": 2,
+        "en": "That sounds good to me.",
+        "es": "Eso me suena bien.",
+        "context": "Aceptas una propuesta de forma natural."
+      },
+      {
+        "id": 3,
+        "en": "Let us go there after lunch.",
+        "es": "Vayamos ahí después del almuerzo.",
+        "context": "Propones a qué hora ir a un lugar."
+      },
+      {
+        "id": 4,
+        "en": "That sounds great for the weekend.",
+        "es": "Eso suena genial para el fin de semana.",
+        "context": "Opinas sobre un plan para el sábado y el domingo."
+      },
+      {
+        "id": 5,
+        "en": "Let us meet there tomorrow.",
+        "es": "Veámonos ahí mañana.",
+        "context": "Organizas un encuentro en un lugar ya mencionado."
+      },
+      {
+        "id": 6,
+        "en": "That sounds exciting.",
+        "es": "Eso suena emocionante.",
+        "context": "Una idea te entusiasma."
+      },
+      {
+        "id": 7,
+        "en": "Let us go tomorrow morning.",
+        "es": "Vayamos mañana por la mañana.",
+        "context": "Propones una hora clara para ir."
+      },
+      {
+        "id": 8,
+        "en": "That sounds great, but I need time.",
+        "es": "Eso suena genial, pero necesito tiempo.",
+        "context": "Te gusta la idea, pero no decides todavía."
+      },
+      {
+        "id": 9,
+        "en": "Let us try that place tomorrow.",
+        "es": "Probemos ese lugar mañana.",
+        "context": "Propones visitar un sitio nuevo."
+      },
+      {
+        "id": 10,
+        "en": "That sounds great for our group.",
+        "es": "Eso suena genial para nuestro grupo.",
+        "context": "Opinas que la propuesta conviene a todos."
+      }
+    ]
+  }
+}

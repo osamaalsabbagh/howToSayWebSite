@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 962,
+  "sentence": {
+    "en": "Hello, how are you?",
+    "es": "Hola, ¿cómo estás?",
+    "context": "Saludas a alguien y le preguntas cómo le va. Usas el saludo general, que sirve para cualquiera, no el corto entre amigos."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "es": "Hola",
+        "context": "Es el saludo con el que empieza la conversación.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Hello es el saludo general: sirve para amigos y para desconocidos."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "hola; saludo para empezar a hablar."
+          }
+        ]
+      },
+      {
+        "sentence": "how are you",
+        "es": "¿cómo estás?",
+        "context": "Es la pregunta amable sobre el estado de alguien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En las preguntas, are va antes de you. Sirve para «estás», «está» y «están»."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "cómo; pregunta por el estado o la manera."
+          },
+          {
+            "term": "are",
+            "description": "estás; aquí pregunta cómo se encuentra la persona."
+          },
+          {
+            "term": "you",
+            "description": "tú, usted o ustedes; en inglés es la misma palabra."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello, how are you?",
+        "es": "Hola, ¿cómo estás?",
+        "context": "Saludas a alguien y le preguntas cómo le va. Usas el saludo general, que sirve para cualquiera, no el corto entre amigos."
+      },
+      {
+        "id": 2,
+        "en": "Good morning, how are your parents after their trip?",
+        "es": "Buenos días, ¿cómo están tus padres después de su viaje?",
+        "context": "Le preguntas a un amigo por su mamá y su papá."
+      },
+      {
+        "id": 3,
+        "en": "Hello, how is your day?",
+        "es": "Hola, ¿cómo va tu día?",
+        "context": "Le preguntas a alguien por su jornada."
+      },
+      {
+        "id": 4,
+        "en": "Hello, are you okay?",
+        "es": "Hola, ¿estás bien?",
+        "context": "Ves a un amigo con mala cara y te preocupas."
+      },
+      {
+        "id": 5,
+        "en": "Hi, how is work?",
+        "es": "Hola, ¿qué tal el trabajo?",
+        "context": "Saludas rápido a un amigo y preguntas por su empleo."
+      },
+      {
+        "id": 6,
+        "en": "Hello, how is your family?",
+        "es": "Hola, ¿cómo está tu familia?",
+        "context": "Preguntas con cariño por los parientes de alguien."
+      },
+      {
+        "id": 7,
+        "en": "Good evening, how are you?",
+        "es": "Buenas noches, ¿cómo estás?",
+        "context": "Llegas a una reunión al final del día y saludas a alguien."
+      },
+      {
+        "id": 8,
+        "en": "Hello, how are things?",
+        "es": "Hola, ¿cómo van las cosas?",
+        "context": "Preguntas en general cómo le va a alguien."
+      },
+      {
+        "id": 9,
+        "en": "Hi, are you well?",
+        "es": "Hola, ¿te encuentras bien?",
+        "context": "Saludas rápido a un amigo y quieres saber de su salud."
+      },
+      {
+        "id": 10,
+        "en": "Hello, how is school?",
+        "es": "Hola, ¿cómo va la escuela?",
+        "context": "Preguntas a alguien por sus estudios."
+      }
+    ]
+  }
+}

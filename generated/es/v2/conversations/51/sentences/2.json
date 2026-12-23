@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Really? You ate a sandwich two hours ago.",
+    "es": "¿De verdad? Tú comiste un sándwich hace dos horas.",
+    "context": "Tu pareja se queja de que tiene hambre, pero a ti te parece una exageración."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "es": "¿De verdad?",
+        "context": "Se usa para mostrar que no crees una exageración.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Una sola palabra, con tono de duda."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "de verdad, en serio."
+          }
+        ]
+      },
+      {
+        "sentence": "You ate a sandwich two hours ago.",
+        "es": "Tú comiste un sándwich hace dos horas.",
+        "context": "Se usa para recordar que la persona comió hace poco.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«ate» es el pasado de «eat». «ago» va después del tiempo: «two hours ago», «hace dos horas»."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "tú."
+          },
+          {
+            "term": "ate",
+            "description": "comiste; pasado de «eat»."
+          },
+          {
+            "term": "a",
+            "description": "un."
+          },
+          {
+            "term": "sandwich",
+            "description": "sándwich, emparedado."
+          },
+          {
+            "term": "two",
+            "description": "dos."
+          },
+          {
+            "term": "hours",
+            "description": "horas."
+          },
+          {
+            "term": "ago",
+            "description": "hace; va después de la cantidad de tiempo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? You ate a sandwich two hours ago.",
+        "es": "¿De verdad? Tú comiste un sándwich hace dos horas.",
+        "context": "Tu pareja se queja de que tiene hambre, pero a ti te parece una exageración."
+      },
+      {
+        "id": 2,
+        "en": "Really? You called him ten minutes ago.",
+        "es": "¿De verdad? Tú lo llamaste hace diez minutos.",
+        "context": "Tu amigo quiere volver a llamar a su hermano."
+      },
+      {
+        "id": 3,
+        "en": "Really? You woke up an hour ago.",
+        "es": "¿De verdad? Tú te despertaste hace una hora.",
+        "context": "Tu hermano dice que quiere dormir otra vez."
+      },
+      {
+        "id": 4,
+        "en": "Really? We had lunch an hour ago.",
+        "es": "¿De verdad? Almorzamos hace una hora.",
+        "context": "Tu hijo pide algo de comer."
+      },
+      {
+        "id": 5,
+        "en": "Really? He bought a new phone last month.",
+        "es": "¿De verdad? Él compró un teléfono nuevo el mes pasado.",
+        "context": "Te dicen que un hombre quiere otro celular."
+      },
+      {
+        "id": 6,
+        "en": "Really? You drank two cups of coffee this morning.",
+        "es": "¿De verdad? Tú te tomaste dos tazas de café esta mañana.",
+        "context": "Tu compañero quiere una tercera."
+      },
+      {
+        "id": 7,
+        "en": "Did you really eat a pizza an hour ago?",
+        "es": "¿De verdad comiste una pizza hace una hora?",
+        "context": "Tu amigo dice que tiene muchísima hambre."
+      },
+      {
+        "id": 8,
+        "en": "Really? You washed the car three days ago.",
+        "es": "¿De verdad? Tú lavaste el auto hace tres días.",
+        "context": "Tu padre quiere lavarlo otra vez."
+      },
+      {
+        "id": 9,
+        "en": "Really? You took a break twenty minutes ago.",
+        "es": "¿De verdad? Usted tomó un descanso hace veinte minutos.",
+        "context": "Eres jefe y hablas de usted a un empleado."
+      },
+      {
+        "id": 10,
+        "en": "Really? The children had dinner an hour ago.",
+        "es": "¿De verdad? Los niños cenaron hace una hora.",
+        "context": "Tu amigo dice que sus hijos piden comida."
+      }
+    ]
+  }
+}

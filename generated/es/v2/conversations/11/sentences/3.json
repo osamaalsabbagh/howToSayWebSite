@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "That is correct! Good job.",
+    "es": "¡Eso es correcto! Buen trabajo.",
+    "context": "Eres maestro y felicitas a un alumno que respondió bien."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is correct!",
+        "es": "¡Eso es correcto!",
+        "context": "Confirmas que lo que dijo la otra persona está bien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés necesita decir «that» para señalar lo que se acaba de decir. «Is» sirve tanto para «ser» como para «estar»."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Eso; señala la respuesta que se acaba de dar."
+          },
+          {
+            "term": "is",
+            "description": "Es; une «eso» con cómo es."
+          },
+          {
+            "term": "correct",
+            "description": "Correcto, exacto."
+          }
+        ]
+      },
+      {
+        "sentence": "Good job.",
+        "es": "Buen trabajo.",
+        "context": "Felicitación corta que sigue a la confirmación.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una expresión fija para felicitar, sin verbo. El adjetivo «good» va delante del nombre."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Bueno; aquí, para felicitar."
+          },
+          {
+            "term": "job",
+            "description": "Trabajo; aquí, lo que la persona hizo bien."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is correct! Good job.",
+        "es": "¡Eso es correcto! Buen trabajo.",
+        "context": "Eres maestro y felicitas a un alumno que respondió bien."
+      },
+      {
+        "id": 2,
+        "en": "That is right. Good job.",
+        "es": "Así es. Buen trabajo.",
+        "context": "Un alumno dio en el clavo y lo felicitas."
+      },
+      {
+        "id": 3,
+        "en": "That is correct. Well done.",
+        "es": "Eso es correcto. Bien hecho.",
+        "context": "Felicitas a alguien por algo que logró."
+      },
+      {
+        "id": 4,
+        "en": "Your answer is correct. Good job.",
+        "es": "Tu respuesta es correcta. Buen trabajo.",
+        "context": "Confirmas a un alumno que su contestación está bien."
+      },
+      {
+        "id": 5,
+        "en": "That is correct. You solved it.",
+        "es": "Eso es correcto. Lo resolviste.",
+        "context": "Un alumno acaba de resolver un problema difícil."
+      },
+      {
+        "id": 6,
+        "en": "That is correct. Keep going.",
+        "es": "Eso es correcto. Sigue así.",
+        "context": "Animas a alguien a continuar con lo que hace."
+      },
+      {
+        "id": 7,
+        "en": "The number is correct. Good job.",
+        "es": "El número es correcto. Buen trabajo.",
+        "context": "Compruebas la cifra que te dio un alumno."
+      },
+      {
+        "id": 8,
+        "en": "That is correct. Nice answer.",
+        "es": "Eso es correcto. Buena respuesta.",
+        "context": "Te gustó la manera en que respondió un alumno."
+      },
+      {
+        "id": 9,
+        "en": "That is correct. Good effort.",
+        "es": "Eso es correcto. Buen esfuerzo.",
+        "context": "Reconoces lo mucho que se esforzó un alumno."
+      },
+      {
+        "id": 10,
+        "en": "Your idea is correct. Good job.",
+        "es": "Tu idea es correcta. Buen trabajo.",
+        "context": "Aceptas la propuesta de un alumno."
+      }
+    ]
+  }
+}

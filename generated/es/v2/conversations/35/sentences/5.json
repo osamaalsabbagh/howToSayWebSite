@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "In that case, I want to buy a coffee and some butter croissants.",
+    "es": "En ese caso, quiero comprar un café y algunos cruasanes de mantequilla.",
+    "context": "Como hay tiempo, decides desayunar algo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "In that case",
+        "es": "En ese caso",
+        "context": "Se usa para decir lo que harás dado lo que se acaba de saber.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«In that case» es una expresión fija que se refiere a lo recién dicho."
+        },
+        "wordMeanings": [
+          {
+            "term": "In",
+            "description": "`In`: en."
+          },
+          {
+            "term": "that",
+            "description": "`that`: ese."
+          },
+          {
+            "term": "case",
+            "description": "`case`: caso."
+          }
+        ]
+      },
+      {
+        "sentence": "I want to buy a coffee and some butter croissants",
+        "es": "quiero comprar un café y algunos cruasanes de mantequilla.",
+        "context": "Se usa para decir lo que deseas comprar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «want» va «to» y el verbo. «Butter» va antes de «croissants» y dice de qué son."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "`I`: yo."
+          },
+          {
+            "term": "want",
+            "description": "`want`: querer."
+          },
+          {
+            "term": "to",
+            "description": "`to`: une «want» con el verbo que sigue."
+          },
+          {
+            "term": "buy",
+            "description": "`buy`: comprar."
+          },
+          {
+            "term": "a",
+            "description": "`a`: un."
+          },
+          {
+            "term": "coffee",
+            "description": "`coffee`: café."
+          },
+          {
+            "term": "and",
+            "description": "`and`: y."
+          },
+          {
+            "term": "some",
+            "description": "`some`: algunos."
+          },
+          {
+            "term": "butter",
+            "description": "`butter`: mantequilla; aquí dice de qué son."
+          },
+          {
+            "term": "croissants",
+            "description": "`croissants`: cruasanes."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "In that case, I want to buy a coffee and some butter croissants.",
+        "es": "En ese caso, quiero comprar un café y algunos cruasanes de mantequilla.",
+        "context": "Como hay tiempo, decides desayunar algo."
+      },
+      {
+        "id": 2,
+        "en": "I want to buy a sandwich",
+        "es": "Quiero comprar un sándwich",
+        "context": "Tienes hambre y lo dices a un amigo."
+      },
+      {
+        "id": 3,
+        "en": "She wants to buy some coffee",
+        "es": "Ella quiere comprar un poco de café",
+        "context": "Hablas de la compra de una mujer."
+      },
+      {
+        "id": 4,
+        "en": "In that case, we can leave later",
+        "es": "En ese caso, podemos irnos más tarde",
+        "context": "Sabes que hay tiempo y propones algo."
+      },
+      {
+        "id": 5,
+        "en": "I want to buy some bread",
+        "es": "Quiero comprar un poco de pan",
+        "context": "Dices a un amigo lo que te falta en tu cocina."
+      },
+      {
+        "id": 6,
+        "en": "They want to buy two tickets",
+        "es": "Ellos quieren comprar dos boletos",
+        "context": "Explicas lo que buscan unas personas."
+      },
+      {
+        "id": 7,
+        "en": "In that case, I will call him",
+        "es": "En ese caso, lo llamaré",
+        "context": "Decides llamar a un hombre por lo que te dijeron."
+      },
+      {
+        "id": 8,
+        "en": "I want to drink a coffee",
+        "es": "Quiero tomar un café",
+        "context": "Dices a un amigo que tienes ganas de una bebida."
+      },
+      {
+        "id": 9,
+        "en": "We want to buy breakfast",
+        "es": "Queremos comprar el desayuno",
+        "context": "Tu grupo quiere comer algo."
+      },
+      {
+        "id": 10,
+        "en": "In that case, I want to sit down",
+        "es": "En ese caso, quiero sentarme",
+        "context": "Sabes que la espera será larga."
+      }
+    ]
+  }
+}

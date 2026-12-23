@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "sentence": {
+    "en": "Now I understand, thank you.",
+    "es": "Ahora entiendo, gracias.",
+    "context": "Eres alumno y agradeces a tu maestro, con respeto, después de su explicación."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Now I understand",
+        "es": "Ahora entiendo",
+        "context": "Muestra que la explicación ya quedó clara.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés necesita el sujeto «I» aunque en español se omita. «Understand» describe cómo estás, así que va en su forma simple."
+        },
+        "wordMeanings": [
+          {
+            "term": "Now",
+            "description": "Ahora, después de la explicación."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "understand",
+            "description": "Entender, comprender."
+          }
+        ]
+      },
+      {
+        "sentence": "thank you",
+        "es": "gracias.",
+        "context": "Sirve para agradecer la explicación.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una expresión fija; «you» sirve igual para tú, usted y ustedes."
+        },
+        "wordMeanings": [
+          {
+            "term": "thank",
+            "description": "Agradecer."
+          },
+          {
+            "term": "you",
+            "description": "A ti o a usted: la persona a quien se agradece."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Now I understand, thank you.",
+        "es": "Ahora entiendo, gracias.",
+        "context": "Eres alumno y agradeces a tu maestro, con respeto, después de su explicación."
+      },
+      {
+        "id": 2,
+        "en": "Now I understand the answer, thank you.",
+        "es": "Ahora entiendo la respuesta, gracias.",
+        "context": "Alguien te aclaró la solución y se lo agradeces."
+      },
+      {
+        "id": 3,
+        "en": "Now I understand the difference, thank you.",
+        "es": "Ahora entiendo la diferencia, gracias.",
+        "context": "Te explicaron en qué se distinguen dos cosas."
+      },
+      {
+        "id": 4,
+        "en": "Now I understand your point, thank you.",
+        "es": "Ahora entiendo su punto, gracias.",
+        "context": "Después de escuchar la opinión de una persona, hablas con respeto."
+      },
+      {
+        "id": 5,
+        "en": "Now I understand the example, thank you.",
+        "es": "Ahora entiendo el ejemplo, gracias.",
+        "context": "Alguien te aclaró un caso que no comprendías."
+      },
+      {
+        "id": 6,
+        "en": "Now I understand the question, thank you.",
+        "es": "Ahora entiendo la pregunta, gracias.",
+        "context": "Te aclararon lo que se pedía."
+      },
+      {
+        "id": 7,
+        "en": "Now I understand how it works, thank you.",
+        "es": "Ahora entiendo cómo funciona, gracias.",
+        "context": "Te explicaron el uso de una cosa."
+      },
+      {
+        "id": 8,
+        "en": "Now I understand the lesson, thank you.",
+        "es": "Ahora entiendo la lección, gracias.",
+        "context": "Agradeces a tu maestro después de la explicación."
+      },
+      {
+        "id": 9,
+        "en": "Now I understand why it changed, thank you.",
+        "es": "Ahora entiendo por qué cambió, gracias.",
+        "context": "Te explicaron el motivo del cambio de algo."
+      },
+      {
+        "id": 10,
+        "en": "Now I understand the meaning, thank you.",
+        "es": "Ahora entiendo el significado, gracias.",
+        "context": "Te aclararon lo que quiere decir una palabra."
+      }
+    ]
+  }
+}

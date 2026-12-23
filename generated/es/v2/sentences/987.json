@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 987,
+  "sentence": {
+    "en": "I need some help, please.",
+    "es": "Necesito algo de ayuda, por favor.",
+    "context": "Se lo pides con cortesía a alguien."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need some help",
+        "es": "Necesito algo de ayuda",
+        "context": "Sirve para decir que te hace falta una mano.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Some indica una cantidad que no se precisa. El sujeto I no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "need",
+            "description": "necesitar."
+          },
+          {
+            "term": "some",
+            "description": "algo de, un poco de."
+          },
+          {
+            "term": "help",
+            "description": "ayuda."
+          }
+        ]
+      },
+      {
+        "sentence": "please",
+        "es": "por favor.",
+        "context": "Se añade para pedirlo con más cortesía.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Please al final hace el pedido más amable."
+        },
+        "wordMeanings": [
+          {
+            "term": "please",
+            "description": "por favor."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need some help, please.",
+        "es": "Necesito algo de ayuda, por favor.",
+        "context": "Se lo pides con cortesía a alguien."
+      },
+      {
+        "id": 2,
+        "en": "I need some water, please.",
+        "es": "Necesito un poco de agua, por favor.",
+        "context": "Pides una bebida con cortesía."
+      },
+      {
+        "id": 3,
+        "en": "I need some time, please.",
+        "es": "Necesito algo de tiempo, por favor.",
+        "context": "Pides un plazo para decidir."
+      },
+      {
+        "id": 4,
+        "en": "I need your help to move the cupboard away from the wall.",
+        "es": "Necesito tu ayuda para separar el armario de la pared.",
+        "context": "Le pides a un amigo mover un mueble contigo."
+      },
+      {
+        "id": 5,
+        "en": "We need some help, please.",
+        "es": "Necesitamos algo de ayuda, por favor.",
+        "context": "Hablas por todo tu grupo."
+      },
+      {
+        "id": 6,
+        "en": "I need help with this bag.",
+        "es": "Necesito ayuda con esta bolsa.",
+        "context": "Cargas algo que te cuesta mucho."
+      },
+      {
+        "id": 7,
+        "en": "I need help with the address.",
+        "es": "Necesito ayuda con la dirección.",
+        "context": "No encuentras un domicilio."
+      },
+      {
+        "id": 8,
+        "en": "I need some advice, please.",
+        "es": "Necesito algún consejo, por favor.",
+        "context": "Pides la opinión de alguien."
+      },
+      {
+        "id": 9,
+        "en": "I need a little help fastening this necklace.",
+        "es": "Necesito un poco de ayuda para abrochar este collar.",
+        "context": "No puedes cerrarte la joya del cuello."
+      },
+      {
+        "id": 10,
+        "en": "I need help right now.",
+        "es": "Necesito ayuda ahora mismo.",
+        "context": "Es una urgencia."
+      }
+    ]
+  }
+}

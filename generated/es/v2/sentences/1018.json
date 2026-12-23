@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 1018,
+  "sentence": {
+    "en": "Can I use your restroom?",
+    "es": "¿Puedo usar su baño?",
+    "context": "En una tienda de Estados Unidos se lo pides a un empleado. En inglés, el baño de un lugar público suele tener un nombre distinto del de una casa.",
+    "enSpeech": {
+      "en-US": {
+        "2": "yooz"
+      },
+      "en-GB": {
+        "2": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can I use your restroom",
+        "es": "¿Puedo usar su baño?",
+        "context": "Se usa para pedir permiso de usar el baño de otra persona o de un negocio.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can I... sirve para pedir permiso. Restroom es el nombre amable del baño en un lugar público."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Poder; aquí pide permiso."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "use",
+            "description": "Usar."
+          },
+          {
+            "term": "your",
+            "description": "Su o tu."
+          },
+          {
+            "term": "restroom",
+            "description": "Baño de un lugar público."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can I use your restroom?",
+        "es": "¿Puedo usar su baño?",
+        "context": "En una tienda de Estados Unidos se lo pides a un empleado. En inglés, el baño de un lugar público suele tener un nombre distinto del de una casa."
+      },
+      {
+        "id": 2,
+        "en": "Can I use the restroom?",
+        "es": "¿Puedo usar el baño?",
+        "context": "Estás en un lugar público y pides permiso."
+      },
+      {
+        "id": 3,
+        "en": "Where is your restroom?",
+        "es": "¿Dónde está su baño?",
+        "context": "En una tienda le preguntas al empleado, de usted."
+      },
+      {
+        "id": 4,
+        "en": "May I use the restroom?",
+        "es": "¿Me permite usar el baño?",
+        "context": "Pides permiso de manera muy formal en un lugar público."
+      },
+      {
+        "id": 5,
+        "en": "Can I use the restroom here?",
+        "es": "¿Puedo usar el baño aquí?",
+        "context": "En un negocio preguntas si se permite."
+      },
+      {
+        "id": 6,
+        "en": "Can my child use your restroom?",
+        "es": "¿Puede mi hijo usar su baño?",
+        "context": "Pides permiso a un empleado, de usted, para tu niño."
+      },
+      {
+        "id": 7,
+        "en": "Is the restroom open?",
+        "es": "¿Está abierto el baño?",
+        "context": "En un lugar público ves la puerta cerrada."
+      },
+      {
+        "id": 8,
+        "en": "Can I wash my hands here?",
+        "es": "¿Puedo lavarme las manos aquí?",
+        "context": "Preguntas si se permite antes de comer."
+      },
+      {
+        "id": 9,
+        "en": "Do you have a restroom?",
+        "es": "¿Tiene un baño?",
+        "context": "En un negocio le preguntas al empleado, de usted."
+      },
+      {
+        "id": 10,
+        "en": "Please show me the restroom.",
+        "es": "Por favor, muéstreme el baño.",
+        "context": "Le pides a un empleado, de usted, que te indique dónde está."
+      }
+    ]
+  }
+}

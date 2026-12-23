@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "The owner is at work and cannot leave now.",
+    "es": "El dueño está en el trabajo y no puede salir ahora.",
+    "context": "Eres agente y explicas por qué la persona de la llave no puede venir. En inglés, «salir» es el verbo de «irse» de un lugar, y «ahora» es el más simple, sin ninguna palabra como «justo» delante."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The owner is at work",
+        "es": "El dueño está en el trabajo",
+        "context": "El agente explica dónde está el dueño.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«at work» significa «en el trabajo», sin «the»."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "owner",
+            "description": "Dueño."
+          },
+          {
+            "term": "is",
+            "description": "Está."
+          },
+          {
+            "term": "at",
+            "description": "En."
+          },
+          {
+            "term": "work",
+            "description": "Trabajo; con «at» va sin «the»."
+          }
+        ]
+      },
+      {
+        "sentence": "and cannot leave now",
+        "es": "y no puede salir ahora",
+        "context": "Dice que el dueño no puede irse en ese momento.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«cannot» es «can» + «not» en una sola palabra. «leave» es irse de un lugar."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "cannot",
+            "description": "No puede."
+          },
+          {
+            "term": "leave",
+            "description": "Salir; irse."
+          },
+          {
+            "term": "now",
+            "description": "Ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The owner is at work and cannot leave now.",
+        "es": "El dueño está en el trabajo y no puede salir ahora.",
+        "context": "Eres agente y explicas por qué la persona de la llave no puede venir. En inglés, «salir» es el verbo de «irse» de un lugar, y «ahora» es el más simple, sin ninguna palabra como «justo» delante."
+      },
+      {
+        "id": 2,
+        "en": "The manager is in a meeting and cannot leave now.",
+        "es": "El gerente está en una reunión y no puede salir ahora.",
+        "context": "Hablas de un hombre."
+      },
+      {
+        "id": 3,
+        "en": "My brother is at school and cannot call now.",
+        "es": "Mi hermano está en la escuela y no puede llamar ahora.",
+        "context": "Explicas por qué tu hermano no puede llamar."
+      },
+      {
+        "id": 4,
+        "en": "The driver is on the road and cannot stop now.",
+        "es": "El conductor está en la carretera y no puede parar ahora.",
+        "context": "Explicas por qué un hombre no puede parar."
+      },
+      {
+        "id": 5,
+        "en": "The teacher is in class and cannot speak now.",
+        "es": "La maestra está en clase y no puede hablar ahora.",
+        "context": "Explicas por qué una mujer no puede hablar."
+      },
+      {
+        "id": 6,
+        "en": "She is at work and cannot come now.",
+        "es": "Ella está en el trabajo y no puede venir ahora.",
+        "context": "Explicas por qué una mujer no puede venir."
+      },
+      {
+        "id": 7,
+        "en": "He is busy and cannot help now.",
+        "es": "Él está ocupado y no puede ayudar ahora.",
+        "context": "Explicas por qué un hombre no puede ayudar."
+      },
+      {
+        "id": 8,
+        "en": "The nurse is with a patient and cannot leave now.",
+        "es": "La enfermera está con un paciente y no puede salir ahora.",
+        "context": "Explicas por qué una mujer no puede salir."
+      },
+      {
+        "id": 9,
+        "en": "The owner is abroad and cannot sign today.",
+        "es": "El dueño está en el extranjero y no puede firmar hoy.",
+        "context": "Explicas por qué un hombre no puede firmar."
+      },
+      {
+        "id": 10,
+        "en": "The assistant is at lunch and cannot help now.",
+        "es": "El asistente está en el almuerzo y no puede ayudar ahora.",
+        "context": "Explicas por qué un hombre no puede ayudar."
+      }
+    ]
+  }
+}

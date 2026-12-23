@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 247,
+  "sentence": {
+    "en": "It is 11:30 p.m.",
+    "es": "Son las 11:30 p. m.",
+    "context": "Alguien te pregunta la hora."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "It is 11:30 p.m.",
+        "es": "Son las 11:30 p. m.",
+        "context": "Se usa para decir la hora cuando te la preguntan.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para decir la hora se usa «it is»; «it» no se traduce. «P.m.» indica que es después del mediodía."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "Sujeto de relleno para la hora; en español no se dice."
+          },
+          {
+            "term": "is",
+            "description": "Es o son; en inglés no cambia en plural para la hora."
+          },
+          {
+            "term": "11",
+            "description": "Once; aquí la hora."
+          },
+          {
+            "term": "30",
+            "description": "Treinta; aquí los minutos."
+          },
+          {
+            "term": "p",
+            "description": "Primera letra de «p.m.», que indica tarde o noche."
+          },
+          {
+            "term": "m",
+            "description": "Segunda letra de «p.m.»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "It is 11:30 p.m.",
+        "es": "Son las 11:30 p. m.",
+        "context": "Alguien te pregunta la hora."
+      },
+      {
+        "id": 2,
+        "en": "It is 7:00 a.m.",
+        "es": "Son las 7:00 a. m.",
+        "context": "Dices una hora de la mañana."
+      },
+      {
+        "id": 3,
+        "en": "It is 5:30 p.m.",
+        "es": "Son las 5:30 p. m.",
+        "context": "Dices una hora de la tarde."
+      },
+      {
+        "id": 4,
+        "en": "It is noon.",
+        "es": "Es mediodía.",
+        "context": "Son las doce del día."
+      },
+      {
+        "id": 5,
+        "en": "It is midnight.",
+        "es": "Es medianoche.",
+        "context": "Son las doce de la noche."
+      },
+      {
+        "id": 6,
+        "en": "It is almost 11:30 p.m.",
+        "es": "Son casi las 11:30 p. m.",
+        "context": "Faltan uno o dos minutos para esa hora."
+      },
+      {
+        "id": 7,
+        "en": "It is exactly 11:30 p.m.",
+        "es": "Son exactamente las 11:30 p. m.",
+        "context": "Confirmas la hora con precisión."
+      },
+      {
+        "id": 8,
+        "en": "It is 11:30 p.m. now.",
+        "es": "Son las 11:30 p. m. ahora.",
+        "context": "Recalcas la hora de este momento."
+      },
+      {
+        "id": 9,
+        "en": "The meeting is at 11:30 p.m.",
+        "es": "La reunión es a las 11:30 p. m.",
+        "context": "Informas el horario de un encuentro de trabajo."
+      },
+      {
+        "id": 10,
+        "en": "The bus leaves at 11:30 p.m.",
+        "es": "El autobús sale a las 11:30 p. m.",
+        "context": "Informas el horario de partida de un transporte."
+      }
+    ]
+  }
+}

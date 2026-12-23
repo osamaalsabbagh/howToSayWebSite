@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Do not worry, there is another bus in fifteen minutes.",
+    "es": "No te preocupes, hay otro autobús en quince minutos.",
+    "context": "Tranquilizas a tu amigo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do not worry",
+        "es": "No te preocupes",
+        "context": "Se usa para tranquilizar a alguien.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para decir a alguien que no haga algo se empieza con «do not» y el verbo, sin «you»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "`Do`: con «not», forma una orden negativa; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "`not`: no."
+          },
+          {
+            "term": "worry",
+            "description": "`worry`: preocuparse."
+          }
+        ]
+      },
+      {
+        "sentence": "there is another bus in fifteen minutes",
+        "es": "hay otro autobús en quince minutos.",
+        "context": "Se usa para informar que pronto habrá otra opción.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«There is» significa «hay» cuando es una sola cosa. «In» indica cuánto falta."
+        },
+        "wordMeanings": [
+          {
+            "term": "there",
+            "description": "`there`: con «is», hay."
+          },
+          {
+            "term": "is",
+            "description": "`is`: es o está; con «there», hay."
+          },
+          {
+            "term": "another",
+            "description": "`another`: otro."
+          },
+          {
+            "term": "bus",
+            "description": "`bus`: autobús."
+          },
+          {
+            "term": "in",
+            "description": "`in`: en; dentro de."
+          },
+          {
+            "term": "fifteen",
+            "description": "`fifteen`: quince."
+          },
+          {
+            "term": "minutes",
+            "description": "`minutes`: minutos."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do not worry, there is another bus in fifteen minutes.",
+        "es": "No te preocupes, hay otro autobús en quince minutos.",
+        "context": "Tranquilizas a tu amigo."
+      },
+      {
+        "id": 2,
+        "en": "Do not worry, I can help you",
+        "es": "No te preocupes, puedo ayudarte",
+        "context": "Tu amigo tiene un problema y ofreces apoyo."
+      },
+      {
+        "id": 3,
+        "en": "There is another meeting tomorrow",
+        "es": "Hay otra reunión mañana",
+        "context": "Avisas a un compañero que habrá una más."
+      },
+      {
+        "id": 4,
+        "en": "There is a bus in ten minutes",
+        "es": "Hay un autobús en diez minutos",
+        "context": "Informas a un amigo cuándo pasa el transporte."
+      },
+      {
+        "id": 5,
+        "en": "Do not worry about the delay",
+        "es": "No te preocupes por el retraso",
+        "context": "Tranquilizas a un amigo que llega tarde."
+      },
+      {
+        "id": 6,
+        "en": "There is another room upstairs",
+        "es": "Hay otro cuarto arriba",
+        "context": "Muestras tu casa a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "Do not worry, the office is close",
+        "es": "No te preocupes, la oficina está cerca",
+        "context": "Calmas a un compañero que teme no llegar."
+      },
+      {
+        "id": 8,
+        "en": "There is another chance next week",
+        "es": "Hay otra oportunidad la próxima semana",
+        "context": "Animas a un amigo que no lo logró."
+      },
+      {
+        "id": 9,
+        "en": "Do not worry, we have time",
+        "es": "No te preocupes, tenemos tiempo",
+        "context": "Tu amigo quiere correr y lo calmas."
+      },
+      {
+        "id": 10,
+        "en": "There is a cafe near the stop",
+        "es": "Hay un café cerca de la parada",
+        "context": "Propones un lugar donde esperar."
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 1031,
+  "sentence": {
+    "en": "Can you show me how to use this?",
+    "es": "¿Puedes mostrarme cómo usar esto?",
+    "context": "Tienes un aparato en la mano y le pides ayuda a un amigo.",
+    "enSpeech": {
+      "en-US": {
+        "6": "yooz"
+      },
+      "en-GB": {
+        "6": "yooz"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Can you show me",
+        "es": "¿Puedes mostrarme",
+        "context": "Con esto pides que te enseñen algo de forma práctica.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Can you sirve para pedir ayuda. Me va después de show."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Poder; aquí pide un favor."
+          },
+          {
+            "term": "you",
+            "description": "Tú o usted."
+          },
+          {
+            "term": "show",
+            "description": "Mostrar o enseñar haciendo."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          }
+        ]
+      },
+      {
+        "sentence": "how to use this",
+        "es": "cómo usar esto?",
+        "context": "Esta parte dice qué quieres aprender.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para decir «cómo hacer algo» se usa how to + verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "Cómo."
+          },
+          {
+            "term": "to",
+            "description": "Va antes del verbo; no se traduce solo."
+          },
+          {
+            "term": "use",
+            "description": "Usar."
+          },
+          {
+            "term": "this",
+            "description": "Esto; lo que tienes delante."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Can you show me how to use this?",
+        "es": "¿Puedes mostrarme cómo usar esto?",
+        "context": "Tienes un aparato en la mano y le pides ayuda a un amigo."
+      },
+      {
+        "id": 2,
+        "en": "Can you show me how to turn this on?",
+        "es": "¿Puedes mostrarme cómo encender esto?",
+        "context": "Tienes un aparato y le preguntas a un amigo."
+      },
+      {
+        "id": 3,
+        "en": "Can you explain how to use this?",
+        "es": "¿Puedes explicar cómo usar esto?",
+        "context": "Le pides a un amigo que te lo aclare con palabras."
+      },
+      {
+        "id": 4,
+        "en": "Can you show me how to adjust the seat on this bicycle?",
+        "es": "¿Puedes mostrarme cómo ajustar el asiento de esta bicicleta?",
+        "context": "Le pides ayuda práctica a un amigo."
+      },
+      {
+        "id": 5,
+        "en": "Can you show me how the coffee grinder works?",
+        "es": "¿Puedes mostrarme cómo funciona el molinillo de café?",
+        "context": "Le pides a un amigo que te muestre cómo funciona el aparato."
+      },
+      {
+        "id": 6,
+        "en": "Please show me how to use it.",
+        "es": "Por favor, muéstrame cómo usarlo.",
+        "context": "Se lo pides directamente a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "Can you show me how to pay?",
+        "es": "¿Puedes mostrarme cómo pagar?",
+        "context": "No conoces el sistema y le preguntas a un amigo."
+      },
+      {
+        "id": 8,
+        "en": "Can you show me how to log in?",
+        "es": "¿Puedes mostrarme cómo iniciar sesión?",
+        "context": "Usas una aplicación y le preguntas a un amigo."
+      },
+      {
+        "id": 9,
+        "en": "Can you show me how to charge this?",
+        "es": "¿Puedes mostrarme cómo cargar esto?",
+        "context": "Tu aparato se quedó sin batería y le preguntas a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "Can you teach me how to use this?",
+        "es": "¿Puedes enseñarme a usar esto?",
+        "context": "Le pides a un amigo que te dé una lección."
+      }
+    ]
+  }
+}

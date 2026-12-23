@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "No, I do not. Without these keys, I cannot get into my apartment.",
+    "es": "No, no tengo. Sin estas llaves, no puedo entrar a mi apartamento.",
+    "context": "Un vecino te preguntó si tienes otra copia. En inglés, en la respuesta corta no se repite «tener»: se usa solo la palabra que ayuda a preguntar y a negar."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No, I do not.",
+        "es": "No, no tengo.",
+        "context": "Respuesta corta para decir que no hay otra copia.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la respuesta corta se usa «do not» sin repetir «have»."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "No."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "do",
+            "description": "Sustituye a «have» en la respuesta."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          }
+        ]
+      },
+      {
+        "sentence": "Without these keys, I cannot get into my apartment.",
+        "es": "Sin estas llaves, no puedo entrar a mi apartamento.",
+        "context": "Explica la consecuencia de no tener las llaves.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Cannot» se escribe junto y después el verbo va sin «to». «Get into» es entrar a un lugar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Without",
+            "description": "Sin."
+          },
+          {
+            "term": "these",
+            "description": "Estas."
+          },
+          {
+            "term": "keys",
+            "description": "Llaves."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "cannot",
+            "description": "No puedo."
+          },
+          {
+            "term": "get",
+            "description": "Parte de «get into»: entrar."
+          },
+          {
+            "term": "into",
+            "description": "Dentro de; con «get», entrar a."
+          },
+          {
+            "term": "my",
+            "description": "Mi."
+          },
+          {
+            "term": "apartment",
+            "description": "Apartamento."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I do not. Without these keys, I cannot get into my apartment.",
+        "es": "No, no tengo. Sin estas llaves, no puedo entrar a mi apartamento.",
+        "context": "Un vecino te preguntó si tienes otra copia. En inglés, en la respuesta corta no se repite «tener»: se usa solo la palabra que ayuda a preguntar y a negar."
+      },
+      {
+        "id": 2,
+        "en": "Without my card, I cannot enter the building.",
+        "es": "Sin mi tarjeta, no puedo entrar al edificio.",
+        "context": "Se necesita un pase para pasar."
+      },
+      {
+        "id": 3,
+        "en": "Without the password, I cannot open the account.",
+        "es": "Sin la contraseña, no puedo abrir la cuenta.",
+        "context": "Olvidaste la clave para iniciar sesión."
+      },
+      {
+        "id": 4,
+        "en": "No, I do not know the code.",
+        "es": "No, no sé el código.",
+        "context": "Te preguntan la clave de una puerta."
+      },
+      {
+        "id": 5,
+        "en": "Without a ticket, we cannot board the train.",
+        "es": "Sin boleto, no podemos subir al tren.",
+        "context": "Viajas con alguien y les falta el pasaje."
+      },
+      {
+        "id": 6,
+        "en": "I cannot get into the room.",
+        "es": "No puedo entrar a la habitación.",
+        "context": "La puerta está cerrada."
+      },
+      {
+        "id": 7,
+        "en": "No, I do not have another copy.",
+        "es": "No, no tengo otra copia.",
+        "context": "Se perdió algo importante."
+      },
+      {
+        "id": 8,
+        "en": "Without these papers, I cannot finish the form.",
+        "es": "Sin estos papeles, no puedo terminar el formulario.",
+        "context": "Te faltan unos documentos que tienes cerca."
+      },
+      {
+        "id": 9,
+        "en": "I cannot get into my email.",
+        "es": "No puedo entrar a mi correo electrónico.",
+        "context": "Tienes un problema con tu cuenta."
+      },
+      {
+        "id": 10,
+        "en": "Without help, I cannot solve this problem.",
+        "es": "Sin ayuda, no puedo resolver este problema.",
+        "context": "Necesitas que alguien te apoye."
+      }
+    ]
+  }
+}

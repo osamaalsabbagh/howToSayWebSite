@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Yes, I am.",
+    "es": "Sí.",
+    "context": "Te preguntaron si llamas desde el número registrado. Confirmas brevemente; en inglés, después de «sí» se añade «yo» y la forma de «estar» que va con «yo»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes",
+        "es": "Sí",
+        "context": "Respuesta directa a una pregunta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es la palabra para confirmar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "Sí."
+          }
+        ]
+      },
+      {
+        "sentence": "I am",
+        "es": "así es.",
+        "context": "Completa la confirmación sin repetir toda la frase.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "En las respuestas cortas, el inglés repite el sujeto y el verbo de la pregunta: «Are you…?» → «I am». No se repite el resto."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; responde a una pregunta con «are»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, I am.",
+        "es": "Sí.",
+        "context": "Te preguntaron si llamas desde el número registrado. Confirmas brevemente; en inglés, después de «sí» se añade «yo» y la forma de «estar» que va con «yo»."
+      },
+      {
+        "id": 2,
+        "en": "Yes, I am calling now.",
+        "es": "Sí, estoy llamando ahora.",
+        "context": "Confirmas que la llamada es en este momento."
+      },
+      {
+        "id": 3,
+        "en": "Yes, I am the customer.",
+        "es": "Sí, soy el cliente.",
+        "context": "Confirmas quién eres ante el empleado."
+      },
+      {
+        "id": 4,
+        "en": "Yes, I am using that number.",
+        "es": "Sí, estoy usando ese número.",
+        "context": "Confirmas el teléfono que mencionaron."
+      },
+      {
+        "id": 5,
+        "en": "Yes, I am at home.",
+        "es": "Sí, estoy en casa.",
+        "context": "Te preguntan dónde estás y contestas."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I am listening.",
+        "es": "Sí, estoy escuchando.",
+        "context": "Confirmas que prestas atención."
+      },
+      {
+        "id": 7,
+        "en": "Yes, I am sure.",
+        "es": "Sí, estoy seguro.",
+        "context": "Te preguntan si no tienes dudas."
+      },
+      {
+        "id": 8,
+        "en": "Yes, I am waiting.",
+        "es": "Sí, estoy esperando.",
+        "context": "Confirmas que sigues en espera."
+      },
+      {
+        "id": 9,
+        "en": "Yes, I am the owner.",
+        "es": "Sí, soy el dueño.",
+        "context": "Confirmas que algo te pertenece."
+      },
+      {
+        "id": 10,
+        "en": "Yes, I am here.",
+        "es": "Sí, estoy aquí.",
+        "context": "Alguien pregunta si sigues presente."
+      }
+    ]
+  }
+}

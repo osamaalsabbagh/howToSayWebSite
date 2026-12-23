@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 1022,
+  "sentence": {
+    "en": "Could you tell me where the nearest ATM is?",
+    "es": "¿Podría decirme dónde está el cajero automático más cercano?",
+    "context": "Necesitas sacar dinero y le pides ayuda a un desconocido."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Could you tell me",
+        "es": "¿Podría decirme",
+        "context": "Con esto se pide información con mucha amabilidad.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Could you tell me es una forma cortés de pedir un dato. Me va después de tell."
+        },
+        "wordMeanings": [
+          {
+            "term": "Could",
+            "description": "Podría; hace el pedido más amable."
+          },
+          {
+            "term": "you",
+            "description": "Usted o tú."
+          },
+          {
+            "term": "tell",
+            "description": "Decir."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          }
+        ]
+      },
+      {
+        "sentence": "where the nearest ATM is",
+        "es": "dónde está el cajero automático más cercano?",
+        "context": "Esta parte dice qué dato buscas: un cajero.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Dentro de otra pregunta, is va al final: where the ATM is. The nearest señala el que está más cerca."
+        },
+        "wordMeanings": [
+          {
+            "term": "where",
+            "description": "Dónde."
+          },
+          {
+            "term": "the",
+            "description": "El; señala el que está más cerca."
+          },
+          {
+            "term": "nearest",
+            "description": "Más cercano."
+          },
+          {
+            "term": "ATM",
+            "description": "Cajero automático, para sacar dinero."
+          },
+          {
+            "term": "is",
+            "description": "Está."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Could you tell me where the nearest ATM is?",
+        "es": "¿Podría decirme dónde está el cajero automático más cercano?",
+        "context": "Necesitas sacar dinero y le pides ayuda a un desconocido."
+      },
+      {
+        "id": 2,
+        "en": "Could you tell me where the bank is?",
+        "es": "¿Podría decirme dónde está el banco?",
+        "context": "Le preguntas a un desconocido, de usted, por un banco concreto."
+      },
+      {
+        "id": 3,
+        "en": "Could you tell me where the restroom is?",
+        "es": "¿Podría decirme dónde está el baño?",
+        "context": "Se lo preguntas a un empleado, de usted, en un lugar público."
+      },
+      {
+        "id": 4,
+        "en": "Is there an ATM nearby?",
+        "es": "¿Hay un cajero automático cerca?",
+        "context": "Necesitas efectivo."
+      },
+      {
+        "id": 5,
+        "en": "I need to find an ATM.",
+        "es": "Necesito encontrar un cajero automático.",
+        "context": "Quieres sacar dinero."
+      },
+      {
+        "id": 6,
+        "en": "Could you show me the nearest ATM?",
+        "es": "¿Podría mostrarme el cajero automático más cercano?",
+        "context": "Le pides a un desconocido, de usted, que te lo señale."
+      },
+      {
+        "id": 7,
+        "en": "Where can I withdraw money?",
+        "es": "¿Dónde puedo retirar dinero?",
+        "context": "Preguntas por un lugar para sacar efectivo."
+      },
+      {
+        "id": 8,
+        "en": "Is the ATM working?",
+        "es": "¿Está funcionando el cajero automático?",
+        "context": "Quieres saberlo antes de usar el aparato."
+      },
+      {
+        "id": 9,
+        "en": "Could you tell me where the nearest bank is?",
+        "es": "¿Podría decirme dónde está el banco más cercano?",
+        "context": "Le hablas a un desconocido, de usted."
+      },
+      {
+        "id": 10,
+        "en": "The ATM is near the entrance.",
+        "es": "El cajero automático está cerca de la entrada.",
+        "context": "Le das a alguien una indicación sencilla."
+      }
+    ]
+  }
+}

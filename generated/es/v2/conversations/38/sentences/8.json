@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "Son, we already live in Washington. It is the capital!",
+    "es": "Hijo, ya vivimos en Washington. ¡Es la capital!",
+    "context": "Eres el papá y le recuerdas a tu hijo, en broma, dónde está su casa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Son",
+        "es": "Hijo",
+        "context": "El papá llama a su hijo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Se llama a la persona al principio y se pone una coma."
+        },
+        "wordMeanings": [
+          {
+            "term": "Son",
+            "description": "Hijo."
+          }
+        ]
+      },
+      {
+        "sentence": "we already live in Washington",
+        "es": "ya vivimos en Washington.",
+        "context": "Le recuerda dónde viven.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para algo que es así ahora, el inglés usa el verbo en forma simple. «already» va antes del verbo y significa «ya»."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; en inglés hay que decirlo."
+          },
+          {
+            "term": "already",
+            "description": "Ya."
+          },
+          {
+            "term": "live",
+            "description": "Vivimos."
+          },
+          {
+            "term": "in",
+            "description": "En."
+          },
+          {
+            "term": "Washington",
+            "description": "Washington; nombre de la ciudad."
+          }
+        ]
+      },
+      {
+        "sentence": "It is the capital",
+        "es": "¡Es la capital!",
+        "context": "Le dice en broma que ya están en la capital.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés dice el sujeto «It» para la ciudad, aunque en español no se diga."
+        },
+        "wordMeanings": [
+          {
+            "term": "It",
+            "description": "No se traduce; se refiere a la ciudad. El inglés siempre pone un sujeto, aquí «it»."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "capital",
+            "description": "Capital."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Son, we already live in Washington. It is the capital!",
+        "es": "Hijo, ya vivimos en Washington. ¡Es la capital!",
+        "context": "Eres el papá y le recuerdas a tu hijo, en broma, dónde está su casa."
+      },
+      {
+        "id": 2,
+        "en": "It is the capital of our country",
+        "es": "Es la capital de nuestro país.",
+        "context": "Le explicas a tu hijo algo sobre una ciudad."
+      },
+      {
+        "id": 3,
+        "en": "Son, you already know this",
+        "es": "Hijo, ya sabes esto.",
+        "context": "Le recuerdas algo a tu hijo."
+      },
+      {
+        "id": 4,
+        "en": "We live in Washington now",
+        "es": "Vivimos en Washington ahora.",
+        "context": "Le cuentas a alguien dónde vive tu familia."
+      },
+      {
+        "id": 5,
+        "en": "This city is the capital",
+        "es": "Esta ciudad es la capital.",
+        "context": "Le explicas a tu hijo algo sobre una ciudad."
+      },
+      {
+        "id": 6,
+        "en": "They already work downtown",
+        "es": "Ellos ya trabajan en el centro.",
+        "context": "Hablas de unas personas."
+      },
+      {
+        "id": 7,
+        "en": "We already have a good home",
+        "es": "Ya tenemos un buen hogar.",
+        "context": "Le hablas a tu familia."
+      },
+      {
+        "id": 8,
+        "en": "It is a very important city",
+        "es": "Es una ciudad muy importante.",
+        "context": "Le explicas a tu hijo algo sobre una ciudad."
+      },
+      {
+        "id": 9,
+        "en": "Son, the market is close",
+        "es": "Hijo, el mercado está cerca.",
+        "context": "Le hablas a tu hijo."
+      },
+      {
+        "id": 10,
+        "en": "We live near the capital",
+        "es": "Vivimos cerca de la capital.",
+        "context": "Le cuentas a alguien dónde vive tu familia."
+      }
+    ]
+  }
+}

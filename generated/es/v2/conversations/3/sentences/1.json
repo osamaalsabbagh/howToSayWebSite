@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi! I saw a sign about a new fitness activity. Is this the right place?",
+    "es": "¡Hola! Vi un letrero sobre una nueva actividad de acondicionamiento físico. ¿Es este el lugar correcto?",
+    "context": "Entras a un centro deportivo y saludas de forma cercana a la empleada. El letrero no habla de una clase ni de un programa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi!",
+        "es": "¡Hola!",
+        "context": "Un hombre llega al gimnasio y saluda de forma cercana.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Hi!» es un saludo corto y amistoso."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "Hola; saludo corto y amistoso."
+          }
+        ]
+      },
+      {
+        "sentence": "I saw a sign about a new fitness activity.",
+        "es": "Vi un letrero sobre una nueva actividad de acondicionamiento físico.",
+        "context": "Explica qué vio y por qué vino.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«saw» es el pasado de «see». En inglés el nombre que describe va antes: «fitness activity» es actividad de acondicionamiento físico."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "saw",
+            "description": "Vi."
+          },
+          {
+            "term": "a",
+            "description": "Un."
+          },
+          {
+            "term": "sign",
+            "description": "Letrero."
+          },
+          {
+            "term": "about",
+            "description": "Sobre."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "new",
+            "description": "Nueva."
+          },
+          {
+            "term": "fitness",
+            "description": "Acondicionamiento físico; estar en forma."
+          },
+          {
+            "term": "activity",
+            "description": "Actividad."
+          }
+        ]
+      },
+      {
+        "sentence": "Is this the right place?",
+        "es": "¿Es este el lugar correcto?",
+        "context": "Pregunta si llegó al sitio que buscaba.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar con «is», el inglés lo pone delante: «Is this…?». «right» aquí es correcto."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Es."
+          },
+          {
+            "term": "this",
+            "description": "Este."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "right",
+            "description": "Correcto."
+          },
+          {
+            "term": "place",
+            "description": "Lugar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi! I saw a sign about a new fitness activity. Is this the right place?",
+        "es": "¡Hola! Vi un letrero sobre una nueva actividad de acondicionamiento físico. ¿Es este el lugar correcto?",
+        "context": "Entras a un centro deportivo y saludas de forma cercana a la empleada. El letrero no habla de una clase ni de un programa."
+      },
+      {
+        "id": 2,
+        "en": "I saw a sign about a music lesson.",
+        "es": "Vi un letrero sobre una clase de música.",
+        "context": "Cuentas lo que viste en la calle."
+      },
+      {
+        "id": 3,
+        "en": "Is this the right place for the meeting?",
+        "es": "¿Es este el lugar correcto para la reunión?",
+        "context": "Llegas a un edificio y preguntas."
+      },
+      {
+        "id": 4,
+        "en": "Hi! I saw a poster about a cooking class.",
+        "es": "¡Hola! Vi un cartel sobre una clase de cocina.",
+        "context": "Saludas de forma amistosa al llegar a un centro."
+      },
+      {
+        "id": 5,
+        "en": "I saw a sign outside the building.",
+        "es": "Vi un letrero afuera del edificio.",
+        "context": "Cuentas lo que viste al llegar."
+      },
+      {
+        "id": 6,
+        "en": "Is this the right place to register?",
+        "es": "¿Es este el lugar correcto para inscribirse?",
+        "context": "Llegas a un centro y preguntas."
+      },
+      {
+        "id": 7,
+        "en": "I saw a new fitness activity online.",
+        "es": "Vi una nueva actividad de acondicionamiento físico en internet.",
+        "context": "Cuentas lo que encontraste en línea."
+      },
+      {
+        "id": 8,
+        "en": "Hi! Is this the right place for beginners?",
+        "es": "¡Hola! ¿Es este el lugar correcto para principiantes?",
+        "context": "Saludas de forma amistosa al llegar a un gimnasio."
+      },
+      {
+        "id": 9,
+        "en": "I saw an ad about a dance class.",
+        "es": "Vi un anuncio sobre una clase de baile.",
+        "context": "Cuentas lo que viste."
+      },
+      {
+        "id": 10,
+        "en": "Is this the right place to ask about the class?",
+        "es": "¿Es este el lugar correcto para preguntar por la clase?",
+        "context": "Llegas a un centro y preguntas."
+      }
+    ]
+  }
+}

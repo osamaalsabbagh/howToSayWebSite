@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1225,
+  "sentence": {
+    "en": "Is there public transportation nearby?",
+    "es": "¿Hay transporte público cerca?",
+    "context": "Acabas de llegar a un barrio de Estados Unidos y quieres saber si pasan autobuses o metro."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there public transportation nearby",
+        "es": "¿Hay transporte público cerca?",
+        "context": "Sirve para preguntar si hay autobuses o metro por la zona.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Is there…?» equivale a «¿hay…?». «public» va antes de «transportation» y «nearby» va al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "junto con «there» sirve para preguntar si hay algo."
+          },
+          {
+            "term": "there",
+            "description": "con «is» forma «hay»; aquí no significa «allí»."
+          },
+          {
+            "term": "public",
+            "description": "público; va antes de «transportation»."
+          },
+          {
+            "term": "transportation",
+            "description": "transporte."
+          },
+          {
+            "term": "nearby",
+            "description": "cerca."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there public transportation nearby?",
+        "es": "¿Hay transporte público cerca?",
+        "context": "Acabas de llegar a un barrio de Estados Unidos y quieres saber si pasan autobuses o metro."
+      },
+      {
+        "id": 2,
+        "en": "Is there a train station nearby?",
+        "es": "¿Hay una estación de tren cerca?",
+        "context": "Preguntas por ese medio de transporte en la zona."
+      },
+      {
+        "id": 3,
+        "en": "Public transportation is close.",
+        "es": "El transporte público está cerca.",
+        "context": "Le respondes a alguien que pregunta por autobuses."
+      },
+      {
+        "id": 4,
+        "en": "Can I take public transportation there?",
+        "es": "¿Puedo ir allí en transporte público?",
+        "context": "Quieres saber si se llega sin auto."
+      },
+      {
+        "id": 5,
+        "en": "The subway is nearby.",
+        "es": "El metro está cerca.",
+        "context": "Informas que ese transporte queda a pocos pasos."
+      },
+      {
+        "id": 6,
+        "en": "There is no public transportation here.",
+        "es": "No hay transporte público aquí.",
+        "context": "Explicas que por la zona no pasan autobuses ni metro."
+      },
+      {
+        "id": 7,
+        "en": "Is transportation available at night?",
+        "es": "¿Hay transporte disponible por la noche?",
+        "context": "Preguntas si se puede viajar tarde."
+      },
+      {
+        "id": 8,
+        "en": "The bus runs every hour.",
+        "es": "El autobús pasa cada hora.",
+        "context": "Explicas el horario del transporte."
+      },
+      {
+        "id": 9,
+        "en": "I prefer public transportation.",
+        "es": "Prefiero el transporte público.",
+        "context": "Cuentas cómo te gusta viajar."
+      },
+      {
+        "id": 10,
+        "en": "Which station has a lift down to the platform?",
+        "es": "¿Qué estación tiene un elevador para bajar al andén?",
+        "context": "Quieres evitar las escaleras de la estación."
+      }
+    ]
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "The man smiled and explained, \"I did. And today I am taking them to the beach.\"",
+    "es": "El hombre sonrió y explicó: «Lo hice. Y hoy los estoy llevando a la playa».",
+    "context": "Es la respuesta final del conductor al policía."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The man smiled and explained",
+        "es": "El hombre sonrió y explicó",
+        "context": "Describe cómo empieza la respuesta tranquila del hombre.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Smiled» y «explained» son acciones terminadas, con «-ed»."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "El: señala al hombre ya conocido."
+          },
+          {
+            "term": "man",
+            "description": "Hombre."
+          },
+          {
+            "term": "smiled",
+            "description": "Sonrió."
+          },
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "explained",
+            "description": "Explicó."
+          }
+        ]
+      },
+      {
+        "sentence": "I did.",
+        "es": "Lo hice.",
+        "context": "Responde que sí cumplió la orden del policía.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«I did» evita repetir toda la acción anterior: «did» representa «los llevé al zoológico»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "did",
+            "description": "Hice; representa la acción ya mencionada."
+          }
+        ]
+      },
+      {
+        "sentence": "And today I am taking them to the beach.",
+        "es": "Y hoy los estoy llevando a la playa.",
+        "context": "Revela la sorpresa: ahora van a otro paseo.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "«Am taking» (am más verbo con «-ing») habla de lo que pasa o está planeado para hoy. «I» nunca se omite."
+        },
+        "wordMeanings": [
+          {
+            "term": "And",
+            "description": "Y; une con lo anterior."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; acompaña a «I»."
+          },
+          {
+            "term": "taking",
+            "description": "Llevando."
+          },
+          {
+            "term": "them",
+            "description": "Los; los pingüinos."
+          },
+          {
+            "term": "to",
+            "description": "A; señala el destino."
+          },
+          {
+            "term": "the",
+            "description": "La: señala la playa del lugar."
+          },
+          {
+            "term": "beach",
+            "description": "Playa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The man smiled and explained, \"I did. And today I am taking them to the beach.\"",
+        "es": "El hombre sonrió y explicó: «Lo hice. Y hoy los estoy llevando a la playa».",
+        "context": "Es la respuesta final del conductor al policía."
+      },
+      {
+        "id": 2,
+        "en": "The woman smiled and explained the rules.",
+        "es": "La mujer sonrió y explicó las reglas.",
+        "context": "Cuentas que alguien aclaró con amabilidad cómo se juega."
+      },
+      {
+        "id": 3,
+        "en": "I did. And today I am visiting my aunt.",
+        "es": "Lo hice. Y hoy estoy visitando a mi tía.",
+        "context": "Confirmas que cumpliste algo y cuentas tu plan."
+      },
+      {
+        "id": 4,
+        "en": "Today I am taking my kids to the park.",
+        "es": "Hoy estoy llevando a mis hijos al parque.",
+        "context": "Cuentas el paseo de hoy con tus niños."
+      },
+      {
+        "id": 5,
+        "en": "He smiled and explained why he was late.",
+        "es": "Él sonrió y explicó por qué llegó tarde.",
+        "context": "Un hombre justificó su demora con calma."
+      },
+      {
+        "id": 6,
+        "en": "Yes, I did. And tomorrow I am cooking again.",
+        "es": "Sí, lo hice. Y mañana cocino otra vez.",
+        "context": "Confirmas que hiciste algo y cuentas tu plan en la cocina."
+      },
+      {
+        "id": 7,
+        "en": "The man smiled and explained the way to us.",
+        "es": "El hombre sonrió y nos explicó el camino.",
+        "context": "Un señor les indicó cómo llegar."
+      },
+      {
+        "id": 8,
+        "en": "Today we are taking the bus to the beach.",
+        "es": "Hoy estamos tomando el autobús a la playa.",
+        "context": "Cuentas cómo van hoy de paseo."
+      },
+      {
+        "id": 9,
+        "en": "She smiled and explained how the machine works.",
+        "es": "Ella sonrió y explicó cómo funciona la máquina.",
+        "context": "Una mujer mostró con paciencia el uso de un aparato."
+      },
+      {
+        "id": 10,
+        "en": "I did my homework. And now I am playing outside.",
+        "es": "Hice mi tarea. Y ahora estoy jugando afuera.",
+        "context": "Cuentas que terminaste un deber y ahora te diviertes."
+      }
+    ]
+  }
+}

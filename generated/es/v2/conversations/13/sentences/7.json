@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "Good idea. Maybe they found something near the entrance.",
+    "es": "Buena idea. Quizás ellos encontraron algo cerca de la entrada.",
+    "context": "Tu vecino propone preguntar a los guardias y te parece bien."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good idea.",
+        "es": "Buena idea.",
+        "context": "Sirve para aprobar la propuesta de otra persona.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "El adjetivo «good» va delante del nombre."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Buena."
+          },
+          {
+            "term": "idea",
+            "description": "Idea."
+          }
+        ]
+      },
+      {
+        "sentence": "Maybe they found something near the entrance.",
+        "es": "Quizás ellos encontraron algo cerca de la entrada.",
+        "context": "Propone una posibilidad sobre dónde encontrar algo.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Maybe» va al principio y el sujeto «they» no se omite. «Found» es el pasado de «find»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Maybe",
+            "description": "Quizás, tal vez."
+          },
+          {
+            "term": "they",
+            "description": "Ellos."
+          },
+          {
+            "term": "found",
+            "description": "Encontraron."
+          },
+          {
+            "term": "something",
+            "description": "Algo."
+          },
+          {
+            "term": "near",
+            "description": "Cerca de."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo conocido: la entrada del edificio."
+          },
+          {
+            "term": "entrance",
+            "description": "Entrada."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good idea. Maybe they found something near the entrance.",
+        "es": "Buena idea. Quizás ellos encontraron algo cerca de la entrada.",
+        "context": "Tu vecino propone preguntar a los guardias y te parece bien."
+      },
+      {
+        "id": 2,
+        "en": "Maybe they found the keys outside.",
+        "es": "Quizás ellos encontraron las llaves afuera.",
+        "context": "Imaginas dónde pudieron aparecer las llaves."
+      },
+      {
+        "id": 3,
+        "en": "Maybe someone found your bag.",
+        "es": "Quizás alguien encontró tu bolsa.",
+        "context": "Calmas a un amigo que busca sus cosas."
+      },
+      {
+        "id": 4,
+        "en": "That is a good idea, thank you for suggesting it.",
+        "es": "Esa es una buena idea, gracias por sugerirla.",
+        "context": "Aprecias la propuesta de alguien."
+      },
+      {
+        "id": 5,
+        "en": "Maybe they left it at the desk.",
+        "es": "Quizás ellos lo dejaron en el mostrador.",
+        "context": "Imaginas dónde puede estar un objeto."
+      },
+      {
+        "id": 6,
+        "en": "Maybe the guard saw something.",
+        "es": "Quizás el guardia vio algo.",
+        "context": "Piensas en quién puede tener información."
+      },
+      {
+        "id": 7,
+        "en": "Good idea, let us check there.",
+        "es": "Buena idea, revisemos allí.",
+        "context": "Aceptas la propuesta de ir a mirar un lugar."
+      },
+      {
+        "id": 8,
+        "en": "Maybe they found something near the door.",
+        "es": "Quizás ellos encontraron algo cerca de la puerta.",
+        "context": "Están buscando algo perdido."
+      },
+      {
+        "id": 9,
+        "en": "Maybe someone called security.",
+        "es": "Quizás alguien llamó a seguridad.",
+        "context": "Imaginas que ya avisaron a los guardias."
+      },
+      {
+        "id": 10,
+        "en": "Good idea, we should ask them.",
+        "es": "Buena idea, deberíamos preguntarles.",
+        "context": "Te parece bien consultar a esas personas."
+      }
+    ]
+  }
+}

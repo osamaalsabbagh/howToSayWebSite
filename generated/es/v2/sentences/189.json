@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 189,
+  "sentence": {
+    "en": "I am going home in four days.",
+    "es": "Voy a casa dentro de cuatro días.",
+    "context": "Cuentas un plan que ya está decidido."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am going home",
+        "es": "Voy a casa",
+        "context": "Se usa para contar un plan de regresar al lugar donde vives.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "am going puede hablar de un plan ya decidido. Con home no se usa to."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; la persona que habla."
+          },
+          {
+            "term": "am",
+            "description": "estoy; con going forma la acción."
+          },
+          {
+            "term": "going",
+            "description": "yendo; aquí expresa un plan de ir."
+          },
+          {
+            "term": "home",
+            "description": "a casa; no lleva to delante."
+          }
+        ]
+      },
+      {
+        "sentence": "in four days",
+        "es": "dentro de cuatro días.",
+        "context": "Se usa para decir cuánto falta para hacer algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "in antes de un período de tiempo significa «dentro de». days es el plural de day."
+        },
+        "wordMeanings": [
+          {
+            "term": "in",
+            "description": "dentro de; cuánto tiempo falta."
+          },
+          {
+            "term": "four",
+            "description": "cuatro."
+          },
+          {
+            "term": "days",
+            "description": "días."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am going home in four days.",
+        "es": "Voy a casa dentro de cuatro días.",
+        "context": "Cuentas un plan que ya está decidido."
+      },
+      {
+        "id": 2,
+        "en": "I am going home tomorrow.",
+        "es": "Voy a casa mañana.",
+        "context": "Cuentas un plan de regresar al lugar donde vives."
+      },
+      {
+        "id": 3,
+        "en": "I am going home next week.",
+        "es": "Voy a casa la próxima semana.",
+        "context": "Cuentas cuándo piensas regresar donde vives."
+      },
+      {
+        "id": 4,
+        "en": "I am going to Boston in two days.",
+        "es": "Voy a Boston dentro de dos días.",
+        "context": "Cuentas un viaje que ya está decidido."
+      },
+      {
+        "id": 5,
+        "en": "I am leaving in four days.",
+        "es": "Me voy dentro de cuatro días.",
+        "context": "Avisas cuándo será tu partida."
+      },
+      {
+        "id": 6,
+        "en": "I am traveling in three days.",
+        "es": "Viajo dentro de tres días.",
+        "context": "Cuentas un viaje que ya está decidido."
+      },
+      {
+        "id": 7,
+        "en": "I am going back in four days.",
+        "es": "Regreso dentro de cuatro días.",
+        "context": "Cuentas cuándo vas a volver a un lugar."
+      },
+      {
+        "id": 8,
+        "en": "I am going home after work.",
+        "es": "Voy a casa después del trabajo.",
+        "context": "Cuentas lo que harás al terminar tu jornada."
+      },
+      {
+        "id": 9,
+        "en": "I am going home at six.",
+        "es": "Voy a casa a las seis.",
+        "context": "Cuentas a qué hora piensas regresar."
+      },
+      {
+        "id": 10,
+        "en": "I am going home before dinner.",
+        "es": "Voy a casa antes de la cena.",
+        "context": "Cuentas que regresarás antes de comer en la noche."
+      }
+    ]
+  }
+}

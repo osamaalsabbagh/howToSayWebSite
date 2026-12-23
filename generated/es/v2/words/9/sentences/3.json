@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Did you complete the assignment? Just about.",
+    "es": "¿Completaste la tarea? Casi.",
+    "context": "Una profesora le pregunta a un alumno por una labor que le dio, y él responde brevemente que falta muy poco. En inglés, «tarea» es aquí la palabra parecida a «asignar», y «casi» se dice con las palabras que suelen significar «justo» y «acerca de»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Did you complete the assignment?",
+        "es": "¿Completaste la tarea?",
+        "context": "Pregunta a un alumno por el trabajo que le dieron.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Para preguntar por algo del pasado se pone «Did» al principio y el verbo queda sin cambios. El inglés no abre la pregunta con un signo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Did",
+            "description": "Indica que la pregunta es sobre el pasado; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Tú; en inglés el sujeto no se puede omitir."
+          },
+          {
+            "term": "complete",
+            "description": "Completar, terminar."
+          },
+          {
+            "term": "the",
+            "description": "La: señala algo concreto o ya conocido."
+          },
+          {
+            "term": "assignment",
+            "description": "Tarea, trabajo encargado."
+          }
+        ]
+      },
+      {
+        "sentence": "Just about.",
+        "es": "Casi.",
+        "context": "Respuesta corta que indica que falta muy poco.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta informal sin verbo. «Just about» significa «casi»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Just",
+            "description": "Junto con «about» significa «casi»."
+          },
+          {
+            "term": "about",
+            "description": "Junto con «just» significa «casi»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Did you complete the assignment? Just about.",
+        "es": "¿Completaste la tarea? Casi.",
+        "context": "Una profesora le pregunta a un alumno por una labor que le dio, y él responde brevemente que falta muy poco. En inglés, «tarea» es aquí la palabra parecida a «asignar», y «casi» se dice con las palabras que suelen significar «justo» y «acerca de»."
+      },
+      {
+        "id": 2,
+        "en": "The cleaning is nearly finished, but the windows are still dirty.",
+        "es": "La limpieza está casi terminada, pero las ventanas siguen sucias.",
+        "context": "Informas cómo va el aseo de la casa."
+      },
+      {
+        "id": 3,
+        "en": "Is the guest room ready? Just about.",
+        "es": "¿Está lista la habitación de huéspedes? Casi.",
+        "context": "Alguien pregunta por el cuarto de las visitas."
+      },
+      {
+        "id": 4,
+        "en": "She is arriving at about midnight.",
+        "es": "Ella llega alrededor de la medianoche.",
+        "context": "Informas la hora aproximada en que viene una mujer."
+      },
+      {
+        "id": 5,
+        "en": "The concert begins at approximately seven thirty.",
+        "es": "El concierto comienza aproximadamente a las siete y media.",
+        "context": "Das un horario que no es exacto."
+      },
+      {
+        "id": 6,
+        "en": "We have read almost every book on this shelf.",
+        "es": "Hemos leído casi todos los libros de este estante.",
+        "context": "Cuentas cuántos libros de un estante han leído tú y otros."
+      },
+      {
+        "id": 7,
+        "en": "The laundry is just about dry, so we can fold it soon.",
+        "es": "La ropa lavada está casi seca, así que pronto podemos doblarla.",
+        "context": "Hablas de la ropa con alguien de tu casa."
+      },
+      {
+        "id": 8,
+        "en": "He solved nearly all the problems on the test.",
+        "es": "Él resolvió casi todos los problemas del examen.",
+        "context": "Cuentas cuánto logró contestar un hombre."
+      },
+      {
+        "id": 9,
+        "en": "The shop opens at about nine thirty.",
+        "es": "La tienda abre alrededor de las nueve y media.",
+        "context": "Informas la hora aproximada de un comercio."
+      },
+      {
+        "id": 10,
+        "en": "I am almost done with the dishes, and then I will join you.",
+        "es": "Casi he terminado con los platos, y luego me uniré a ustedes.",
+        "context": "Lavas los platos y les hablas a varios amigos."
+      }
+    ]
+  }
+}

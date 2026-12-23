@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "The bathroom is free, you can go in.",
+    "es": "El baño está libre, puedes entrar.",
+    "context": "Le avisas a tu hermano que nadie está usando el cuarto del inodoro y la ducha; tú estás fuera."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The bathroom is free,",
+        "es": "El baño está libre,",
+        "context": "Se avisa que nadie usa el baño.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para decir cómo está algo se usa «is». «The» señala el baño de la casa, que ambos conocen."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "El."
+          },
+          {
+            "term": "bathroom",
+            "description": "Cuarto de baño."
+          },
+          {
+            "term": "is",
+            "description": "Está; en inglés es el mismo verbo para «ser» y «estar»."
+          },
+          {
+            "term": "free",
+            "description": "Libre, desocupado."
+          }
+        ]
+      },
+      {
+        "sentence": "you can go in.",
+        "es": "puedes entrar.",
+        "context": "Se le dice a la otra persona que ya es posible pasar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para dar permiso se usa «can» y después el verbo sin «to». «Go in» significa «entrar»."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "Tú; en inglés no se omite."
+          },
+          {
+            "term": "can",
+            "description": "Poder; el verbo que sigue no lleva «to»."
+          },
+          {
+            "term": "go",
+            "description": "Ir; con «in» forma «entrar»."
+          },
+          {
+            "term": "in",
+            "description": "Adentro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The bathroom is free, you can go in.",
+        "es": "El baño está libre, puedes entrar.",
+        "context": "Le avisas a tu hermano que nadie está usando el cuarto del inodoro y la ducha; tú estás fuera."
+      },
+      {
+        "id": 2,
+        "en": "The bathroom is clean now.",
+        "es": "El baño está limpio ahora.",
+        "context": "Cuentas cómo está el baño en este momento."
+      },
+      {
+        "id": 3,
+        "en": "You can go in after me.",
+        "es": "Puedes entrar después de mí.",
+        "context": "Le dices a un amigo que va en segundo lugar."
+      },
+      {
+        "id": 4,
+        "en": "The kitchen is free.",
+        "es": "La cocina está libre.",
+        "context": "Avisas que nadie está usando ese lugar."
+      },
+      {
+        "id": 5,
+        "en": "You can use the bathroom.",
+        "es": "Puedes usar el baño.",
+        "context": "Le das permiso a un amigo de forma directa."
+      },
+      {
+        "id": 6,
+        "en": "The hall is free after seven.",
+        "es": "El salón está libre después de las siete.",
+        "context": "Dices desde qué hora se puede usar un salón."
+      },
+      {
+        "id": 7,
+        "en": "You can come in now.",
+        "es": "Puedes entrar ahora.",
+        "context": "Le das permiso a un amigo para pasar."
+      },
+      {
+        "id": 8,
+        "en": "The office is free this morning.",
+        "es": "La oficina está libre esta mañana.",
+        "context": "Dices que nadie usa una oficina hoy temprano."
+      },
+      {
+        "id": 9,
+        "en": "You can go in quietly.",
+        "es": "Puedes entrar sin hacer ruido.",
+        "context": "Le das permiso a un amigo, pero le pides silencio."
+      },
+      {
+        "id": 10,
+        "en": "The bathroom is free for ten minutes.",
+        "es": "El baño está libre por diez minutos.",
+        "context": "Avisas cuánto tiempo estará desocupado."
+      }
+    ]
+  }
+}

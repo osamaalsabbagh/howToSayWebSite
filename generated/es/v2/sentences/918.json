@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 918,
+  "sentence": {
+    "en": "I went to the supermarket, and then to the computer store.",
+    "es": "Fui al supermercado, y luego a la tienda de computadoras.",
+    "context": "Le cuentas a un amigo en qué lugares estuviste, en orden."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I went to the supermarket",
+        "es": "Fui al supermercado",
+        "context": "Aquí se dice el primer lugar que visitaste.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Went» es la forma de «go» para lo que ya pasó. «To» indica el lugar al que se va."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés el sujeto siempre se dice."
+          },
+          {
+            "term": "went",
+            "description": "Fui; el pasado de «ir»."
+          },
+          {
+            "term": "to",
+            "description": "A; indica el destino."
+          },
+          {
+            "term": "the",
+            "description": "El; señala un lugar concreto."
+          },
+          {
+            "term": "supermarket",
+            "description": "Supermercado."
+          }
+        ]
+      },
+      {
+        "sentence": "and then to the computer store",
+        "es": "y luego a la tienda de computadoras.",
+        "context": "Aquí se añade el segundo lugar, en orden.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "No hace falta repetir «I went»: basta «to» con el lugar. En «computer store», la palabra que describe va antes: tienda de computadoras."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "Y; une las dos partes."
+          },
+          {
+            "term": "then",
+            "description": "Luego, después."
+          },
+          {
+            "term": "to",
+            "description": "A; indica el destino."
+          },
+          {
+            "term": "the",
+            "description": "La; señala un lugar concreto."
+          },
+          {
+            "term": "computer",
+            "description": "Computadora; aquí dice qué vende la tienda."
+          },
+          {
+            "term": "store",
+            "description": "Tienda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I went to the supermarket, and then to the computer store.",
+        "es": "Fui al supermercado, y luego a la tienda de computadoras.",
+        "context": "Le cuentas a un amigo en qué lugares estuviste, en orden."
+      },
+      {
+        "id": 2,
+        "en": "I went to the park, and then to the library.",
+        "es": "Fui al parque, y luego a la biblioteca.",
+        "context": "Cuentas tu recorrido en orden."
+      },
+      {
+        "id": 3,
+        "en": "She went to the market, and then to the pharmacy.",
+        "es": "Ella fue al mercado, y luego a la farmacia.",
+        "context": "Cuentas el recorrido de una mujer."
+      },
+      {
+        "id": 4,
+        "en": "We went to class, and then to lunch.",
+        "es": "Fuimos a clase, y luego a almorzar.",
+        "context": "Cuentas lo que hiciste con tus compañeros."
+      },
+      {
+        "id": 5,
+        "en": "He went home, and then to work.",
+        "es": "Él fue a casa, y luego al trabajo.",
+        "context": "Cuentas el recorrido de un hombre."
+      },
+      {
+        "id": 6,
+        "en": "I went to the cafe, and then to the bookstore.",
+        "es": "Fui a la cafetería, y luego a la librería.",
+        "context": "Le cuentas a un amigo dónde estuviste."
+      },
+      {
+        "id": 7,
+        "en": "They went to the hotel, and then to the beach.",
+        "es": "Ellos fueron al hotel, y luego a la playa.",
+        "context": "Cuentas el recorrido de unas personas."
+      },
+      {
+        "id": 8,
+        "en": "I went to the doctor, and then to the office.",
+        "es": "Fui al médico, y luego a la oficina.",
+        "context": "Explicas en qué lugares estuviste."
+      },
+      {
+        "id": 9,
+        "en": "My father went to the garage, and then to the store.",
+        "es": "Mi padre fue al taller, y luego a la tienda.",
+        "context": "Cuentas el recorrido de un familiar."
+      },
+      {
+        "id": 10,
+        "en": "We went downtown, and then to the station.",
+        "es": "Fuimos al centro, y luego a la estación.",
+        "context": "Cuentas tu recorrido con otras personas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 133,
+  "sentence": {
+    "en": "This does not work.",
+    "es": "Esto no funciona.",
+    "context": "El aparato que tienes en la mano está dañado."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This does not work.",
+        "es": "Esto no funciona.",
+        "context": "Se usa cuando algo no sirve o no da el resultado esperado.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar, el inglés pone «does not» antes del verbo cuando se habla de una sola cosa. El verbo «work» queda sin la -s."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "esto; la cosa que tienes cerca."
+          },
+          {
+            "term": "does",
+            "description": "ayuda a formar la negación cuando se habla de una sola cosa; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "no; convierte la frase en negativa."
+          },
+          {
+            "term": "work",
+            "description": "funcionar; también significa «trabajar»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This does not work.",
+        "es": "Esto no funciona.",
+        "context": "El aparato que tienes en la mano está dañado."
+      },
+      {
+        "id": 2,
+        "en": "The key does not work.",
+        "es": "La llave no funciona.",
+        "context": "La puerta no se abre con ella."
+      },
+      {
+        "id": 3,
+        "en": "This plan does not work.",
+        "es": "Este plan no funciona.",
+        "context": "La estrategia que estás usando falla."
+      },
+      {
+        "id": 4,
+        "en": "The machine does not work.",
+        "es": "La máquina no funciona.",
+        "context": "Un aparato de la fábrica está descompuesto."
+      },
+      {
+        "id": 5,
+        "en": "This button does not work.",
+        "es": "Este botón no funciona.",
+        "context": "Presionas un botón y no pasa nada."
+      },
+      {
+        "id": 6,
+        "en": "My computer does not work today.",
+        "es": "Mi computadora no funciona hoy.",
+        "context": "Tienes un problema con tu equipo."
+      },
+      {
+        "id": 7,
+        "en": "That method does not work for me.",
+        "es": "Ese método no funciona para mí.",
+        "context": "Rechazas la forma que otra persona propone."
+      },
+      {
+        "id": 8,
+        "en": "The light does not work.",
+        "es": "La luz no funciona.",
+        "context": "La lámpara no se enciende."
+      },
+      {
+        "id": 9,
+        "en": "This card does not work here.",
+        "es": "Esta tarjeta no funciona aquí.",
+        "context": "El lector de la tienda rechaza la tarjeta."
+      },
+      {
+        "id": 10,
+        "en": "The old charger does not work.",
+        "es": "El cargador viejo no funciona.",
+        "context": "Intentas cargar el teléfono sin resultado."
+      }
+    ]
+  }
+}

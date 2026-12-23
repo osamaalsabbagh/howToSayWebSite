@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Sure. Can you give me your full address and age?",
+    "es": "Claro. ¿Puede darme su dirección completa y edad?",
+    "context": "Eres la empleada y le pides sus datos a un cliente, de forma directa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sure.",
+        "es": "Claro.",
+        "context": "La empleada acepta anotarlo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sure» sola dice que sí con gusto, como «Claro»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sure",
+            "description": "Claro; con gusto."
+          }
+        ]
+      },
+      {
+        "sentence": "Can you give me your full address and age?",
+        "es": "¿Puede darme su dirección completa y edad?",
+        "context": "Le pide al cliente los datos para la inscripción.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para pedir algo, el inglés empieza con «Can you» + verbo. «give me» lleva primero a la persona («me») y luego la cosa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Puede; para pedir algo."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés es la misma palabra para tú y usted."
+          },
+          {
+            "term": "give",
+            "description": "Dar."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          },
+          {
+            "term": "your",
+            "description": "Su; de usted."
+          },
+          {
+            "term": "full",
+            "description": "Completa."
+          },
+          {
+            "term": "address",
+            "description": "Dirección."
+          },
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "age",
+            "description": "Edad."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sure. Can you give me your full address and age?",
+        "es": "Claro. ¿Puede darme su dirección completa y edad?",
+        "context": "Eres la empleada y le pides sus datos a un cliente, de forma directa."
+      },
+      {
+        "id": 2,
+        "en": "Can you give me your email address?",
+        "es": "¿Puede darme su dirección de correo electrónico?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "Sure. Can you write your full name here?",
+        "es": "Claro. ¿Puede escribir su nombre completo aquí?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "Can you give me your address, please?",
+        "es": "¿Puede darme su dirección, por favor?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Can you give me your age for the form?",
+        "es": "¿Puede darme su edad para el formulario?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "Sure. Can you confirm your address?",
+        "es": "Claro. ¿Puede confirmar su dirección?",
+        "context": "Le pides a un cliente que revise un dato."
+      },
+      {
+        "id": 7,
+        "en": "Can you give me the class name?",
+        "es": "¿Puede darme el nombre de la clase?",
+        "context": "Le pides un dato a una empleada."
+      },
+      {
+        "id": 8,
+        "en": "Can you give me your full address before we continue?",
+        "es": "¿Puede darme su dirección completa antes de que continuemos?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "Can you tell me your age?",
+        "es": "¿Puede decirme su edad?",
+        "context": "Le pides un dato a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "Sure. Can you give me one more detail?",
+        "es": "Claro. ¿Puede darme un dato más?",
+        "context": "Le pides algo más a un cliente."
+      }
+    ]
+  }
+}

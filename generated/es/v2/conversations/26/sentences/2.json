@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Really? Is it big or small?",
+    "es": "¿De verdad? ¿Es grande o pequeña?",
+    "context": "Te sorprende la bicicleta nueva de tu amigo y le preguntas por su tamaño."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Really?",
+        "es": "¿De verdad?",
+        "context": "Se usa para mostrar sorpresa o interés por lo que te acaban de decir.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta corta de una sola palabra, sin verbo. La entonación de pregunta muestra la sorpresa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Really",
+            "description": "¿De verdad?, ¿en serio?"
+          }
+        ]
+      },
+      {
+        "sentence": "Is it big or small?",
+        "es": "¿Es grande o pequeña?",
+        "context": "Se usa para preguntar por el tamaño eligiendo entre dos opciones.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la pregunta, «is» va antes de «it». En inglés «it» no se puede omitir, aunque en español no se diga."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Es; al principio de la pregunta, pregunta cómo es algo."
+          },
+          {
+            "term": "it",
+            "description": "Ella o eso; aquí señala la bicicleta. En español no se dice."
+          },
+          {
+            "term": "big",
+            "description": "Grande."
+          },
+          {
+            "term": "or",
+            "description": "O; presenta otra opción."
+          },
+          {
+            "term": "small",
+            "description": "Pequeña."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Really? Is it big or small?",
+        "es": "¿De verdad? ¿Es grande o pequeña?",
+        "context": "Te sorprende la bicicleta nueva de tu amigo y le preguntas por su tamaño."
+      },
+      {
+        "id": 2,
+        "en": "Is the bicycle big or small?",
+        "es": "¿La bicicleta es grande o pequeña?",
+        "context": "Quieres saber el tamaño de la bicicleta de un amigo."
+      },
+      {
+        "id": 3,
+        "en": "Really? Is it fast?",
+        "es": "¿De verdad? ¿Es rápida?",
+        "context": "Te sorprende la moto nueva de un amigo y preguntas por su velocidad."
+      },
+      {
+        "id": 4,
+        "en": "Is your room big or small?",
+        "es": "¿Tu cuarto es grande o pequeño?",
+        "context": "Preguntas a un amigo cómo es su habitación."
+      },
+      {
+        "id": 5,
+        "en": "Really? Is it comfortable?",
+        "es": "¿De verdad? ¿Es cómoda?",
+        "context": "Te sorprende lo que dice tu amigo de su silla nueva."
+      },
+      {
+        "id": 6,
+        "en": "Is the bag heavy or light?",
+        "es": "¿El bolso es pesado o ligero?",
+        "context": "Antes de cargar un bolso, preguntas por su peso."
+      },
+      {
+        "id": 7,
+        "en": "Really? Is it for you?",
+        "es": "¿De verdad? ¿Es para ti?",
+        "context": "Te sorprende que un regalo sea para tu amigo."
+      },
+      {
+        "id": 8,
+        "en": "Is the car big or small?",
+        "es": "¿El auto es grande o pequeño?",
+        "context": "Preguntas por el tamaño de un vehículo."
+      },
+      {
+        "id": 9,
+        "en": "Really? Is it expensive?",
+        "es": "¿De verdad? ¿Es caro?",
+        "context": "Te sorprende un aparato nuevo y preguntas por el precio."
+      },
+      {
+        "id": 10,
+        "en": "Is it safe or dangerous?",
+        "es": "¿Es seguro o peligroso?",
+        "context": "Quieres saber si algo puede hacerte daño."
+      }
+    ]
+  }
+}

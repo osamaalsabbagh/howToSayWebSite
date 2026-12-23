@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "That is impressive. We will contact you soon.",
+    "es": "Eso es impresionante. Lo contactaremos pronto.",
+    "context": "Eres la entrevistadora y terminas la entrevista con el candidato en nombre de la empresa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is impressive.",
+        "es": "Eso es impresionante.",
+        "context": "La entrevistadora valora lo que contó el candidato.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«That is» + adjetivo da una opinión sobre lo que se acaba de oír."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Eso; lo que se acaba de decir."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "impressive",
+            "description": "Impresionante."
+          }
+        ]
+      },
+      {
+        "sentence": "We will contact you soon.",
+        "es": "Lo contactaremos pronto.",
+        "context": "Termina la entrevista y promete llamar en nombre de la empresa.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«will» + verbo dice lo que harán en el futuro. «We» habla por la empresa, y «you» va después del verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "Nosotros; aquí, la empresa. En inglés hay que decirlo."
+          },
+          {
+            "term": "will",
+            "description": "Indica el futuro."
+          },
+          {
+            "term": "contact",
+            "description": "Contactar."
+          },
+          {
+            "term": "you",
+            "description": "Lo; a usted."
+          },
+          {
+            "term": "soon",
+            "description": "Pronto."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is impressive. We will contact you soon.",
+        "es": "Eso es impresionante. Lo contactaremos pronto.",
+        "context": "Eres la entrevistadora y terminas la entrevista con el candidato en nombre de la empresa."
+      },
+      {
+        "id": 2,
+        "en": "That is very impressive. We will contact you soon.",
+        "es": "Eso es muy impresionante. Lo contactaremos pronto.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 3,
+        "en": "Your experience is impressive. We will contact you soon.",
+        "es": "Su experiencia es impresionante. Lo contactaremos pronto.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 4,
+        "en": "That is impressive. We will contact you after the interview process.",
+        "es": "Eso es impresionante. Lo contactaremos después del proceso de entrevistas.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 5,
+        "en": "That is impressive, and we will contact you soon.",
+        "es": "Eso es impresionante, y lo contactaremos pronto.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 6,
+        "en": "That is impressive. Our team will contact you soon.",
+        "es": "Eso es impresionante. Nuestro equipo lo contactará pronto.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 7,
+        "en": "That is impressive. We will contact you within a few days.",
+        "es": "Eso es impresionante. Lo contactaremos en unos días.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 8,
+        "en": "That sounds impressive. We will contact you soon.",
+        "es": "Eso suena impresionante. Lo contactaremos pronto.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 9,
+        "en": "That is impressive. We will contact you if we need more information.",
+        "es": "Eso es impresionante. Lo contactaremos si necesitamos más información.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      },
+      {
+        "id": 10,
+        "en": "That is impressive. We will contact you soon with the next steps.",
+        "es": "Eso es impresionante. Lo contactaremos pronto con los próximos pasos.",
+        "context": "Eres entrevistadora y terminas con un candidato."
+      }
+    ]
+  }
+}

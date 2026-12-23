@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 935,
+  "sentence": {
+    "en": "Sorry, I do not have a pencil.",
+    "es": "Perdón, no tengo un lápiz.",
+    "context": "Un amigo te pide uno prestado."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "es": "Perdón",
+        "context": "Es una disculpa corta antes de explicar algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sorry» va solo al principio para disculparse antes de dar la mala noticia."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "Perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "I do not have a pencil",
+        "es": "no tengo un lápiz.",
+        "context": "Esta parte explica por qué te disculpas.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar con «have» se pone «do not» antes. «I» se dice siempre, aunque en español se omita «yo»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "do",
+            "description": "Ayuda a negar la frase; no se traduce."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "have",
+            "description": "Tener."
+          },
+          {
+            "term": "a",
+            "description": "Un; se usa con una sola cosa."
+          },
+          {
+            "term": "pencil",
+            "description": "Lápiz."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I do not have a pencil.",
+        "es": "Perdón, no tengo un lápiz.",
+        "context": "Un amigo te pide uno prestado."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, I do not have my phone.",
+        "es": "Perdón, no tengo mi teléfono.",
+        "context": "Un amigo te pide hacer una llamada."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, I do not have enough money.",
+        "es": "Perdón, no tengo suficiente dinero.",
+        "context": "Un amigo te pide pagar algo caro."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, I do not have the key.",
+        "es": "Perdón, no tengo la llave.",
+        "context": "Un amigo quiere que abras una puerta."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, I do not have time.",
+        "es": "Perdón, no tengo tiempo.",
+        "context": "Un amigo te pide ayuda y estás muy ocupado."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, I do not have your book.",
+        "es": "Perdón, no tengo tu libro.",
+        "context": "Un amigo te reclama algo que le pertenece."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, I do not have a ticket.",
+        "es": "Perdón, no tengo un boleto.",
+        "context": "Te piden la entrada en una puerta."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, I do not have change.",
+        "es": "Perdón, no tengo cambio.",
+        "context": "Alguien te pide monedas o billetes pequeños."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, I do not have the address.",
+        "es": "Perdón, no tengo la dirección.",
+        "context": "Un amigo te pregunta dónde queda un lugar."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, I do not have an answer.",
+        "es": "Perdón, no tengo una respuesta.",
+        "context": "Te hacen una pregunta que no sabes resolver."
+      }
+    ]
+  }
+}

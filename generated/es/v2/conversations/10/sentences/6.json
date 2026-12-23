@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "We can see it after two hours. Is that okay for you?",
+    "es": "Podemos verlo después de dos horas. ¿Está bien para usted?",
+    "context": "Eres agente: le propones a un cliente cuándo ir juntos al apartamento y le pides su opinión. En inglés, «ver» es el verbo más común, el de «ver a un amigo», y antes de «dos horas» va la palabra que significa «después de», no la de «dentro de»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We can see it after two hours.",
+        "es": "Podemos verlo después de dos horas.",
+        "context": "El agente propone un momento para ir al apartamento.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«can» + verbo dice lo que es posible. «after two hours» es «después de dos horas»."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "Nosotros; en inglés hay que decirlo."
+          },
+          {
+            "term": "can",
+            "description": "Podemos."
+          },
+          {
+            "term": "see",
+            "description": "Ver."
+          },
+          {
+            "term": "it",
+            "description": "Lo; aquí, el apartamento."
+          },
+          {
+            "term": "after",
+            "description": "Después de."
+          },
+          {
+            "term": "two",
+            "description": "Dos."
+          },
+          {
+            "term": "hours",
+            "description": "Horas."
+          }
+        ]
+      },
+      {
+        "sentence": "Is that okay for you?",
+        "es": "¿Está bien para usted?",
+        "context": "Pregunta si al cliente le parece bien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar con «is», el inglés lo pone delante. «that» se refiere al plan que se acaba de decir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Está."
+          },
+          {
+            "term": "that",
+            "description": "Eso; el plan dicho."
+          },
+          {
+            "term": "okay",
+            "description": "Bien; de acuerdo."
+          },
+          {
+            "term": "for",
+            "description": "Para."
+          },
+          {
+            "term": "you",
+            "description": "Usted."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "We can see it after two hours. Is that okay for you?",
+        "es": "Podemos verlo después de dos horas. ¿Está bien para usted?",
+        "context": "Eres agente: le propones a un cliente cuándo ir juntos al apartamento y le pides su opinión. En inglés, «ver» es el verbo más común, el de «ver a un amigo», y antes de «dos horas» va la palabra que significa «después de», no la de «dentro de»."
+      },
+      {
+        "id": 2,
+        "en": "Is that okay for you?",
+        "es": "¿Eso está bien para usted?",
+        "context": "Eres agente y le preguntas a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "We can visit the apartment after lunch.",
+        "es": "Podemos visitar el apartamento después del almuerzo.",
+        "context": "Eres agente y le propones algo a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "We can see it tomorrow morning.",
+        "es": "Podemos verlo mañana en la mañana.",
+        "context": "Eres agente y le propones algo a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Is two hours okay for you?",
+        "es": "¿Dos horas está bien para usted?",
+        "context": "Eres agente y le preguntas a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "We can meet after two hours.",
+        "es": "Podemos reunirnos después de dos horas.",
+        "context": "Le propones algo a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Is that time okay for you?",
+        "es": "¿Esa hora está bien para usted?",
+        "context": "Eres agente y le preguntas a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "We can check the key after two hours.",
+        "es": "Podemos revisar la llave después de dos horas.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "We can see it when the owner arrives.",
+        "es": "Podemos verlo cuando llegue el dueño.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "Is this plan okay for you?",
+        "es": "¿Este plan está bien para usted?",
+        "context": "Eres agente y le preguntas a un cliente."
+      }
+    ]
+  }
+}

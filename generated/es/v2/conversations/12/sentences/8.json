@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "That is good news. Can I change the delivery address?",
+    "es": "Esa es una buena noticia. ¿Puedo cambiar la dirección de entrega?",
+    "context": "Eres cliente; te alegra lo que te dijeron y preguntas algo más."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is good news.",
+        "es": "Esa es una buena noticia.",
+        "context": "Muestra alegría por lo que acaban de decirte.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«News» termina en s, pero se usa como una sola cosa: «news is», y no se dice «a news»."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Esa; señala la noticia que se acaba de escuchar."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "good",
+            "description": "Buena."
+          },
+          {
+            "term": "news",
+            "description": "Noticia."
+          }
+        ]
+      },
+      {
+        "sentence": "Can I change the delivery address?",
+        "es": "¿Puedo cambiar la dirección de entrega?",
+        "context": "Se usa para preguntar si un cambio es posible.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para pedir permiso, «can» va delante de «I». «Delivery» va antes de «address» y la describe."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Puedo; pregunta si es posible."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "change",
+            "description": "Cambiar."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto: la dirección de tu pedido."
+          },
+          {
+            "term": "delivery",
+            "description": "Entrega."
+          },
+          {
+            "term": "address",
+            "description": "Dirección; el lugar donde se entrega el pedido."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is good news. Can I change the delivery address?",
+        "es": "Esa es una buena noticia. ¿Puedo cambiar la dirección de entrega?",
+        "context": "Eres cliente; te alegra lo que te dijeron y preguntas algo más."
+      },
+      {
+        "id": 2,
+        "en": "That is good news. Can I update my address?",
+        "es": "Esa es una buena noticia. ¿Puedo actualizar mi dirección?",
+        "context": "Te alegras y quieres corregir en tus datos el lugar donde vives."
+      },
+      {
+        "id": 3,
+        "en": "Can I change the delivery date?",
+        "es": "¿Puedo cambiar la fecha de entrega?",
+        "context": "Quieres recibir tu pedido otro día."
+      },
+      {
+        "id": 4,
+        "en": "Can I change the phone number?",
+        "es": "¿Puedo cambiar el número de teléfono?",
+        "context": "Quieres modificar tus datos de contacto."
+      },
+      {
+        "id": 5,
+        "en": "That is good news. Can I tell my family?",
+        "es": "Esa es una buena noticia. ¿Puedo contárselo a mi familia?",
+        "context": "Recibiste algo que te alegra y quieres compartirlo."
+      },
+      {
+        "id": 6,
+        "en": "Can I change the order now?",
+        "es": "¿Puedo cambiar el pedido ahora?",
+        "context": "Quieres modificar tu compra antes de que salga."
+      },
+      {
+        "id": 7,
+        "en": "That is good news. Can I pay today?",
+        "es": "Esa es una buena noticia. ¿Puedo pagar hoy?",
+        "context": "Te alegras y quieres seguir con el pago."
+      },
+      {
+        "id": 8,
+        "en": "Can I change the address before Monday?",
+        "es": "¿Puedo cambiar la dirección antes del lunes?",
+        "context": "Hay un día límite para hacer la modificación."
+      },
+      {
+        "id": 9,
+        "en": "That is good news. Can I receive it at work?",
+        "es": "Esa es una buena noticia. ¿Puedo recibirlo en el trabajo?",
+        "context": "Quieres que te entreguen tu paquete en otro lugar."
+      },
+      {
+        "id": 10,
+        "en": "Can I change the delivery address today?",
+        "es": "¿Puedo cambiar la dirección de entrega hoy?",
+        "context": "Necesitas hacer el cambio con urgencia."
+      }
+    ]
+  }
+}

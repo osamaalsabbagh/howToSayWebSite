@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "We need to discuss what we are going to do about the dog.",
+    "es": "Necesitamos discutir lo que vamos a hacer respecto al perro.",
+    "context": "Le dices a tu esposa que hay que decidir algo entre los dos."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "We need to discuss",
+        "es": "Necesitamos discutir",
+        "context": "Se usa para anunciar que hay que hablar de algo serio.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «need» va «to» y el verbo. «discuss» no lleva «about» detrás."
+        },
+        "wordMeanings": [
+          {
+            "term": "We",
+            "description": "nosotros; no se puede omitir."
+          },
+          {
+            "term": "need",
+            "description": "necesitar."
+          },
+          {
+            "term": "to",
+            "description": "une «need» con el verbo."
+          },
+          {
+            "term": "discuss",
+            "description": "discutir, hablar para decidir algo."
+          }
+        ]
+      },
+      {
+        "sentence": "what we are going to do about the dog.",
+        "es": "lo que vamos a hacer respecto al perro.",
+        "context": "Se usa para decir qué asunto hay que decidir.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Going to Future",
+          "reason": "Aunque lleva «what», no es una pregunta, así que el orden es «we are going», no «are we going»."
+        },
+        "wordMeanings": [
+          {
+            "term": "what",
+            "description": "lo que; aquí no pregunta."
+          },
+          {
+            "term": "we",
+            "description": "nosotros."
+          },
+          {
+            "term": "are",
+            "description": "va con «going to»; aquí, «vamos»."
+          },
+          {
+            "term": "going",
+            "description": "con «are» y «to», «vamos a»."
+          },
+          {
+            "term": "to",
+            "description": "une «going» con el verbo."
+          },
+          {
+            "term": "do",
+            "description": "hacer."
+          },
+          {
+            "term": "about",
+            "description": "respecto a, sobre."
+          },
+          {
+            "term": "the",
+            "description": "señala algo conocido; aquí «el»."
+          },
+          {
+            "term": "dog",
+            "description": "perro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "We need to discuss what we are going to do about the dog.",
+        "es": "Necesitamos discutir lo que vamos a hacer respecto al perro.",
+        "context": "Le dices a tu esposa que hay que decidir algo entre los dos."
+      },
+      {
+        "id": 2,
+        "en": "We need to discuss the plan for the weekend.",
+        "es": "Necesitamos discutir el plan para el fin de semana.",
+        "context": "Le dices a tu pareja que deben decidir juntos."
+      },
+      {
+        "id": 3,
+        "en": "What are we going to do about the noise?",
+        "es": "¿Qué vamos a hacer respecto al ruido?",
+        "context": "Los vecinos los molestan cada noche."
+      },
+      {
+        "id": 4,
+        "en": "I need to discuss my salary with you.",
+        "es": "Necesito discutir mi salario con usted.",
+        "context": "Hablas con tu jefe con respeto."
+      },
+      {
+        "id": 5,
+        "en": "Let us discuss this after dinner.",
+        "es": "Discutamos esto después de la cena.",
+        "context": "Propones dejar un tema a tu pareja."
+      },
+      {
+        "id": 6,
+        "en": "We need to decide what to do about the broken window.",
+        "es": "Necesitamos decidir qué hacer respecto a la ventana rota.",
+        "context": "Se rompió un vidrio y hablas con tu hermano."
+      },
+      {
+        "id": 7,
+        "en": "What is your brother going to do about his job?",
+        "es": "¿Qué va a hacer tu hermano respecto a su trabajo?",
+        "context": "Supiste que el hermano de tu amigo tiene problemas."
+      },
+      {
+        "id": 8,
+        "en": "We discussed the problem with our neighbors.",
+        "es": "Discutimos el problema con nuestros vecinos.",
+        "context": "Cuentas lo que hicieron ayer tú y tu pareja."
+      },
+      {
+        "id": 9,
+        "en": "Do we need to discuss this now?",
+        "es": "¿Necesitamos discutir esto ahora?",
+        "context": "Estás agotado y tu amigo quiere hablar."
+      },
+      {
+        "id": 10,
+        "en": "They need to discuss what they are going to do about the leak.",
+        "es": "Ellos necesitan discutir lo que van a hacer respecto a la fuga.",
+        "context": "El techo de tus vecinos tiene goteras."
+      }
+    ]
+  }
+}

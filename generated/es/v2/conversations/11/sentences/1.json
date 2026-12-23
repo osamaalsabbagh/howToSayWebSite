@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Does anyone know the answer to question three?",
+    "es": "¿Alguien sabe la respuesta a la pregunta tres?",
+    "context": "Eres maestro y le preguntas a tu clase por un ejercicio."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Does anyone know the answer to question three?",
+        "es": "¿Alguien sabe la respuesta a la pregunta tres?",
+        "context": "Se usa para pedir un dato a un grupo, por ejemplo en clase.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar en inglés con un verbo como «saber», se pone «does» delante. Después, el verbo va sin la s final: «know»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Does",
+            "description": "Ayuda a hacer la pregunta con «anyone»; no se traduce."
+          },
+          {
+            "term": "anyone",
+            "description": "Alguien, cualquier persona, sin decir quién."
+          },
+          {
+            "term": "know",
+            "description": "Saber; tener un dato."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto; aquí, la respuesta a esa pregunta."
+          },
+          {
+            "term": "answer",
+            "description": "La respuesta o solución que se busca."
+          },
+          {
+            "term": "to",
+            "description": "Une la respuesta con la pregunta a la que responde; aquí es como «a»."
+          },
+          {
+            "term": "question",
+            "description": "Pregunta, por ejemplo la de un ejercicio."
+          },
+          {
+            "term": "three",
+            "description": "Tres."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Does anyone know the answer to question three?",
+        "es": "¿Alguien sabe la respuesta a la pregunta tres?",
+        "context": "Eres maestro y le preguntas a tu clase por un ejercicio."
+      },
+      {
+        "id": 2,
+        "en": "Does anyone know the way to the station?",
+        "es": "¿Alguien sabe el camino a la estación?",
+        "context": "Estás perdido y preguntas a un grupo cómo llegar."
+      },
+      {
+        "id": 3,
+        "en": "Does anyone know her phone number?",
+        "es": "¿Alguien sabe el número de teléfono de ella?",
+        "context": "Buscas el número de una mujer y preguntas a varias personas."
+      },
+      {
+        "id": 4,
+        "en": "Does anyone know the time?",
+        "es": "¿Alguien sabe qué hora es?",
+        "context": "No tienes reloj y preguntas a los presentes."
+      },
+      {
+        "id": 5,
+        "en": "Does anyone know the answer to question five?",
+        "es": "¿Alguien sabe la respuesta a la pregunta cinco?",
+        "context": "Eres maestro y preguntas a tu clase por un ejercicio."
+      },
+      {
+        "id": 6,
+        "en": "Does anyone know where the book is?",
+        "es": "¿Alguien sabe dónde está el libro?",
+        "context": "Buscas un libro concreto que se perdió."
+      },
+      {
+        "id": 7,
+        "en": "Does anyone know why the door is closed?",
+        "es": "¿Alguien sabe por qué está cerrada la puerta?",
+        "context": "Ves la puerta cerrada y no entiendes el motivo."
+      },
+      {
+        "id": 8,
+        "en": "Does anyone know the name of this street?",
+        "es": "¿Alguien sabe el nombre de esta calle?",
+        "context": "Quieres saber dónde estás y preguntas a tu grupo."
+      },
+      {
+        "id": 9,
+        "en": "Does anyone know how to fix this?",
+        "es": "¿Alguien sabe cómo arreglar esto?",
+        "context": "Algo cerca de ti no funciona y pides ayuda a un grupo."
+      },
+      {
+        "id": 10,
+        "en": "Does anyone know the correct answer?",
+        "es": "¿Alguien sabe la respuesta correcta?",
+        "context": "Animas a los participantes a dar la solución."
+      }
+    ]
+  }
+}

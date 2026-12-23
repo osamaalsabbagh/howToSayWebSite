@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Please give me two kilos of the red apples.",
+    "es": "Por favor, deme dos kilos de las manzanas rojas.",
+    "context": "Eres cliente y le pides a un vendedor, de usted, unas frutas que ves en su puesto."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please give me two kilos of the red apples.",
+        "es": "Por favor, deme dos kilos de las manzanas rojas.",
+        "context": "El cliente pide la cantidad exacta de las manzanas que eligió.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para pedir algo, el inglés empieza con el verbo, sin «you». «give me» pone primero a la persona. «the red apples» lleva «the» porque son unas manzanas concretas del puesto."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "Por favor."
+          },
+          {
+            "term": "give",
+            "description": "Dé."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          },
+          {
+            "term": "two",
+            "description": "Dos."
+          },
+          {
+            "term": "kilos",
+            "description": "Kilos."
+          },
+          {
+            "term": "of",
+            "description": "De."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "red",
+            "description": "Rojas."
+          },
+          {
+            "term": "apples",
+            "description": "Manzanas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please give me two kilos of the red apples.",
+        "es": "Por favor, deme dos kilos de las manzanas rojas.",
+        "context": "Eres cliente y le pides a un vendedor, de usted, unas frutas que ves en su puesto."
+      },
+      {
+        "id": 2,
+        "en": "Please give me two kilos of oranges.",
+        "es": "Por favor, deme dos kilos de naranjas.",
+        "context": "Le pides fruta a un vendedor en general, sin señalar ninguna."
+      },
+      {
+        "id": 3,
+        "en": "Give me three kilos of apples, please.",
+        "es": "Deme tres kilos de manzanas, por favor.",
+        "context": "Le pides fruta a un vendedor en general."
+      },
+      {
+        "id": 4,
+        "en": "Please give me the fresh apples.",
+        "es": "Por favor, deme las manzanas frescas.",
+        "context": "Señalas unas frutas en un puesto."
+      },
+      {
+        "id": 5,
+        "en": "Please give me half a kilo of grapes.",
+        "es": "Por favor, deme medio kilo de uvas.",
+        "context": "Le pides fruta a un vendedor en general."
+      },
+      {
+        "id": 6,
+        "en": "Please give me two bags of apples.",
+        "es": "Por favor, deme dos bolsas de manzanas.",
+        "context": "Le pides fruta a un vendedor."
+      },
+      {
+        "id": 7,
+        "en": "Please give me some red apples.",
+        "es": "Por favor, deme algunas manzanas rojas.",
+        "context": "Le pides fruta a un vendedor, sin decir cuántas."
+      },
+      {
+        "id": 8,
+        "en": "Please give me two kilos for my family.",
+        "es": "Por favor, deme dos kilos para mi familia.",
+        "context": "Le pides fruta a un vendedor."
+      },
+      {
+        "id": 9,
+        "en": "Please give me the apples from that farm.",
+        "es": "Por favor, deme las manzanas de esa granja.",
+        "context": "Le pides fruta a un vendedor."
+      },
+      {
+        "id": 10,
+        "en": "Please give me two kilos today.",
+        "es": "Por favor, deme dos kilos hoy.",
+        "context": "Le pides fruta a un vendedor."
+      }
+    ]
+  }
+}

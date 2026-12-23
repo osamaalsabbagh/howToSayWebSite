@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Yes, we do. I cannot find the tents.",
+    "es": "Sí, tenemos. No puedo encontrar las carpas.",
+    "context": "Tu amigo te preguntó si hay otro problema. En inglés, después de «sí» se dice «nosotros» y la palabra que ayuda a preguntar, sin repetir «tener»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, we do.",
+        "es": "Sí, tenemos.",
+        "context": "Confirma que hay otro problema.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la respuesta corta, «do» reemplaza a «have» para no repetirlo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "Sí."
+          },
+          {
+            "term": "we",
+            "description": "Nosotros."
+          },
+          {
+            "term": "do",
+            "description": "Sustituye al verbo de la pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "I cannot find the tents.",
+        "es": "No puedo encontrar las carpas.",
+        "context": "Explica cuál es el nuevo problema.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Cannot» va seguido del verbo sin «to». El sujeto «I» no se omite."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "cannot",
+            "description": "No puedo."
+          },
+          {
+            "term": "find",
+            "description": "Encontrar."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto: las carpas del campamento."
+          },
+          {
+            "term": "tents",
+            "description": "Carpas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, we do. I cannot find the tents.",
+        "es": "Sí, tenemos. No puedo encontrar las carpas.",
+        "context": "Tu amigo te preguntó si hay otro problema. En inglés, después de «sí» se dice «nosotros» y la palabra que ayuda a preguntar, sin repetir «tener»."
+      },
+      {
+        "id": 2,
+        "en": "Do you think they are in the car?",
+        "es": "¿Crees que están en el auto?",
+        "context": "Preguntas a un amigo dónde pueden estar unas cosas."
+      },
+      {
+        "id": 3,
+        "en": "The answer will come from Sarah.",
+        "es": "La respuesta vendrá de Sarah.",
+        "context": "Hablas de una persona que sabe lo que se pregunta."
+      },
+      {
+        "id": 4,
+        "en": "I tried to call him, but he did not answer.",
+        "es": "Intenté llamarlo, pero él no contestó.",
+        "context": "Cuentas que buscaste a un hombre por teléfono."
+      },
+      {
+        "id": 5,
+        "en": "He never answers during work.",
+        "es": "Él nunca contesta durante el trabajo.",
+        "context": "Hablas de la costumbre de un hombre."
+      },
+      {
+        "id": 6,
+        "en": "Call her after six o’clock.",
+        "es": "Llámala después de las seis.",
+        "context": "Aconsejas a un amigo cuándo buscar a una mujer."
+      },
+      {
+        "id": 7,
+        "en": "We have another problem.",
+        "es": "Tenemos otro problema.",
+        "context": "Vas a contar una nueva dificultad."
+      },
+      {
+        "id": 8,
+        "en": "I cannot find the map.",
+        "es": "No puedo encontrar el mapa.",
+        "context": "En un viaje, falta algo importante."
+      },
+      {
+        "id": 9,
+        "en": "The best help will come from the guide.",
+        "es": "La mejor ayuda vendrá del guía.",
+        "context": "Dices quién puede apoyar más."
+      },
+      {
+        "id": 10,
+        "en": "Try again after the meeting.",
+        "es": "Inténtalo de nuevo después de la reunión.",
+        "context": "Aconsejas a un amigo esperar para probar otra vez."
+      }
+    ]
+  }
+}

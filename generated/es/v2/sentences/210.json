@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 210,
+  "sentence": {
+    "en": "When does the bus leave?",
+    "es": "¿Cuándo sale el autobús?",
+    "context": "Consultas el horario en la terminal."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "When does the bus leave?",
+        "es": "¿Cuándo sale el autobús?",
+        "context": "Se usa para saber a qué hora parte un autobús.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para horarios fijos se usa does con un solo autobús, y el verbo queda sin -s: leave."
+        },
+        "wordMeanings": [
+          {
+            "term": "When",
+            "description": "cuándo."
+          },
+          {
+            "term": "does",
+            "description": "Forma la pregunta con he, she o it; no se traduce."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "bus",
+            "description": "autobús."
+          },
+          {
+            "term": "leave",
+            "description": "salir, irse."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "When does the bus leave?",
+        "es": "¿Cuándo sale el autobús?",
+        "context": "Consultas el horario en la terminal."
+      },
+      {
+        "id": 2,
+        "en": "When does the train leave?",
+        "es": "¿Cuándo sale el tren?",
+        "context": "Consultas el horario en una estación."
+      },
+      {
+        "id": 3,
+        "en": "When does the plane leave?",
+        "es": "¿Cuándo sale el avión?",
+        "context": "Consultas el horario en el aeropuerto."
+      },
+      {
+        "id": 4,
+        "en": "When does the next bus leave?",
+        "es": "¿Cuándo sale el siguiente autobús?",
+        "context": "Perdiste uno y preguntas por el que viene."
+      },
+      {
+        "id": 5,
+        "en": "When does the bus leave for Boston?",
+        "es": "¿Cuándo sale el autobús para Boston?",
+        "context": "Quieres viajar a esa ciudad."
+      },
+      {
+        "id": 6,
+        "en": "When does the bus leave from here?",
+        "es": "¿Cuándo sale el autobús desde aquí?",
+        "context": "Preguntas en la parada donde estás."
+      },
+      {
+        "id": 7,
+        "en": "When does the last bus leave?",
+        "es": "¿Cuándo sale el último autobús?",
+        "context": "No quieres quedarte sin transporte por la noche."
+      },
+      {
+        "id": 8,
+        "en": "When does the morning bus leave?",
+        "es": "¿Cuándo sale el autobús de la mañana?",
+        "context": "Quieres viajar temprano."
+      },
+      {
+        "id": 9,
+        "en": "When does the bus leave today?",
+        "es": "¿Cuándo sale el autobús hoy?",
+        "context": "Vas a viajar el mismo día."
+      },
+      {
+        "id": 10,
+        "en": "When does the bus leave tomorrow?",
+        "es": "¿Cuándo sale el autobús mañana?",
+        "context": "Vas a viajar al día siguiente."
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 256,
+  "sentence": {
+    "en": "What is the exchange rate for dollars?",
+    "es": "¿Cuál es el tipo de cambio para dólares?",
+    "context": "En una casa de cambio, quieres cambiar tu dinero."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the exchange rate for dollars?",
+        "es": "¿Cuál es el tipo de cambio para dólares?",
+        "context": "Se usa en una casa de cambio antes de cambiar dinero.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "La pregunta usa «what is» para pedir un dato. «Exchange» va antes de «rate» y lo describe."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "Cuál; pide un dato."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "the",
+            "description": "El; señala un dato concreto."
+          },
+          {
+            "term": "exchange",
+            "description": "Cambio de una moneda por otra."
+          },
+          {
+            "term": "rate",
+            "description": "Tasa, tipo."
+          },
+          {
+            "term": "for",
+            "description": "Para."
+          },
+          {
+            "term": "dollars",
+            "description": "Dólares."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the exchange rate for dollars?",
+        "es": "¿Cuál es el tipo de cambio para dólares?",
+        "context": "En una casa de cambio, quieres cambiar tu dinero."
+      },
+      {
+        "id": 2,
+        "en": "What is the exchange rate for euros?",
+        "es": "¿Cuál es el tipo de cambio para euros?",
+        "context": "Quieres cambiar la moneda europea."
+      },
+      {
+        "id": 3,
+        "en": "What is the exchange rate today?",
+        "es": "¿Cuál es el tipo de cambio hoy?",
+        "context": "Preguntas por el valor del día."
+      },
+      {
+        "id": 4,
+        "en": "What is the rate for dollars?",
+        "es": "¿Cuál es la tasa para dólares?",
+        "context": "Preguntas en ventanilla con menos palabras."
+      },
+      {
+        "id": 5,
+        "en": "Do you exchange dollars?",
+        "es": "¿Cambian dólares?",
+        "context": "En un banco, preguntas si ofrecen ese servicio."
+      },
+      {
+        "id": 6,
+        "en": "I need to exchange dollars.",
+        "es": "Necesito cambiar dólares.",
+        "context": "Le pides ese servicio al empleado."
+      },
+      {
+        "id": 7,
+        "en": "The exchange rate is high today.",
+        "es": "El tipo de cambio está alto hoy.",
+        "context": "Comentas que el valor del día es mayor de lo normal."
+      },
+      {
+        "id": 8,
+        "en": "The exchange rate is low today.",
+        "es": "El tipo de cambio está bajo hoy.",
+        "context": "Comentas que el valor del día es menor de lo normal."
+      },
+      {
+        "id": 9,
+        "en": "Where can I check the exchange rate?",
+        "es": "¿Dónde puedo consultar el tipo de cambio?",
+        "context": "Buscas dónde ver ese dato."
+      },
+      {
+        "id": 10,
+        "en": "Can you tell me the exchange rate?",
+        "es": "¿Puede decirme el tipo de cambio?",
+        "context": "Le pides el dato a un empleado, de usted."
+      }
+    ]
+  }
+}

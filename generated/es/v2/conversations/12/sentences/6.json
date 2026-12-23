@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "Alright, I will start tracking it now.",
+    "es": "Está bien, empezaré a rastrearlo ahora.",
+    "context": "Eres empleado de atención al cliente y le dices al cliente lo que vas a hacer con su pedido."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alright",
+        "es": "Está bien",
+        "context": "Acepta lo dicho antes de pasar al siguiente paso.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Alright» es una palabra corta para aceptar o continuar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alright",
+            "description": "De acuerdo, está bien."
+          }
+        ]
+      },
+      {
+        "sentence": "I will start tracking it now",
+        "es": "empezaré a rastrearlo ahora.",
+        "context": "Anuncia lo que se va a hacer enseguida.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«Will» se usa para una decisión que se toma al hablar. Después de «start», el verbo puede ir con -ing: «start tracking»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "will",
+            "description": "Indica que la acción viene después; en español va en la forma del verbo."
+          },
+          {
+            "term": "start",
+            "description": "Empezar."
+          },
+          {
+            "term": "tracking",
+            "description": "Rastreando, siguiendo dónde está algo."
+          },
+          {
+            "term": "it",
+            "description": "Lo; se refiere al pedido."
+          },
+          {
+            "term": "now",
+            "description": "Ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Alright, I will start tracking it now.",
+        "es": "Está bien, empezaré a rastrearlo ahora.",
+        "context": "Eres empleado de atención al cliente y le dices al cliente lo que vas a hacer con su pedido."
+      },
+      {
+        "id": 2,
+        "en": "Alright, I will start the search now.",
+        "es": "Está bien, empezaré la búsqueda ahora.",
+        "context": "Vas a buscar un dato para un cliente."
+      },
+      {
+        "id": 3,
+        "en": "Alright, I will call the driver now.",
+        "es": "Está bien, llamaré al conductor ahora.",
+        "context": "Le dices a un cliente que vas a comunicarte con quien reparte."
+      },
+      {
+        "id": 4,
+        "en": "Alright, I will update your order now.",
+        "es": "Está bien, actualizaré su pedido ahora.",
+        "context": "Vas a cambiar la compra de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 5,
+        "en": "Alright, I will send the message now.",
+        "es": "Está bien, enviaré el mensaje ahora.",
+        "context": "Aceptas mandar un aviso."
+      },
+      {
+        "id": 6,
+        "en": "Alright, I will start tracking the package.",
+        "es": "Está bien, empezaré a rastrear el paquete.",
+        "context": "Vas a seguir un envío para un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Alright, I will open the file now.",
+        "es": "Está bien, abriré el archivo ahora.",
+        "context": "Vas a revisar un documento en la computadora."
+      },
+      {
+        "id": 8,
+        "en": "Alright, I will write it down now.",
+        "es": "Está bien, lo anotaré ahora.",
+        "context": "Vas a escribir un dato que te acaban de dar."
+      },
+      {
+        "id": 9,
+        "en": "Alright, I will ask the team now.",
+        "es": "Está bien, le preguntaré al equipo ahora.",
+        "context": "Vas a consultar a tus compañeros."
+      },
+      {
+        "id": 10,
+        "en": "Alright, I will review the address now.",
+        "es": "Está bien, revisaré la dirección ahora.",
+        "context": "Vas a comprobar dónde hay que entregar un pedido."
+      }
+    ]
+  }
+}

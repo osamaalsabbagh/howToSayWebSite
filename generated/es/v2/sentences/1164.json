@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 1164,
+  "sentence": {
+    "en": "I have two brothers.",
+    "es": "Tengo dos hermanos.",
+    "context": "Te preguntan cuántos hermanos varones tienes. No hablas de hermanas."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I have two brothers",
+        "es": "Tengo dos hermanos.",
+        "context": "Sirve para decir cuántos hermanos varones tienes.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para hablar de la familia se usa «have». El número va antes y «brother» lleva «-s» porque son dos."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés el sujeto no se omite."
+          },
+          {
+            "term": "have",
+            "description": "tengo; sirve también para hablar de la familia."
+          },
+          {
+            "term": "two",
+            "description": "dos; el número va antes de lo que se cuenta."
+          },
+          {
+            "term": "brothers",
+            "description": "hermanos varones; las hermanas se dicen con otra palabra."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I have two brothers.",
+        "es": "Tengo dos hermanos.",
+        "context": "Te preguntan cuántos hermanos varones tienes. No hablas de hermanas."
+      },
+      {
+        "id": 2,
+        "en": "She has two sisters who both work at the hospital.",
+        "es": "Ella tiene dos hermanas que trabajan las dos en el hospital.",
+        "context": "Hablas de la familia de una compañera."
+      },
+      {
+        "id": 3,
+        "en": "Do you have any brothers living in this town?",
+        "es": "¿Tienes algún hermano que viva en este pueblo?",
+        "context": "Le preguntas a un amigo si tiene familia cerca."
+      },
+      {
+        "id": 4,
+        "en": "My brothers are older than me.",
+        "es": "Mis hermanos son mayores que yo.",
+        "context": "Comparas tu edad con la de ellos."
+      },
+      {
+        "id": 5,
+        "en": "I have two younger brothers.",
+        "es": "Tengo dos hermanos menores.",
+        "context": "Hablas de dos varones de tu casa más pequeños que tú."
+      },
+      {
+        "id": 6,
+        "en": "He has three brothers.",
+        "es": "Él tiene tres hermanos.",
+        "context": "Dices cuántos hermanos varones tiene un hombre."
+      },
+      {
+        "id": 7,
+        "en": "I have no brothers.",
+        "es": "No tengo hermanos.",
+        "context": "Te preguntan por los otros hijos varones de tus padres."
+      },
+      {
+        "id": 8,
+        "en": "My brother lives nearby.",
+        "es": "Mi hermano vive cerca.",
+        "context": "Dices que un familiar tiene su casa a poca distancia."
+      },
+      {
+        "id": 9,
+        "en": "We have a big family, so we need a large table.",
+        "es": "Tenemos una familia grande, así que necesitamos una mesa grande.",
+        "context": "Explicas en una tienda de muebles lo que buscan en casa."
+      },
+      {
+        "id": 10,
+        "en": "I have two brothers and one sister.",
+        "es": "Tengo dos hermanos y una hermana.",
+        "context": "Describes a los hijos de tus padres, aparte de ti."
+      }
+    ]
+  }
+}

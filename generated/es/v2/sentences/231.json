@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 231,
+  "sentence": {
+    "en": "How much does this cost?",
+    "es": "¿Cuánto cuesta esto?",
+    "context": "Tienes una cosa en la mano; pregunta su precio."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How much does this cost?",
+        "es": "¿Cuánto cuesta esto?",
+        "context": "Se usa para preguntar el precio de una cosa que señalas o sostienes.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Como «this» es singular, la pregunta usa «does» y el verbo queda en forma base: «cost»."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cómo; con «much» pregunta por el precio."
+          },
+          {
+            "term": "much",
+            "description": "Mucho; con «how» significa «cuánto»."
+          },
+          {
+            "term": "does",
+            "description": "Palabra de ayuda para preguntar con singular; no se traduce."
+          },
+          {
+            "term": "this",
+            "description": "Esto; señala algo cercano."
+          },
+          {
+            "term": "cost",
+            "description": "Costar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How much does this cost?",
+        "es": "¿Cuánto cuesta esto?",
+        "context": "Tienes una cosa en la mano; pregunta su precio."
+      },
+      {
+        "id": 2,
+        "en": "How much does that cost?",
+        "es": "¿Cuánto cuesta eso?",
+        "context": "Señalas una cosa que está lejos de ti."
+      },
+      {
+        "id": 3,
+        "en": "How much does this shirt cost?",
+        "es": "¿Cuánto cuesta esta camisa?",
+        "context": "Compras ropa y tienes una prenda en la mano."
+      },
+      {
+        "id": 4,
+        "en": "How much does this ticket cost?",
+        "es": "¿Cuánto cuesta este boleto?",
+        "context": "Vas a comprar una entrada que tienes delante."
+      },
+      {
+        "id": 5,
+        "en": "How much does this meal cost?",
+        "es": "¿Cuánto cuesta esta comida?",
+        "context": "Señalas un plato en el menú."
+      },
+      {
+        "id": 6,
+        "en": "How much does this bag cost?",
+        "es": "¿Cuánto cuesta esta bolsa?",
+        "context": "Tienes una bolsa en la mano en una tienda."
+      },
+      {
+        "id": 7,
+        "en": "This costs 20 dollars.",
+        "es": "Esto cuesta 20 dólares.",
+        "context": "Le dices a alguien el precio de lo que sostienes."
+      },
+      {
+        "id": 8,
+        "en": "Does this cost extra?",
+        "es": "¿Esto cuesta extra?",
+        "context": "Quieres saber si hay un cargo adicional."
+      },
+      {
+        "id": 9,
+        "en": "How much does this cost with tax?",
+        "es": "¿Cuánto cuesta esto con impuestos?",
+        "context": "Quieres saber el precio final, incluido lo que cobra el gobierno."
+      },
+      {
+        "id": 10,
+        "en": "How much does this cost after the discount?",
+        "es": "¿Cuánto cuesta esto después del descuento?",
+        "context": "Hay una rebaja y quieres saber el precio final."
+      }
+    ]
+  }
+}

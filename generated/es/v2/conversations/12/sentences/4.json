@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Are you calling from the number registered with your order?",
+    "es": "¿Está llamando desde el número registrado en su pedido?",
+    "context": "Eres empleado de atención al cliente y compruebas los datos del cliente; lo tratas de usted. En inglés, antes de «su pedido» va la palabra que significa «con»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Are you calling from the number registered with your order?",
+        "es": "¿Está llamando desde el número registrado en su pedido?",
+        "context": "Se usa para comprobar desde qué teléfono llama el cliente.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "Para preguntar por lo que pasa ahora, «are» va delante de «you» y el verbo termina en -ing. «From» dice desde dónde."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "Va delante de «you» para preguntar; es como «está»."
+          },
+          {
+            "term": "you",
+            "description": "Usted o tú."
+          },
+          {
+            "term": "calling",
+            "description": "Llamando por teléfono."
+          },
+          {
+            "term": "from",
+            "description": "Desde."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto: el número del que se habla."
+          },
+          {
+            "term": "number",
+            "description": "Número de teléfono."
+          },
+          {
+            "term": "registered",
+            "description": "Registrado, guardado en el sistema."
+          },
+          {
+            "term": "with",
+            "description": "Con; aquí une el número con el pedido."
+          },
+          {
+            "term": "your",
+            "description": "Su o tu."
+          },
+          {
+            "term": "order",
+            "description": "Pedido."
+          }
+        ]
+      },
+      {
+        "sentence": "registered with your order",
+        "es": "registrado en su pedido",
+        "context": "Precisa de qué número se habla.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Registered» va después del nombre y lo describe, sin «is». En inglés se usa «with» donde en español decimos «en»."
+        },
+        "wordMeanings": [
+          {
+            "term": "registered",
+            "description": "Registrado, guardado."
+          },
+          {
+            "term": "with",
+            "description": "Con; aquí equivale a «en»."
+          },
+          {
+            "term": "your",
+            "description": "Su o tu."
+          },
+          {
+            "term": "order",
+            "description": "Pedido."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Are you calling from the number registered with your order?",
+        "es": "¿Está llamando desde el número registrado en su pedido?",
+        "context": "Eres empleado de atención al cliente y compruebas los datos del cliente; lo tratas de usted. En inglés, antes de «su pedido» va la palabra que significa «con»."
+      },
+      {
+        "id": 2,
+        "en": "Are you calling from the number on your account?",
+        "es": "¿Está llamando desde el número que aparece en su cuenta?",
+        "context": "Verificas la identidad de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 3,
+        "en": "Are you calling about your order?",
+        "es": "¿Está llamando por su pedido?",
+        "context": "Quieres saber el motivo de la llamada de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 4,
+        "en": "Are you calling from the office?",
+        "es": "¿Está llamando desde la oficina?",
+        "context": "Preguntas a una persona dónde está; la tratas de usted."
+      },
+      {
+        "id": 5,
+        "en": "Are you calling from the registered phone?",
+        "es": "¿Está llamando desde el teléfono registrado?",
+        "context": "Compruebas los datos de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "Are you calling about the shipping date?",
+        "es": "¿Está llamando por la fecha de envío?",
+        "context": "Confirmas el tema de la consulta de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 7,
+        "en": "Are you using the number registered with the account?",
+        "es": "¿Está usando el número registrado en la cuenta?",
+        "context": "Verificas el teléfono de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 8,
+        "en": "Are you calling from another number?",
+        "es": "¿Está llamando desde otro número?",
+        "context": "El teléfono no coincide y preguntas al cliente, de usted."
+      },
+      {
+        "id": 9,
+        "en": "Are you calling to update your order?",
+        "es": "¿Está llamando para actualizar su pedido?",
+        "context": "Quieres saber si el cliente desea cambiar algo; lo tratas de usted."
+      },
+      {
+        "id": 10,
+        "en": "Are you calling from the same phone?",
+        "es": "¿Está llamando desde el mismo teléfono?",
+        "context": "Quieres asegurarte de que el cliente no cambió de aparato; lo tratas de usted."
+      }
+    ]
+  }
+}

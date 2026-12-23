@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 69,
+  "sentence": {
+    "en": "I think it tastes good.",
+    "es": "Creo que sabe bien.",
+    "context": "Pruebas una comida y opinas sobre su sabor."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "es": "Creo",
+        "context": "Anuncia que vas a dar tu opinión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El verbo va en su forma simple y el «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "think",
+            "description": "pensar, creer."
+          }
+        ]
+      },
+      {
+        "sentence": "it tastes good",
+        "es": "que sabe bien.",
+        "context": "Dice tu opinión sobre el sabor.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con «it» el verbo lleva una «s»: «tastes». El sujeto «it» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "eso, ello; la comida o bebida de la que se habla."
+          },
+          {
+            "term": "tastes",
+            "description": "sabe, tiene sabor."
+          },
+          {
+            "term": "good",
+            "description": "bien, rico."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it tastes good.",
+        "es": "Creo que sabe bien.",
+        "context": "Pruebas una comida y opinas sobre su sabor."
+      },
+      {
+        "id": 2,
+        "en": "She thinks the soup tastes good.",
+        "es": "Ella cree que la sopa sabe bien.",
+        "context": "Cuentas qué opina una mujer de lo que probó."
+      },
+      {
+        "id": 3,
+        "en": "I think this tea tastes sweet.",
+        "es": "Creo que este té sabe dulce.",
+        "context": "Pruebas la bebida y describes su sabor."
+      },
+      {
+        "id": 4,
+        "en": "He thinks the cake tastes fresh.",
+        "es": "Él cree que el pastel sabe fresco.",
+        "context": "Cuentas la opinión de un hombre sobre un postre."
+      },
+      {
+        "id": 5,
+        "en": "I think the coffee tastes strong.",
+        "es": "Creo que el café sabe fuerte.",
+        "context": "Describes la intensidad de la bebida."
+      },
+      {
+        "id": 6,
+        "en": "We think the sauce tastes spicy.",
+        "es": "Creemos que la salsa sabe picante.",
+        "context": "Tu grupo comenta un condimento."
+      },
+      {
+        "id": 7,
+        "en": "I think it looks good.",
+        "es": "Creo que se ve bien.",
+        "context": "Opinas sobre el aspecto de una cosa."
+      },
+      {
+        "id": 8,
+        "en": "They think the bread tastes better today.",
+        "es": "Ellos creen que el pan sabe mejor hoy.",
+        "context": "Un grupo compara con otros días."
+      },
+      {
+        "id": 9,
+        "en": "My mother thinks the rice tastes perfect.",
+        "es": "Mi madre cree que el arroz sabe perfecto.",
+        "context": "Cuentas el elogio de tu madre a lo cocinado."
+      },
+      {
+        "id": 10,
+        "en": "I think this juice tastes fresh.",
+        "es": "Creo que este jugo sabe fresco.",
+        "context": "Comentas la bebida que pruebas."
+      }
+    ]
+  }
+}

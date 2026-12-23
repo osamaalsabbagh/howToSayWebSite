@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "That is the best lesson we can learn.",
+    "es": "Esa es la mejor lección que podemos aprender.",
+    "context": "Resumes la idea principal de la conversación que acaban de tener. En inglés, delante de «podemos» no se dice ninguna palabra como «que»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "That is the best lesson we can learn.",
+        "es": "Esa es la mejor lección que podemos aprender.",
+        "context": "Se usa para resumir la idea principal que queda de una conversación.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Is» dice cómo se valora la lección y «can learn» habla de una posibilidad. Después de «can», «learn» va sin cambios, y «we» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Esa, eso; señala la idea ya mencionada."
+          },
+          {
+            "term": "is",
+            "description": "Es; une «that» con lo que se dice de ella."
+          },
+          {
+            "term": "the",
+            "description": "La; señala la lección principal."
+          },
+          {
+            "term": "best",
+            "description": "Mejor."
+          },
+          {
+            "term": "lesson",
+            "description": "Lección, enseñanza."
+          },
+          {
+            "term": "we",
+            "description": "Nosotros."
+          },
+          {
+            "term": "can",
+            "description": "Podemos, somos capaces de."
+          },
+          {
+            "term": "learn",
+            "description": "Aprender."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "That is the best lesson we can learn.",
+        "es": "Esa es la mejor lección que podemos aprender.",
+        "context": "Resumes la idea principal de la conversación que acaban de tener. En inglés, delante de «podemos» no se dice ninguna palabra como «que»."
+      },
+      {
+        "id": 2,
+        "en": "That is the best lesson from the mistake.",
+        "es": "Esa es la mejor lección del error.",
+        "context": "Sacas una enseñanza de una equivocación."
+      },
+      {
+        "id": 3,
+        "en": "We can learn from every result.",
+        "es": "Podemos aprender de cada resultado.",
+        "context": "Animas a tu grupo a sacar provecho de todo."
+      },
+      {
+        "id": 4,
+        "en": "That is the best choice we can make.",
+        "es": "Esa es la mejor elección que podemos hacer.",
+        "context": "Apoyas una decisión que tomarán juntos."
+      },
+      {
+        "id": 5,
+        "en": "This is the lesson we can learn.",
+        "es": "Esta es la lección que podemos aprender.",
+        "context": "Presentas la enseñanza de una historia."
+      },
+      {
+        "id": 6,
+        "en": "That is the best way to improve.",
+        "es": "Esa es la mejor forma de mejorar.",
+        "context": "Apoyas un método para hacerlo mejor."
+      },
+      {
+        "id": 7,
+        "en": "We can learn a lesson from effort.",
+        "es": "Podemos aprender una lección del esfuerzo.",
+        "context": "Hablas de lo que enseña trabajar mucho."
+      },
+      {
+        "id": 8,
+        "en": "That is the best idea for today.",
+        "es": "Esa es la mejor idea para hoy.",
+        "context": "Te gusta una propuesta para este día."
+      },
+      {
+        "id": 9,
+        "en": "The best lesson is to keep trying.",
+        "es": "La mejor lección es seguir intentándolo.",
+        "context": "Animas a alguien a no rendirse."
+      },
+      {
+        "id": 10,
+        "en": "That is something we can learn together.",
+        "es": "Eso es algo que podemos aprender juntos.",
+        "context": "Propones estudiar algo con un amigo."
+      }
+    ]
+  }
+}

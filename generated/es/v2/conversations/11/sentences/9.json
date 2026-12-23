@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "For example, in science fresh water means it is not salty.",
+    "es": "Por ejemplo, en ciencia, el agua dulce significa que no es salada.",
+    "context": "Eres maestro y le explicas a un alumno cómo se usa una expresión en los estudios científicos. Hablas de esa agua en general. En inglés, después de «significa» no va «que» ni se repite «agua»: empieza enseguida otra oración sobre esa cosa ya nombrada."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "For example",
+        "es": "Por ejemplo",
+        "context": "Anuncia un ejemplo que aclara la idea.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una expresión fija para dar un ejemplo; en inglés se usa «for», no «by»."
+        },
+        "wordMeanings": [
+          {
+            "term": "For",
+            "description": "Parte de «for example»: por."
+          },
+          {
+            "term": "example",
+            "description": "Ejemplo."
+          }
+        ]
+      },
+      {
+        "sentence": "in science fresh water means it is not salty",
+        "es": "en ciencia, el agua dulce significa que no es salada.",
+        "context": "Precisa que se habla del sentido científico de la expresión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Means» lleva s porque el sujeto es una sola cosa. En una verdad general, el agua va sin «the»: «fresh water»."
+        },
+        "wordMeanings": [
+          {
+            "term": "in",
+            "description": "En; dentro de un campo."
+          },
+          {
+            "term": "science",
+            "description": "La ciencia."
+          },
+          {
+            "term": "fresh",
+            "description": "Dulce, sin sal, cuando describe el agua."
+          },
+          {
+            "term": "water",
+            "description": "Agua."
+          },
+          {
+            "term": "means",
+            "description": "Significa."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere al agua dulce; el inglés necesita este sujeto."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "salty",
+            "description": "Salada, que tiene sal."
+          }
+        ]
+      },
+      {
+        "sentence": "it is not salty",
+        "es": "no es salada.",
+        "context": "Es la explicación de lo que quiere decir la expresión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar con «is», se pone «not» después: «is not». El sujeto «it» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "Se refiere al agua dulce."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "salty",
+            "description": "Salada, que tiene sal."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "For example, in science fresh water means it is not salty.",
+        "es": "Por ejemplo, en ciencia, el agua dulce significa que no es salada.",
+        "context": "Eres maestro y le explicas a un alumno cómo se usa una expresión en los estudios científicos. Hablas de esa agua en general. En inglés, después de «significa» no va «que» ni se repite «agua»: empieza enseguida otra oración sobre esa cosa ya nombrada."
+      },
+      {
+        "id": 2,
+        "en": "For example, fresh water means it has very little salt.",
+        "es": "Por ejemplo, el agua dulce significa que tiene muy poca sal.",
+        "context": "Explicas en general qué quiere decir esa expresión."
+      },
+      {
+        "id": 3,
+        "en": "In science, salt water means it contains salt.",
+        "es": "En ciencia, el agua salada significa que contiene sal.",
+        "context": "Enseñas lo contrario del agua dulce."
+      },
+      {
+        "id": 4,
+        "en": "For example, clean air means it is safe to breathe.",
+        "es": "Por ejemplo, el aire limpio significa que es seguro respirarlo.",
+        "context": "Explicas qué se entiende por esa clase de aire."
+      },
+      {
+        "id": 5,
+        "en": "In science, a solid means it keeps its shape.",
+        "es": "En ciencia, un sólido significa que mantiene su forma.",
+        "context": "En clase, explicas un estado de la materia."
+      },
+      {
+        "id": 6,
+        "en": "For example, a liquid means it can flow.",
+        "es": "Por ejemplo, un líquido significa que puede fluir.",
+        "context": "Enseñas una lección sobre los materiales."
+      },
+      {
+        "id": 7,
+        "en": "In science, pure water means it has no extra substances.",
+        "es": "En ciencia, el agua pura significa que no tiene sustancias adicionales.",
+        "context": "Aclaras qué es la pureza para los científicos."
+      },
+      {
+        "id": 8,
+        "en": "For example, cold water means it has a low temperature.",
+        "es": "Por ejemplo, el agua fría significa que tiene una temperatura baja.",
+        "context": "Explicas en general qué quiere decir esa expresión."
+      },
+      {
+        "id": 9,
+        "en": "In science, clean water means it has no harmful pollution.",
+        "es": "En ciencia, el agua limpia significa que no tiene contaminación dañina.",
+        "context": "Aclaras qué quiere decir limpieza para los científicos."
+      },
+      {
+        "id": 10,
+        "en": "For example, safe water means people can drink it.",
+        "es": "Por ejemplo, el agua segura significa que la gente puede beberla.",
+        "context": "Explicas en general qué hace segura al agua."
+      }
+    ]
+  }
+}

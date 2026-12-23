@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Baseball is fun, but I prefer basketball.",
+    "es": "El béisbol es divertido, pero prefiero el básquetbol.",
+    "context": "Le dices a tu amigo cuál de los dos deportes te gusta más."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Baseball is fun,",
+        "es": "El béisbol es divertido,",
+        "context": "Se reconoce que el primer deporte es entretenido.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con «is» se da una opinión. «Baseball» va sin «the» porque se habla del deporte en general, aunque en español se diga «el béisbol»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Baseball",
+            "description": "Béisbol."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "fun",
+            "description": "Divertido, entretenido."
+          }
+        ]
+      },
+      {
+        "sentence": "but I prefer basketball.",
+        "es": "pero prefiero el básquetbol.",
+        "context": "Se expresa la preferencia propia aunque el otro deporte guste.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para decir lo que te gusta más se usa «prefer», con «I» delante. «Basketball» tampoco lleva «the»."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "Pero."
+          },
+          {
+            "term": "I",
+            "description": "Yo; en inglés no se omite."
+          },
+          {
+            "term": "prefer",
+            "description": "Preferir."
+          },
+          {
+            "term": "basketball",
+            "description": "Básquetbol, baloncesto."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Baseball is fun, but I prefer basketball.",
+        "es": "El béisbol es divertido, pero prefiero el básquetbol.",
+        "context": "Le dices a tu amigo cuál de los dos deportes te gusta más."
+      },
+      {
+        "id": 2,
+        "en": "Tea is good, but I prefer coffee.",
+        "es": "El té es bueno, pero prefiero el café.",
+        "context": "Dices qué bebida te gusta más."
+      },
+      {
+        "id": 3,
+        "en": "This game is fun.",
+        "es": "Este juego es divertido.",
+        "context": "Hablas de algo que te entretiene."
+      },
+      {
+        "id": 4,
+        "en": "I prefer quiet places.",
+        "es": "Prefiero los lugares tranquilos.",
+        "context": "Dices qué clase de sitios te gustan."
+      },
+      {
+        "id": 5,
+        "en": "Movies are fun, but I prefer books.",
+        "es": "Las películas son divertidas, pero prefiero los libros.",
+        "context": "Comparas dos pasatiempos en general."
+      },
+      {
+        "id": 6,
+        "en": "Basketball is fast and fun.",
+        "es": "El básquetbol es rápido y divertido.",
+        "context": "Hablas bien de este deporte en general."
+      },
+      {
+        "id": 7,
+        "en": "I prefer basketball after school.",
+        "es": "Prefiero el básquetbol después de la escuela.",
+        "context": "Dices qué te gusta más al salir de estudiar."
+      },
+      {
+        "id": 8,
+        "en": "The park is nice, but I prefer the beach.",
+        "es": "El parque es agradable, pero prefiero la playa.",
+        "context": "Eliges entre dos lugares."
+      },
+      {
+        "id": 9,
+        "en": "Running is hard, but it is fun.",
+        "es": "Correr es difícil, pero es divertido.",
+        "context": "Dices que este ejercicio cuesta y entretiene a la vez."
+      },
+      {
+        "id": 10,
+        "en": "I prefer this team.",
+        "es": "Prefiero este equipo.",
+        "context": "Dices a qué grupo de jugadores apoyas más."
+      }
+    ]
+  }
+}

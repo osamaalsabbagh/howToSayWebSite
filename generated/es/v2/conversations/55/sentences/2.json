@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hey Lucas, I am good. How are you?",
+    "es": "¡Hola, Lucas! Estoy bien. ¿Cómo estás tú?",
+    "context": "Respondes al saludo relajado de un amigo y le haces la misma pregunta. En inglés el saludo es la palabra que también sirve como «oye», y «bien» se dice con la palabra que normalmente significa «bueno»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hey Lucas,",
+        "es": "¡Hola, Lucas!",
+        "context": "Sirve para responder al saludo de un amigo llamándolo por su nombre.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "El saludo y el nombre van juntos y no llevan verbo. «Hey» es informal."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hey",
+            "description": "Hola; saludo informal."
+          },
+          {
+            "term": "Lucas",
+            "description": "Nombre de una persona."
+          }
+        ]
+      },
+      {
+        "sentence": "I am good.",
+        "es": "Estoy bien.",
+        "context": "Responde a la pregunta sobre cómo estás.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Con «I» se usa «am». En inglés no se puede omitir «I»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "am",
+            "description": "Estoy; forma de «be» que va con «I»."
+          },
+          {
+            "term": "good",
+            "description": "Bueno; aquí significa «bien»."
+          }
+        ]
+      },
+      {
+        "sentence": "How are you?",
+        "es": "¿Cómo estás tú?",
+        "context": "Devuelve la pregunta a la otra persona.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la pregunta, «are» va antes de «you». Así se forma la pregunta sin cambiar más palabras."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cómo."
+          },
+          {
+            "term": "are",
+            "description": "Estás; va con «you»."
+          },
+          {
+            "term": "you",
+            "description": "Tú."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hey Lucas, I am good. How are you?",
+        "es": "¡Hola, Lucas! Estoy bien. ¿Cómo estás tú?",
+        "context": "Respondes al saludo relajado de un amigo y le haces la misma pregunta. En inglés el saludo es la palabra que también sirve como «oye», y «bien» se dice con la palabra que normalmente significa «bueno»."
+      },
+      {
+        "id": 2,
+        "en": "I am fine, thank you. And you?",
+        "es": "Estoy bien, gracias. ¿Y tú?",
+        "context": "Respondes con educación a quien te pregunta cómo estás."
+      },
+      {
+        "id": 3,
+        "en": "Hi Sam, I am great today.",
+        "es": "¡Hola, Sam! Estoy genial hoy.",
+        "context": "Tienes muy buen ánimo ese día."
+      },
+      {
+        "id": 4,
+        "en": "I am a little tired. How about you?",
+        "es": "Estoy un poco cansado. ¿Y tú?",
+        "context": "Terminaste un día largo y un amigo pregunta por ti."
+      },
+      {
+        "id": 5,
+        "en": "We are good. How are your kids?",
+        "es": "Estamos bien. ¿Cómo están tus hijos?",
+        "context": "Respondes por tu familia y preguntas a un amigo."
+      },
+      {
+        "id": 6,
+        "en": "Hey Tom, I am good. What about you?",
+        "es": "¡Hola, Tom! Estoy bien. ¿Y tú qué tal?",
+        "context": "Un amigo acaba de preguntarte cómo estás."
+      },
+      {
+        "id": 7,
+        "en": "I am not bad. How is work?",
+        "es": "No estoy mal. ¿Cómo va el trabajo?",
+        "context": "Te va normal y preguntas a tu amigo por su empleo."
+      },
+      {
+        "id": 8,
+        "en": "He is good. How is your brother?",
+        "es": "Él está bien. ¿Cómo está tu hermano?",
+        "context": "Te preguntan por tu papá y luego preguntas tú."
+      },
+      {
+        "id": 9,
+        "en": "I am good, thanks. How was your trip?",
+        "es": "Estoy bien, gracias. ¿Cómo estuvo tu viaje?",
+        "context": "Tu amigo acaba de regresar de viajar."
+      },
+      {
+        "id": 10,
+        "en": "Good morning. I am well. How are you, sir?",
+        "es": "Buenos días. Estoy bien. ¿Cómo está usted, señor?",
+        "context": "Respondes con respeto a tu jefe."
+      }
+    ]
+  }
+}

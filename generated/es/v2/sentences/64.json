@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 64,
+  "sentence": {
+    "en": "I need to go home.",
+    "es": "Necesito ir a casa.",
+    "context": "Sientes mucho cansancio y quieres descansar."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need",
+        "es": "Necesito",
+        "context": "Abre la frase para decir qué te hace falta.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El verbo va en su forma simple y el «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "need",
+            "description": "necesitar."
+          }
+        ]
+      },
+      {
+        "sentence": "to go home",
+        "es": "ir a casa.",
+        "context": "Dice qué acción te hace falta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «need» va «to» y el verbo. Con «home» no se pone «to» ni artículo: «go home»."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "une «need» con la acción que sigue."
+          },
+          {
+            "term": "go",
+            "description": "ir."
+          },
+          {
+            "term": "home",
+            "description": "a casa; el lugar donde vives."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need to go home.",
+        "es": "Necesito ir a casa.",
+        "context": "Sientes mucho cansancio y quieres descansar."
+      },
+      {
+        "id": 2,
+        "en": "She needs to go home early.",
+        "es": "Ella necesita ir a casa temprano.",
+        "context": "Una mujer tiene una razón para volver antes."
+      },
+      {
+        "id": 3,
+        "en": "I need to rest at home.",
+        "es": "Necesito descansar en casa.",
+        "context": "Estás cansado o enfermo."
+      },
+      {
+        "id": 4,
+        "en": "He needs to go to work.",
+        "es": "Él necesita ir al trabajo.",
+        "context": "Un hombre tiene que cumplir con su empleo."
+      },
+      {
+        "id": 5,
+        "en": "We need to return home.",
+        "es": "Necesitamos regresar a casa.",
+        "context": "Para tu grupo terminó el paseo."
+      },
+      {
+        "id": 6,
+        "en": "I need to get home before dinner.",
+        "es": "Necesito llegar a casa antes de la cena.",
+        "context": "Te esperan para comer."
+      },
+      {
+        "id": 7,
+        "en": "They need to go home after school.",
+        "es": "Ellos necesitan ir a casa después de la escuela.",
+        "context": "Unos alumnos deben volver al salir de clases."
+      },
+      {
+        "id": 8,
+        "en": "My father needs to go home now.",
+        "es": "Mi padre necesita ir a casa ahora.",
+        "context": "Tu padre tiene que marcharse ya."
+      },
+      {
+        "id": 9,
+        "en": "I need to go back home.",
+        "es": "Necesito volver a casa.",
+        "context": "Olvidaste algo y tienes que regresar."
+      },
+      {
+        "id": 10,
+        "en": "The child needs to go home.",
+        "es": "El niño necesita ir a casa.",
+        "context": "Un niño está muy cansado."
+      }
+    ]
+  }
+}

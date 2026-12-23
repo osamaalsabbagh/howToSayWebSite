@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 63,
+  "sentence": {
+    "en": "I need to change clothes.",
+    "es": "Necesito cambiarme de ropa.",
+    "context": "Te ensuciaste la camisa y el pantalón. En inglés, aquí no se dice «mi ropa», sino solo «ropa»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I need",
+        "es": "Necesito",
+        "context": "Abre la frase para decir qué te hace falta.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El verbo va en su forma simple y el «I» no se puede omitir."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo; en inglés no se omite."
+          },
+          {
+            "term": "need",
+            "description": "necesitar."
+          }
+        ]
+      },
+      {
+        "sentence": "to change clothes",
+        "es": "cambiarme de ropa.",
+        "context": "Dice qué acción te hace falta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «need» va «to» y el verbo. Se dice «change clothes», sin «my» y sin «me»."
+        },
+        "wordMeanings": [
+          {
+            "term": "to",
+            "description": "une «need» con la acción que sigue."
+          },
+          {
+            "term": "change",
+            "description": "cambiar."
+          },
+          {
+            "term": "clothes",
+            "description": "ropa; en inglés siempre va en plural."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I need to change clothes.",
+        "es": "Necesito cambiarme de ropa.",
+        "context": "Te ensuciaste la camisa y el pantalón. En inglés, aquí no se dice «mi ropa», sino solo «ropa»."
+      },
+      {
+        "id": 2,
+        "en": "She needs to change her shoes.",
+        "es": "Ella necesita cambiarse los zapatos.",
+        "context": "Una mujer lleva un calzado que no le sirve."
+      },
+      {
+        "id": 3,
+        "en": "I need to wear clean clothes.",
+        "es": "Necesito usar ropa limpia.",
+        "context": "Vas a salir y quieres vestir bien."
+      },
+      {
+        "id": 4,
+        "en": "He needs to change his shirt.",
+        "es": "Él necesita cambiarse la camisa.",
+        "context": "La camisa de un hombre está sucia."
+      },
+      {
+        "id": 5,
+        "en": "We need to get ready.",
+        "es": "Necesitamos prepararnos.",
+        "context": "Tu grupo está por salir."
+      },
+      {
+        "id": 6,
+        "en": "I need to change before dinner.",
+        "es": "Necesito cambiarme antes de la cena.",
+        "context": "Quieres ponerte otra ropa para comer."
+      },
+      {
+        "id": 7,
+        "en": "They need to change clothes after work.",
+        "es": "Ellos necesitan cambiarse de ropa después del trabajo.",
+        "context": "Un grupo termina su jornada con la ropa sucia."
+      },
+      {
+        "id": 8,
+        "en": "My brother needs to change his uniform.",
+        "es": "Mi hermano necesita cambiarse el uniforme.",
+        "context": "Tu hermano tiene que ponerse otro."
+      },
+      {
+        "id": 9,
+        "en": "I need to put on a jacket.",
+        "es": "Necesito ponerme una chaqueta.",
+        "context": "Sientes frío antes de salir."
+      },
+      {
+        "id": 10,
+        "en": "The child needs to change clothes.",
+        "es": "El niño necesita cambiarse de ropa.",
+        "context": "Un niño se ensució jugando."
+      }
+    ]
+  }
+}

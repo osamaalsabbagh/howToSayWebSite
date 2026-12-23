@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Hello! Yes, we do. Are you looking for a specific breed or just browsing?",
+    "es": "¡Hola! Sí, sí vendemos. ¿Está buscando una raza específica o solo curioseando?",
+    "context": "Eres el vendedor y respondes a un cliente que preguntó si venden gatos; lo tratas de usted. En inglés, el saludo es el general, no el corto entre amigos; la respuesta corta no repite el verbo «vender», y el último verbo es el propio de curiosear en una tienda, no el de «mirar»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hello",
+        "es": "¡Hola!",
+        "context": "El vendedor saluda al cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Hello» es el saludo general para cualquier persona."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hello",
+            "description": "Hola; saludo general."
+          }
+        ]
+      },
+      {
+        "sentence": "Yes we do",
+        "es": "Sí, sí vendemos.",
+        "context": "Confirma que sí venden gatos.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la respuesta corta, el inglés no repite «sell cats»: usa «do» en su lugar."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "Sí."
+          },
+          {
+            "term": "we",
+            "description": "Nosotros; aquí, la tienda."
+          },
+          {
+            "term": "do",
+            "description": "Sí; reemplaza el verbo de la pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "Are you looking for a specific breed or just browsing",
+        "es": "¿Está buscando una raza específica o solo curioseando?",
+        "context": "Pregunta si el cliente busca algo concreto o solo mira.",
+        "grammar": {
+          "tense": "Presente continuo",
+          "tenseEn": "Present Continuous",
+          "reason": "«Are you looking for» pregunta qué busca alguien ahora. «browsing» es mirar una tienda sin buscar nada fijo."
+        },
+        "wordMeanings": [
+          {
+            "term": "Are",
+            "description": "Está; con «you» se usa «are»."
+          },
+          {
+            "term": "you",
+            "description": "Usted."
+          },
+          {
+            "term": "looking",
+            "description": "Buscando; con «for»."
+          },
+          {
+            "term": "for",
+            "description": "Completa a «looking»: buscar algo."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "specific",
+            "description": "Específica."
+          },
+          {
+            "term": "breed",
+            "description": "Raza."
+          },
+          {
+            "term": "or",
+            "description": "O."
+          },
+          {
+            "term": "just",
+            "description": "Solo."
+          },
+          {
+            "term": "browsing",
+            "description": "Curioseando; mirando sin buscar nada fijo."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hello! Yes, we do. Are you looking for a specific breed or just browsing?",
+        "es": "¡Hola! Sí, sí vendemos. ¿Está buscando una raza específica o solo curioseando?",
+        "context": "Eres el vendedor y respondes a un cliente que preguntó si venden gatos; lo tratas de usted. En inglés, el saludo es el general, no el corto entre amigos; la respuesta corta no repite el verbo «vender», y el último verbo es el propio de curiosear en una tienda, no el de «mirar»."
+      },
+      {
+        "id": 2,
+        "en": "Yes, we do",
+        "es": "Sí, sí vendemos.",
+        "context": "Le respondes a un cliente que preguntó algo de tu tienda."
+      },
+      {
+        "id": 3,
+        "en": "Are you looking for a specific color",
+        "es": "¿Está buscando un color específico?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "Are you just browsing today",
+        "es": "¿Solo está curioseando hoy?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Hello, we have many breeds",
+        "es": "Hola, tenemos muchas razas.",
+        "context": "Eres vendedor de mascotas y saludas a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "I am looking for a specific size",
+        "es": "Estoy buscando un tamaño específico.",
+        "context": "Eres cliente y le dices al vendedor lo que quieres."
+      },
+      {
+        "id": 7,
+        "en": "We do sell that here",
+        "es": "Sí vendemos eso aquí.",
+        "context": "Eres vendedor y confirmas algo con énfasis."
+      },
+      {
+        "id": 8,
+        "en": "Are you looking for something special",
+        "es": "¿Está buscando algo especial?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "I am just browsing",
+        "es": "Solo estoy curioseando.",
+        "context": "Eres cliente y le respondes al vendedor."
+      },
+      {
+        "id": 10,
+        "en": "Do you want a specific breed",
+        "es": "¿Quiere una raza específica?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      }
+    ]
+  }
+}

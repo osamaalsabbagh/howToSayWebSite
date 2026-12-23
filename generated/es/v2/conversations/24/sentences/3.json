@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Should we order something to eat before we begin our talk?",
+    "es": "¿Deberíamos pedir algo de comer antes de que comencemos nuestra charla?",
+    "context": "Le haces una propuesta a un amigo en una cafetería. En inglés, «comenzar» es aquí el verbo del que viene la palabra para «principiante», y «charla» se dice con la misma palabra que «hablar»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Should we order something to eat",
+        "es": "¿Deberíamos pedir algo de comer",
+        "context": "Se consulta si conviene pedir comida.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para preguntar si conviene hacer algo se empieza con «Should we». Después va el verbo sin «to»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Should",
+            "description": "Deberíamos; va delante en la pregunta."
+          },
+          {
+            "term": "we",
+            "description": "Nosotros."
+          },
+          {
+            "term": "order",
+            "description": "Pedir, ordenar comida."
+          },
+          {
+            "term": "something",
+            "description": "Algo."
+          },
+          {
+            "term": "to",
+            "description": "Une «something» con «eat»: «algo de comer»."
+          },
+          {
+            "term": "eat",
+            "description": "Comer."
+          }
+        ]
+      },
+      {
+        "sentence": "before we begin our talk?",
+        "es": "antes de que comencemos nuestra charla?",
+        "context": "Se dice cuándo se quiere pedir.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «before» va la persona y el verbo en su forma normal, aunque en español se diga «comencemos»."
+        },
+        "wordMeanings": [
+          {
+            "term": "before",
+            "description": "Antes de que."
+          },
+          {
+            "term": "we",
+            "description": "Nosotros."
+          },
+          {
+            "term": "begin",
+            "description": "Comenzar, empezar."
+          },
+          {
+            "term": "our",
+            "description": "Nuestra."
+          },
+          {
+            "term": "talk",
+            "description": "Charla, conversación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Should we order something to eat before we begin our talk?",
+        "es": "¿Deberíamos pedir algo de comer antes de que comencemos nuestra charla?",
+        "context": "Le haces una propuesta a un amigo en una cafetería. En inglés, «comenzar» es aquí el verbo del que viene la palabra para «principiante», y «charla» se dice con la misma palabra que «hablar»."
+      },
+      {
+        "id": 2,
+        "en": "Should we eat something before we leave?",
+        "es": "¿Deberíamos comer algo antes de irnos?",
+        "context": "Piensas que la salida puede ser larga."
+      },
+      {
+        "id": 3,
+        "en": "Should we begin our talk now?",
+        "es": "¿Deberíamos comenzar nuestra charla ahora?",
+        "context": "Consultas si ya es momento de conversar."
+      },
+      {
+        "id": 4,
+        "en": "Should we order a small salad?",
+        "es": "¿Deberíamos pedir una ensalada pequeña?",
+        "context": "Propones un plato ligero."
+      },
+      {
+        "id": 5,
+        "en": "Should we drink tea before we start?",
+        "es": "¿Deberíamos tomar té antes de empezar?",
+        "context": "Propones una bebida antes de una actividad."
+      },
+      {
+        "id": 6,
+        "en": "Should we choose a table before we order?",
+        "es": "¿Deberíamos elegir una mesa antes de pedir?",
+        "context": "Organizas los pasos en un restaurante."
+      },
+      {
+        "id": 7,
+        "en": "Should we wait before we begin?",
+        "es": "¿Deberíamos esperar antes de comenzar?",
+        "context": "No sabes si es el momento de empezar."
+      },
+      {
+        "id": 8,
+        "en": "Should we order something for the table?",
+        "es": "¿Deberíamos pedir algo para la mesa?",
+        "context": "Propones un plato para compartir."
+      },
+      {
+        "id": 9,
+        "en": "Should we talk before we decide?",
+        "es": "¿Deberíamos hablar antes de decidir?",
+        "context": "Crees que conviene conversarlo primero."
+      },
+      {
+        "id": 10,
+        "en": "Should we begin after the food arrives?",
+        "es": "¿Deberíamos comenzar después de que llegue la comida?",
+        "context": "Propones esperar los platos para conversar."
+      }
+    ]
+  }
+}

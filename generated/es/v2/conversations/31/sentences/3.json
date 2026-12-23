@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Take an umbrella. Which color do you want, blue or black?",
+    "es": "Toma un paraguas. ¿Qué color quieres, azul o negro?",
+    "context": "Le ofreces a tu amigo elegir un paraguas. En inglés, la pregunta usa la palabra de «cuál», no la de «qué»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Take an umbrella.",
+        "es": "Toma un paraguas.",
+        "context": "Se usa para aconsejar a alguien que lleve paraguas.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para dar una orden o un consejo, el inglés empieza directamente con el verbo, sin decir «you»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Take",
+            "description": "Toma, llévalo contigo."
+          },
+          {
+            "term": "an",
+            "description": "Un; no señala un paraguas concreto. Se usa «an» porque la palabra siguiente empieza con vocal."
+          },
+          {
+            "term": "umbrella",
+            "description": "Paraguas."
+          }
+        ]
+      },
+      {
+        "sentence": "Which color do you want, blue or black?",
+        "es": "¿Qué color quieres, azul o negro?",
+        "context": "Se usa para que alguien elija entre dos colores.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Which» se usa para elegir entre opciones conocidas. En la pregunta, «do» va antes de «you»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Which",
+            "description": "Cuál, qué; para elegir entre varias opciones."
+          },
+          {
+            "term": "color",
+            "description": "Color."
+          },
+          {
+            "term": "do",
+            "description": "Palabra para hacer la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Tú, la persona a quien hablas."
+          },
+          {
+            "term": "want",
+            "description": "Quieres."
+          },
+          {
+            "term": "blue",
+            "description": "Azul."
+          },
+          {
+            "term": "or",
+            "description": "O; presenta otra opción."
+          },
+          {
+            "term": "black",
+            "description": "Negro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Take an umbrella. Which color do you want, blue or black?",
+        "es": "Toma un paraguas. ¿Qué color quieres, azul o negro?",
+        "context": "Le ofreces a tu amigo elegir un paraguas. En inglés, la pregunta usa la palabra de «cuál», no la de «qué»."
+      },
+      {
+        "id": 2,
+        "en": "Which color do you like, red or blue?",
+        "es": "¿Qué color te gusta, rojo o azul?",
+        "context": "Le preguntas a un amigo por su preferencia."
+      },
+      {
+        "id": 3,
+        "en": "Take an umbrella before you leave.",
+        "es": "Toma un paraguas antes de salir.",
+        "context": "Le aconsejas a un amigo que se va con lluvia."
+      },
+      {
+        "id": 4,
+        "en": "Do you want the black umbrella?",
+        "es": "¿Quieres el paraguas negro?",
+        "context": "Le ofreces a un amigo uno en concreto."
+      },
+      {
+        "id": 5,
+        "en": "Which bag do you want?",
+        "es": "¿Qué bolso quieres?",
+        "context": "Le pides a una amiga que elija entre varios."
+      },
+      {
+        "id": 6,
+        "en": "Blue is easier to see.",
+        "es": "El azul es más fácil de ver.",
+        "context": "Explicas por qué conviene ese color."
+      },
+      {
+        "id": 7,
+        "en": "Take this umbrella with you.",
+        "es": "Toma este paraguas contigo.",
+        "context": "Le das a un amigo el que tienes cerca."
+      },
+      {
+        "id": 8,
+        "en": "Do you want blue or green?",
+        "es": "¿Quieres azul o verde?",
+        "context": "Le ofreces a un amigo dos colores."
+      },
+      {
+        "id": 9,
+        "en": "Which color is yours?",
+        "es": "¿Qué color es el tuyo?",
+        "context": "Quieres saber cuál es la cosa de tu amigo por su color."
+      },
+      {
+        "id": 10,
+        "en": "Black looks good in the rain.",
+        "es": "El negro se ve bien bajo la lluvia.",
+        "context": "Das tu opinión sobre un color."
+      }
+    ]
+  }
+}

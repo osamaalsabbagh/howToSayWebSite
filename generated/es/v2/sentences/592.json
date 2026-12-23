@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 592,
+  "sentence": {
+    "en": "Where do you live?",
+    "es": "¿Dónde vives?",
+    "context": "Le preguntas a alguien en qué ciudad o barrio está su casa.",
+    "enSpeech": {
+      "en-US": {
+        "3": "liv"
+      },
+      "en-GB": {
+        "3": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Where do you live?",
+        "es": "¿Dónde vives?",
+        "context": "Sirve para preguntar dónde vive alguien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar por algo habitual se usa «do» antes del sujeto. En español no hace falta una palabra así."
+        },
+        "wordMeanings": [
+          {
+            "term": "Where",
+            "description": "dónde; pregunta por un lugar."
+          },
+          {
+            "term": "do",
+            "description": "ayuda a formar la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "tú, usted o ustedes; el inglés usa la misma palabra."
+          },
+          {
+            "term": "live",
+            "description": "vivir; tener tu casa en un lugar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Where do you live?",
+        "es": "¿Dónde vives?",
+        "context": "Le preguntas a alguien en qué ciudad o barrio está su casa."
+      },
+      {
+        "id": 2,
+        "en": "I live in Boston.",
+        "es": "Vivo en Boston.",
+        "context": "Respondes dónde está tu casa."
+      },
+      {
+        "id": 3,
+        "en": "Where do your parents live?",
+        "es": "¿Dónde viven tus padres?",
+        "context": "Le preguntas a un amigo por la casa de sus padres."
+      },
+      {
+        "id": 4,
+        "en": "They live in America.",
+        "es": "Ellos viven en Estados Unidos.",
+        "context": "Cuentas en qué país tienen su casa unas personas."
+      },
+      {
+        "id": 5,
+        "en": "Do you live here?",
+        "es": "¿Vives aquí?",
+        "context": "Le preguntas a alguien si su casa está en este lugar."
+      },
+      {
+        "id": 6,
+        "en": "My mother lives with us.",
+        "es": "Mi madre vive con nosotros.",
+        "context": "Cuentas quién comparte la casa con tu familia."
+      },
+      {
+        "id": 7,
+        "en": "Where do they live now?",
+        "es": "¿Dónde viven ellos ahora?",
+        "context": "Preguntas por la casa actual de unas personas."
+      },
+      {
+        "id": 8,
+        "en": "He lives near the school.",
+        "es": "Él vive cerca de la escuela.",
+        "context": "Dices más o menos dónde vive un hombre."
+      },
+      {
+        "id": 9,
+        "en": "We live in a small house behind the old cinema.",
+        "es": "Vivimos en una casa pequeña detrás del viejo cine.",
+        "context": "Tú y tu familia describen su hogar."
+      },
+      {
+        "id": 10,
+        "en": "Where do you live in this city?",
+        "es": "¿Dónde vives en esta ciudad?",
+        "context": "Le preguntas a un amigo por su barrio."
+      }
+    ]
+  }
+}

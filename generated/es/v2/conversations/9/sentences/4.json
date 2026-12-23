@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "How many kilos of apples would you like?",
+    "es": "¿Cuántos kilos de manzanas le gustarían?",
+    "context": "Eres vendedor y le preguntas la cantidad a un cliente, de usted."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "How many kilos of apples would you like?",
+        "es": "¿Cuántos kilos de manzanas le gustarían?",
+        "context": "El vendedor pregunta qué cantidad quiere el cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«How many» pregunta por una cantidad que se cuenta. «would you like» es una forma amable de preguntar lo que alguien quiere."
+        },
+        "wordMeanings": [
+          {
+            "term": "How",
+            "description": "Cuántos; con «many»."
+          },
+          {
+            "term": "many",
+            "description": "Muchos; con «How» forma cuántos."
+          },
+          {
+            "term": "kilos",
+            "description": "Kilos."
+          },
+          {
+            "term": "of",
+            "description": "De."
+          },
+          {
+            "term": "apples",
+            "description": "Manzanas."
+          },
+          {
+            "term": "would",
+            "description": "Con «like» forma una pregunta amable."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés es la misma palabra para tú y usted."
+          },
+          {
+            "term": "like",
+            "description": "Gustar; con «would» pregunta qué quiere alguien."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "How many kilos of apples would you like?",
+        "es": "¿Cuántos kilos de manzanas le gustarían?",
+        "context": "Eres vendedor y le preguntas la cantidad a un cliente, de usted."
+      },
+      {
+        "id": 2,
+        "en": "How many kilos do you need?",
+        "es": "¿Cuántos kilos necesita?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "How many apples would you like for the pie?",
+        "es": "¿Cuántas manzanas le gustarían para el pastel?",
+        "context": "Eres vendedor; el cliente hará un pastel de masa con fruta dentro."
+      },
+      {
+        "id": 4,
+        "en": "How many bags of apples would you like?",
+        "es": "¿Cuántas bolsas de manzanas le gustarían?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Would you like one kilo or two?",
+        "es": "¿Le gustaría un kilo o dos?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "How many kilos of tomatoes would you like?",
+        "es": "¿Cuántos kilos de tomates le gustarían?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "How many kilos should I weigh?",
+        "es": "¿Cuántos kilos debería pesarle?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "How many kilos of red apples do you want?",
+        "es": "¿Cuántos kilos de manzanas rojas quiere?",
+        "context": "Eres vendedor y le preguntas a un cliente de forma directa."
+      },
+      {
+        "id": 9,
+        "en": "How many kilos are enough for your family?",
+        "es": "¿Cuántos kilos son suficientes para su familia?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "How many kilos of fruit would you like today?",
+        "es": "¿Cuántos kilos de fruta le gustarían hoy?",
+        "context": "Eres vendedor y le preguntas a un cliente."
+      }
+    ]
+  }
+}

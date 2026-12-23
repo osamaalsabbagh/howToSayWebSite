@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 342,
+  "sentence": {
+    "en": "What is the name of the company you work for?",
+    "es": "¿Cuál es el nombre de la empresa para la que trabajas?",
+    "context": "Le preguntas a un conocido por su trabajo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "What is the name of the company",
+        "es": "¿Cuál es el nombre de la empresa",
+        "context": "Se usa para preguntar cómo se llama una empresa.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«What is» empieza la pregunta. «the name of the company» significa «el nombre de la empresa»."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "cuál, qué."
+          },
+          {
+            "term": "is",
+            "description": "es."
+          },
+          {
+            "term": "the",
+            "description": "el."
+          },
+          {
+            "term": "name",
+            "description": "nombre."
+          },
+          {
+            "term": "of",
+            "description": "de."
+          },
+          {
+            "term": "the",
+            "description": "la; una empresa concreta."
+          },
+          {
+            "term": "company",
+            "description": "empresa."
+          }
+        ]
+      },
+      {
+        "sentence": "you work for",
+        "es": "para la que trabajas?",
+        "context": "Se añade para decir de qué empresa se habla.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés «for» queda al final, después de «work», y no hace falta una palabra como «la que»."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "tú; también «usted» o «ustedes»."
+          },
+          {
+            "term": "work",
+            "description": "trabajar."
+          },
+          {
+            "term": "for",
+            "description": "para."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "What is the name of the company you work for?",
+        "es": "¿Cuál es el nombre de la empresa para la que trabajas?",
+        "context": "Le preguntas a un conocido por su trabajo."
+      },
+      {
+        "id": 2,
+        "en": "What company do you work for?",
+        "es": "¿Para qué empresa trabajas?",
+        "context": "Quieres saber dónde tiene empleo tu nuevo amigo."
+      },
+      {
+        "id": 3,
+        "en": "I work for a small company.",
+        "es": "Trabajo para una empresa pequeña.",
+        "context": "Describes el lugar donde tienes empleo."
+      },
+      {
+        "id": 4,
+        "en": "She works for a travel company.",
+        "es": "Ella trabaja para una empresa de viajes.",
+        "context": "Cuentas dónde tiene empleo una mujer."
+      },
+      {
+        "id": 5,
+        "en": "What is the name of the hotel you work for?",
+        "es": "¿Cuál es el nombre del hotel para el que trabajas?",
+        "context": "Le preguntas a un conocido dónde tiene empleo."
+      },
+      {
+        "id": 6,
+        "en": "What is the address of the company?",
+        "es": "¿Cuál es la dirección de la empresa?",
+        "context": "Preguntas dónde queda ese lugar de trabajo."
+      },
+      {
+        "id": 7,
+        "en": "Do you work for this company?",
+        "es": "¿Trabajas para esta empresa?",
+        "context": "Quieres confirmar si un conocido tiene empleo aquí."
+      },
+      {
+        "id": 8,
+        "en": "The company I work for is new.",
+        "es": "La empresa para la que trabajo es nueva.",
+        "context": "Hablas de tu lugar de empleo, abierto hace poco."
+      },
+      {
+        "id": 9,
+        "en": "What is the name of your manager?",
+        "es": "¿Cuál es el nombre de tu gerente?",
+        "context": "Le preguntas a un amigo por su jefe."
+      },
+      {
+        "id": 10,
+        "en": "He works for an international company.",
+        "es": "Él trabaja para una empresa internacional.",
+        "context": "Cuentas que un hombre tiene empleo en una firma de varios países."
+      }
+    ]
+  }
+}

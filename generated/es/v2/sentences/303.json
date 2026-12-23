@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 303,
+  "sentence": {
+    "en": "There is a book under the table.",
+    "es": "Hay un libro debajo de la mesa.",
+    "context": "Avisas lo que ves ahí abajo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There is a book under the table.",
+        "es": "Hay un libro debajo de la mesa.",
+        "context": "Se usa para avisar que hay un objeto en la parte de abajo de una mesa.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«There is» quiere decir «hay» cuando es una sola cosa. «Under» va directo antes del lugar."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "Con «is» forma «hay»; aquí no significa «allí»."
+          },
+          {
+            "term": "is",
+            "description": "Con «there» forma «hay»; se usa para una sola cosa."
+          },
+          {
+            "term": "a",
+            "description": "Un; se usa antes de una sola cosa, sin decir cuál."
+          },
+          {
+            "term": "book",
+            "description": "Libro."
+          },
+          {
+            "term": "under",
+            "description": "Debajo de."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "table",
+            "description": "Mesa."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There is a book under the table.",
+        "es": "Hay un libro debajo de la mesa.",
+        "context": "Avisas lo que ves ahí abajo."
+      },
+      {
+        "id": 2,
+        "en": "There is a bag under the chair.",
+        "es": "Hay una bolsa debajo de la silla.",
+        "context": "Avisas lo que ves bajo el asiento."
+      },
+      {
+        "id": 3,
+        "en": "There is a cat under the bed.",
+        "es": "Hay un gato debajo de la cama.",
+        "context": "Cuentas dónde se metió un animal."
+      },
+      {
+        "id": 4,
+        "en": "There is a key under the book.",
+        "es": "Hay una llave debajo del libro.",
+        "context": "Avisas qué está escondido ahí."
+      },
+      {
+        "id": 5,
+        "en": "Is there a book under the table?",
+        "es": "¿Hay un libro debajo de la mesa?",
+        "context": "Preguntas si se ve uno ahí abajo."
+      },
+      {
+        "id": 6,
+        "en": "There is no book under the table.",
+        "es": "No hay ningún libro debajo de la mesa.",
+        "context": "Avisas que no ves ninguno ahí abajo."
+      },
+      {
+        "id": 7,
+        "en": "There is a box under the table.",
+        "es": "Hay una caja debajo de la mesa.",
+        "context": "Dices lo que ves en la parte de abajo."
+      },
+      {
+        "id": 8,
+        "en": "There is a toy under the sofa.",
+        "es": "Hay un juguete debajo del sofá.",
+        "context": "Encontraste algo de un niño."
+      },
+      {
+        "id": 9,
+        "en": "There is a book on the table.",
+        "es": "Hay un libro en la mesa.",
+        "context": "Avisas lo que ves sobre ella."
+      },
+      {
+        "id": 10,
+        "en": "There is a book under the table near the chair.",
+        "es": "Hay un libro debajo de la mesa cerca de la silla.",
+        "context": "Precisas dónde está lo que ves."
+      }
+    ]
+  }
+}

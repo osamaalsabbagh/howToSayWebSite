@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "No problem. I will be waiting in the living room.",
+    "es": "No hay problema. Estaré esperando en la sala.",
+    "context": "Le dices a tu hermano dónde vas a estar mientras él termina."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No problem.",
+        "es": "No hay problema.",
+        "context": "Se dice para mostrar que algo no molesta.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta fija y corta. Basta con «No problem», sin verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "No; aquí equivale a «no hay»."
+          },
+          {
+            "term": "problem",
+            "description": "Problema."
+          }
+        ]
+      },
+      {
+        "sentence": "I will be waiting in the living room.",
+        "es": "Estaré esperando en la sala.",
+        "context": "Se avisa dónde estará uno mientras el otro termina.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Continuous",
+          "reason": "«Will be» con un verbo acabado en «-ing» indica algo que estará pasando más adelante. Delante va «I»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "will",
+            "description": "Señala algo que pasará más adelante."
+          },
+          {
+            "term": "be",
+            "description": "Estar; después de «will» va en su forma básica."
+          },
+          {
+            "term": "waiting",
+            "description": "Esperando; la terminación «-ing» indica que la acción dura."
+          },
+          {
+            "term": "in",
+            "description": "En."
+          },
+          {
+            "term": "the",
+            "description": "La; la sala de la casa, que ambos conocen."
+          },
+          {
+            "term": "living",
+            "description": "Vivir, estar; con «room» forma «sala de estar»."
+          },
+          {
+            "term": "room",
+            "description": "Cuarto; con «living» forma «sala»."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No problem. I will be waiting in the living room.",
+        "es": "No hay problema. Estaré esperando en la sala.",
+        "context": "Le dices a tu hermano dónde vas a estar mientras él termina."
+      },
+      {
+        "id": 2,
+        "en": "No problem. I will be sitting near the door.",
+        "es": "No hay problema. Estaré sentado cerca de la puerta.",
+        "context": "Dices dónde te podrán encontrar después."
+      },
+      {
+        "id": 3,
+        "en": "No problem. I will be reading in my room.",
+        "es": "No hay problema. Estaré leyendo en mi cuarto.",
+        "context": "Aceptas esperar con una actividad tranquila."
+      },
+      {
+        "id": 4,
+        "en": "No problem. I will be working at my desk.",
+        "es": "No hay problema. Estaré trabajando en mi escritorio.",
+        "context": "Dices dónde estarás mientras esperas."
+      },
+      {
+        "id": 5,
+        "en": "No problem. I will be standing by the car.",
+        "es": "No hay problema. Estaré parado junto al auto.",
+        "context": "Acuerdas un punto claro para esperar."
+      },
+      {
+        "id": 6,
+        "en": "No problem. I will be staying in the hotel lobby.",
+        "es": "No hay problema. Me quedaré en el vestíbulo del hotel.",
+        "context": "Avisas que aguardarás a alguien en un hotel."
+      },
+      {
+        "id": 7,
+        "en": "No problem. I will be watching the bags.",
+        "es": "No hay problema. Estaré vigilando las maletas.",
+        "context": "Cuidas las cosas mientras el otro vuelve."
+      },
+      {
+        "id": 8,
+        "en": "No problem. I will be waiting for your message.",
+        "es": "No hay problema. Estaré esperando tu mensaje.",
+        "context": "Aguardas una respuesta de un amigo."
+      },
+      {
+        "id": 9,
+        "en": "No problem. I will be resting on the sofa.",
+        "es": "No hay problema. Estaré descansando en el sofá.",
+        "context": "Aceptas esperar cómodo en casa."
+      },
+      {
+        "id": 10,
+        "en": "No problem. I will be listening from the kitchen.",
+        "es": "No hay problema. Estaré escuchando desde la cocina.",
+        "context": "Estarás en otro cuarto, pero atento."
+      }
+    ]
+  }
+}

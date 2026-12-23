@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": 9,
+  "sentence": {
+    "en": "Yes, we can send it to another address if you tell us today.",
+    "es": "Sí, podemos enviarlo a otra dirección si nos lo dice hoy.",
+    "context": "Eres empleado y respondes al cliente sobre su paquete; lo tratas de usted."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes",
+        "es": "Sí",
+        "context": "Acepta lo que pregunta el cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es la palabra para contestar de forma afirmativa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "Sí."
+          }
+        ]
+      },
+      {
+        "sentence": "we can send it to another address",
+        "es": "podemos enviarlo a otra dirección",
+        "context": "Dice qué se puede hacer.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Después de «can», el verbo va sin «to». El inglés pone «it» después del verbo, no pegado a él."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; aquí, la empresa."
+          },
+          {
+            "term": "can",
+            "description": "Podemos."
+          },
+          {
+            "term": "send",
+            "description": "Enviar."
+          },
+          {
+            "term": "it",
+            "description": "Lo; el paquete."
+          },
+          {
+            "term": "to",
+            "description": "A, hacia."
+          },
+          {
+            "term": "another",
+            "description": "Otra."
+          },
+          {
+            "term": "address",
+            "description": "Dirección."
+          }
+        ]
+      },
+      {
+        "sentence": "if you tell us today",
+        "es": "si nos lo dice hoy.",
+        "context": "Pone la condición para hacer el cambio.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de «if», aunque se hable de algo que vendrá, se usa la forma simple: «if you tell». «Us» va después del verbo."
+        },
+        "wordMeanings": [
+          {
+            "term": "if",
+            "description": "Si; introduce la condición."
+          },
+          {
+            "term": "you",
+            "description": "Usted o tú; no se omite."
+          },
+          {
+            "term": "tell",
+            "description": "Decir, avisar."
+          },
+          {
+            "term": "us",
+            "description": "Nos, a nosotros."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, we can send it to another address if you tell us today.",
+        "es": "Sí, podemos enviarlo a otra dirección si nos lo dice hoy.",
+        "context": "Eres empleado y respondes al cliente sobre su paquete; lo tratas de usted."
+      },
+      {
+        "id": 2,
+        "en": "We can deliver it to another address if you call us today.",
+        "es": "Podemos entregarlo en otra dirección si nos llama hoy.",
+        "context": "Explicas a un cliente la condición para el cambio; lo tratas de usted."
+      },
+      {
+        "id": 3,
+        "en": "Yes, we can change the date if you ask now.",
+        "es": "Sí, podemos cambiar la fecha si lo pide ahora.",
+        "context": "Un cliente quiere otro día y lo tratas de usted."
+      },
+      {
+        "id": 4,
+        "en": "We can send the file to another email if you give it today.",
+        "es": "Podemos enviar el archivo a otro correo si nos lo da hoy.",
+        "context": "Un cliente quiere recibir un documento en otra cuenta; lo tratas de usted."
+      },
+      {
+        "id": 5,
+        "en": "Yes, we can update your order if you tell us now.",
+        "es": "Sí, podemos actualizar su pedido si nos avisa ahora.",
+        "context": "Un cliente quiere modificar su compra; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "We can call another number if you prefer.",
+        "es": "Podemos llamar a otro número si lo prefiere.",
+        "context": "Ofreces a un cliente cambiar el teléfono de contacto; lo tratas de usted."
+      },
+      {
+        "id": 7,
+        "en": "Yes, we can send it to your office.",
+        "es": "Sí, podemos enviarlo a su oficina.",
+        "context": "Un cliente quiere recibirlo en su trabajo; lo tratas de usted."
+      },
+      {
+        "id": 8,
+        "en": "We can change the address if the package has not left.",
+        "es": "Podemos cambiar la dirección si el paquete no ha salido.",
+        "context": "El cambio depende de dónde está el envío."
+      },
+      {
+        "id": 9,
+        "en": "Yes, we can help if you send the details today.",
+        "es": "Sí, podemos ayudar si envía los detalles hoy.",
+        "context": "Pides datos a un cliente para poder atenderlo; lo tratas de usted."
+      },
+      {
+        "id": 10,
+        "en": "We can send it again if you need another copy.",
+        "es": "Podemos enviarlo otra vez si necesita otra copia.",
+        "context": "Ofreces a un cliente mandar de nuevo un documento; lo tratas de usted."
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 441,
+  "sentence": {
+    "en": "Sorry, we do not have any vacancies.",
+    "es": "Perdón, no tenemos ninguna vacante.",
+    "context": "Eres recepcionista de un hotel que está lleno."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "es": "Perdón",
+        "context": "Se usa para disculparte antes de dar una mala noticia.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Sorry sirve para pedir disculpas con una sola palabra."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "Perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "we do not have any vacancies",
+        "es": "no tenemos ninguna vacante.",
+        "context": "Se usa en un hotel lleno para negar alojamiento.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para negar con have se usa do not. Any en una negación indica que no hay nada, y la cosa va en plural."
+        },
+        "wordMeanings": [
+          {
+            "term": "we",
+            "description": "Nosotros; aquí, el hotel."
+          },
+          {
+            "term": "do",
+            "description": "Ayuda a formar la negación; no tiene significado propio."
+          },
+          {
+            "term": "not",
+            "description": "No; niega la frase."
+          },
+          {
+            "term": "have",
+            "description": "Tener."
+          },
+          {
+            "term": "any",
+            "description": "Ninguna, nada de."
+          },
+          {
+            "term": "vacancies",
+            "description": "Habitaciones libres, vacantes."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, we do not have any vacancies.",
+        "es": "Perdón, no tenemos ninguna vacante.",
+        "context": "Eres recepcionista de un hotel que está lleno."
+      },
+      {
+        "id": 2,
+        "en": "Sorry, we are full tonight.",
+        "es": "Perdón, estamos llenos esta noche.",
+        "context": "Trabajas en un hotel sin lugar."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, there are no vacancies.",
+        "es": "Perdón, no hay vacantes.",
+        "context": "Le explicas a un cliente que no quedan cuartos."
+      },
+      {
+        "id": 4,
+        "en": "Sorry, we do not have a table.",
+        "es": "Perdón, no tenemos una mesa.",
+        "context": "Trabajas en un restaurante lleno."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, we do not have any seats.",
+        "es": "Perdón, no tenemos ningún asiento.",
+        "context": "Se acabaron los lugares para sentarse."
+      },
+      {
+        "id": 6,
+        "en": "Sorry, the hotel is full.",
+        "es": "Perdón, el hotel está lleno.",
+        "context": "Le explicas a un viajero que no hay lugar."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, we cannot accept more guests.",
+        "es": "Perdón, no podemos aceptar más huéspedes.",
+        "context": "El hotel llegó a su límite de gente."
+      },
+      {
+        "id": 8,
+        "en": "Sorry, there is no room available.",
+        "es": "Perdón, no hay ninguna habitación disponible.",
+        "context": "Un cliente quiere un cuarto y no quedan."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, we do not have any rooms today.",
+        "es": "Perdón, no tenemos ninguna habitación hoy.",
+        "context": "Un cliente pide cuarto para el día."
+      },
+      {
+        "id": 10,
+        "en": "Sorry, everything is booked.",
+        "es": "Perdón, todo está reservado.",
+        "context": "Otras personas apartaron todos los lugares."
+      }
+    ]
+  }
+}

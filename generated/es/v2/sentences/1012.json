@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 1012,
+  "sentence": {
+    "en": "Do you know where I can buy this?",
+    "es": "¿Sabes dónde puedo comprar esto?",
+    "context": "Le muestras un producto a un amigo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Do you know",
+        "es": "¿Sabes",
+        "context": "Con esto empiezas a preguntar si la persona tiene un dato.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Las preguntas con know llevan Do delante de you. En inglés no basta con subir la voz como en «¿Sabes...?»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Do",
+            "description": "Ayuda a formar la pregunta; no se traduce."
+          },
+          {
+            "term": "you",
+            "description": "Tú, usted o ustedes."
+          },
+          {
+            "term": "know",
+            "description": "Saber; tener un dato."
+          }
+        ]
+      },
+      {
+        "sentence": "where I can buy this",
+        "es": "dónde puedo comprar esto?",
+        "context": "Esta parte dice qué dato buscas: el lugar de la compra.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Dentro de otra pregunta, el orden es normal: I can, no can I. El pronombre I siempre se dice."
+        },
+        "wordMeanings": [
+          {
+            "term": "where",
+            "description": "Dónde."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "can",
+            "description": "Poder."
+          },
+          {
+            "term": "buy",
+            "description": "Comprar."
+          },
+          {
+            "term": "this",
+            "description": "Esto; lo que quieres comprar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Do you know where I can buy this?",
+        "es": "¿Sabes dónde puedo comprar esto?",
+        "context": "Le muestras un producto a un amigo."
+      },
+      {
+        "id": 2,
+        "en": "Do you know where I can buy tickets?",
+        "es": "¿Sabes dónde puedo comprar boletos?",
+        "context": "Le preguntas a un amigo por entradas."
+      },
+      {
+        "id": 3,
+        "en": "Do you know where the store is?",
+        "es": "¿Sabes dónde está la tienda?",
+        "context": "Le preguntas a un amigo por un comercio concreto."
+      },
+      {
+        "id": 4,
+        "en": "Do you know where I can buy a replacement handle for this bag?",
+        "es": "¿Sabe dónde puedo comprar un asa de repuesto para esta bolsa?",
+        "context": "Le preguntas a un vendedor, de usted, por la pieza rota."
+      },
+      {
+        "id": 5,
+        "en": "Do you know a place that sells this?",
+        "es": "¿Conoces un lugar que venda esto?",
+        "context": "Le muestras un producto a un amigo."
+      },
+      {
+        "id": 6,
+        "en": "Do you know where I can get food?",
+        "es": "¿Sabes dónde puedo conseguir comida?",
+        "context": "Tienes hambre durante un viaje y le preguntas a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "Do you know where I can buy medicine?",
+        "es": "¿Sabes dónde puedo comprar medicina?",
+        "context": "No te sientes bien y le preguntas a un amigo."
+      },
+      {
+        "id": 8,
+        "en": "Do you know where I can pay?",
+        "es": "¿Sabes dónde puedo pagar?",
+        "context": "Estás en una tienda con un amigo."
+      },
+      {
+        "id": 9,
+        "en": "Do you know where I can rent a car?",
+        "es": "¿Sabes dónde puedo rentar un auto?",
+        "context": "Estás de viaje y le preguntas a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "Do you know where I can ask?",
+        "es": "¿Sabes dónde puedo preguntar?",
+        "context": "Buscas a alguien que informe y le preguntas a un amigo."
+      }
+    ]
+  }
+}

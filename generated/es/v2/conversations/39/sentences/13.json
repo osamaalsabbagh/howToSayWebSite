@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "sentence": {
+    "en": "I will give you a bag of cat food. Feed it three times a day.",
+    "es": "Le daré una bolsa de comida para gatos. Aliméntelo tres veces al día.",
+    "context": "Eres el vendedor y le explicas al cliente cómo dar de comer a su gato."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I will give you a bag of cat food",
+        "es": "Le daré una bolsa de comida para gatos.",
+        "context": "El vendedor le regala comida al cliente.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "«will give» dice lo que vas a hacer. «give you» pone primero a la persona. En «cat food», la palabra que describe va primero."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "will",
+            "description": "Indica el futuro."
+          },
+          {
+            "term": "give",
+            "description": "Dar."
+          },
+          {
+            "term": "you",
+            "description": "Le; a usted."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "bag",
+            "description": "Bolsa."
+          },
+          {
+            "term": "of",
+            "description": "De."
+          },
+          {
+            "term": "cat",
+            "description": "Gato; describe la comida."
+          },
+          {
+            "term": "food",
+            "description": "Comida."
+          }
+        ]
+      },
+      {
+        "sentence": "Feed it three times a day",
+        "es": "Aliméntelo tres veces al día.",
+        "context": "Le explica cuántas veces darle de comer.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para dar una indicación, el inglés empieza con el verbo, sin «you». «a day» significa «al día»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Feed",
+            "description": "Alimente."
+          },
+          {
+            "term": "it",
+            "description": "Lo; aquí, el gato."
+          },
+          {
+            "term": "three",
+            "description": "Tres."
+          },
+          {
+            "term": "times",
+            "description": "Veces."
+          },
+          {
+            "term": "a",
+            "description": "Un; con «day» forma al día."
+          },
+          {
+            "term": "day",
+            "description": "Día."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I will give you a bag of cat food. Feed it three times a day.",
+        "es": "Le daré una bolsa de comida para gatos. Aliméntelo tres veces al día.",
+        "context": "Eres el vendedor y le explicas al cliente cómo dar de comer a su gato."
+      },
+      {
+        "id": 2,
+        "en": "Feed it twice a day",
+        "es": "Aliméntelo dos veces al día.",
+        "context": "Eres vendedor y le hablas a un cliente de su mascota."
+      },
+      {
+        "id": 3,
+        "en": "Give the cat fresh food",
+        "es": "Dele comida fresca al gato.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "I will give you cat food",
+        "es": "Le daré comida para gatos.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Feed the dog every morning",
+        "es": "Alimente al perro cada mañana.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "The bag of food is here",
+        "es": "La bolsa de comida está aquí.",
+        "context": "Eres vendedor y le muestras algo a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Feed it at night",
+        "es": "Aliméntelo en la noche.",
+        "context": "Eres vendedor y le hablas a un cliente de su mascota."
+      },
+      {
+        "id": 8,
+        "en": "I will give you a receipt",
+        "es": "Le daré un recibo.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "Three times a day is enough",
+        "es": "Tres veces al día es suficiente.",
+        "context": "Hablas de dar de comer a una mascota."
+      },
+      {
+        "id": 10,
+        "en": "Cat food is on the shelf",
+        "es": "La comida para gatos está en el estante.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      }
+    ]
+  }
+}

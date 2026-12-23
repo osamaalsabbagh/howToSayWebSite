@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "Yes, it is. I cleaned it this morning.",
+    "es": "Sí, lo está. Lo limpié esta mañana.",
+    "context": "Le respondes a tu hermano, que pregunta cómo está el baño."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Yes, it is.",
+        "es": "Sí, lo está.",
+        "context": "Una respuesta corta que confirma lo preguntado.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En las respuestas cortas se repite «it is» sin decir otra vez la cualidad."
+        },
+        "wordMeanings": [
+          {
+            "term": "Yes",
+            "description": "Sí."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere a la cosa preguntada, aquí el baño."
+          },
+          {
+            "term": "is",
+            "description": "Está; repite el verbo de la pregunta."
+          }
+        ]
+      },
+      {
+        "sentence": "I cleaned it this morning.",
+        "es": "Lo limpié esta mañana.",
+        "context": "Se cuenta cuándo se hizo la limpieza.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Como la limpieza ya terminó, el verbo lleva «-ed»: «cleaned». «It» va después del verbo, no antes como «lo»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "cleaned",
+            "description": "Limpié; la terminación «-ed» indica que ya pasó."
+          },
+          {
+            "term": "it",
+            "description": "Lo; va después del verbo."
+          },
+          {
+            "term": "this",
+            "description": "Esta."
+          },
+          {
+            "term": "morning",
+            "description": "Mañana, la primera parte del día."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Yes, it is. I cleaned it this morning.",
+        "es": "Sí, lo está. Lo limpié esta mañana.",
+        "context": "Le respondes a tu hermano, que pregunta cómo está el baño."
+      },
+      {
+        "id": 2,
+        "en": "I cleaned the room this morning.",
+        "es": "Limpié el cuarto esta mañana.",
+        "context": "Cuentas una limpieza que hiciste temprano hoy."
+      },
+      {
+        "id": 3,
+        "en": "Yes, it is clean now.",
+        "es": "Sí, está limpio ahora.",
+        "context": "Confirmas cómo está una cosa en este momento."
+      },
+      {
+        "id": 4,
+        "en": "I washed it this morning.",
+        "es": "Lo lavé esta mañana.",
+        "context": "Cuentas que lavaste una cosa temprano hoy."
+      },
+      {
+        "id": 5,
+        "en": "Yes, it is ready.",
+        "es": "Sí, está listo.",
+        "context": "Respondes que una cosa ya se puede usar."
+      },
+      {
+        "id": 6,
+        "en": "I opened it this morning.",
+        "es": "Lo abrí esta mañana.",
+        "context": "Cuentas que abriste una cosa temprano hoy."
+      },
+      {
+        "id": 7,
+        "en": "Yes, it is safe.",
+        "es": "Sí, es seguro.",
+        "context": "Confirmas que una cosa no tiene peligro."
+      },
+      {
+        "id": 8,
+        "en": "I fixed it this morning.",
+        "es": "Lo arreglé esta mañana.",
+        "context": "Cuentas que reparaste una cosa temprano hoy."
+      },
+      {
+        "id": 9,
+        "en": "Yes, it is empty.",
+        "es": "Sí, está vacío.",
+        "context": "Confirmas que no hay nada dentro de una cosa."
+      },
+      {
+        "id": 10,
+        "en": "I called him this morning.",
+        "es": "Lo llamé esta mañana.",
+        "context": "Hablas de un hombre; le telefoneaste temprano."
+      }
+    ]
+  }
+}

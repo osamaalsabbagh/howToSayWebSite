@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "I love apples from that area; they are always sweet.",
+    "es": "Me encantan las manzanas de esa zona; siempre son dulces.",
+    "context": "Eres cliente y el vendedor mencionó un lugar. Elogias toda la fruta de ese origen en general, no unas manzanas concretas que estés viendo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I love apples from that area",
+        "es": "Me encantan las manzanas de esa zona",
+        "context": "El cliente elogia la fruta de ese lugar en general.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés la persona es el sujeto: «I love apples» (me encantan las manzanas). «apples» va sin «the» porque se habla en general."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés el que siente es el sujeto."
+          },
+          {
+            "term": "love",
+            "description": "Me encantan."
+          },
+          {
+            "term": "apples",
+            "description": "Manzanas; en general va sin «the»."
+          },
+          {
+            "term": "from",
+            "description": "De."
+          },
+          {
+            "term": "that",
+            "description": "Esa; señala algo lejano o ya dicho."
+          },
+          {
+            "term": "area",
+            "description": "Zona."
+          }
+        ]
+      },
+      {
+        "sentence": "they are always sweet.",
+        "es": "siempre son dulces.",
+        "context": "Dice por qué le gustan.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«always» va después de «are». El inglés dice el sujeto «they» aunque en español no se diga."
+        },
+        "wordMeanings": [
+          {
+            "term": "they",
+            "description": "Ellas; aquí, las manzanas. En inglés hay que decirlo."
+          },
+          {
+            "term": "are",
+            "description": "Son."
+          },
+          {
+            "term": "always",
+            "description": "Siempre."
+          },
+          {
+            "term": "sweet",
+            "description": "Dulces."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I love apples from that area; they are always sweet.",
+        "es": "Me encantan las manzanas de esa zona; siempre son dulces.",
+        "context": "Eres cliente y el vendedor mencionó un lugar. Elogias toda la fruta de ese origen en general, no unas manzanas concretas que estés viendo."
+      },
+      {
+        "id": 2,
+        "en": "I love apples from this market.",
+        "es": "Me encantan las manzanas de este mercado.",
+        "context": "Hablas de la fruta de un mercado en general."
+      },
+      {
+        "id": 3,
+        "en": "They are always sweet in August.",
+        "es": "Siempre son dulces en agosto.",
+        "context": "Hablas de unas frutas que ya mencionaste."
+      },
+      {
+        "id": 4,
+        "en": "I love fruit from the mountain area.",
+        "es": "Me encanta la fruta de la zona de la montaña.",
+        "context": "Hablas de la fruta de un lugar en general."
+      },
+      {
+        "id": 5,
+        "en": "These apples are always sweet.",
+        "es": "Estas manzanas siempre son dulces.",
+        "context": "Señalas unas frutas en un puesto."
+      },
+      {
+        "id": 6,
+        "en": "I love bread from that bakery; it is always warm.",
+        "es": "Me encanta el pan de esa panadería; siempre está caliente.",
+        "context": "Hablas del pan de un lugar en general."
+      },
+      {
+        "id": 7,
+        "en": "I love apples because they are sweet.",
+        "es": "Me encantan las manzanas porque son dulces.",
+        "context": "Hablas de las manzanas en general."
+      },
+      {
+        "id": 8,
+        "en": "The apples from that area taste great.",
+        "es": "Las manzanas de esa zona saben muy bien.",
+        "context": "Hablas de la fruta de un lugar."
+      },
+      {
+        "id": 9,
+        "en": "I love grapes from that area.",
+        "es": "Me encantan las uvas de esa zona.",
+        "context": "Hablas de la fruta de un lugar en general."
+      },
+      {
+        "id": 10,
+        "en": "They are always good for pies.",
+        "es": "Siempre son buenas para pasteles.",
+        "context": "Hablas de unas frutas que ya mencionaste; los pasteles son de masa con fruta dentro."
+      }
+    ]
+  }
+}

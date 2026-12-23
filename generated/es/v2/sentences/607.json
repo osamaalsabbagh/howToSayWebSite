@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 607,
+  "sentence": {
+    "en": "Is there a movie theater nearby?",
+    "es": "¿Hay un cine cerca?",
+    "context": "Paseas por Estados Unidos y preguntas a alguien en la calle."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there a movie theater nearby?",
+        "es": "¿Hay un cine cerca?",
+        "context": "Sirve para preguntar si hay un cine cerca.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar «¿hay?» sobre una sola cosa se usa «Is there». Con un lugar no concreto se pone «a»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "forma de «be»; con «there» sirve para preguntar «¿hay?» sobre una cosa."
+          },
+          {
+            "term": "there",
+            "description": "junto con «is» significa «hay»; aquí no quiere decir «allí»."
+          },
+          {
+            "term": "a",
+            "description": "un; va antes de una cosa en singular no concreta."
+          },
+          {
+            "term": "movie",
+            "description": "película; aquí indica de qué es el lugar."
+          },
+          {
+            "term": "theater",
+            "description": "teatro o sala; «movie theater» es un cine."
+          },
+          {
+            "term": "nearby",
+            "description": "cerca; a poca distancia de aquí."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there a movie theater nearby?",
+        "es": "¿Hay un cine cerca?",
+        "context": "Paseas por Estados Unidos y preguntas a alguien en la calle."
+      },
+      {
+        "id": 2,
+        "en": "Is there a movie theater within walking distance?",
+        "es": "¿Hay un cine al que se pueda ir caminando?",
+        "context": "Quieres llegar a pie, sin transporte."
+      },
+      {
+        "id": 3,
+        "en": "There is a movie theater downtown.",
+        "es": "Hay un cine en el centro.",
+        "context": "Dices dónde ver películas en la ciudad."
+      },
+      {
+        "id": 4,
+        "en": "Is there a hotel nearby?",
+        "es": "¿Hay un hotel cerca?",
+        "context": "Buscas dónde alojarte."
+      },
+      {
+        "id": 5,
+        "en": "Is there a cafe near the theater entrance?",
+        "es": "¿Hay un café cerca de la entrada del teatro?",
+        "context": "Quieres tomar algo junto a la puerta de la sala."
+      },
+      {
+        "id": 6,
+        "en": "There is no theater nearby.",
+        "es": "No hay ningún teatro cerca.",
+        "context": "Explicas que no existe una sala de funciones por aquí."
+      },
+      {
+        "id": 7,
+        "en": "Is there a concert hall nearby?",
+        "es": "¿Hay una sala de conciertos cerca?",
+        "context": "Buscas dónde escuchar música en vivo."
+      },
+      {
+        "id": 8,
+        "en": "The movie theater is nearby.",
+        "es": "El cine está cerca.",
+        "context": "Respondes dónde está la sala que buscan."
+      },
+      {
+        "id": 9,
+        "en": "Is there a place nearby to buy tickets for the show?",
+        "es": "¿Hay un lugar cerca para comprar boletos para el espectáculo?",
+        "context": "Buscas dónde adquirir entradas para una función."
+      },
+      {
+        "id": 10,
+        "en": "Is there a good movie theater here?",
+        "es": "¿Hay un buen cine aquí?",
+        "context": "Buscas una sala de calidad en esta zona."
+      }
+    ]
+  }
+}

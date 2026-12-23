@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 7,
+  "sentence": {
+    "en": "Not exactly. My father asked for a discount on his bill since he bought two bikes.",
+    "es": "No exactamente. Mi padre pidió un descuento en su cuenta ya que compró dos bicis.",
+    "context": "Corriges el cálculo de tu amigo: tu padre consiguió que bajaran el total."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Not exactly.",
+        "es": "No exactamente.",
+        "context": "Se usa para corregir a alguien sin negar todo lo que dijo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta corta sin verbo. «Not» niega la palabra «exactly»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Not",
+            "description": "No."
+          },
+          {
+            "term": "exactly",
+            "description": "Exactamente."
+          }
+        ]
+      },
+      {
+        "sentence": "My father asked for a discount on his bill",
+        "es": "Mi padre pidió un descuento en su cuenta",
+        "context": "Se usa para contar cómo alguien intentó pagar menos.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Asked» es el pasado de «ask». Para pedir algo se dice «ask for», y «a» antes de «discount» no señala uno conocido."
+        },
+        "wordMeanings": [
+          {
+            "term": "My",
+            "description": "Mi; indica que algo es de quien habla."
+          },
+          {
+            "term": "father",
+            "description": "Padre."
+          },
+          {
+            "term": "asked",
+            "description": "Pidió."
+          },
+          {
+            "term": "for",
+            "description": "Acompaña a «ask» cuando se pide algo."
+          },
+          {
+            "term": "a",
+            "description": "Un; no señala uno en particular."
+          },
+          {
+            "term": "discount",
+            "description": "Descuento, rebaja."
+          },
+          {
+            "term": "on",
+            "description": "En, sobre."
+          },
+          {
+            "term": "his",
+            "description": "Su, de él."
+          },
+          {
+            "term": "bill",
+            "description": "Cuenta, lo que hay que pagar."
+          }
+        ]
+      },
+      {
+        "sentence": "since he bought two bikes.",
+        "es": "ya que compró dos bicis.",
+        "context": "Se usa para dar el motivo de una petición.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Since» aquí da la razón, como «ya que». «Bought» es el pasado de «buy»."
+        },
+        "wordMeanings": [
+          {
+            "term": "since",
+            "description": "Ya que, puesto que."
+          },
+          {
+            "term": "he",
+            "description": "Él."
+          },
+          {
+            "term": "bought",
+            "description": "Compró."
+          },
+          {
+            "term": "two",
+            "description": "Dos."
+          },
+          {
+            "term": "bikes",
+            "description": "Bicis, bicicletas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Not exactly. My father asked for a discount on his bill since he bought two bikes.",
+        "es": "No exactamente. Mi padre pidió un descuento en su cuenta ya que compró dos bicis.",
+        "context": "Corriges el cálculo de tu amigo: tu padre consiguió que bajaran el total."
+      },
+      {
+        "id": 2,
+        "en": "My father asked for a lower price.",
+        "es": "Mi padre pidió un precio más bajo.",
+        "context": "Cuentas que uno de tus padres quería pagar menos."
+      },
+      {
+        "id": 3,
+        "en": "She asked for a discount on her bill.",
+        "es": "Ella pidió un descuento en su cuenta.",
+        "context": "Hablas de una mujer que quería una rebaja."
+      },
+      {
+        "id": 4,
+        "en": "He bought two bikes yesterday.",
+        "es": "Él compró dos bicis ayer.",
+        "context": "Cuentas la compra de un hombre."
+      },
+      {
+        "id": 5,
+        "en": "We got a discount since we bought two bags.",
+        "es": "Conseguimos un descuento ya que compramos dos bolsos.",
+        "context": "Explicas por qué les rebajaron el precio."
+      },
+      {
+        "id": 6,
+        "en": "Not exactly. The final price was lower.",
+        "es": "No exactamente. El precio final fue más bajo.",
+        "context": "Corriges una cifra que alguien supuso."
+      },
+      {
+        "id": 7,
+        "en": "My mother asked for a discount.",
+        "es": "Mi madre pidió un descuento.",
+        "context": "Cuentas que uno de tus padres intentó pagar menos."
+      },
+      {
+        "id": 8,
+        "en": "He asked for help since the bike was heavy.",
+        "es": "Él pidió ayuda ya que la bici era pesada.",
+        "context": "Explicas por qué un hombre no la cargó solo."
+      },
+      {
+        "id": 9,
+        "en": "The seller gave us a discount on the bill.",
+        "es": "El vendedor nos dio un descuento en la cuenta.",
+        "context": "Cuentas que les rebajaron lo que debían pagar."
+      },
+      {
+        "id": 10,
+        "en": "We bought two bikes and paid less.",
+        "es": "Compramos dos bicis y pagamos menos.",
+        "context": "Cuentas la ventaja de llevar más de una."
+      }
+    ]
+  }
+}

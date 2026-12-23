@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 11,
+  "sentence": {
+    "en": "I did, but I skipped the introduction.",
+    "es": "Lo hice, pero me salté la introducción.",
+    "context": "Respondes a un compañero que pregunta si hiciste la revisión que dijiste."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I did,",
+        "es": "Lo hice,",
+        "context": "Se usa para confirmar que sí se hizo lo que preguntan.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«did» sustituye al verbo anterior (revisar) para no repetirlo."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "did",
+            "description": "hice; reemplaza un verbo ya dicho."
+          }
+        ]
+      },
+      {
+        "sentence": "but I skipped the introduction.",
+        "es": "pero me salté la introducción.",
+        "context": "Se usa para aclarar qué parte no se leyó.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«skipped» es el pasado de «skip»: pasar por alto. En inglés no lleva «me»."
+        },
+        "wordMeanings": [
+          {
+            "term": "but",
+            "description": "pero."
+          },
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "skipped",
+            "description": "salté; pasé por alto."
+          },
+          {
+            "term": "the",
+            "description": "señala algo concreto; en español, «la»."
+          },
+          {
+            "term": "introduction",
+            "description": "introducción."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I did, but I skipped the introduction.",
+        "es": "Lo hice, pero me salté la introducción.",
+        "context": "Respondes a un compañero que pregunta si hiciste la revisión que dijiste."
+      },
+      {
+        "id": 2,
+        "en": "I did, but I forgot the bread.",
+        "es": "Lo hice, pero olvidé el pan.",
+        "context": "Tu pareja pregunta si hiciste lo que te pidió en el mercado."
+      },
+      {
+        "id": 3,
+        "en": "I skipped breakfast this morning.",
+        "es": "Me salté el desayuno esta mañana.",
+        "context": "Le explicas a un compañero por qué tienes hambre."
+      },
+      {
+        "id": 4,
+        "en": "She skipped the last question on the test.",
+        "es": "Ella se saltó la última pregunta del examen.",
+        "context": "Hablas de tu hija y su prueba."
+      },
+      {
+        "id": 5,
+        "en": "Did you skip the gym today?",
+        "es": "¿Te saltaste el gimnasio hoy?",
+        "context": "Ves a tu amigo en casa a la hora de su ejercicio."
+      },
+      {
+        "id": 6,
+        "en": "I did, but I skipped a few pages.",
+        "es": "Lo hice, pero me salté algunas páginas.",
+        "context": "El maestro pregunta si leíste el cuento."
+      },
+      {
+        "id": 7,
+        "en": "Do not skip the safety rules.",
+        "es": "No te saltes las reglas de seguridad.",
+        "context": "Le das un consejo a un compañero nuevo en la fábrica."
+      },
+      {
+        "id": 8,
+        "en": "I did, but it did not work.",
+        "es": "Lo hice, pero no funcionó.",
+        "context": "El técnico pregunta si reiniciaste la computadora."
+      },
+      {
+        "id": 9,
+        "en": "We skipped the boring part of the film.",
+        "es": "Nos saltamos la parte aburrida de la película.",
+        "context": "Cuentas cómo la vieron en familia."
+      },
+      {
+        "id": 10,
+        "en": "He did, but he skipped the hard exercises.",
+        "es": "Él lo hizo, pero se saltó los ejercicios difíciles.",
+        "context": "La maestra pregunta si tu hijo hizo lo que le pidió."
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 15,
+  "sentence": {
+    "en": "No, that is all. Thank you.",
+    "es": "No, eso es todo. Gracias.",
+    "context": "Eres cliente: no tienes más preguntas y agradeces con respeto."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No, that is all.",
+        "es": "No, eso es todo.",
+        "context": "Indica que no hay más preguntas ni pedidos.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "El inglés necesita «that» como sujeto. «All» solo ya quiere decir «todo»."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "No."
+          },
+          {
+            "term": "that",
+            "description": "Eso."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "all",
+            "description": "Todo; no hay más."
+          }
+        ]
+      },
+      {
+        "sentence": "Thank you.",
+        "es": "Gracias.",
+        "context": "Cierra la conversación con gratitud.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una expresión fija de agradecimiento."
+        },
+        "wordMeanings": [
+          {
+            "term": "Thank",
+            "description": "Agradecer."
+          },
+          {
+            "term": "you",
+            "description": "A usted o a ti."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, that is all. Thank you.",
+        "es": "No, eso es todo. Gracias.",
+        "context": "Eres cliente: no tienes más preguntas y agradeces con respeto."
+      },
+      {
+        "id": 2,
+        "en": "No, that is all for today.",
+        "es": "No, eso es todo por hoy.",
+        "context": "Terminas una reunión o una atención."
+      },
+      {
+        "id": 3,
+        "en": "Thank you for your help with the forms.",
+        "es": "Gracias por su ayuda con los formularios.",
+        "context": "Agradeces con respeto que te ayudaran con unos documentos."
+      },
+      {
+        "id": 4,
+        "en": "No, I do not need anything else.",
+        "es": "No, no necesito nada más.",
+        "context": "Te ofrecen más ayuda y no la quieres."
+      },
+      {
+        "id": 5,
+        "en": "That is all I need.",
+        "es": "Eso es todo lo que necesito.",
+        "context": "Aclaras que tu pedido está completo."
+      },
+      {
+        "id": 6,
+        "en": "Thank you, that is clear.",
+        "es": "Gracias, eso está claro.",
+        "context": "Entendiste bien una explicación."
+      },
+      {
+        "id": 7,
+        "en": "No, that is all for now.",
+        "es": "No, eso es todo por ahora.",
+        "context": "Dejas otras preguntas para más tarde."
+      },
+      {
+        "id": 8,
+        "en": "Thank you for the information about the schedule.",
+        "es": "Gracias por la información sobre el horario.",
+        "context": "Te dijeron a qué horas hay una actividad."
+      },
+      {
+        "id": 9,
+        "en": "No, I am finished.",
+        "es": "No, he terminado.",
+        "context": "Acabaste una tarea y te preguntan si falta algo."
+      },
+      {
+        "id": 10,
+        "en": "That is all, thank you.",
+        "es": "Eso es todo, gracias.",
+        "context": "Cierras la conversación en pocas palabras."
+      }
+    ]
+  }
+}

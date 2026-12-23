@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 5,
+  "sentence": {
+    "en": "I live above the bookstore on Main Street. I am 28.",
+    "es": "Vivo arriba de la librería en la calle Main. Tengo 28.",
+    "context": "Le dices a la empleada dónde vives y tu edad."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I live above the bookstore on Main Street.",
+        "es": "Vivo arriba de la librería en la calle Main.",
+        "context": "El cliente dice dónde vive.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para algo que es así ahora, el inglés usa el verbo en su forma simple. «above» es encima de. Con el nombre de una calle se usa «on»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "live",
+            "description": "Vivo."
+          },
+          {
+            "term": "above",
+            "description": "Arriba de; encima de."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "bookstore",
+            "description": "Librería; tienda de libros."
+          },
+          {
+            "term": "on",
+            "description": "En; con calles se usa «on»."
+          },
+          {
+            "term": "Main",
+            "description": "Main; el nombre de la calle."
+          },
+          {
+            "term": "Street",
+            "description": "Calle; va después del nombre."
+          }
+        ]
+      },
+      {
+        "sentence": "I am 28.",
+        "es": "Tengo 28.",
+        "context": "Dice su edad, sin más.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés la edad no se «tiene»: se «es». Por eso se dice «I am 28»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "am",
+            "description": "Soy; con la edad, el inglés usa «am», no «tener»."
+          },
+          {
+            "term": "28",
+            "description": "Veintiocho."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I live above the bookstore on Main Street. I am 28.",
+        "es": "Vivo arriba de la librería en la calle Main. Tengo 28.",
+        "context": "Le dices a la empleada dónde vives y tu edad."
+      },
+      {
+        "id": 2,
+        "en": "I live near the gym.",
+        "es": "Vivo cerca del gimnasio.",
+        "context": "Le dices a la empleada dónde vives."
+      },
+      {
+        "id": 3,
+        "en": "I am 30.",
+        "es": "Tengo 30.",
+        "context": "Le dices tu edad a la empleada."
+      },
+      {
+        "id": 4,
+        "en": "I live on Park Street.",
+        "es": "Vivo en la calle Park.",
+        "context": "Le dices a la empleada dónde vives."
+      },
+      {
+        "id": 5,
+        "en": "I live above a small store.",
+        "es": "Vivo arriba de una tienda pequeña.",
+        "context": "Le dices a la empleada dónde vives."
+      },
+      {
+        "id": 6,
+        "en": "I am 22, and I live nearby.",
+        "es": "Tengo 22, y vivo cerca.",
+        "context": "Le das tus datos a la empleada."
+      },
+      {
+        "id": 7,
+        "en": "I live across from the library.",
+        "es": "Vivo enfrente de la biblioteca.",
+        "context": "Le dices a la empleada dónde vives."
+      },
+      {
+        "id": 8,
+        "en": "I am 28 years old.",
+        "es": "Tengo 28 años.",
+        "context": "Le dices tu edad completa a la empleada."
+      },
+      {
+        "id": 9,
+        "en": "I live in an apartment above the bakery.",
+        "es": "Vivo en un apartamento arriba de la panadería.",
+        "context": "Le dices a la empleada dónde vives."
+      },
+      {
+        "id": 10,
+        "en": "I live on the second floor.",
+        "es": "Vivo en el segundo piso.",
+        "context": "Le dices a un vecino dónde vives."
+      }
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 195,
+  "sentence": {
+    "en": "One way or round trip?",
+    "es": "¿Solo ida o ida y vuelta?",
+    "context": "Trabajas en la ventanilla y le preguntas a un cliente qué tipo de boleto quiere, en pocas palabras."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "One way or round trip?",
+        "es": "¿Solo ida o ida y vuelta?",
+        "context": "Se usa al vender pasajes para saber si el cliente también regresa.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una pregunta corta sin verbo. one way es solo ida y round trip es el viaje con regreso."
+        },
+        "wordMeanings": [
+          {
+            "term": "One",
+            "description": "una, un solo."
+          },
+          {
+            "term": "way",
+            "description": "sentido, camino; one way significa «solo ida»."
+          },
+          {
+            "term": "or",
+            "description": "o; une dos opciones."
+          },
+          {
+            "term": "round",
+            "description": "redondo; con trip significa «de ida y vuelta»."
+          },
+          {
+            "term": "trip",
+            "description": "viaje."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "One way or round trip?",
+        "es": "¿Solo ida o ida y vuelta?",
+        "context": "Trabajas en la ventanilla y le preguntas a un cliente qué tipo de boleto quiere, en pocas palabras."
+      },
+      {
+        "id": 2,
+        "en": "Do you want one way or round trip?",
+        "es": "¿Quiere solo ida o ida y vuelta?",
+        "context": "Atiendes a un cliente en la ventanilla."
+      },
+      {
+        "id": 3,
+        "en": "Is it one way or round trip?",
+        "es": "¿Es solo ida o ida y vuelta?",
+        "context": "Preguntas qué tipo de boleto es el que tiene un cliente."
+      },
+      {
+        "id": 4,
+        "en": "One way, please.",
+        "es": "Solo ida, por favor.",
+        "context": "Le dices al vendedor que no vas a regresar."
+      },
+      {
+        "id": 5,
+        "en": "Round trip, please.",
+        "es": "Ida y vuelta, por favor.",
+        "context": "Le dices al vendedor que vas a regresar."
+      },
+      {
+        "id": 6,
+        "en": "I need a one-way ticket for tomorrow morning.",
+        "es": "Necesito un boleto de solo ida para mañana por la mañana.",
+        "context": "Compras un pasaje sin regreso."
+      },
+      {
+        "id": 7,
+        "en": "I need a round-trip ticket with an open return date.",
+        "es": "Necesito un boleto de ida y vuelta con fecha de regreso abierta.",
+        "context": "Todavía no sabes qué día volverás."
+      },
+      {
+        "id": 8,
+        "en": "One way is cheaper.",
+        "es": "Solo ida es más barato.",
+        "context": "Comparas los precios de dos tipos de boleto."
+      },
+      {
+        "id": 9,
+        "en": "Round trip is better for me.",
+        "es": "Ida y vuelta es mejor para mí.",
+        "context": "Eliges la opción que incluye el regreso."
+      },
+      {
+        "id": 10,
+        "en": "Can I change it from one way to round trip?",
+        "es": "¿Puedo cambiarlo de solo ida a ida y vuelta?",
+        "context": "Ya compraste el boleto y ahora quieres incluir el regreso."
+      }
+    ]
+  }
+}

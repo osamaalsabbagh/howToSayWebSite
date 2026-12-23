@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 440,
+  "sentence": {
+    "en": "Is there a store near here?",
+    "es": "¿Hay una tienda cerca de aquí?",
+    "context": "Estás en una ciudad que no conoces y necesitas comprar algo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Is there a store near here?",
+        "es": "¿Hay una tienda cerca de aquí?",
+        "context": "Se usa para buscar una tienda en los alrededores.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Hay» se dice there is; en la pregunta, is va primero. Near here significa «cerca de aquí», sin una palabra para «de»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Con there forma «¿hay?»; va primero para preguntar."
+          },
+          {
+            "term": "there",
+            "description": "Con is forma «hay»; aquí no significa «allí»."
+          },
+          {
+            "term": "a",
+            "description": "Un, una."
+          },
+          {
+            "term": "store",
+            "description": "Tienda."
+          },
+          {
+            "term": "near",
+            "description": "Cerca de."
+          },
+          {
+            "term": "here",
+            "description": "Aquí."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Is there a store near here?",
+        "es": "¿Hay una tienda cerca de aquí?",
+        "context": "Estás en una ciudad que no conoces y necesitas comprar algo."
+      },
+      {
+        "id": 2,
+        "en": "Is there a pharmacy near here?",
+        "es": "¿Hay una farmacia cerca de aquí?",
+        "context": "Necesitas medicinas en una zona que no conoces."
+      },
+      {
+        "id": 3,
+        "en": "Is there a restaurant near here?",
+        "es": "¿Hay un restaurante cerca de aquí?",
+        "context": "Tienes hambre en una calle desconocida."
+      },
+      {
+        "id": 4,
+        "en": "Is there a bathroom near here?",
+        "es": "¿Hay un baño cerca de aquí?",
+        "context": "Necesitas encontrar un baño."
+      },
+      {
+        "id": 5,
+        "en": "Is there a bus stop near here?",
+        "es": "¿Hay una parada de autobús cerca de aquí?",
+        "context": "Quieres tomar un autobús."
+      },
+      {
+        "id": 6,
+        "en": "Is there a hotel near here?",
+        "es": "¿Hay un hotel cerca de aquí?",
+        "context": "Buscas dónde dormir en la zona."
+      },
+      {
+        "id": 7,
+        "en": "Is there a market near here?",
+        "es": "¿Hay un mercado cerca de aquí?",
+        "context": "Quieres comprar frutas y verduras."
+      },
+      {
+        "id": 8,
+        "en": "Is there a hospital near here?",
+        "es": "¿Hay un hospital cerca de aquí?",
+        "context": "Alguien necesita atención médica."
+      },
+      {
+        "id": 9,
+        "en": "Is there a cafe near here?",
+        "es": "¿Hay una cafetería cerca de aquí?",
+        "context": "Quieres un café en la zona."
+      },
+      {
+        "id": 10,
+        "en": "Is there a taxi stand near here?",
+        "es": "¿Hay una parada de taxis cerca de aquí?",
+        "context": "Buscas un taxi en la calle."
+      }
+    ]
+  }
+}

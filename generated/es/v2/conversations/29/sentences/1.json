@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Hi John, how are you?",
+    "es": "Hola, John, ¿cómo estás?",
+    "context": "Ves a un buen amigo: lo saludas con un hola breve y amistoso, y te interesas por él."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Hi John",
+        "es": "Hola, John",
+        "context": "Es un saludo directo y amistoso a alguien que se llama John.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Hi» es un saludo informal. El nombre va después, separado por una pausa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Hi",
+            "description": "Hola (saludo informal)."
+          },
+          {
+            "term": "John",
+            "description": "Nombre de la persona a quien saludas."
+          }
+        ]
+      },
+      {
+        "sentence": "how are you?",
+        "es": "¿cómo estás?",
+        "context": "Se pregunta al empezar una conversación para saber cómo le va a alguien.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En la pregunta, «are» va antes de «you». «You» sirve para «tú» y para «usted»."
+        },
+        "wordMeanings": [
+          {
+            "term": "how",
+            "description": "Cómo; pregunta por el estado."
+          },
+          {
+            "term": "are",
+            "description": "Estás; va antes de «you» en la pregunta."
+          },
+          {
+            "term": "you",
+            "description": "Tú, la persona a quien hablas."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Hi John, how are you?",
+        "es": "Hola, John, ¿cómo estás?",
+        "context": "Ves a un buen amigo: lo saludas con un hola breve y amistoso, y te interesas por él."
+      },
+      {
+        "id": 2,
+        "en": "Hi John, how is your day?",
+        "es": "Hola, John, ¿cómo va tu día?",
+        "context": "Saludas a un amigo y preguntas por su jornada."
+      },
+      {
+        "id": 3,
+        "en": "Hello, how are you today?",
+        "es": "Hola, ¿cómo estás hoy?",
+        "context": "Saludas a un conocido y preguntas cómo le va."
+      },
+      {
+        "id": 4,
+        "en": "Hi, are you okay?",
+        "es": "Hola, ¿estás bien?",
+        "context": "Saludas a un amigo que parece raro."
+      },
+      {
+        "id": 5,
+        "en": "Good morning John, how are you?",
+        "es": "Buenos días, John, ¿cómo estás?",
+        "context": "Saludas a un amigo al empezar la mañana."
+      },
+      {
+        "id": 6,
+        "en": "Hi Mike, how are things?",
+        "es": "Hola, Mike, ¿cómo van las cosas?",
+        "context": "Saludas a un amigo y preguntas por su vida."
+      },
+      {
+        "id": 7,
+        "en": "Hi John, are you busy?",
+        "es": "Hola, John, ¿estás ocupado?",
+        "context": "Antes de pedir algo a un amigo, preguntas si tiene tiempo."
+      },
+      {
+        "id": 8,
+        "en": "Hello John, how do you feel?",
+        "es": "Hola, John, ¿cómo te sientes?",
+        "context": "Saludas a un amigo que no estaba bien."
+      },
+      {
+        "id": 9,
+        "en": "Hi, how is your family?",
+        "es": "Hola, ¿cómo está tu familia?",
+        "context": "Saludas a un amigo y preguntas por los suyos."
+      },
+      {
+        "id": 10,
+        "en": "Hi John, nice to see you.",
+        "es": "Hola, John, qué gusto verte.",
+        "context": "Te alegra encontrarte con un amigo."
+      }
+    ]
+  }
+}

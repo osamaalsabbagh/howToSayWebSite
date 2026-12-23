@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": 202,
+  "sentence": {
+    "en": "Turn left.",
+    "es": "Gira a la izquierda.",
+    "context": "Das indicaciones de camino a un amigo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Turn left.",
+        "es": "Gira a la izquierda.",
+        "context": "Se usa para indicar a alguien que doble hacia ese lado.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para dar indicaciones, el verbo va al principio y left dice el lado, sin to ni the."
+        },
+        "wordMeanings": [
+          {
+            "term": "Turn",
+            "description": "girar, doblar."
+          },
+          {
+            "term": "left",
+            "description": "a la izquierda."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Turn left.",
+        "es": "Gira a la izquierda.",
+        "context": "Das indicaciones de camino a un amigo."
+      },
+      {
+        "id": 2,
+        "en": "Please turn left.",
+        "es": "Por favor, gira a la izquierda.",
+        "context": "Le indicas con cortesía el camino a un amigo."
+      },
+      {
+        "id": 3,
+        "en": "Turn left at the light.",
+        "es": "Gira a la izquierda en el semáforo.",
+        "context": "Le explicas a un amigo dónde doblar."
+      },
+      {
+        "id": 4,
+        "en": "Turn left where the road divides.",
+        "es": "Gira a la izquierda donde se divide el camino.",
+        "context": "Adelante la calle se separa en dos."
+      },
+      {
+        "id": 5,
+        "en": "Turn left after the bank.",
+        "es": "Gira a la izquierda después del banco.",
+        "context": "Usas un edificio para explicar el camino."
+      },
+      {
+        "id": 6,
+        "en": "Turn left before the bridge.",
+        "es": "Gira a la izquierda antes del puente.",
+        "context": "Le avisas a un amigo que debe doblar sin cruzar el río."
+      },
+      {
+        "id": 7,
+        "en": "Turn left here.",
+        "es": "Gira a la izquierda aquí.",
+        "context": "Vas en el auto con un amigo y este es el lugar."
+      },
+      {
+        "id": 8,
+        "en": "Do not turn left.",
+        "es": "No gires a la izquierda.",
+        "context": "Tu amigo está por doblar mal."
+      },
+      {
+        "id": 9,
+        "en": "Turn left and go straight.",
+        "es": "Gira a la izquierda y sigue derecho.",
+        "context": "Das dos indicaciones seguidas a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "Turn left into the parking lot.",
+        "es": "Gira a la izquierda para entrar al estacionamiento.",
+        "context": "El amigo que maneja busca dónde dejar el auto."
+      }
+    ]
+  }
+}

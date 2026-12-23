@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "Good afternoon. Is this seat taken?",
+    "es": "Buenas tardes. ¿Está ocupado este asiento?",
+    "context": "En el aeropuerto, le preguntas a un señor que no conoces."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good afternoon.",
+        "es": "Buenas tardes.",
+        "context": "Un hombre saluda con respeto a un desconocido.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Good afternoon» es el saludo de la tarde; en inglés va en singular."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Buena."
+          },
+          {
+            "term": "afternoon",
+            "description": "Tarde."
+          }
+        ]
+      },
+      {
+        "sentence": "Is this seat taken?",
+        "es": "¿Está ocupado este asiento?",
+        "context": "Pregunta si puede sentarse en el asiento libre.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Para preguntar con «is», el inglés lo pone delante. «taken» es ocupado: el asiento ya es de alguien."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Está."
+          },
+          {
+            "term": "this",
+            "description": "Este."
+          },
+          {
+            "term": "seat",
+            "description": "Asiento."
+          },
+          {
+            "term": "taken",
+            "description": "Ocupado; ya tomado por alguien."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good afternoon. Is this seat taken?",
+        "es": "Buenas tardes. ¿Está ocupado este asiento?",
+        "context": "En el aeropuerto, le preguntas a un señor que no conoces."
+      },
+      {
+        "id": 2,
+        "en": "Is this seat free?",
+        "es": "¿Está libre este asiento?",
+        "context": "Le preguntas a un desconocido en una sala de espera."
+      },
+      {
+        "id": 3,
+        "en": "Good afternoon. May I sit here?",
+        "es": "Buenas tardes. ¿Puedo sentarme aquí?",
+        "context": "Le preguntas con cortesía a un desconocido."
+      },
+      {
+        "id": 4,
+        "en": "Is this chair at your table taken?",
+        "es": "¿Está ocupada esta silla de su mesa?",
+        "context": "Le preguntas a un desconocido en una cafetería."
+      },
+      {
+        "id": 5,
+        "en": "Good afternoon. Is anyone sitting here?",
+        "es": "Buenas tardes. ¿Hay alguien sentado aquí?",
+        "context": "Le preguntas a un desconocido."
+      },
+      {
+        "id": 6,
+        "en": "Is this place taken?",
+        "es": "¿Está ocupado este lugar?",
+        "context": "Le preguntas a un desconocido."
+      },
+      {
+        "id": 7,
+        "en": "Good afternoon. Is this line for boarding?",
+        "es": "Buenas tardes. ¿Esta fila es para abordar?",
+        "context": "Le preguntas a un desconocido en el aeropuerto."
+      },
+      {
+        "id": 8,
+        "en": "Is this seat near the window?",
+        "es": "¿Este asiento está cerca de la ventana?",
+        "context": "Le preguntas a un empleado en el avión."
+      },
+      {
+        "id": 9,
+        "en": "Good afternoon. Is this waiting area open?",
+        "es": "Buenas tardes. ¿Está abierta esta área de espera?",
+        "context": "Le preguntas a un empleado en el aeropuerto."
+      },
+      {
+        "id": 10,
+        "en": "Is this seat available?",
+        "es": "¿Está disponible este asiento?",
+        "context": "Le preguntas a un desconocido."
+      }
+    ]
+  }
+}

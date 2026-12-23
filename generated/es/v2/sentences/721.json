@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "id": 721,
+  "sentence": {
+    "en": "Anything else?",
+    "es": "¿Algo más?",
+    "context": "Eres mesero. Pregunta brevemente a un cliente si quiere agregar algo a su pedido."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Anything else?",
+        "es": "¿Algo más?",
+        "context": "Se usa al atender a un cliente para saber si quiere agregar algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una pregunta corta, sin verbo. else significa más u otro y va después de anything."
+        },
+        "wordMeanings": [
+          {
+            "term": "Anything",
+            "description": "algo, cualquier cosa; se usa mucho en preguntas."
+          },
+          {
+            "term": "else",
+            "description": "más, otro; va después de anything."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Anything else?",
+        "es": "¿Algo más?",
+        "context": "Eres mesero. Pregunta brevemente a un cliente si quiere agregar algo a su pedido."
+      },
+      {
+        "id": 2,
+        "en": "Would you like anything else with your breakfast?",
+        "es": "¿Le gustaría algo más con su desayuno?",
+        "context": "Atiendes a un cliente, de usted."
+      },
+      {
+        "id": 3,
+        "en": "Is there anything else?",
+        "es": "¿Hay algo más?",
+        "context": "Quieres asegurarte de que no quede nada pendiente."
+      },
+      {
+        "id": 4,
+        "en": "Anything else for today?",
+        "es": "¿Algo más por hoy?",
+        "context": "Terminas de atender a una persona."
+      },
+      {
+        "id": 5,
+        "en": "Please tell me if you need anything else.",
+        "es": "Por favor, dígame si necesita algo más.",
+        "context": "Le ofreces tu ayuda a un cliente, de usted."
+      },
+      {
+        "id": 6,
+        "en": "I do not need anything else for the picnic.",
+        "es": "No necesito nada más para el pícnic.",
+        "context": "Tienes todo para comer al aire libre."
+      },
+      {
+        "id": 7,
+        "en": "She asked for anything else.",
+        "es": "Ella pidió cualquier otra cosa.",
+        "context": "Cuentas lo que solicitó una mujer."
+      },
+      {
+        "id": 8,
+        "en": "Can I get you anything else?",
+        "es": "¿Puedo traerle algo más?",
+        "context": "Atiendes a un invitado o cliente, de usted."
+      },
+      {
+        "id": 9,
+        "en": "Nothing else for me, but my sister wants a coffee.",
+        "es": "Nada más para mí, pero mi hermana quiere un café.",
+        "context": "Terminas tu pedido en una cafetería."
+      },
+      {
+        "id": 10,
+        "en": "We have time for anything else.",
+        "es": "Tenemos tiempo para cualquier otra cosa.",
+        "context": "Queda tiempo y puede tratarse el tema que sea."
+      }
+    ]
+  }
+}

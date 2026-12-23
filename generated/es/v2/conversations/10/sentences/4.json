@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Let me check if I can get the key now.",
+    "es": "Déjeme revisar si puedo conseguir la llave ahora.",
+    "context": "Eres agente y le dices a un cliente, de usted, que vas a comprobar algo antes de la visita."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Let me check if I can get the key now.",
+        "es": "Déjeme revisar si puedo conseguir la llave ahora.",
+        "context": "El agente va a comprobar si puede conseguir la llave.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Let me» + verbo pide permiso para hacer algo, como «déjeme». «if» aquí es «si» de duda: si puedo o no."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "Deje; con «me» forma déjeme."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          },
+          {
+            "term": "check",
+            "description": "Revisar; comprobar."
+          },
+          {
+            "term": "if",
+            "description": "Si."
+          },
+          {
+            "term": "I",
+            "description": "Yo; en inglés hay que decirlo."
+          },
+          {
+            "term": "can",
+            "description": "Puedo."
+          },
+          {
+            "term": "get",
+            "description": "Conseguir."
+          },
+          {
+            "term": "the",
+            "description": "Señala algo concreto o ya conocido; en español corresponde a el/la/los/las."
+          },
+          {
+            "term": "key",
+            "description": "Llave."
+          },
+          {
+            "term": "now",
+            "description": "Ahora."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Let me check if I can get the key now.",
+        "es": "Déjeme revisar si puedo conseguir la llave ahora.",
+        "context": "Eres agente y le dices a un cliente, de usted, que vas a comprobar algo antes de la visita."
+      },
+      {
+        "id": 2,
+        "en": "Let me check if the key is here.",
+        "es": "Déjeme revisar si la llave está aquí.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "Let me check the schedule now.",
+        "es": "Déjeme revisar el horario ahora.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 4,
+        "en": "Let me see if I can help.",
+        "es": "Déjeme ver si puedo ayudar.",
+        "context": "Le hablas con amabilidad a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "Let me check if we can visit today.",
+        "es": "Déjeme revisar si podemos visitar hoy.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "I can get the key now.",
+        "es": "Puedo conseguir la llave ahora.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Let me check with the owner first.",
+        "es": "Déjeme revisar con el dueño primero.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "Let me check if the apartment is open.",
+        "es": "Déjeme revisar si el apartamento está abierto.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 9,
+        "en": "Let me get the key for you.",
+        "es": "Déjeme conseguirle la llave.",
+        "context": "Eres agente y le hablas a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "Let me check if I can arrange it.",
+        "es": "Déjeme revisar si puedo organizarlo.",
+        "context": "Eres agente y le hablas a un cliente."
+      }
+    ]
+  }
+}

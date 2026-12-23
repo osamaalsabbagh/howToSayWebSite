@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Alex has a high fever and he needs to go to the hospital.",
+    "es": "Alex tiene fiebre alta y él necesita ir al hospital.",
+    "context": "Le explicas a tu esposo lo que le pasa a su hijo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Alex has a high fever",
+        "es": "Alex tiene fiebre alta",
+        "context": "Se usa para informar que alguien está enfermo.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Has» es «tiene» para él, ella o un nombre. En inglés se dice «a» antes de «high fever»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Alex",
+            "description": "`Alex`: nombre del niño."
+          },
+          {
+            "term": "has",
+            "description": "`has`: tiene."
+          },
+          {
+            "term": "a",
+            "description": "`a`: una; en español aquí no se dice."
+          },
+          {
+            "term": "high",
+            "description": "`high`: alta."
+          },
+          {
+            "term": "fever",
+            "description": "`fever`: fiebre."
+          }
+        ]
+      },
+      {
+        "sentence": "and he needs to go to the hospital",
+        "es": "y él necesita ir al hospital.",
+        "context": "Se usa para decir que alguien requiere atención médica.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Needs» lleva «s» porque es «he». Antes del segundo verbo va «to»."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "`and`: y."
+          },
+          {
+            "term": "he",
+            "description": "`he`: él."
+          },
+          {
+            "term": "needs",
+            "description": "`needs`: necesita."
+          },
+          {
+            "term": "to",
+            "description": "`to`: une «needs» con el verbo que sigue."
+          },
+          {
+            "term": "go",
+            "description": "`go`: ir."
+          },
+          {
+            "term": "to",
+            "description": "`to`: a; hacia un lugar."
+          },
+          {
+            "term": "the",
+            "description": "`the`: señala algo conocido; aquí, «el»."
+          },
+          {
+            "term": "hospital",
+            "description": "`hospital`: hospital."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Alex has a high fever and he needs to go to the hospital.",
+        "es": "Alex tiene fiebre alta y él necesita ir al hospital.",
+        "context": "Le explicas a tu esposo lo que le pasa a su hijo."
+      },
+      {
+        "id": 2,
+        "en": "He needs to see a doctor",
+        "es": "Él necesita ver a un médico",
+        "context": "Dices que un hombre requiere atención."
+      },
+      {
+        "id": 3,
+        "en": "Alex needs to rest now",
+        "es": "Alex necesita descansar ahora",
+        "context": "Explicas por qué no debe jugar."
+      },
+      {
+        "id": 4,
+        "en": "The child has a bad cough",
+        "es": "El niño tiene una tos fuerte",
+        "context": "Describes la enfermedad de un pequeño."
+      },
+      {
+        "id": 5,
+        "en": "We need to go to the hospital",
+        "es": "Necesitamos ir al hospital",
+        "context": "Avisas a tu pareja de una urgencia."
+      },
+      {
+        "id": 6,
+        "en": "He has a fever today",
+        "es": "Él tiene fiebre hoy",
+        "context": "Informas cómo está un niño."
+      },
+      {
+        "id": 7,
+        "en": "She needs to take medicine",
+        "es": "Ella necesita tomar medicina",
+        "context": "Explicas lo que requiere una mujer enferma."
+      },
+      {
+        "id": 8,
+        "en": "The baby needs to go home",
+        "es": "El bebé necesita ir a casa",
+        "context": "Dices que el pequeño debe volver."
+      },
+      {
+        "id": 9,
+        "en": "He has a serious problem",
+        "es": "Él tiene un problema serio",
+        "context": "Hablas de la dificultad de un hombre."
+      },
+      {
+        "id": 10,
+        "en": "They need to call the doctor",
+        "es": "Ellos necesitan llamar al médico",
+        "context": "Hablas de lo que deben hacer unas personas."
+      }
+    ]
+  }
+}

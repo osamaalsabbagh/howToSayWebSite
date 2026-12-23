@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "Good to know. Please bring a water bottle and wear light clothes. There is not much air inside.",
+    "es": "Es bueno saberlo. Por favor, traiga una botella de agua y use ropa ligera. No hay mucho aire adentro.",
+    "context": "Eres la empleada y le das indicaciones a un cliente. En inglés, al nombrar la botella se dice primero «agua» y después «botella», y «ropa» es la palabra corriente que se usa en «lavar mi ropa». La primera frase empieza con «bueno»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good to know.",
+        "es": "Es bueno saberlo.",
+        "context": "La empleada toma nota de lo que dijo el cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Good to know» es una frase corta que deja fuera «It is»; significa «es bueno saberlo»."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "Bueno."
+          },
+          {
+            "term": "to",
+            "description": "Delante de un verbo; corresponde al infinitivo español."
+          },
+          {
+            "term": "know",
+            "description": "Saber."
+          }
+        ]
+      },
+      {
+        "sentence": "Please bring a water bottle and wear light clothes.",
+        "es": "Por favor, traiga una botella de agua y use ropa ligera.",
+        "context": "Le dice lo que necesita para la clase.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para dar indicaciones, el inglés empieza con el verbo, sin «you». En «water bottle», la palabra que describe va primero. «wear» es llevar puesta la ropa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "Por favor."
+          },
+          {
+            "term": "bring",
+            "description": "Traiga."
+          },
+          {
+            "term": "a",
+            "description": "Una."
+          },
+          {
+            "term": "water",
+            "description": "Agua; describe la botella."
+          },
+          {
+            "term": "bottle",
+            "description": "Botella."
+          },
+          {
+            "term": "and",
+            "description": "Y."
+          },
+          {
+            "term": "wear",
+            "description": "Use; lleve puesta."
+          },
+          {
+            "term": "light",
+            "description": "Ligera."
+          },
+          {
+            "term": "clothes",
+            "description": "Ropa; en inglés siempre en plural."
+          }
+        ]
+      },
+      {
+        "sentence": "There is not much air inside.",
+        "es": "No hay mucho aire adentro.",
+        "context": "Avisa que el salón tiene poca ventilación.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«There is» significa «hay»; para negar se dice «There is not». «much» va con lo que no se cuenta, como el aire."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "Con «is» forma «hay»."
+          },
+          {
+            "term": "is",
+            "description": "Hay; con «There»."
+          },
+          {
+            "term": "not",
+            "description": "No."
+          },
+          {
+            "term": "much",
+            "description": "Mucho; con cosas que no se cuentan."
+          },
+          {
+            "term": "air",
+            "description": "Aire."
+          },
+          {
+            "term": "inside",
+            "description": "Adentro."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good to know. Please bring a water bottle and wear light clothes. There is not much air inside.",
+        "es": "Es bueno saberlo. Por favor, traiga una botella de agua y use ropa ligera. No hay mucho aire adentro.",
+        "context": "Eres la empleada y le das indicaciones a un cliente. En inglés, al nombrar la botella se dice primero «agua» y después «botella», y «ropa» es la palabra corriente que se usa en «lavar mi ropa». La primera frase empieza con «bueno»."
+      },
+      {
+        "id": 2,
+        "en": "There is not much space inside.",
+        "es": "No hay mucho espacio adentro.",
+        "context": "Le avisas a un cliente sobre el salón."
+      },
+      {
+        "id": 3,
+        "en": "Good to know. I will bring water.",
+        "es": "Es bueno saberlo. Traeré agua.",
+        "context": "Le respondes a la empleada del gimnasio."
+      },
+      {
+        "id": 4,
+        "en": "Please wear light clothes for the class.",
+        "es": "Por favor, use ropa ligera para la clase.",
+        "context": "Le das indicaciones a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "There is not much air in this room.",
+        "es": "No hay mucho aire en este cuarto.",
+        "context": "Hablas de un cuarto cerrado."
+      },
+      {
+        "id": 6,
+        "en": "Please bring your own bottle.",
+        "es": "Por favor, traiga su propia botella.",
+        "context": "Le das indicaciones a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "Wear light clothes because the room gets warm.",
+        "es": "Use ropa ligera porque el salón se calienta.",
+        "context": "Le das indicaciones a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "Good to know. I will come prepared.",
+        "es": "Es bueno saberlo. Vendré preparado.",
+        "context": "Le respondes a la empleada del gimnasio."
+      },
+      {
+        "id": 9,
+        "en": "Please bring a small bag.",
+        "es": "Por favor, traiga una bolsa pequeña.",
+        "context": "Le das indicaciones a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "There is not much time before class.",
+        "es": "No hay mucho tiempo antes de la clase.",
+        "context": "Le avisas a un cliente que la clase empieza pronto."
+      }
+    ]
+  }
+}

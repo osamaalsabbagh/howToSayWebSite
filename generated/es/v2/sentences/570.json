@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "id": 570,
+  "sentence": {
+    "en": "No, I am American.",
+    "es": "No, soy estadounidense.",
+    "context": "Alguien cree que eres de otro país y lo corriges."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No,",
+        "es": "No,",
+        "context": "Se usa para negar antes de dar el dato correcto.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una respuesta corta, igual que en español."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "No; sirve para negar."
+          }
+        ]
+      },
+      {
+        "sentence": "I am American.",
+        "es": "soy estadounidense.",
+        "context": "Sirve para decir la nacionalidad correcta.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés siempre se dice «I am», aunque en español baste «soy». «American» va con mayúscula."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo; la persona que habla."
+          },
+          {
+            "term": "am",
+            "description": "Soy; va con I."
+          },
+          {
+            "term": "American",
+            "description": "Estadounidense; de Estados Unidos."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, I am American.",
+        "es": "No, soy estadounidense.",
+        "context": "Alguien cree que eres de otro país y lo corriges."
+      },
+      {
+        "id": 2,
+        "en": "No, I am Turkish.",
+        "es": "No, soy turco.",
+        "context": "Corriges a alguien sobre tu nacionalidad."
+      },
+      {
+        "id": 3,
+        "en": "No, she is American.",
+        "es": "No, ella es estadounidense.",
+        "context": "Corriges un error sobre el país de una mujer."
+      },
+      {
+        "id": 4,
+        "en": "No, he is from Boston.",
+        "es": "No, él es de Boston.",
+        "context": "Corriges un error sobre el origen de un hombre."
+      },
+      {
+        "id": 5,
+        "en": "No, I am from Chicago.",
+        "es": "No, soy de Chicago.",
+        "context": "Corriges a alguien sobre tu ciudad."
+      },
+      {
+        "id": 6,
+        "en": "No, we are American.",
+        "es": "No, somos estadounidenses.",
+        "context": "Corriges a alguien sobre tu grupo."
+      },
+      {
+        "id": 7,
+        "en": "No, my husband is American.",
+        "es": "No, mi esposo es estadounidense.",
+        "context": "Aclaras la nacionalidad de tu marido."
+      },
+      {
+        "id": 8,
+        "en": "No, I am a student.",
+        "es": "No, soy estudiante.",
+        "context": "Corriges a alguien sobre lo que haces."
+      },
+      {
+        "id": 9,
+        "en": "No, they are American.",
+        "es": "No, ellos son estadounidenses.",
+        "context": "Corriges un error sobre un grupo."
+      },
+      {
+        "id": 10,
+        "en": "No, my name is John.",
+        "es": "No, mi nombre es John.",
+        "context": "Te llaman por otro nombre y lo corriges."
+      }
+    ]
+  }
+}

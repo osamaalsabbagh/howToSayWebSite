@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "Please check again later.",
+    "es": "Por favor, vuelva a revisar más tarde.",
+    "context": "Un sitio web le pide al usuario, de usted, que regrese porque las notas aún no salen."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Please check again later.",
+        "es": "Por favor, vuelva a revisar más tarde.",
+        "context": "Una página web le pide al usuario, con respeto, que vuelva.",
+        "grammar": {
+          "tense": "Petición cortés",
+          "tenseEn": null,
+          "reason": "Para pedir algo, el inglés empieza con el verbo. «again» y «later» van al final."
+        },
+        "wordMeanings": [
+          {
+            "term": "Please",
+            "description": "Por favor."
+          },
+          {
+            "term": "check",
+            "description": "Revise."
+          },
+          {
+            "term": "again",
+            "description": "Otra vez; con «check» forma vuelva a revisar."
+          },
+          {
+            "term": "later",
+            "description": "Más tarde."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Please check again later.",
+        "es": "Por favor, vuelva a revisar más tarde.",
+        "context": "Un sitio web le pide al usuario, de usted, que regrese porque las notas aún no salen."
+      },
+      {
+        "id": 2,
+        "en": "Please check the website later this evening.",
+        "es": "Por favor, revisa la página web más tarde esta noche.",
+        "context": "Le dices a un estudiante."
+      },
+      {
+        "id": 3,
+        "en": "Do you want help with your results and your next steps?",
+        "es": "¿Quieres ayuda con tus resultados y tus próximos pasos?",
+        "context": "Le preguntas a un estudiante."
+      },
+      {
+        "id": 4,
+        "en": "The results will be posted soon outside the main office.",
+        "es": "Los resultados se publicarán pronto afuera de la oficina principal.",
+        "context": "Avisas a unos estudiantes."
+      },
+      {
+        "id": 5,
+        "en": "She is waiting for her final results in the library.",
+        "es": "Ella está esperando sus resultados finales en la biblioteca.",
+        "context": "Hablas de una alumna."
+      },
+      {
+        "id": 6,
+        "en": "I checked my results online from my bedroom.",
+        "es": "Revisé mis resultados en línea desde mi cuarto.",
+        "context": "Le cuentas a un amigo."
+      },
+      {
+        "id": 7,
+        "en": "The school results are out, and the principal is happy.",
+        "es": "Los resultados de la escuela salieron, y el director está feliz.",
+        "context": "Le cuentas a un amigo."
+      },
+      {
+        "id": 8,
+        "en": "Did you see your exam results yesterday?",
+        "es": "¿Viste los resultados de tu examen ayer?",
+        "context": "Le preguntas a un amigo."
+      },
+      {
+        "id": 9,
+        "en": "I am looking for the results page for my class.",
+        "es": "Estoy buscando la página de resultados de mi clase.",
+        "context": "Le dices a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "The graduation results are available now in the student portal.",
+        "es": "Los resultados de graduación están disponibles ahora en el portal estudiantil.",
+        "context": "Avisas a unos estudiantes."
+      }
+    ]
+  }
+}

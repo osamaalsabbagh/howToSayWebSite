@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 14,
+  "sentence": {
+    "en": "You are welcome. Is there anything else I can help you with today?",
+    "es": "De nada. ¿Hay algo más en lo que pueda ayudarle hoy?",
+    "context": "Eres empleado; respondes al agradecimiento del cliente y le ofreces más ayuda."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "You are welcome.",
+        "es": "De nada.",
+        "context": "Respuesta cortés cuando alguien agradece.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Es una expresión fija; literalmente dice «eres bienvenido», pero significa «de nada»."
+        },
+        "wordMeanings": [
+          {
+            "term": "You",
+            "description": "Usted o tú."
+          },
+          {
+            "term": "are",
+            "description": "Parte de la expresión fija."
+          },
+          {
+            "term": "welcome",
+            "description": "Bienvenido; en la expresión, «de nada»."
+          }
+        ]
+      },
+      {
+        "sentence": "Is there anything else I can help you with today?",
+        "es": "¿Hay algo más en lo que pueda ayudarle hoy?",
+        "context": "Ofrece más ayuda antes de terminar.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«Help you with» lleva «with» para decir en qué se ayuda, y esa palabra queda al final de la idea, a diferencia del español."
+        },
+        "wordMeanings": [
+          {
+            "term": "Is",
+            "description": "Forma parte de «is there», que aquí es «¿hay?»."
+          },
+          {
+            "term": "there",
+            "description": "Junto con «is» indica que algo existe; aquí no significa «allí»."
+          },
+          {
+            "term": "anything",
+            "description": "Algo, cualquier cosa."
+          },
+          {
+            "term": "else",
+            "description": "Más, otra."
+          },
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "can",
+            "description": "Puedo."
+          },
+          {
+            "term": "help",
+            "description": "Ayudar."
+          },
+          {
+            "term": "you",
+            "description": "Le o te: a la persona."
+          },
+          {
+            "term": "with",
+            "description": "Con; dice en qué se ayuda."
+          },
+          {
+            "term": "today",
+            "description": "Hoy."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "You are welcome. Is there anything else I can help you with today?",
+        "es": "De nada. ¿Hay algo más en lo que pueda ayudarle hoy?",
+        "context": "Eres empleado; respondes al agradecimiento del cliente y le ofreces más ayuda."
+      },
+      {
+        "id": 2,
+        "en": "Is there anything else you need?",
+        "es": "¿Hay algo más que necesite?",
+        "context": "Preguntas a un cliente antes de terminar; lo tratas de usted."
+      },
+      {
+        "id": 3,
+        "en": "Is there anything I can do today?",
+        "es": "¿Hay algo que pueda hacer hoy?",
+        "context": "Ofreces tu ayuda."
+      },
+      {
+        "id": 4,
+        "en": "You are welcome, and have a nice day.",
+        "es": "De nada, y que tenga un buen día.",
+        "context": "Te despides de un cliente con cortesía; lo tratas de usted."
+      },
+      {
+        "id": 5,
+        "en": "Can I help you with anything else?",
+        "es": "¿Puedo ayudarle con algo más?",
+        "context": "Atiendes a un cliente y ofreces más ayuda; lo tratas de usted."
+      },
+      {
+        "id": 6,
+        "en": "Is there another problem with the account?",
+        "es": "¿Hay otro problema con la cuenta?",
+        "context": "Compruebas si el cliente tiene más dificultades."
+      },
+      {
+        "id": 7,
+        "en": "I can help you with the form today.",
+        "es": "Puedo ayudarle con el formulario hoy.",
+        "context": "Ofreces a un cliente llenar un documento; lo tratas de usted."
+      },
+      {
+        "id": 8,
+        "en": "Is there anything else on your order?",
+        "es": "¿Hay algo más en su pedido?",
+        "context": "Revisas la compra de un cliente; lo tratas de usted."
+      },
+      {
+        "id": 9,
+        "en": "You are welcome, I am happy to help.",
+        "es": "De nada, me alegra ayudar.",
+        "context": "Contestas con amabilidad a quien te da las gracias."
+      },
+      {
+        "id": 10,
+        "en": "Is there anything else before we finish?",
+        "es": "¿Hay algo más antes de que terminemos?",
+        "context": "Preguntas antes de cerrar una llamada o una reunión."
+      }
+    ]
+  }
+}

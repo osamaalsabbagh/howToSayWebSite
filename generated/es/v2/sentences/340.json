@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "id": 340,
+  "sentence": {
+    "en": "Sorry, I think I have the wrong number.",
+    "es": "Perdón, creo que tengo el número equivocado.",
+    "context": "Llamaste y contestó un desconocido."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Sorry",
+        "es": "Perdón",
+        "context": "Se usa para disculparse por molestar.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Sorry» sirve para pedir perdón de forma corta cuando te equivocas."
+        },
+        "wordMeanings": [
+          {
+            "term": "Sorry",
+            "description": "perdón, lo siento."
+          }
+        ]
+      },
+      {
+        "sentence": "I think",
+        "es": "creo que",
+        "context": "Se usa antes de decir algo de lo que no estás muy seguro.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«I think» se pone delante de la idea. En inglés no hace falta una palabra como «que» después."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "think",
+            "description": "creo, pienso."
+          }
+        ]
+      },
+      {
+        "sentence": "I have the wrong number",
+        "es": "tengo el número equivocado.",
+        "context": "Se usa cuando llamas a un número que no era.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En inglés hay que decir «I». «wrong» va antes de «number», al revés que en español."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "have",
+            "description": "tengo."
+          },
+          {
+            "term": "the",
+            "description": "el; señala el número en cuestión."
+          },
+          {
+            "term": "wrong",
+            "description": "equivocado."
+          },
+          {
+            "term": "number",
+            "description": "número."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Sorry, I think I have the wrong number.",
+        "es": "Perdón, creo que tengo el número equivocado.",
+        "context": "Llamaste y contestó un desconocido."
+      },
+      {
+        "id": 2,
+        "en": "I think I have the wrong address.",
+        "es": "Creo que tengo la dirección equivocada.",
+        "context": "Dudas de si llegaste o anotaste bien el lugar."
+      },
+      {
+        "id": 3,
+        "en": "Sorry, I think this is the wrong room.",
+        "es": "Perdón, creo que esta es la habitación equivocada.",
+        "context": "Entras en un cuarto que no era."
+      },
+      {
+        "id": 4,
+        "en": "I think I dialed the wrong number.",
+        "es": "Creo que marqué el número equivocado.",
+        "context": "Explicas por qué llamaste a alguien sin querer."
+      },
+      {
+        "id": 5,
+        "en": "Sorry, I made a mistake.",
+        "es": "Perdón, cometí un error.",
+        "context": "Te disculpas porque hiciste algo mal."
+      },
+      {
+        "id": 6,
+        "en": "I think this number is not correct.",
+        "es": "Creo que este número no es correcto.",
+        "context": "Revisas un teléfono anotado y tienes dudas."
+      },
+      {
+        "id": 7,
+        "en": "Sorry, I am looking for another person.",
+        "es": "Perdón, estoy buscando a otra persona.",
+        "context": "Te contesta alguien que no esperabas."
+      },
+      {
+        "id": 8,
+        "en": "I have the wrong email address.",
+        "es": "Tengo la dirección de correo electrónico equivocada.",
+        "context": "Tu mensaje por internet no llega."
+      },
+      {
+        "id": 9,
+        "en": "Sorry, this is not the office I need.",
+        "es": "Perdón, esta no es la oficina que necesito.",
+        "context": "Entraste en un lugar de trabajo que no era."
+      },
+      {
+        "id": 10,
+        "en": "I think there is a mistake in the number.",
+        "es": "Creo que hay un error en el número.",
+        "context": "Notas que algún dígito está mal."
+      }
+    ]
+  }
+}

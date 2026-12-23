@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 2,
+  "sentence": {
+    "en": "No, you cannot.",
+    "es": "No, no puedes.",
+    "context": "Tu esposo quiere llamarte más tarde y no se lo permites."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "No",
+        "es": "No",
+        "context": "Se usa para negar con firmeza.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Se responde «no» primero y luego se explica."
+        },
+        "wordMeanings": [
+          {
+            "term": "No",
+            "description": "`No`: no."
+          }
+        ]
+      },
+      {
+        "sentence": "you cannot",
+        "es": "no puedes.",
+        "context": "Se usa para prohibir o negar un permiso.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Cannot» se escribe junto y ya incluye «no». No se omite «you»."
+        },
+        "wordMeanings": [
+          {
+            "term": "you",
+            "description": "`you`: tú."
+          },
+          {
+            "term": "cannot",
+            "description": "`cannot`: no puedes."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "No, you cannot.",
+        "es": "No, no puedes.",
+        "context": "Tu esposo quiere llamarte más tarde y no se lo permites."
+      },
+      {
+        "id": 2,
+        "en": "No, you cannot wait",
+        "es": "No, no puedes esperar",
+        "context": "Le niegas a un amigo la idea de quedarse esperando."
+      },
+      {
+        "id": 3,
+        "en": "No, I cannot help today",
+        "es": "No, no puedo ayudar hoy",
+        "context": "Rechazas un pedido porque no tienes tiempo."
+      },
+      {
+        "id": 4,
+        "en": "You cannot park here",
+        "es": "No puedes estacionar aquí",
+        "context": "Avisas a un amigo que ese lugar está prohibido."
+      },
+      {
+        "id": 5,
+        "en": "No, she cannot come",
+        "es": "No, ella no puede venir",
+        "context": "Informas que una mujer no asistirá."
+      },
+      {
+        "id": 6,
+        "en": "You cannot miss this meeting",
+        "es": "No puedes faltar a esta reunión",
+        "context": "Insistes a un compañero en que asista."
+      },
+      {
+        "id": 7,
+        "en": "No, we cannot delay it",
+        "es": "No, no podemos retrasarlo",
+        "context": "Niegas un cambio de fecha."
+      },
+      {
+        "id": 8,
+        "en": "You cannot call later",
+        "es": "No puedes llamar más tarde",
+        "context": "Avisas a un amigo que después no se podrá."
+      },
+      {
+        "id": 9,
+        "en": "No, they cannot wait outside",
+        "es": "No, ellos no pueden esperar afuera",
+        "context": "Niegas que unas personas se queden fuera."
+      },
+      {
+        "id": 10,
+        "en": "You cannot ignore this problem",
+        "es": "No puedes ignorar este problema",
+        "context": "Adviertes a un amigo que debe atenderlo."
+      }
+    ]
+  }
+}

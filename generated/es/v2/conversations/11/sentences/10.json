@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "Clean water means it is safe to drink.",
+    "es": "El agua limpia significa que es segura para beber.",
+    "context": "Eres maestro y explicas a un alumno el sentido de una expresión. Hablas de esa agua en general. En inglés, después de «significa» no se dice la palabra «que»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Clean water means it is safe to drink.",
+        "es": "El agua limpia significa que es segura para beber.",
+        "context": "Se usa para explicar qué quiere decir una expresión.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "En una verdad general, «water» va sin «the». El inglés repite el sujeto con «it» aunque en español no haga falta."
+        },
+        "wordMeanings": [
+          {
+            "term": "Clean",
+            "description": "Limpia, sin suciedad ni nada dañino."
+          },
+          {
+            "term": "water",
+            "description": "Agua."
+          },
+          {
+            "term": "means",
+            "description": "Significa."
+          },
+          {
+            "term": "it",
+            "description": "Se refiere al agua limpia."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "safe",
+            "description": "Segura, que no hace daño."
+          },
+          {
+            "term": "to",
+            "description": "Va delante del verbo; aquí es como «para»."
+          },
+          {
+            "term": "drink",
+            "description": "Beber, tomar."
+          }
+        ]
+      },
+      {
+        "sentence": "it is safe to drink",
+        "es": "es segura para beber.",
+        "context": "Dice qué se puede hacer con esa agua.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "Después de un adjetivo como «safe», se usa «to» y el verbo sin cambios: «safe to drink»."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "Se refiere al agua limpia."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "safe",
+            "description": "Segura, que no hace daño."
+          },
+          {
+            "term": "to",
+            "description": "Va delante del verbo; aquí es como «para»."
+          },
+          {
+            "term": "drink",
+            "description": "Beber, tomar."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Clean water means it is safe to drink.",
+        "es": "El agua limpia significa que es segura para beber.",
+        "context": "Eres maestro y explicas a un alumno el sentido de una expresión. Hablas de esa agua en general. En inglés, después de «significa» no se dice la palabra «que»."
+      },
+      {
+        "id": 2,
+        "en": "Safe water means it is okay to drink.",
+        "es": "El agua segura significa que está bien beberla.",
+        "context": "Explicas en general que se puede tomar sin problema."
+      },
+      {
+        "id": 3,
+        "en": "Fresh food means it is good to eat.",
+        "es": "La comida fresca significa que es buena para comer.",
+        "context": "Explicas en general cuándo un alimento se puede consumir."
+      },
+      {
+        "id": 4,
+        "en": "Clear water means you can see through it.",
+        "es": "El agua clara significa que puedes ver a través de ella.",
+        "context": "Describes a un alumno el aspecto de esa agua en general."
+      },
+      {
+        "id": 5,
+        "en": "Clean water means it has no dangerous dirt.",
+        "es": "El agua limpia significa que no tiene suciedad peligrosa.",
+        "context": "Hablas en general de la limpieza y la seguridad del agua."
+      },
+      {
+        "id": 6,
+        "en": "Safe food means it will not make you sick.",
+        "es": "La comida segura significa que no te enfermará.",
+        "context": "Explicas a alguien qué es un alimento sin riesgo, en general."
+      },
+      {
+        "id": 7,
+        "en": "Clean hands mean they have no harmful dirt.",
+        "es": "Las manos limpias significan que no tienen suciedad dañina.",
+        "context": "Hablas de la higiene personal en general."
+      },
+      {
+        "id": 8,
+        "en": "Pure water means it has no extra chemicals.",
+        "es": "El agua pura significa que no tiene químicos adicionales.",
+        "context": "Explicas en general qué es la pureza."
+      },
+      {
+        "id": 9,
+        "en": "Healthy food means it is good for your body.",
+        "es": "La comida sana significa que es buena para tu cuerpo.",
+        "context": "Explicas a un niño qué es comer bien."
+      },
+      {
+        "id": 10,
+        "en": "Dirty water means it is not safe to drink.",
+        "es": "El agua sucia significa que no es segura para beber.",
+        "context": "Explicas en general lo contrario del agua limpia."
+      }
+    ]
+  }
+}

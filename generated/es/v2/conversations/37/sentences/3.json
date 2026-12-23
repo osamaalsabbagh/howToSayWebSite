@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 3,
+  "sentence": {
+    "en": "Why? What happened?",
+    "es": "¿Por qué? ¿Qué pasó?",
+    "context": "Le preguntas a tu esposa por qué insiste tanto."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Why",
+        "es": "¿Por qué?",
+        "context": "Se usa para preguntar la razón de algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Why» solo ya forma una pregunta completa."
+        },
+        "wordMeanings": [
+          {
+            "term": "Why",
+            "description": "`Why`: por qué."
+          }
+        ]
+      },
+      {
+        "sentence": "What happened",
+        "es": "¿Qué pasó?",
+        "context": "Se usa para pedir que expliquen lo ocurrido.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "Cuando «what» es el sujeto, no se usa «did»: se pone directamente el verbo en pasado."
+        },
+        "wordMeanings": [
+          {
+            "term": "What",
+            "description": "`What`: qué."
+          },
+          {
+            "term": "happened",
+            "description": "`happened`: pasó; ocurrió."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Why? What happened?",
+        "es": "¿Por qué? ¿Qué pasó?",
+        "context": "Le preguntas a tu esposa por qué insiste tanto."
+      },
+      {
+        "id": 2,
+        "en": "What happened at home last night",
+        "es": "¿Qué pasó en casa anoche?",
+        "context": "Preguntas a un familiar por lo ocurrido."
+      },
+      {
+        "id": 3,
+        "en": "Why are you upset",
+        "es": "¿Por qué estás molesto?",
+        "context": "Notas a tu amigo alterado."
+      },
+      {
+        "id": 4,
+        "en": "What happened to the car",
+        "es": "¿Qué le pasó al auto?",
+        "context": "Ves el vehículo dañado."
+      },
+      {
+        "id": 5,
+        "en": "Why is he late",
+        "es": "¿Por qué llega tarde él?",
+        "context": "Preguntas por el retraso de un hombre."
+      },
+      {
+        "id": 6,
+        "en": "What happened after the meeting",
+        "es": "¿Qué pasó después de la reunión?",
+        "context": "Quieres saber cómo siguió todo."
+      },
+      {
+        "id": 7,
+        "en": "Why do you need help",
+        "es": "¿Por qué necesitas ayuda?",
+        "context": "Preguntas a un amigo el motivo."
+      },
+      {
+        "id": 8,
+        "en": "What happened this morning",
+        "es": "¿Qué pasó esta mañana?",
+        "context": "Preguntas por algo ocurrido temprano."
+      },
+      {
+        "id": 9,
+        "en": "Why cannot you wait",
+        "es": "¿Por qué no puedes esperar?",
+        "context": "Preguntas a un amigo por su prisa."
+      },
+      {
+        "id": 10,
+        "en": "What happened with Alex",
+        "es": "¿Qué pasó con Alex?",
+        "context": "Pides noticias de un niño."
+      }
+    ]
+  }
+}

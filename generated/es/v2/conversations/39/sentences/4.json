@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Got it. That breed is available at our other location.",
+    "es": "Entendido. Esa raza está disponible en nuestra otra sucursal.",
+    "context": "Eres el vendedor. En inglés, la primera frase es informal y usa el verbo «conseguir», y la sucursal se nombra con la palabra para «ubicación»."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Got it",
+        "es": "Entendido.",
+        "context": "El vendedor muestra que entendió lo que busca el cliente.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Got it» es una forma corta e informal de decir «entendido»; viene de «get», conseguir."
+        },
+        "wordMeanings": [
+          {
+            "term": "Got",
+            "description": "Entendí; pasado de «get»."
+          },
+          {
+            "term": "it",
+            "description": "Lo; lo que me dijo."
+          }
+        ]
+      },
+      {
+        "sentence": "That breed is available at our other location",
+        "es": "Esa raza está disponible en nuestra otra sucursal.",
+        "context": "Dice dónde puede conseguir ese gato.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«is available» dice que algo se puede conseguir. Con un lugar exacto, el inglés usa «at». «location» aquí es una sucursal de la tienda."
+        },
+        "wordMeanings": [
+          {
+            "term": "That",
+            "description": "Esa."
+          },
+          {
+            "term": "breed",
+            "description": "Raza."
+          },
+          {
+            "term": "is",
+            "description": "Está."
+          },
+          {
+            "term": "available",
+            "description": "Disponible."
+          },
+          {
+            "term": "at",
+            "description": "En; para un lugar exacto."
+          },
+          {
+            "term": "our",
+            "description": "Nuestra."
+          },
+          {
+            "term": "other",
+            "description": "Otra."
+          },
+          {
+            "term": "location",
+            "description": "Sucursal; ubicación."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Got it. That breed is available at our other location.",
+        "es": "Entendido. Esa raza está disponible en nuestra otra sucursal.",
+        "context": "Eres el vendedor. En inglés, la primera frase es informal y usa el verbo «conseguir», y la sucursal se nombra con la palabra para «ubicación»."
+      },
+      {
+        "id": 2,
+        "en": "That breed is available today",
+        "es": "Esa raza está disponible hoy.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 3,
+        "en": "It is available at our other store",
+        "es": "Está disponible en nuestra otra tienda.",
+        "context": "Eres vendedor y le hablas a un cliente de un producto."
+      },
+      {
+        "id": 4,
+        "en": "Got it. I can check the location",
+        "es": "Entendido. Puedo revisar la sucursal.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 5,
+        "en": "The product is available online",
+        "es": "El producto está disponible en internet.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 6,
+        "en": "Our other location is downtown",
+        "es": "Nuestra otra sucursal está en el centro.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 7,
+        "en": "That size is not available here",
+        "es": "Esa talla no está disponible aquí.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 8,
+        "en": "Got it. You want a light color",
+        "es": "Entendido. Usted quiere un color claro.",
+        "context": "Eres vendedor y repites lo que pidió un cliente."
+      },
+      {
+        "id": 9,
+        "en": "The cat is at our other location",
+        "es": "El gato está en nuestra otra sucursal.",
+        "context": "Eres vendedor y le respondes a un cliente."
+      },
+      {
+        "id": 10,
+        "en": "That breed is popular here",
+        "es": "Esa raza es popular aquí.",
+        "context": "Eres vendedor y le hablas a un cliente."
+      }
+    ]
+  }
+}

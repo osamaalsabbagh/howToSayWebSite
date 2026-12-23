@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 1,
+  "sentence": {
+    "en": "This art exhibition is amazing!",
+    "es": "¡Esta exposición de arte es asombrosa!",
+    "context": "Visitas una muestra con un amigo y estás muy impresionado."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "This art exhibition is amazing!",
+        "es": "¡Esta exposición de arte es asombrosa!",
+        "context": "Un amigo comenta lo impresionado que está con la muestra.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "«is» + adjetivo describe algo. En «art exhibition», la palabra que describe va primero."
+        },
+        "wordMeanings": [
+          {
+            "term": "This",
+            "description": "Esta; señala algo cercano."
+          },
+          {
+            "term": "art",
+            "description": "Arte; describe la exposición."
+          },
+          {
+            "term": "exhibition",
+            "description": "Exposición."
+          },
+          {
+            "term": "is",
+            "description": "Es."
+          },
+          {
+            "term": "amazing",
+            "description": "Asombrosa; increíble."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "This art exhibition is amazing!",
+        "es": "¡Esta exposición de arte es asombrosa!",
+        "context": "Visitas una muestra con un amigo y estás muy impresionado."
+      },
+      {
+        "id": 2,
+        "en": "This painting is amazing!",
+        "es": "¡Esta pintura es asombrosa!",
+        "context": "Miras un cuadro con un amigo."
+      },
+      {
+        "id": 3,
+        "en": "This museum is very interesting.",
+        "es": "Este museo es muy interesante.",
+        "context": "Visitas un museo con un amigo."
+      },
+      {
+        "id": 4,
+        "en": "The exhibition is amazing this year.",
+        "es": "La exposición es asombrosa este año.",
+        "context": "Hablas de una muestra que vuelve cada año."
+      },
+      {
+        "id": 5,
+        "en": "This art class is amazing.",
+        "es": "Esta clase de arte es asombrosa.",
+        "context": "Hablas de una clase que tomas."
+      },
+      {
+        "id": 6,
+        "en": "This room is full of amazing work.",
+        "es": "Esta sala está llena de trabajos asombrosos.",
+        "context": "Visitas una muestra con un amigo."
+      },
+      {
+        "id": 7,
+        "en": "This gallery is amazing!",
+        "es": "¡Esta galería es asombrosa!",
+        "context": "Visitas una galería con un amigo."
+      },
+      {
+        "id": 8,
+        "en": "The colors in this painting are amazing.",
+        "es": "Los colores de esta pintura son asombrosos.",
+        "context": "Miras un cuadro con un amigo."
+      },
+      {
+        "id": 9,
+        "en": "This exhibition is worth visiting.",
+        "es": "Esta exposición vale la pena visitarla.",
+        "context": "Le recomiendas una muestra a un amigo."
+      },
+      {
+        "id": 10,
+        "en": "This art festival is amazing too.",
+        "es": "Este festival de arte es asombroso también.",
+        "context": "Hablas de otro evento con un amigo."
+      }
+    ]
+  }
+}

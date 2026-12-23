@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 483,
+  "sentence": {
+    "en": "There is a restaurant near here.",
+    "es": "Hay un restaurante cerca de aquí.",
+    "context": "Le das información a un turista que busca dónde comer."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There is a restaurant near here.",
+        "es": "Hay un restaurante cerca de aquí.",
+        "context": "Sirve para informar que hay un lugar para comer a poca distancia.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "There is significa «hay» cuando es una sola cosa. Near here es «cerca de aquí», sin «de»."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "con is forma «hay»; aquí no significa «allí»."
+          },
+          {
+            "term": "is",
+            "description": "con there significa «hay», para una sola cosa."
+          },
+          {
+            "term": "a",
+            "description": "un; uno cualquiera."
+          },
+          {
+            "term": "restaurant",
+            "description": "restaurante."
+          },
+          {
+            "term": "near",
+            "description": "cerca de."
+          },
+          {
+            "term": "here",
+            "description": "aquí."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There is a restaurant near here.",
+        "es": "Hay un restaurante cerca de aquí.",
+        "context": "Le das información a un turista que busca dónde comer."
+      },
+      {
+        "id": 2,
+        "en": "There is a hotel near the station.",
+        "es": "Hay un hotel cerca de la estación.",
+        "context": "Orientas a un viajero que busca alojamiento."
+      },
+      {
+        "id": 3,
+        "en": "Is there a restaurant nearby?",
+        "es": "¿Hay algún restaurante cerca?",
+        "context": "Buscas dónde comer y preguntas."
+      },
+      {
+        "id": 4,
+        "en": "There is a bank over there.",
+        "es": "Hay un banco allá.",
+        "context": "Señalas un edificio a cierta distancia."
+      },
+      {
+        "id": 5,
+        "en": "The restaurant is near here.",
+        "es": "El restaurante está cerca de aquí.",
+        "context": "Ubicas un lugar para comer del que ya hablaban."
+      },
+      {
+        "id": 6,
+        "en": "There is a table near the window.",
+        "es": "Hay una mesa cerca de la ventana.",
+        "context": "Le muestras a alguien dónde puede sentarse."
+      },
+      {
+        "id": 7,
+        "en": "There are many restaurants here.",
+        "es": "Hay muchos restaurantes aquí.",
+        "context": "Comentas que en la zona hay varios sitios para comer."
+      },
+      {
+        "id": 8,
+        "en": "There is a doctor near here.",
+        "es": "Hay un médico cerca de aquí.",
+        "context": "Orientas a alguien que se siente mal."
+      },
+      {
+        "id": 9,
+        "en": "This place is near here.",
+        "es": "Este lugar está cerca de aquí.",
+        "context": "Muestras una dirección y dices que no está lejos."
+      },
+      {
+        "id": 10,
+        "en": "There is no restaurant here.",
+        "es": "No hay ningún restaurante aquí.",
+        "context": "Avisas que en la zona no se puede comer."
+      }
+    ]
+  }
+}

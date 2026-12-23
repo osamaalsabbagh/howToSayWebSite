@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": 889,
+  "sentence": {
+    "en": "I live in California.",
+    "es": "Vivo en California.",
+    "context": "Dices dónde está tu casa.",
+    "enSpeech": {
+      "en-US": {
+        "1": "liv"
+      },
+      "en-GB": {
+        "1": "liv"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I live in California.",
+        "es": "Vivo en California.",
+        "context": "Se usa para decir dónde está tu casa.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "live habla de dónde resides de forma estable. in se usa con estados y ciudades."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "live",
+            "description": "vivir."
+          },
+          {
+            "term": "in",
+            "description": "en."
+          },
+          {
+            "term": "California",
+            "description": "California, un estado de Estados Unidos."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I live in California.",
+        "es": "Vivo en California.",
+        "context": "Dices dónde está tu casa."
+      },
+      {
+        "id": 2,
+        "en": "She lives in California.",
+        "es": "Ella vive en California.",
+        "context": "Dices dónde reside una mujer."
+      },
+      {
+        "id": 3,
+        "en": "Do you live in California?",
+        "es": "¿Vives en California?",
+        "context": "Le preguntas a un amigo por su lugar de residencia."
+      },
+      {
+        "id": 4,
+        "en": "I live near the beach.",
+        "es": "Vivo cerca de la playa.",
+        "context": "Describes dónde está tu casa."
+      },
+      {
+        "id": 5,
+        "en": "They live in New York.",
+        "es": "Ellos viven en Nueva York.",
+        "context": "Dices dónde reside un grupo."
+      },
+      {
+        "id": 6,
+        "en": "I live with my family.",
+        "es": "Vivo con mi familia.",
+        "context": "Cuentas con quién compartes casa."
+      },
+      {
+        "id": 7,
+        "en": "Do you live in the city or on the coast?",
+        "es": "¿Vives en la ciudad o en la costa?",
+        "context": "Le preguntas a un amigo qué tipo de lugar habita."
+      },
+      {
+        "id": 8,
+        "en": "I used to live in California.",
+        "es": "Antes vivía en California.",
+        "context": "Hablas de un hogar que dejaste."
+      },
+      {
+        "id": 9,
+        "en": "He lives in a small town.",
+        "es": "Él vive en un pueblo pequeño.",
+        "context": "Describes dónde reside un hombre."
+      },
+      {
+        "id": 10,
+        "en": "I live in the US.",
+        "es": "Vivo en Estados Unidos.",
+        "context": "Dices en qué país resides."
+      }
+    ]
+  }
+}

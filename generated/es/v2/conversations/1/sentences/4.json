@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": 4,
+  "sentence": {
+    "en": "Great! Can you tell me about your experience?",
+    "es": "¡Genial! ¿Puede contarme sobre su experiencia?",
+    "context": "Eres la entrevistadora y se lo preguntas al candidato de forma directa."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Great!",
+        "es": "¡Genial!",
+        "context": "La entrevistadora reacciona con agrado a lo que dijo el candidato.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Great!» sola sirve para mostrar que algo te parece muy bien."
+        },
+        "wordMeanings": [
+          {
+            "term": "Great",
+            "description": "Genial; muy bien."
+          }
+        ]
+      },
+      {
+        "sentence": "Can you tell me about your experience?",
+        "es": "¿Puede contarme sobre su experiencia?",
+        "context": "Le pide al candidato que hable de su trabajo anterior.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Para pedir algo, el inglés empieza con «Can you» + verbo. «you» sirve igual para tú y para usted."
+        },
+        "wordMeanings": [
+          {
+            "term": "Can",
+            "description": "Puede; para pedir algo."
+          },
+          {
+            "term": "you",
+            "description": "Usted; en inglés es la misma palabra para tú y usted."
+          },
+          {
+            "term": "tell",
+            "description": "Contar; decir."
+          },
+          {
+            "term": "me",
+            "description": "Me; a mí."
+          },
+          {
+            "term": "about",
+            "description": "Sobre."
+          },
+          {
+            "term": "your",
+            "description": "Su; de usted."
+          },
+          {
+            "term": "experience",
+            "description": "Experiencia."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Great! Can you tell me about your experience?",
+        "es": "¡Genial! ¿Puede contarme sobre su experiencia?",
+        "context": "Eres la entrevistadora y se lo preguntas al candidato de forma directa."
+      },
+      {
+        "id": 2,
+        "en": "Great! Can you tell me more about your experience?",
+        "es": "¡Genial! ¿Puede contarme más sobre su experiencia?",
+        "context": "Eres entrevistadora y le hablas a un candidato."
+      },
+      {
+        "id": 3,
+        "en": "Can you tell me about your experience in software development?",
+        "es": "¿Puede contarme sobre su experiencia en desarrollo de software?",
+        "context": "Eres entrevistadora y le hablas a un candidato."
+      },
+      {
+        "id": 4,
+        "en": "Great. Can you tell us about your experience with mobile apps?",
+        "es": "Genial. ¿Puede contarnos sobre su experiencia con aplicaciones móviles?",
+        "context": "Entrevistas a una candidata junto con tu equipo."
+      },
+      {
+        "id": 5,
+        "en": "Can you tell me about your experience on your last project?",
+        "es": "¿Puede contarme sobre su experiencia en su último proyecto?",
+        "context": "Eres entrevistadora y le hablas a un candidato."
+      },
+      {
+        "id": 6,
+        "en": "Great! Could you tell me about your experience?",
+        "es": "¡Genial! ¿Podría contarme sobre su experiencia?",
+        "context": "Eres entrevistadora y le pides algo con mucha cortesía a un candidato."
+      },
+      {
+        "id": 7,
+        "en": "Can you tell me about the experience you listed on your CV?",
+        "es": "¿Puede contarme sobre la experiencia que incluyó en su currículum?",
+        "context": "Eres entrevistadora y revisas los documentos de un candidato."
+      },
+      {
+        "id": 8,
+        "en": "Great! Can you tell me about your experience with customers?",
+        "es": "¡Genial! ¿Puede contarme sobre su experiencia con clientes?",
+        "context": "Eres entrevistadora y le hablas a un candidato."
+      },
+      {
+        "id": 9,
+        "en": "Before we continue, can you tell me about your experience?",
+        "es": "Antes de seguir, ¿puede contarme sobre su experiencia?",
+        "context": "Eres entrevistadora y le hablas a un candidato."
+      },
+      {
+        "id": 10,
+        "en": "Can you briefly tell me about your experience?",
+        "es": "¿Puede contarme brevemente sobre su experiencia?",
+        "context": "Eres entrevistadora y tienes poco tiempo."
+      }
+    ]
+  }
+}

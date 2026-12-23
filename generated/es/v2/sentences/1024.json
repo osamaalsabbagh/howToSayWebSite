@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 1024,
+  "sentence": {
+    "en": "I think it is going to rain.",
+    "es": "Creo que va a llover.",
+    "context": "Miras las nubes oscuras en el cielo."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I think",
+        "es": "Creo que",
+        "context": "Con esto das tu opinión, sin estar completamente seguro.",
+        "grammar": {
+          "tense": "Presente simple",
+          "tenseEn": "Present Simple",
+          "reason": "I think sirve para decir lo que crees. El pronombre I no se omite."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "Yo."
+          },
+          {
+            "term": "think",
+            "description": "Creer."
+          }
+        ]
+      },
+      {
+        "sentence": "it is going to rain",
+        "es": "va a llover.",
+        "context": "Esta parte dice lo que esperas que ocurra pronto.",
+        "grammar": {
+          "tense": "Futuro simple",
+          "tenseEn": "Future Simple",
+          "reason": "Para algo que se ve venir se usa is going to + verbo. Con el clima se necesita it, aunque en español no se diga nada."
+        },
+        "wordMeanings": [
+          {
+            "term": "it",
+            "description": "No se traduce; en inglés el clima necesita este sujeto."
+          },
+          {
+            "term": "is",
+            "description": "Se une con going to; no se traduce solo."
+          },
+          {
+            "term": "going",
+            "description": "Con to significa «va a»."
+          },
+          {
+            "term": "to",
+            "description": "Va antes del verbo en «va a»."
+          },
+          {
+            "term": "rain",
+            "description": "Llover."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I think it is going to rain.",
+        "es": "Creo que va a llover.",
+        "context": "Miras las nubes oscuras en el cielo."
+      },
+      {
+        "id": 2,
+        "en": "I think it will rain before we reach the campsite.",
+        "es": "Creo que lloverá antes de que lleguemos al campamento.",
+        "context": "Vas caminando y piensas en el resto del camino."
+      },
+      {
+        "id": 3,
+        "en": "It is going to rain soon.",
+        "es": "Va a llover pronto.",
+        "context": "Ves nubes oscuras."
+      },
+      {
+        "id": 4,
+        "en": "I think the weather will change.",
+        "es": "Creo que el clima cambiará.",
+        "context": "Esperas que el tiempo sea distinto."
+      },
+      {
+        "id": 5,
+        "en": "I think it is going to be cold.",
+        "es": "Creo que va a hacer frío.",
+        "context": "Esperas temperaturas bajas."
+      },
+      {
+        "id": 6,
+        "en": "It looks like rain.",
+        "es": "Parece que va a llover.",
+        "context": "Miras el cielo lleno de nubes."
+      },
+      {
+        "id": 7,
+        "en": "I think we need an umbrella.",
+        "es": "Creo que necesitamos un paraguas.",
+        "context": "Van a salir y el cielo se ve mal."
+      },
+      {
+        "id": 8,
+        "en": "The sky is dark.",
+        "es": "El cielo está oscuro.",
+        "context": "Miras hacia arriba antes de una tormenta."
+      },
+      {
+        "id": 9,
+        "en": "I think it is going to be sunny.",
+        "es": "Creo que va a hacer sol.",
+        "context": "Esperas buen tiempo."
+      },
+      {
+        "id": 10,
+        "en": "I think the storm is coming.",
+        "es": "Creo que viene la tormenta.",
+        "context": "Ves que se acerca mal tiempo."
+      }
+    ]
+  }
+}

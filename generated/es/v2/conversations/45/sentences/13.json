@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": 13,
+  "sentence": {
+    "en": "Oh right! I totally forgot about that.",
+    "es": "¡Ah, cierto! Me olvidé totalmente de eso.",
+    "context": "Un amigo te recuerda algo y reconoces que se te había ido de la cabeza."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Oh right!",
+        "es": "¡Ah, cierto!",
+        "context": "Se dice cuando de pronto te acuerdas de algo.",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "«Oh right» es una exclamación para mostrar que ya te acordaste."
+        },
+        "wordMeanings": [
+          {
+            "term": "Oh",
+            "description": "ah, oh; exclamación."
+          },
+          {
+            "term": "right",
+            "description": "cierto, correcto; también significa derecha."
+          }
+        ]
+      },
+      {
+        "sentence": "I totally forgot about that.",
+        "es": "Me olvidé totalmente de eso.",
+        "context": "Reconoce un olvido.",
+        "grammar": {
+          "tense": "Pasado simple",
+          "tenseEn": "Past Simple",
+          "reason": "«Forgot» es el pasado de «forget» y no sigue la regla de añadir -ed. En inglés no hace falta «me»."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "yo."
+          },
+          {
+            "term": "totally",
+            "description": "totalmente."
+          },
+          {
+            "term": "forgot",
+            "description": "olvidé."
+          },
+          {
+            "term": "about",
+            "description": "de, sobre; acompaña a «forget»."
+          },
+          {
+            "term": "that",
+            "description": "eso."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Oh right! I totally forgot about that.",
+        "es": "¡Ah, cierto! Me olvidé totalmente de eso.",
+        "context": "Un amigo te recuerda algo y reconoces que se te había ido de la cabeza."
+      },
+      {
+        "id": 2,
+        "en": "I totally forgot about your birthday. I am so sorry.",
+        "es": "Me olvidé totalmente de tu cumpleaños. Lo siento mucho.",
+        "context": "No felicitaste a un amigo a tiempo."
+      },
+      {
+        "id": 3,
+        "en": "Oh right! The meeting is today.",
+        "es": "¡Ah, cierto! La reunión es hoy.",
+        "context": "Un compañero te lo recuerda."
+      },
+      {
+        "id": 4,
+        "en": "Did you forget about the test?",
+        "es": "¿Te olvidaste del examen?",
+        "context": "Ves a tu amigo jugando en vez de estudiar."
+      },
+      {
+        "id": 5,
+        "en": "She totally forgot about the cake in the oven.",
+        "es": "Ella se olvidó totalmente del pastel en el horno.",
+        "context": "Cuentas cómo se quemó el postre de tu hermana."
+      },
+      {
+        "id": 6,
+        "en": "Do not forget about the party tonight.",
+        "es": "No te olvides de la fiesta de esta noche.",
+        "context": "Le recuerdas a un amigo la invitación antes de que se vaya."
+      },
+      {
+        "id": 7,
+        "en": "Oh right, I forgot to buy milk.",
+        "es": "¡Ah, cierto! Me olvidé de comprar leche.",
+        "context": "Tu esposa pregunta por la leche."
+      },
+      {
+        "id": 8,
+        "en": "We totally forgot about our dinner plans.",
+        "es": "Nos olvidamos totalmente de nuestros planes para cenar.",
+        "context": "Tu esposa y tú faltaron a una cena."
+      },
+      {
+        "id": 9,
+        "en": "I almost forgot about the homework.",
+        "es": "Casi me olvido de la tarea.",
+        "context": "Te acordaste justo antes de dormir."
+      },
+      {
+        "id": 10,
+        "en": "Oh right! You told me that yesterday.",
+        "es": "¡Ah, cierto! Me dijiste eso ayer.",
+        "context": "Un amigo repite una noticia."
+      }
+    ]
+  }
+}
