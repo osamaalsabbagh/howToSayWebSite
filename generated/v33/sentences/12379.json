@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 12379,
+  "sentence": {
+    "en": "The witness will not endorse a statement she has not read.",
+    "ar": "الشاهدة لن تصادق على إفادة لم تقرأها.",
+    "context": "توقع رفض امرأة في قضية أن تتبنى كلامًا مكتوبًا منسوبًا إليها وتعلن تأييدها له بتوقيعها قبل أن تطلع عليه، لا أن تشهد بصحته.",
+    "sourceWord": "endorse",
+    "sourcePos": "v.",
+    "enSpeech": {
+      "en-US": {
+        "10": "red."
+      },
+      "en-GB": {
+        "10": "red."
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The witness will not endorse a statement she has not read.",
+        "ar": "الشاهدة لن تصادق على إفادة لم تقرأها.",
+        "context": "توقع رفض امرأة في قضية أن تتبنى كلامًا مكتوبًا منسوبًا إليها وتعلن تأييدها له بتوقيعها قبل أن تطلع عليه، لا أن تشهد بصحته.",
+        "grammar": {
+          "tense": "المستقبل البسيط",
+          "tenseEn": "Future Simple",
+          "reason": "يدل الفعل المساعد والفعل الأساسي على حدث أو توقع لاحق."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "أداة تعريف تشير إلى شيء محدد في السياق"
+          },
+          {
+            "term": "witness",
+            "description": "شاهد"
+          },
+          {
+            "term": "will",
+            "description": "يدل على المستقبل"
+          },
+          {
+            "term": "not",
+            "description": "نفي"
+          },
+          {
+            "term": "endorse",
+            "description": "تصادق على؛ تعلن موافقتها الرسمية"
+          },
+          {
+            "term": "a",
+            "description": "أداة تنكير"
+          },
+          {
+            "term": "statement",
+            "description": "إفادة"
+          },
+          {
+            "term": "she",
+            "description": "هي"
+          },
+          {
+            "term": "has",
+            "description": "فعل مساعد للتام"
+          },
+          {
+            "term": "not",
+            "description": "نفي"
+          },
+          {
+            "term": "read",
+            "description": "قرأت"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The witness will not endorse a statement she has not read.",
+        "ar": "الشاهدة لن تصادق على إفادة لم تقرأها.",
+        "context": "توقع رفض امرأة في قضية أن تتبنى كلامًا مكتوبًا منسوبًا إليها وتعلن تأييدها له بتوقيعها قبل أن تطلع عليه، لا أن تشهد بصحته."
+      },
+      {
+        "id": 2,
+        "en": "I endorse the city park proposal in public.",
+        "ar": "أنا أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت تعلن عادةً تأييدك الرسمي لمقترح حديقة المدينة ولا تخفيه عن أحد."
+      },
+      {
+        "id": 3,
+        "en": "I do not endorse the city park proposal in public.",
+        "ar": "أنا لا أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت توضح أنك لا تعلن عادةً تأييدك لمقترح حديقة المدينة أمام الجميع."
+      },
+      {
+        "id": 4,
+        "en": "I am endorsing the city park proposal in public.",
+        "ar": "أنا أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت تعلن الآن تأييدك الرسمي لمقترح حديقة المدينة أمام الجميع."
+      },
+      {
+        "id": 5,
+        "en": "I am not endorsing the city park proposal in public.",
+        "ar": "أنا لا أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت توضح أنك لا تعلن الآن تأييدك لمقترح حديقة المدينة أمام الجميع."
+      },
+      {
+        "id": 6,
+        "en": "I endorsed the city park proposal in public.",
+        "ar": "أنا أيدت مقترح حديقة المدينة علنًا.",
+        "context": "أنت تروي أنك أعلنت تأييدك الرسمي لمقترح حديقة المدينة أمام الجميع."
+      },
+      {
+        "id": 7,
+        "en": "I did not endorse the city park proposal in public.",
+        "ar": "أنا لم أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت توضح أنك لم تعلن تأييدك لمقترح حديقة المدينة أمام الجميع في ذلك الوقت."
+      },
+      {
+        "id": 8,
+        "en": "I have endorsed the city park proposal in public.",
+        "ar": "أنا قد أيدت مقترح حديقة المدينة علنًا.",
+        "context": "الجميع يعرفون الآن أنك تؤيد مقترح حديقة المدينة لأنك أعلنت ذلك أمامهم."
+      },
+      {
+        "id": 9,
+        "en": "I have not endorsed the city park proposal in public.",
+        "ar": "أنا لم أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت توضح أنك لم تعلن تأييدك لمقترح حديقة المدينة أمام الجميع حتى الآن."
+      },
+      {
+        "id": 10,
+        "en": "I will not endorse the city park proposal in public.",
+        "ar": "أنا لن أؤيد مقترح حديقة المدينة علنًا.",
+        "context": "أنت توضح أنك لن تعلن تأييدك لمقترح حديقة المدينة أمام الجميع."
+      }
+    ]
+  }
+}

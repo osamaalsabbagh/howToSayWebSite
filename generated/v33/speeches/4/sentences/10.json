@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": 10,
+  "sentence": {
+    "en": "There is less people here.",
+    "ar": "يوجد عدد أقل من الناس هنا.",
+    "context": "مثال على خطأ في استخدام \"less\" مع المعدود."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "There is less people here.",
+        "ar": "يوجد عدد أقل من الناس هنا",
+        "context": "يعرض مثالًا شائعًا غير دقيق لأن people اسم معدود.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "is يصف وجودًا في الحاضر، والجملة مقصودة كمثال على استعمال غير صحيح مع اسم معدود."
+        },
+        "wordMeanings": [
+          {
+            "term": "There",
+            "description": "هناك أو يوجد"
+          },
+          {
+            "term": "is",
+            "description": "يوجد للمفرد في الحاضر"
+          },
+          {
+            "term": "less",
+            "description": "أقل ويستعمل غالبًا مع غير المعدود"
+          },
+          {
+            "term": "people",
+            "description": "ناس أو أشخاص"
+          },
+          {
+            "term": "here",
+            "description": "هنا"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "There is less people here.",
+        "ar": "يوجد عدد أقل من الناس هنا.",
+        "context": "مثال على خطأ في استخدام \"less\" مع المعدود."
+      },
+      {
+        "id": 2,
+        "en": "There is less traffic here at night.",
+        "ar": "يوجد حركة مرور أقل هنا في الليل.",
+        "context": "يصف مكانًا أكثر هدوءًا ليلًا."
+      },
+      {
+        "id": 3,
+        "en": "I have less time than I thought.",
+        "ar": "أنا لدي وقت أقل مما ظننت.",
+        "context": "يعبر عن ضيق الوقت."
+      },
+      {
+        "id": 4,
+        "en": "There are fewer cars on this street today.",
+        "ar": "هناك سيارات أقل في هذا الشارع اليوم.",
+        "context": "يصف شارعًا أقل ازدحامًا."
+      },
+      {
+        "id": 5,
+        "en": "Less sugar is better for your teeth.",
+        "ar": "سكر أقل أفضل لأسنانك.",
+        "context": "نصيحة صحية بسيطة."
+      },
+      {
+        "id": 6,
+        "en": "We had fewer guests than last year.",
+        "ar": "نحن كان لدينا ضيوف أقل من العام الماضي.",
+        "context": "مقارنة بين عامين."
+      },
+      {
+        "id": 7,
+        "en": "There are fewer students in class today.",
+        "ar": "يوجد طلاب أقل في الصف اليوم.",
+        "context": "يصف صفًا غير مكتمل."
+      },
+      {
+        "id": 8,
+        "en": "She eats less meat than her brother.",
+        "ar": "هي تأكل لحمًا أقل من أخيها.",
+        "context": "مقارنة بين عادتي أكل."
+      },
+      {
+        "id": 9,
+        "en": "Fewer people came to the party than expected.",
+        "ar": "أشخاص أقل جاؤوا إلى الحفلة مما كان متوقعًا.",
+        "context": "يصف حضورًا أقل من المتوقع."
+      },
+      {
+        "id": 10,
+        "en": "There is less noise in the library.",
+        "ar": "يوجد ضجيج أقل في المكتبة.",
+        "context": "يصف مكانًا هادئًا."
+      }
+    ]
+  }
+}

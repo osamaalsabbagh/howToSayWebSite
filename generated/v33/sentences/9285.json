@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "id": 9285,
+  "sentence": {
+    "en": "I am tired. Besides, I have work tomorrow.",
+    "ar": "أنا متعب. ثمّ إنّ لديّ عملًا غدًا.",
+    "context": "أنت تعتذر عن الخروج لتعبك، ثم تضيف في كلام يومي عادي سببًا آخر يحسم الأمر.",
+    "sourceWord": "besides",
+    "sourcePos": "adv."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I am tired.",
+        "ar": "أنا متعب.",
+        "context": "أنت تذكر التعب سببًا للاعتذار عن الخروج.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "فعل الربط في المضارع يصف حالة المتكلم الحالية."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "أنا؛ ضمير المتكلم"
+          },
+          {
+            "term": "am",
+            "description": "فعل ربط مع المتكلم في المضارع"
+          },
+          {
+            "term": "tired",
+            "description": "متعب"
+          }
+        ]
+      },
+      {
+        "sentence": "Besides, I have work tomorrow.",
+        "ar": "ثمّ إنّ لديّ عملًا غدًا.",
+        "context": "أنت تضيف التزام العمل غدًا سببًا آخر للاعتذار عن الخروج.",
+        "grammar": {
+          "tense": "المضارع البسيط",
+          "tenseEn": "Present Simple",
+          "reason": "فعل في المضارع يصف وجود التزام حالي يتعلق بالغد؛ الظرف يضيف سببًا آخر."
+        },
+        "wordMeanings": [
+          {
+            "term": "Besides",
+            "description": "ثمّ إنّ؛ تضيف سببًا آخر يقوّي الكلام"
+          },
+          {
+            "term": "I",
+            "description": "أنا؛ ضمير المتكلم"
+          },
+          {
+            "term": "have",
+            "description": "لديّ؛ وجود التزام"
+          },
+          {
+            "term": "work",
+            "description": "عمل"
+          },
+          {
+            "term": "tomorrow",
+            "description": "غدًا"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I am tired. Besides, I have work tomorrow.",
+        "ar": "أنا متعب. ثمّ إنّ لديّ عملًا غدًا.",
+        "context": "أنت تعتذر عن الخروج لتعبك، ثم تضيف في كلام يومي عادي سببًا آخر يحسم الأمر."
+      },
+      {
+        "id": 2,
+        "en": "I do not want coffee. Besides, it is too late.",
+        "ar": "أنا لا أريد قهوة. ثمّ إنّ الوقت متأخر جدًا.",
+        "context": "أنت تشرح سببين لرفضك شرب القهوة الآن."
+      },
+      {
+        "id": 3,
+        "en": "I cannot come to the party. Besides, I have no costume.",
+        "ar": "أنا لا أستطيع حضور الحفلة. ثمّ إنّه ليس لدي زي تنكري.",
+        "context": "أنت تعتذر عن حفلة تنكرية وتضيف سببًا ثانيًا."
+      },
+      {
+        "id": 4,
+        "en": "We are closed today. Besides, the oven is broken.",
+        "ar": "نحن مغلقون اليوم. ثمّ إنّ الفرن معطل.",
+        "context": "أنت تشرح سببين لعدم تقديم الطعام اليوم."
+      },
+      {
+        "id": 5,
+        "en": "I did not invite him. Besides, he was abroad.",
+        "ar": "أنا لم أدعه. ثمّ إنّه كان في الخارج.",
+        "context": "أنت تشرح سببين لعدم دعوتك رجلًا إلى مناسبة سابقة."
+      },
+      {
+        "id": 6,
+        "en": "The apartment was small. Besides, the rent was too high.",
+        "ar": "الشقة كانت صغيرة. ثمّ إنّ الإيجار كان مرتفعًا جدًا.",
+        "context": "أنت تشرح سببين لرفضك استئجار شقة شاهدتها سابقًا."
+      },
+      {
+        "id": 7,
+        "en": "The jacket is too big. Besides, I do not like the color.",
+        "ar": "السترة كبيرة جدًا. ثمّ إنّني لا أحب لونها.",
+        "context": "أنت تشرح سببين لعدم شراء سترة تجربها الآن."
+      },
+      {
+        "id": 8,
+        "en": "We have no time for a dog. Besides, our apartment is too small.",
+        "ar": "نحن ليس لدينا وقت لكلب. ثمّ إنّ شقتنا صغيرة جدًا.",
+        "context": "أنت تشرح عائقين أمام اقتناء كلب."
+      },
+      {
+        "id": 9,
+        "en": "I know the route. Besides, my phone has a good map.",
+        "ar": "أنا أعرف الطريق. ثمّ إنّ في هاتفي خريطة جيدة.",
+        "context": "أنت تشرح سببين لثقتك في الوصول إلى الوجهة دون مساعدة."
+      },
+      {
+        "id": 10,
+        "en": "We can walk. Besides, the weather is pleasant.",
+        "ar": "نحن نستطيع المشي. بالإضافة إلى ذلك، الطقس لطيف.",
+        "context": "أنت تقترح الذهاب سيرًا على الأقدام وتضيف أن الجو اللطيف سبب آخر لاختيار المشي."
+      }
+    ]
+  }
+}

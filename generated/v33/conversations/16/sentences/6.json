@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "id": 6,
+  "sentence": {
+    "en": "I saw that. He was wrong. But yelling will not solve it.",
+    "ar": "رأيت ذلك. كان مخطئًا. لكن الصراخ لن يحله.",
+    "context": "الأب يقر بخطأ الطفل الآخر ويعلّم ابنه أن الصراخ ليس الحل."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I saw that.",
+        "ar": "رأيت ذلك.",
+        "context": "يؤكد الأب أنه شاهد ما حدث.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "استعمل saw لأن الرؤية حدثت في الماضي القريب."
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "ضمير المتكلم المفرد."
+          },
+          {
+            "term": "saw",
+            "description": "رأيت في الماضي."
+          },
+          {
+            "term": "that",
+            "description": "ذلك أو أن حسب السياق."
+          }
+        ]
+      },
+      {
+        "sentence": "He was wrong.",
+        "ar": "كان مخطئًا.",
+        "context": "يعترف الأب بأن الطفل الآخر أخطأ.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "استعمل was لوصف حالة الطفل الآخر في ذلك الموقف الماضي."
+        },
+        "wordMeanings": [
+          {
+            "term": "He",
+            "description": "ضمير يشير إلى ذكر."
+          },
+          {
+            "term": "was",
+            "description": "كان."
+          },
+          {
+            "term": "wrong",
+            "description": "مخطئ."
+          }
+        ]
+      },
+      {
+        "sentence": "But yelling will not solve it.",
+        "ar": "لكن الصراخ لن يحل المشكلة.",
+        "context": "يعلم الأب ابنه أن الصراخ ليس حلًا.",
+        "grammar": {
+          "tense": "المستقبل البسيط",
+          "tenseEn": "Future Simple",
+          "reason": "استعمل will not solve لنفي أن الصراخ سيعطي نتيجة نافعة."
+        },
+        "wordMeanings": [
+          {
+            "term": "But",
+            "description": "لكن."
+          },
+          {
+            "term": "yelling",
+            "description": "الصراخ."
+          },
+          {
+            "term": "will",
+            "description": "سوف."
+          },
+          {
+            "term": "not",
+            "description": "أداة نفي."
+          },
+          {
+            "term": "solve",
+            "description": "يحل."
+          },
+          {
+            "term": "it",
+            "description": "ضمير يعود على الشيء المذكور."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I saw that. He was wrong. But yelling will not solve it.",
+        "ar": "رأيت ذلك. كان مخطئًا. لكن الصراخ لن يحله.",
+        "context": "الأب يقر بخطأ الطفل الآخر ويعلّم ابنه أن الصراخ ليس الحل."
+      },
+      {
+        "id": 2,
+        "en": "I saw that. She was wrong. But crying will not solve it.",
+        "ar": "رأيت ذلك. كانت مخطئة. لكن البكاء لن يحله.",
+        "context": "تواسي طفلًا وتقول له إن البكاء ليس الحل."
+      },
+      {
+        "id": 3,
+        "en": "I saw that. They were wrong. But shouting will not fix it.",
+        "ar": "رأيت ذلك. كانوا مخطئين. لكن الصراخ لن يصلحه.",
+        "context": "تقر بخطأ مجموعة من الأطفال."
+      },
+      {
+        "id": 4,
+        "en": "I saw that. He was wrong. But yelling will not help us.",
+        "ar": "رأيت ذلك. كان مخطئًا. لكن الصراخ لن يساعدنا.",
+        "context": "تؤكد أن الصراخ بلا فائدة."
+      },
+      {
+        "id": 5,
+        "en": "I saw that. It was wrong. But yelling will not solve it.",
+        "ar": "رأيت ذلك. كان خطأً. لكن الصراخ لن يحله.",
+        "context": "تحكم على فعل حدث أمامك."
+      },
+      {
+        "id": 6,
+        "en": "I saw that. He was wrong, and he will say sorry.",
+        "ar": "رأيت ذلك. كان مخطئًا وسيعتذر.",
+        "context": "تعد بأن الطفل الآخر سيعتذر."
+      },
+      {
+        "id": 7,
+        "en": "I saw that, and he was wrong. Let us talk about it.",
+        "ar": "رأيت ذلك وكان مخطئًا. لنتحدث عن الأمر.",
+        "context": "تقترح الحديث بهدوء."
+      },
+      {
+        "id": 8,
+        "en": "I saw that. He was wrong. But running away will not solve it.",
+        "ar": "رأيت ذلك. كان مخطئًا. لكن الهرب لن يحله.",
+        "context": "تنصح بمواجهة الموقف."
+      },
+      {
+        "id": 9,
+        "en": "I saw that. He was wrong. But yelling at him will not solve it.",
+        "ar": "رأيت ذلك. كان مخطئًا. لكن الصراخ عليه لن يحله.",
+        "context": "تنبه ابنك إلى ألا يصرخ على الآخر."
+      },
+      {
+        "id": 10,
+        "en": "I saw that. You were right. But yelling will not solve it.",
+        "ar": "رأيت ذلك. كنت محقًا. لكن الصراخ لن يحله.",
+        "context": "تعترف بحق ابنك وتنصحه بالهدوء."
+      }
+    ]
+  }
+}

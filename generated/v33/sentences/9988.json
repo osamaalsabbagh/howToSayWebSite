@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "id": 9988,
+  "sentence": {
+    "en": "The program rejected the input because it contained invalid characters.",
+    "ar": "البرنامج رفض المُدخَل لأنه احتوى أحرفًا غير صالحة.",
+    "context": "وصف رفض برنامج لما أُعطي له للمعالجة بسبب رموز فيه، بالمصطلح الحاسوبي العام لكل ما يُعطى للبرنامج.",
+    "sourceWord": "input",
+    "sourcePos": "n."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "The program rejected the input",
+        "ar": "البرنامج رفض المُدخَل",
+        "context": "وصف عدم قبول سابق لما أُعطي لبرنامج حاسوبي.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تصف الجملة حدثًا وقع في وقت سابق."
+        },
+        "wordMeanings": [
+          {
+            "term": "The",
+            "description": "أداة تعريف للبرنامج"
+          },
+          {
+            "term": "program",
+            "description": "البرنامج"
+          },
+          {
+            "term": "rejected",
+            "description": "رفض"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف للمدخلات"
+          },
+          {
+            "term": "input",
+            "description": "المُدخَل؛ ما يُعطى للبرنامج."
+          }
+        ]
+      },
+      {
+        "sentence": "because it contained invalid characters.",
+        "ar": "لأنه احتوى أحرفًا غير صالحة.",
+        "context": "بيان رموز في البيانات أدت إلى عدم قبولها.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "تصف الجملة حدثًا وقع في وقت سابق."
+        },
+        "wordMeanings": [
+          {
+            "term": "because",
+            "description": "لأن"
+          },
+          {
+            "term": "it",
+            "description": "هو؛ يعود على المُدخَل."
+          },
+          {
+            "term": "contained",
+            "description": "احتوى"
+          },
+          {
+            "term": "invalid",
+            "description": "غير صالحة؛ مخالفة لما يقبله النظام"
+          },
+          {
+            "term": "characters",
+            "description": "أحرفًا؛ رموزًا نصية"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "The program rejected the input because it contained invalid characters.",
+        "ar": "البرنامج رفض المُدخَل لأنه احتوى أحرفًا غير صالحة.",
+        "context": "وصف رفض برنامج لما أُعطي له للمعالجة بسبب رموز فيه، بالمصطلح الحاسوبي العام لكل ما يُعطى للبرنامج."
+      },
+      {
+        "id": 2,
+        "en": "The designers asked for input from regular customers before making the app.",
+        "ar": "المصممون طلبوا آراء الزبائن الدائمين قبل صنع التطبيق.",
+        "context": "أنت تصف طلب مصممين رأي زبائن معتادين قبل بناء تطبيق."
+      },
+      {
+        "id": 3,
+        "en": "The device has two audio inputs at the back.",
+        "ar": "الجهاز لديه مدخلا صوت في الخلف.",
+        "context": "أنت تصف مكان مدخلي الصوت في جهاز."
+      },
+      {
+        "id": 4,
+        "en": "We have reduced the energy input by half.",
+        "ar": "نحن قد خفضنا الطاقة المدخلة إلى النصف.",
+        "context": "أنت تخبر أن كمية الطاقة الداخلة إلى نظام صارت نصف ما كانت."
+      },
+      {
+        "id": 5,
+        "en": "The team is collecting input from local residents about the new park.",
+        "ar": "الفريق يجمع آراء من سكان محليين عن الحديقة الجديدة.",
+        "context": "أنت تصف جمع رأي أهل الحي حول حديقة جديدة."
+      },
+      {
+        "id": 6,
+        "en": "The report will require input from several departments by the end of the month.",
+        "ar": "التقرير سيتطلب مساهمات من عدة أقسام بحلول نهاية الشهر.",
+        "context": "أنت تتوقع أن يحتاج تقرير إلى مشاركة أقسام في موعد أقصاه آخر الشهر."
+      },
+      {
+        "id": 7,
+        "en": "Please check the input twice before running the calculation.",
+        "ar": "من فضلك تحقق من المدخلات مرتين قبل تشغيل الحساب.",
+        "context": "أنت تطلب مراجعة البيانات مرتين قبل الحساب."
+      },
+      {
+        "id": 8,
+        "en": "Her input early in the project shaped the final design.",
+        "ar": "مساهمتها في بداية المشروع صاغت التصميم النهائي.",
+        "context": "أنت تصف أثر رأي قدّمته امرأة مبكرًا في العمل."
+      },
+      {
+        "id": 9,
+        "en": "The simple model links input to output.",
+        "ar": "النموذج البسيط يربط المدخلات بالمخرجات.",
+        "context": "أنت تشرح كيف يربط نموذج مبسط بين ما يدخل وما يخرج."
+      },
+      {
+        "id": 10,
+        "en": "The microphone provides input to the recorder.",
+        "ar": "الميكروفون يوفر إشارة مدخلة إلى المسجل.",
+        "context": "وصف استقبال جهاز لإشارة من مصدر."
+      }
+    ]
+  }
+}

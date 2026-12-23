@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": 11965,
+  "sentence": {
+    "en": "I read the dedication at the front of the book.",
+    "ar": "أنا قرأت الإهداء في الجزء الأمامي من الكتاب.",
+    "context": "أنت تروي قراءة كلمات الإهداء المطبوعة قبل الفصل الأول، لا داخل فصل المقدمة.",
+    "sourceWord": "dedication",
+    "sourcePos": "n.",
+    "enSpeech": {
+      "en-US": {
+        "1": "red"
+      },
+      "en-GB": {
+        "1": "red"
+      }
+    }
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "I read the dedication at the front of the book.",
+        "ar": "أنا قرأت الإهداء في الجزء الأمامي من الكتاب.",
+        "context": "أنت تروي قراءة كلمات الإهداء المطبوعة قبل الفصل الأول، لا داخل فصل المقدمة.",
+        "grammar": {
+          "tense": "الماضي البسيط",
+          "tenseEn": "Past Simple",
+          "reason": "أخبر عن حدث أو حالة في وقت ماضٍ انتهى، بالماضي البسيط. التصريف الماضي يصف حدثًا منتهيًا. كلمات تهدي كتابًا إلى شخص"
+        },
+        "wordMeanings": [
+          {
+            "term": "I",
+            "description": "أنا؛ ضمير المتكلم المفرد"
+          },
+          {
+            "term": "read",
+            "description": "قرأت؛ كلمات تهدي كتابًا إلى شخص التصريف الماضي للفعل."
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "dedication",
+            "description": "الإهداء"
+          },
+          {
+            "term": "at",
+            "description": "في"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "front",
+            "description": "الجزء الأمامي من الكتاب"
+          },
+          {
+            "term": "of",
+            "description": "حرف يربط الجزء الأمامي بالكتاب"
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف"
+          },
+          {
+            "term": "book",
+            "description": "الكتاب"
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "I read the dedication at the front of the book.",
+        "ar": "أنا قرأت الإهداء في الجزء الأمامي من الكتاب.",
+        "context": "أنت تروي قراءة كلمات الإهداء المطبوعة قبل الفصل الأول، لا داخل فصل المقدمة."
+      },
+      {
+        "id": 2,
+        "en": "I do not usually read the dedication at the front of a book.",
+        "ar": "أنا لا أقرأ عادةً الإهداء في مقدمة الكتاب.",
+        "context": "أنت توضح أنك تنتقل غالبًا إلى الفصل الأول مباشرة."
+      },
+      {
+        "id": 3,
+        "en": "I am reading the dedication at the front of the book.",
+        "ar": "أنا أقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت الآن تطالع الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 4,
+        "en": "I am not reading the dedication at the front of the book.",
+        "ar": "أنا لا أقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت توضح أنك الآن لا تطالع الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 5,
+        "en": "I did not read the dedication at the front of the book.",
+        "ar": "أنا لم أقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت تنفي أنك في ذلك الوقت طالعت الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 6,
+        "en": "I have read the dedication at the front of the book.",
+        "ar": "أنا قد قرأت الإهداء في مقدمة الكتاب.",
+        "context": "أنت تخبر أنك طالعت الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز، وهذا مهم للحديث الدائر الآن."
+      },
+      {
+        "id": 7,
+        "en": "I have not read the dedication at the front of the book.",
+        "ar": "أنا لم أقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت توضح أنك حتى الآن لم تطالع الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 8,
+        "en": "I will read the dedication at the front of the book.",
+        "ar": "أنا سأقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت تخطط لمطالعة الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 9,
+        "en": "I will not read the dedication at the front of the book.",
+        "ar": "أنا لن أقرأ الإهداء في مقدمة الكتاب.",
+        "context": "أنت تعلن أنك لن تطالع الكلمات التي يهدي بها الكاتب كتابه إلى شخص عزيز."
+      },
+      {
+        "id": 10,
+        "en": "Do you read the dedication at the front of a book?",
+        "ar": "هل أنت تقرأ الإهداء في مقدمة الكتاب؟",
+        "context": "أنت تسأل صديقًا عن عادته عندما يبدأ كتابًا جديدًا."
+      }
+    ]
+  }
+}

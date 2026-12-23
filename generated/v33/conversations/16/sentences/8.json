@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": 8,
+  "sentence": {
+    "en": "Good. Let us get some ice cream, and then we will go to the lion area.",
+    "ar": "جيد. لنأخذ بعض البوظة، وثم سوف نذهب إلى منطقة الأسد.",
+    "context": "المقصود بـ'منطقة الأسد' هو القسم المخصص للأسود داخل حديقة الحيوان، وقد كُتبت الترجمة بهذا الشكل لتوحي بالمقابل الإنجليزي المباشر، لأن هذا هو الأسلوب الشائع في الإنجليزية."
+  },
+  "lesson": {
+    "parts": [
+      {
+        "sentence": "Good.",
+        "ar": "جيد.",
+        "context": "يعبر الأب عن الموافقة على هدوء الطفل. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Good هنا كلمة تقييم أو قبول قصيرة بلا زمن مستقل."
+        },
+        "wordMeanings": [
+          {
+            "term": "Good",
+            "description": "جيد."
+          }
+        ]
+      },
+      {
+        "sentence": "Let us get some ice cream",
+        "ar": "دعنا نحضر بعض البوظة.",
+        "context": "يقترح الأب شراء بوظة قبل متابعة الزيارة. ",
+        "grammar": {
+          "tense": null,
+          "tenseEn": null,
+          "reason": "Let us صيغة اقتراح، وليست زمنًا مستقلًا."
+        },
+        "wordMeanings": [
+          {
+            "term": "Let",
+            "description": "دع."
+          },
+          {
+            "term": "us",
+            "description": "نحن بصيغة المفعول."
+          },
+          {
+            "term": "get",
+            "description": "تصبح أو تحصل حسب السياق."
+          },
+          {
+            "term": "some",
+            "description": "بعض."
+          },
+          {
+            "term": "ice",
+            "description": "ثلج أو جزء من ice cream."
+          },
+          {
+            "term": "cream",
+            "description": "كريمة أو جزء من ice cream."
+          }
+        ]
+      },
+      {
+        "sentence": "and then we will go to the lion area.",
+        "ar": "ثم سنذهب إلى منطقة الأسد.",
+        "context": "توضح العبارة الخطوة التالية في الخطة.",
+        "grammar": {
+          "tense": "المستقبل البسيط",
+          "tenseEn": "Future Simple",
+          "reason": "استعمل will go للتعبير عن خطة مستقبلية قريبة بعد البوظة."
+        },
+        "wordMeanings": [
+          {
+            "term": "and",
+            "description": "تربط بين كلمات أو أفكار."
+          },
+          {
+            "term": "then",
+            "description": "ثم."
+          },
+          {
+            "term": "we",
+            "description": "ضمير المتكلمين."
+          },
+          {
+            "term": "will",
+            "description": "سوف."
+          },
+          {
+            "term": "go",
+            "description": "نذهب."
+          },
+          {
+            "term": "to",
+            "description": "إلى أو أن حسب السياق."
+          },
+          {
+            "term": "the",
+            "description": "أداة تعريف تشير إلى شيء محدد."
+          },
+          {
+            "term": "lion",
+            "description": "أسد."
+          },
+          {
+            "term": "area",
+            "description": "منطقة."
+          }
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": 1,
+        "en": "Good. Let us get some ice cream, and then we will go to the lion area.",
+        "ar": "جيد. لنأخذ بعض البوظة، وثم سوف نذهب إلى منطقة الأسد.",
+        "context": "المقصود بـ'منطقة الأسد' هو القسم المخصص للأسود داخل حديقة الحيوان، وقد كُتبت الترجمة بهذا الشكل لتوحي بالمقابل الإنجليزي المباشر، لأن هذا هو الأسلوب الشائع في الإنجليزية."
+      },
+      {
+        "id": 2,
+        "en": "Good. Let us get some juice, and then we will go to the bird area.",
+        "ar": "جيد. لنأخذ بعض العصير، ثم سنذهب إلى منطقة الطيور.",
+        "context": "تقترح مشروبًا ثم قسمًا آخر."
+      },
+      {
+        "id": 3,
+        "en": "Good. Let us get some popcorn, and then we will go to the monkey area.",
+        "ar": "جيد. لنأخذ بعض الفشار، ثم سنذهب إلى منطقة القرود.",
+        "context": "تخطط لوجبة خفيفة ثم قسم القرود."
+      },
+      {
+        "id": 4,
+        "en": "Good. Let us get some water, and then we will go to the elephant area.",
+        "ar": "جيد. لنأخذ بعض الماء، ثم سنذهب إلى منطقة الفيلة.",
+        "context": "تقترح شرب الماء قبل متابعة الجولة."
+      },
+      {
+        "id": 5,
+        "en": "Good. Let us get some ice cream, and then we will sit in the shade.",
+        "ar": "جيد. لنأخذ بعض البوظة، ثم سنجلس في الظل.",
+        "context": "تخطط للراحة بعد الحلوى."
+      },
+      {
+        "id": 6,
+        "en": "Good. We will get some ice cream, and then we will go home.",
+        "ar": "جيد. سنأخذ بعض البوظة، ثم سنعود إلى البيت.",
+        "context": "تقول إن الزيارة ستنتهي بعد الحلوى."
+      },
+      {
+        "id": 7,
+        "en": "Good. Let us buy some ice cream, and then we will go to the zebra area.",
+        "ar": "جيد. لنشتر بعض البوظة، ثم سنذهب إلى منطقة الحمر الوحشية.",
+        "context": "تقترح شراء البوظة ثم زيارة قسم آخر."
+      },
+      {
+        "id": 8,
+        "en": "Good. Let us get some ice cream, and then we will go to the gift shop.",
+        "ar": "جيد. لنأخذ بعض البوظة، ثم سنذهب إلى متجر الهدايا.",
+        "context": "تخطط لإنهاء الجولة بمتجر الهدايا."
+      },
+      {
+        "id": 9,
+        "en": "Good. Let us get some ice cream for your sister, and then we will go to the lion area.",
+        "ar": "جيد. لنأخذ بعض البوظة لأختك، ثم سنذهب إلى منطقة الأسد.",
+        "context": "تنوي شراء بوظة لأخت الطفل أيضًا."
+      },
+      {
+        "id": 10,
+        "en": "Good. Let us get a map, and then we will go to the penguin area.",
+        "ar": "جيد. لنأخذ خريطة، ثم سنذهب إلى منطقة البطاريق.",
+        "context": "تقترح أخذ خريطة قبل التوجه إلى قسم جديد."
+      }
+    ]
+  }
+}
